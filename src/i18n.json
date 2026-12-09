@@ -244,7 +244,28 @@
   ],
   "km": "km",
   "h": "h",
-  "summary": "Mr. Som (Sompob Promdee) is a private driver based in Bangkok who runs SP Taxi Thailand and Chang Thai Transport. He and his team provide airport transfers, intercity rides and day trips anywhere in Thailand, 24 hours a day, in sedans, 7-seat SUVs and VIP vans with up to 10 seats. Booking is by WhatsApp, LINE or phone: +66 98 826 9957."
+  "summary": "Mr. Som (Sompob Promdee) is a private driver based in Bangkok who runs SP Taxi Thailand and Chang Thai Transport. He and his team provide airport transfers, intercity rides and day trips anywhere in Thailand, 24 hours a day, in sedans, 7-seat SUVs and VIP vans with up to 10 seats. Booking is by WhatsApp, LINE or phone: +66 98 826 9957.",
+  "r": {
+   "kicker": "Private transfer",
+   "dist": "Distance",
+   "time": "Drive time",
+   "avail": "Available",
+   "availV": "24/7",
+   "door": "Pickup",
+   "doorV": "Airport or hotel",
+   "see": "What to see",
+   "tips": "Good to know",
+   "other": "Other routes from Bangkok",
+   "home": "Home",
+   "popular": "Popular routes from Bangkok",
+   "bookRoute": "Book this transfer",
+   "carsTitle": "Cars for this route",
+   "faqTitle": "Questions about this route",
+   "from": "Bangkok",
+   "nfTitle": "Page not found",
+   "nfText": "This road leads nowhere. Let's get you back on route.",
+   "nfBtn": "Back to the main page"
+  }
  },
  "ru": {
   "htmlLang": "ru",
@@ -261,7 +282,7 @@
   "book": "Забронировать в WhatsApp",
   "call": "Позвонить",
   "heroKicker": "Личный водитель · Бангкок и весь Таиланд",
-  "heroTitle": "Свой водитель<br>в Таиланде — <em>мистер&nbsp;Сом</em>",
+  "heroTitle": "Свой водитель<br>в Таиланде — <em>мистер</em>&nbsp;<em>Сом</em>",
   "heroLead": "Встреча в аэропорту, трансфер в Паттайю и Хуахин, поездки к храмам и в нацпарки. Чистая машина, спокойный водитель и цена, которую согласуете заранее.",
   "heroNote": "Отвечает за пару минут · 24/7",
   "chips": [
@@ -491,7 +512,28 @@
   ],
   "km": "км",
   "h": "ч",
-  "summary": "Мистер Сом (Сомпоб Промди) — личный водитель из Бангкока, руководит SP Taxi Thailand и Chang Thai Transport. Он и его команда делают трансферы из аэропортов, междугородние поездки и экскурсии по всему Таиланду круглосуточно: седаны, 7-местные внедорожники и VIP-минивэны до 10 мест. Заказ через WhatsApp, LINE или по телефону: +66 98 826 9957."
+  "summary": "Мистер Сом (Сомпоб Промди) — личный водитель из Бангкока, руководит SP Taxi Thailand и Chang Thai Transport. Он и его команда делают трансферы из аэропортов, междугородние поездки и экскурсии по всему Таиланду круглосуточно: седаны, 7-местные внедорожники и VIP-минивэны до 10 мест. Заказ через WhatsApp, LINE или по телефону: +66 98 826 9957.",
+  "r": {
+   "kicker": "Частный трансфер",
+   "dist": "Расстояние",
+   "time": "В пути",
+   "avail": "Работаем",
+   "availV": "24/7",
+   "door": "Посадка",
+   "doorV": "Аэропорт или отель",
+   "see": "Что посмотреть",
+   "tips": "Полезно знать",
+   "other": "Другие маршруты из Бангкока",
+   "home": "Главная",
+   "popular": "Популярные маршруты из Бангкока",
+   "bookRoute": "Заказать трансфер",
+   "carsTitle": "Машины для этого маршрута",
+   "faqTitle": "Вопросы об этом маршруте",
+   "from": "Бангкок",
+   "nfTitle": "Страница не найдена",
+   "nfText": "Эта дорога никуда не ведёт. Вернёмся на маршрут.",
+   "nfBtn": "На главную"
+  }
  },
  "th": {
   "htmlLang": "th",
@@ -738,6 +780,27 @@
   ],
   "km": "กม.",
   "h": "ชม.",
-  "summary": "มิสเตอร์ส้ม (สมภพ พรหมดี) เป็นคนขับรถส่วนตัวในกรุงเทพฯ ดูแล SP Taxi Thailand และช้างไทยทรานสปอร์ต ให้บริการรับส่งสนามบิน เหมารถไปต่างจังหวัด และพาเที่ยวทั่วประเทศไทยตลอด 24 ชั่วโมง มีรถเก๋ง รถ SUV 7 ที่นั่ง และรถตู้ VIP สูงสุด 10 ที่นั่ง จองทาง WhatsApp LINE หรือโทร +66 98 826 9957"
+  "summary": "มิสเตอร์ส้ม (สมภพ พรหมดี) เป็นคนขับรถส่วนตัวในกรุงเทพฯ ดูแล SP Taxi Thailand และช้างไทยทรานสปอร์ต ให้บริการรับส่งสนามบิน เหมารถไปต่างจังหวัด และพาเที่ยวทั่วประเทศไทยตลอด 24 ชั่วโมง มีรถเก๋ง รถ SUV 7 ที่นั่ง และรถตู้ VIP สูงสุด 10 ที่นั่ง จองทาง WhatsApp LINE หรือโทร +66 98 826 9957",
+  "r": {
+   "kicker": "รถเหมาส่วนตัว",
+   "dist": "ระยะทาง",
+   "time": "เวลาเดินทาง",
+   "avail": "ให้บริการ",
+   "availV": "24 ชม.",
+   "door": "จุดรับ",
+   "doorV": "สนามบินหรือโรงแรม",
+   "see": "ที่เที่ยวน่าสนใจ",
+   "tips": "ข้อควรรู้",
+   "other": "เส้นทางอื่นจากกรุงเทพฯ",
+   "home": "หน้าแรก",
+   "popular": "เส้นทางยอดนิยมจากกรุงเทพฯ",
+   "bookRoute": "จองรถเส้นทางนี้",
+   "carsTitle": "รถสำหรับเส้นทางนี้",
+   "faqTitle": "คำถามเกี่ยวกับเส้นทางนี้",
+   "from": "กรุงเทพฯ",
+   "nfTitle": "ไม่พบหน้านี้",
+   "nfText": "เส้นทางนี้ไปต่อไม่ได้ กลับสู่เส้นทางหลักกันเถอะ",
+   "nfBtn": "กลับหน้าแรก"
+  }
  }
 }

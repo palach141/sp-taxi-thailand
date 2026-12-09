@@ -1,0 +1,494 @@
+{
+  "routes": [
+    {
+      "id": "pattaya",
+      "slug": "bangkok-to-pattaya",
+      "en": {
+        "h1": "Private transfer from Bangkok to Pattaya",
+        "title": "Bangkok to Pattaya Private Transfer | Private Driver",
+        "meta": "Private driver from Bangkok to Pattaya: about 150 km, around 2 hours by car. Pickup from the airports or your hotel, fixed price agreed in chat.",
+        "intro": "Pattaya is a beach city on the Gulf of Thailand, about 150 km and roughly 2 hours by car from central Bangkok. Mr. Som and his team pick you up door to door from Suvarnabhumi (BKK), Don Mueang (DMK) or any Bangkok hotel and take you straight to your hotel in Pattaya. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "Sanctuary of Truth is a huge carved-wood temple standing right on the seafront.",
+          "Koh Larn is a short boat ride from Pattaya and has several swimming beaches.",
+          "Nong Nooch Tropical Garden has landscaped gardens, orchids and cultural shows.",
+          "Walking Street is the lively evening strip of restaurants, bars and street entertainment."
+        ],
+        "tips": [
+          "Leave Bangkok early in the morning or outside the Friday evening and Sunday evening rush to avoid the heaviest traffic.",
+          "Many travellers go to Pattaya for a day trip, but staying one or more nights gives you time for the beaches and the islands.",
+          "Boats to Koh Larn run during the day, so plan to be in Pattaya by morning if you want to visit the island."
+        ],
+        "faq": [
+          ["How long does it take to get from Bangkok to Pattaya by car?", "It is about 150 km and usually takes around 2 hours by car. Traffic leaving Bangkok at rush hour or on weekends can add some time."],
+          ["Can I be picked up from the airport and taken to Pattaya?", "Yes. Mr. Som's team picks you up from Suvarnabhumi or Don Mueang and drives you directly to your Pattaya hotel. The driver is on standby 30 minutes before pickup, and you receive the driver's name, car and plate number in advance."],
+          ["Can I do Bangkok to Pattaya as a day trip with a private driver?", "Yes, many people do. The driver can wait or take you between places in Pattaya, and bring you back to Bangkok the same day. Tell us your plan in chat and we will agree the details and the fixed price beforehand."]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Бангкока в Паттайю с личным водителем",
+        "title": "Бангкок — Паттайя: трансфер с личным водителем",
+        "meta": "Личный водитель из Бангкока в Паттайю: около 150 км, примерно 2 часа в пути. Встреча в Суварнабхуми, Донмыанг или у отеля, цена фиксируется в чате.",
+        "intro": "Паттайя — пляжный город на берегу Сиамского залива, до него около 150 км и примерно 2 часа на машине от центра Бангкока. Мистер Сом и его команда заберут вас от двери: из Суварнабхуми (BKK), Донмыанг (DMK) или любого отеля Бангкока — и отвезут прямо к отелю в Паттайе. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Храм Истины — огромный храм из резного дерева прямо на берегу моря.",
+          "Ко Лан — остров в нескольких минутах на лодке от Паттайи, там есть пляжи для купания.",
+          "Тропический сад Нонг Нуч — ухоженные сады, орхидеи и тайские шоу.",
+          "Уокинг-стрит — оживлённая вечерняя улица с ресторанами, барами и уличными представлениями."
+        ],
+        "tips": [
+          "Выезжайте из Бангкока рано утром и по возможности не в пятничный и воскресный вечер — в это время самые большие пробки.",
+          "В Паттайю часто ездят на один день, но с ночёвкой остаётся время и на пляжи, и на острова.",
+          "Лодки на Ко Лан ходят днём, поэтому если хотите на остров, лучше приехать в Паттайю с утра."
+        ],
+        "faq": [
+          ["Сколько ехать из Бангкока в Паттайю на машине?", "Это около 150 км, обычно примерно 2 часа. В час пик и на выходных при выезде из Бангкока дорога может занять немного больше."],
+          ["Можно ли заказать встречу в аэропорту и поездку сразу в Паттайю?", "Да. Команда мистера Сома встретит вас в Суварнабхуми или Донмыанг и довезёт прямо до отеля в Паттайе. Водитель ждёт на месте за 30 минут до встречи, а имя водителя, машину и номер вы получите заранее."],
+          ["Реально ли съездить в Паттайю из Бангкока на один день?", "Да, многие так и делают. Водитель может ждать вас или возить между местами в Паттайе и вечером вернуть в Бангкок. Напишите нам свой план в чате, и мы заранее согласуем детали и фиксированную цену."]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากกรุงเทพฯ ไปพัทยา",
+        "title": "รถรับส่งกรุงเทพฯ ไปพัทยา พร้อมคนขับส่วนตัว",
+        "meta": "คนขับรถส่วนตัวจากกรุงเทพฯ ไปพัทยา ระยะทางราว 150 กม. ใช้เวลาประมาณ 2 ชั่วโมง รับจากสุวรรณภูมิ ดอนเมือง หรือโรงแรม ราคาตายตัวตกลงทางแชท",
+        "intro": "พัทยาเป็นเมืองชายทะเลริมอ่าวไทย ห่างจากใจกลางกรุงเทพฯ ประมาณ 150 กม. ใช้เวลาเดินทางราว 2 ชั่วโมง คุณสมพบ (Mr. Som) และทีมงานพร้อมรับคุณถึงหน้าประตู ไม่ว่าจะจากสนามบินสุวรรณภูมิ (BKK) ดอนเมือง (DMK) หรือโรงแรมในกรุงเทพฯ แล้วไปส่งถึงโรงแรมในพัทยาโดยตรง ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "ปราสาทสัจธรรมเป็นปราสาทไม้แกะสลักขนาดใหญ่ ตั้งตระหง่านอยู่ริมทะเล",
+          "เกาะล้านอยู่ห่างจากพัทยาเพียงนั่งเรือไม่นาน มีหลายชายหาดให้เล่นน้ำ",
+          "สวนนงนุชพัทยามีสวนจัดแต่งสวยงาม สวนกล้วยไม้ และการแสดงวัฒนธรรม",
+          "ถนนวอล์คกิ้งสตรีทคึกคักในช่วงค่ำ เต็มไปด้วยร้านอาหาร บาร์ และการแสดงริมถนน"
+        ],
+        "tips": [
+          "ออกจากกรุงเทพฯ ตอนเช้าตรู่ หรือเลี่ยงช่วงเย็นวันศุกร์และเย็นวันอาทิตย์ จะช่วยหลีกเลี่ยงรถติดหนักได้",
+          "หลายคนไปพัทยาแบบเช้าไปเย็นกลับ แต่ถ้าพักค้างคืนจะมีเวลาเที่ยวทะเลและเกาะได้เต็มที่กว่า",
+          "เรือไปเกาะล้านออกในช่วงกลางวัน หากอยากไปเกาะควรไปถึงพัทยาตั้งแต่ช่วงเช้า"
+        ],
+        "faq": [
+          ["จากกรุงเทพฯ ไปพัทยาโดยรถยนต์ใช้เวลานานเท่าไหร่", "ระยะทางประมาณ 150 กม. ใช้เวลาโดยปกติราว 2 ชั่วโมง หากออกจากกรุงเทพฯ ช่วงรถติดหรือวันหยุด อาจใช้เวลาเพิ่มขึ้นเล็กน้อย"],
+          ["รับจากสนามบินแล้วไปพัทยาเลยได้ไหม", "ได้ค่ะ/ครับ ทีมคุณสมพบรับคุณจากสุวรรณภูมิหรือดอนเมือง แล้วขับไปส่งถึงโรงแรมในพัทยาโดยตรง คนขับจะรออยู่ก่อนเวลารับ 30 นาที และเราจะส่งชื่อคนขับ รุ่นรถ และทะเบียนให้คุณล่วงหน้า"],
+          ["เที่ยวพัทยาแบบเช้าไปเย็นกลับกับคนขับส่วนตัวได้ไหม", "ได้ ผู้โดยสารหลายท่านเลือกเดินทางแบบนี้ คนขับสามารถรอหรือพาไปตามจุดต่าง ๆ ในพัทยา แล้วพากลับกรุงเทพฯ ภายในวันเดียว บอกแผนของคุณทางแชท เราจะตกลงรายละเอียดและราคาตายตัวกับคุณก่อนเดินทาง"]
+        ]
+      }
+    },
+    {
+      "id": "huahin",
+      "slug": "bangkok-to-hua-hin",
+      "en": {
+        "h1": "Private transfer from Bangkok to Hua Hin",
+        "title": "Bangkok to Hua Hin Private Transfer | Private Driver",
+        "meta": "Private driver from Bangkok to Hua Hin: about 200 km, around 3 hours by car. Pickup from the airports or your hotel, fixed price agreed in chat.",
+        "intro": "Hua Hin is a relaxed seaside resort town on the Gulf of Thailand, about 200 km and roughly 3 hours by car from central Bangkok. Mr. Som and his team pick you up door to door from Suvarnabhumi (BKK), Don Mueang (DMK) or any Bangkok hotel and drive you directly to your hotel in Hua Hin. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "Hua Hin Night Market is a busy evening street of seafood, snacks and souvenirs.",
+          "Hua Hin Railway Station is one of the oldest and prettiest stations in Thailand, with a royal waiting pavilion.",
+          "Khao Takiab is a hill at the end of the beach with a temple, a large Buddha and sea views.",
+          "The long sandy beach in town is good for walks, horse riding and relaxing by the sea."
+        ],
+        "tips": [
+          "Leave Bangkok early in the morning, and try to avoid Friday evening and Sunday evening, when many Bangkok residents travel to and from the coast.",
+          "Hua Hin is far enough that most travellers stay at least one night, though a long day trip is possible.",
+          "Ask us in chat if you want to stop on the way, for example for a meal or a short visit, and we will plan it into the trip."
+        ],
+        "faq": [
+          ["How long does it take to get from Bangkok to Hua Hin by car?", "It is about 200 km and usually takes around 3 hours by car. Rush hour in Bangkok and weekend traffic can make it a little longer."],
+          ["Can you pick me up at the airport and take me to Hua Hin?", "Yes. Mr. Som's team picks you up from Suvarnabhumi or Don Mueang and drives you directly to Hua Hin. The driver is on standby 30 minutes before pickup, and you get the driver's name, car and plate number in advance."],
+          ["Is a car better than a bus or train to Hua Hin?", "A private car takes you from your hotel or the airport straight to your Hua Hin address, with no changes, and you can leave at the time that suits you. It is a comfortable option if you have luggage or are travelling as a family or group."]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Бангкока в Хуахин с личным водителем",
+        "title": "Бангкок — Хуахин: трансфер с личным водителем",
+        "meta": "Личный водитель из Бангкока в Хуахин: около 200 км, примерно 3 часа в пути. Встреча в Суварнабхуми, Донмыанг или у отеля, цена фиксируется в чате.",
+        "intro": "Хуахин — спокойный приморский курорт на берегу Сиамского залива, до него около 200 км и примерно 3 часа на машине от центра Бангкока. Мистер Сом и его команда заберут вас от двери: из Суварнабхуми (BKK), Донмыанг (DMK) или любого отеля Бангкока — и отвезут прямо к отелю в Хуахине. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Ночной рынок Хуахина — оживлённая вечерняя улица с морепродуктами, закусками и сувенирами.",
+          "Железнодорожный вокзал Хуахина — один из старейших и самых красивых вокзалов Таиланда, с королевским павильоном ожидания.",
+          "Кхао Таькиаб — холм в конце пляжа с храмом, большой статуей Будды и видом на море.",
+          "Длинный песчаный пляж в городе подходит для прогулок, верховой езды и спокойного отдыха у моря."
+        ],
+        "tips": [
+          "Выезжайте из Бангкока рано утром и по возможности не в пятничный и воскресный вечер — тогда на побережье и обратно едет много жителей столицы.",
+          "До Хуахина довольно далеко, поэтому обычно остаются хотя бы на одну ночь, хотя длинная поездка на один день тоже возможна.",
+          "Если хотите по пути остановиться пообедать или что-то посмотреть, напишите в чате — мы заложим остановку в маршрут."
+        ],
+        "faq": [
+          ["Сколько ехать из Бангкока в Хуахин на машине?", "Это около 200 км, обычно примерно 3 часа. В час пик в Бангкоке и на выходных дорога может занять чуть больше."],
+          ["Можно ли заказать встречу в аэропорту и поездку в Хуахин?", "Да. Команда мистера Сома встретит вас в Суварнабхуми или Донмыанг и довезёт прямо до места в Хуахине. Водитель ждёт на месте за 30 минут до встречи, а имя водителя, машину и номер вы получите заранее."],
+          ["Чем машина с водителем удобнее автобуса или поезда до Хуахина?", "Личная машина едет от вашего отеля или аэропорта прямо к адресу в Хуахине, без пересадок, а время выезда выбираете вы. Это удобно, если у вас много багажа или вы едете семьёй или компанией."]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากกรุงเทพฯ ไปหัวหิน",
+        "title": "รถรับส่งกรุงเทพฯ ไปหัวหิน พร้อมคนขับส่วนตัว",
+        "meta": "คนขับรถส่วนตัวจากกรุงเทพฯ ไปหัวหิน ระยะทางราว 200 กม. ใช้เวลาประมาณ 3 ชั่วโมง รับจากสุวรรณภูมิ ดอนเมือง หรือโรงแรม ราคาตายตัวตกลงทางแชท",
+        "intro": "หัวหินเป็นเมืองตากอากาศริมทะเลอ่าวไทยที่ให้บรรยากาศผ่อนคลาย ห่างจากใจกลางกรุงเทพฯ ประมาณ 200 กม. ใช้เวลาเดินทางราว 3 ชั่วโมง คุณสมพบ (Mr. Som) และทีมงานพร้อมรับคุณถึงหน้าประตู ไม่ว่าจะจากสนามบินสุวรรณภูมิ (BKK) ดอนเมือง (DMK) หรือโรงแรมในกรุงเทพฯ แล้วไปส่งถึงโรงแรมในหัวหินโดยตรง ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "ตลาดโต้รุ่งหัวหินเป็นถนนคนเดินยามค่ำที่เต็มไปด้วยอาหารทะเล ของกิน และของที่ระลึก",
+          "สถานีรถไฟหัวหินเป็นหนึ่งในสถานีรถไฟที่เก่าแก่และสวยที่สุดแห่งหนึ่งของไทย มีพลับพลาที่ประทับรอรถไฟ",
+          "เขาตะเกียบเป็นเนินเขาที่ปลายชายหาด มีวัด พระพุทธรูปองค์ใหญ่ และจุดชมวิวทะเล",
+          "หาดทรายยาวกลางเมืองเหมาะกับการเดินเล่น ขี่ม้า และนั่งพักผ่อนริมทะเล"
+        ],
+        "tips": [
+          "ออกจากกรุงเทพฯ ตอนเช้าตรู่ และเลี่ยงเย็นวันศุกร์กับเย็นวันอาทิตย์ซึ่งคนกรุงเทพฯ เดินทางไปกลับชายทะเลกันเยอะ",
+          "หัวหินค่อนข้างไกล คนส่วนใหญ่จึงพักค้างอย่างน้อยหนึ่งคืน แต่ก็เดินทางแบบเช้าไปเย็นกลับได้เช่นกัน",
+          "หากอยากแวะระหว่างทาง เช่น แวะทานข้าวหรือเที่ยวสั้น ๆ แจ้งเราทางแชท แล้วเราจะวางแผนให้ในเส้นทาง"
+        ],
+        "faq": [
+          ["จากกรุงเทพฯ ไปหัวหินโดยรถยนต์ใช้เวลานานเท่าไหร่", "ระยะทางประมาณ 200 กม. ใช้เวลาโดยปกติราว 3 ชั่วโมง ช่วงรถติดในกรุงเทพฯ หรือวันหยุดอาจใช้เวลานานขึ้นเล็กน้อย"],
+          ["รับจากสนามบินแล้วไปหัวหินเลยได้ไหม", "ได้ค่ะ/ครับ ทีมคุณสมพบรับคุณจากสุวรรณภูมิหรือดอนเมือง แล้วขับไปส่งถึงที่พักในหัวหินโดยตรง คนขับจะรออยู่ก่อนเวลารับ 30 นาที และเราจะส่งชื่อคนขับ รุ่นรถ และทะเบียนให้คุณล่วงหน้า"],
+          ["ไปหัวหินด้วยรถส่วนตัวดีกว่ารถบัสหรือรถไฟอย่างไร", "รถส่วนตัวรับคุณจากโรงแรมหรือสนามบินแล้วไปส่งถึงที่พักในหัวหินโดยตรง ไม่ต้องต่อรถ และเลือกเวลาออกเดินทางได้เอง สะดวกมากหากมีสัมภาระเยอะหรือเดินทางเป็นครอบครัวหรือกลุ่ม"]
+        ]
+      }
+    },
+    {
+      "id": "khaoyai",
+      "slug": "bangkok-to-khao-yai",
+      "en": {
+        "h1": "Private transfer from Bangkok to Khao Yai",
+        "title": "Bangkok to Khao Yai Private Transfer | Private Driver",
+        "meta": "Private driver from Bangkok to Khao Yai National Park: about 200 km, around 2.5 hours by car. Pickup from the airport or hotel, fixed price agreed in chat.",
+        "intro": "Khao Yai National Park is a forested highland area northeast of Bangkok, about 200 km and roughly 2.5 hours by car from the city centre. Mr. Som and his team pick you up door to door from Suvarnabhumi (BKK), Don Mueang (DMK) or any Bangkok hotel and take you to your hotel or resort near the park. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "Khao Yai is part of the Dong Phayayen-Khao Yai Forest Complex, a UNESCO World Heritage Site.",
+          "Haew Suwat Waterfall is a famous cascade in the park, known from the film The Beach.",
+          "Wild elephants, gibbons, hornbills and many other animals live in the park's forest.",
+          "Vineyards and wineries around Khao Yai offer tastings and views of the hills."
+        ],
+        "tips": [
+          "Leave Bangkok early in the morning to arrive before midday, and avoid Friday evening and Sunday evening if you can.",
+          "Wildlife is easiest to spot early in the morning and late in the afternoon, so many visitors stay at least one night near the park.",
+          "The area is cooler than Bangkok, especially in the evening, so a light jacket is useful."
+        ],
+        "faq": [
+          ["How long does it take to get from Bangkok to Khao Yai by car?", "It is about 200 km and usually takes around 2.5 hours by car. Traffic leaving Bangkok at rush hour or on weekends can add some time."],
+          ["Can I be picked up from the airport and taken to Khao Yai?", "Yes. Mr. Som's team picks you up from Suvarnabhumi or Don Mueang and drives you directly to your hotel near Khao Yai. The driver is on standby 30 minutes before pickup, and you get the driver's name, car and plate number in advance."],
+          ["Can I visit Khao Yai as a day trip from Bangkok?", "It is possible, but the drive is long, so it makes for a full day. Many travellers prefer to stay one night. Tell us your plan in chat and we will agree the schedule and the fixed price before the trip."]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Бангкока в Кхао Яй с личным водителем",
+        "title": "Бангкок — Кхао Яй: трансфер с личным водителем",
+        "meta": "Личный водитель из Бангкока в национальный парк Кхао Яй: около 200 км, примерно 2,5 часа в пути. Встреча в аэропорту или у отеля, цена фиксируется в чате.",
+        "intro": "Национальный парк Кхао Яй — лесистое нагорье к северо-востоку от Бангкока, до него около 200 км и примерно 2,5 часа на машине от центра города. Мистер Сом и его команда заберут вас от двери: из Суварнабхуми (BKK), Донмыанг (DMK) или любого отеля Бангкока — и отвезут к отелю или резорту рядом с парком. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Кхао Яй входит в лесной комплекс Донгпхаяйен — Кхао Яй, объект Всемирного наследия ЮНЕСКО.",
+          "Водопад Хэу Суват — знаменитый каскад в парке, который можно узнать по фильму «Пляж».",
+          "В лесах парка живут дикие слоны, гиббоны, птицы-носороги и много других животных.",
+          "Виноградники и винодельни вокруг Кхао Яй предлагают дегустации и виды на холмы."
+        ],
+        "tips": [
+          "Выезжайте из Бангкока рано утром, чтобы приехать до полудня, и по возможности не в пятничный и воскресный вечер.",
+          "Диких животных проще всего увидеть рано утром и ближе к вечеру, поэтому многие остаются рядом с парком хотя бы на одну ночь.",
+          "Здесь прохладнее, чем в Бангкоке, особенно вечером, так что пригодится лёгкая куртка."
+        ],
+        "faq": [
+          ["Сколько ехать из Бангкока в Кхао Яй на машине?", "Это около 200 км, обычно примерно 2,5 часа. В час пик и на выходных при выезде из Бангкока дорога может занять немного больше."],
+          ["Можно ли заказать встречу в аэропорту и поездку в Кхао Яй?", "Да. Команда мистера Сома встретит вас в Суварнабхуми или Донмыанг и довезёт прямо до отеля рядом с Кхао Яй. Водитель ждёт на месте за 30 минут до встречи, а имя водителя, машину и номер вы получите заранее."],
+          ["Можно ли съездить в Кхао Яй из Бангкока на один день?", "Можно, но дорога длинная, так что день получится насыщенным. Многие предпочитают остаться на одну ночь. Напишите нам свой план в чате, и мы заранее согласуем расписание и фиксированную цену."]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากกรุงเทพฯ ไปเขาใหญ่",
+        "title": "รถรับส่งกรุงเทพฯ ไปเขาใหญ่ พร้อมคนขับส่วนตัว",
+        "meta": "คนขับรถส่วนตัวจากกรุงเทพฯ ไปอุทยานแห่งชาติเขาใหญ่ ระยะทางราว 200 กม. ใช้เวลาประมาณ 2 ชั่วโมงครึ่ง รับจากสนามบินหรือโรงแรม ราคาตายตัวตกลงทางแชท",
+        "intro": "อุทยานแห่งชาติเขาใหญ่เป็นพื้นที่ป่าบนที่สูงทางตะวันออกเฉียงเหนือของกรุงเทพฯ ห่างจากใจกลางเมืองประมาณ 200 กม. ใช้เวลาเดินทางราว 2 ชั่วโมงครึ่ง คุณสมพบ (Mr. Som) และทีมงานพร้อมรับคุณถึงหน้าประตู ไม่ว่าจะจากสนามบินสุวรรณภูมิ (BKK) ดอนเมือง (DMK) หรือโรงแรมในกรุงเทพฯ แล้วไปส่งถึงโรงแรมหรือรีสอร์ตใกล้อุทยาน ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "เขาใหญ่เป็นส่วนหนึ่งของกลุ่มป่าดงพญาเย็น-เขาใหญ่ ซึ่งเป็นมรดกโลกขององค์การยูเนสโก",
+          "น้ำตกเหวสุวัตเป็นน้ำตกชื่อดังในอุทยาน ที่หลายคนรู้จักจากภาพยนตร์เรื่อง เดอะบีช",
+          "ในผืนป่าเขาใหญ่มีช้างป่า ชะนี นกเงือก และสัตว์อื่น ๆ อีกมากมายอาศัยอยู่",
+          "ไร่องุ่นและไวน์เนอรีรอบเขาใหญ่เปิดให้ชิมไวน์และชมวิวเนินเขา"
+        ],
+        "tips": [
+          "ออกจากกรุงเทพฯ ตอนเช้าตรู่เพื่อไปถึงก่อนเที่ยง และเลี่ยงเย็นวันศุกร์กับเย็นวันอาทิตย์หากทำได้",
+          "ช่วงเช้าตรู่และเย็นเป็นเวลาที่มีโอกาสเห็นสัตว์ป่ามากที่สุด หลายคนจึงพักค้างคืนใกล้อุทยานอย่างน้อยหนึ่งคืน",
+          "อากาศที่เขาใหญ่เย็นกว่ากรุงเทพฯ โดยเฉพาะตอนค่ำ ควรเตรียมเสื้อแจ็กเก็ตบาง ๆ ไปด้วย"
+        ],
+        "faq": [
+          ["จากกรุงเทพฯ ไปเขาใหญ่โดยรถยนต์ใช้เวลานานเท่าไหร่", "ระยะทางประมาณ 200 กม. ใช้เวลาโดยปกติราว 2 ชั่วโมงครึ่ง หากออกจากกรุงเทพฯ ช่วงรถติดหรือวันหยุด อาจใช้เวลาเพิ่มขึ้นเล็กน้อย"],
+          ["รับจากสนามบินแล้วไปเขาใหญ่เลยได้ไหม", "ได้ค่ะ/ครับ ทีมคุณสมพบรับคุณจากสุวรรณภูมิหรือดอนเมือง แล้วขับไปส่งถึงโรงแรมใกล้เขาใหญ่โดยตรง คนขับจะรออยู่ก่อนเวลารับ 30 นาที และเราจะส่งชื่อคนขับ รุ่นรถ และทะเบียนให้คุณล่วงหน้า"],
+          ["ไปเขาใหญ่แบบเช้าไปเย็นกลับจากกรุงเทพฯ ได้ไหม", "ทำได้ แต่เส้นทางค่อนข้างไกล จึงเป็นการเดินทางที่เต็มวัน หลายคนจึงเลือกพักค้างหนึ่งคืน บอกแผนของคุณทางแชท เราจะตกลงตารางเวลาและราคาตายตัวกับคุณก่อนเดินทาง"]
+        ]
+      }
+    },
+    {
+      "id": "ayutthaya",
+      "slug": "bangkok-to-ayutthaya",
+      "en": {
+        "h1": "Private transfer from Bangkok to Ayutthaya",
+        "title": "Bangkok to Ayutthaya Private Driver | Day Trip",
+        "meta": "Private driver from Bangkok to Ayutthaya: about 80 km, around 1.5 hours by car. Pickup from the airport or your hotel, fixed price agreed in chat.",
+        "intro": "Ayutthaya is the former royal capital of Siam, about 80 km and roughly 1.5 hours by car north of central Bangkok. Mr. Som and his team pick you up door to door from Suvarnabhumi (BKK), Don Mueang (DMK) or any Bangkok hotel and drive you to the temple ruins, or onward to your hotel. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "Wat Mahathat is where a Buddha head sits in the roots of a banyan tree, one of the best-known images of Ayutthaya.",
+          "Wat Chaiwatthanaram is a riverside temple with tall prangs, beautiful at sunset.",
+          "Wat Phra Si Sanphet has three large chedis that once stood in the grounds of the royal palace.",
+          "Wat Lokayasutharam has a huge reclining Buddha lying in the open air."
+        ],
+        "tips": [
+          "Leave Bangkok early in the morning to see the temples before the midday heat, which can be strong.",
+          "Ayutthaya is the classic day trip from Bangkok, and a private driver can take you between the temples and bring you back the same day.",
+          "Dress respectfully for temples, with shoulders and knees covered."
+        ],
+        "faq": [
+          ["How long does it take to get from Bangkok to Ayutthaya by car?", "It is about 80 km and usually takes around 1.5 hours by car. Traffic leaving Bangkok can add some time at rush hour."],
+          ["Can I be picked up from the airport and taken to Ayutthaya?", "Yes. Mr. Som's team picks you up from Suvarnabhumi or Don Mueang and drives you to Ayutthaya. The driver is on standby 30 minutes before pickup, and you get the driver's name, car and plate number in advance."],
+          ["Is Ayutthaya a good day trip from Bangkok with a private driver?", "Yes, it is one of the most popular day trips. The driver can take you between several temples and return you to your Bangkok hotel the same day. Tell us what you want to see in chat and we will agree the route and fixed price beforehand."]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Бангкока в Аюттхаю с личным водителем",
+        "title": "Бангкок — Аюттхая: личный водитель, поездка на день",
+        "meta": "Личный водитель из Бангкока в Аюттхаю: около 80 км, примерно 1,5 часа в пути. Встреча в аэропорту или у отеля, цена фиксируется в чате.",
+        "intro": "Аюттхая — бывшая королевская столица Сиама, до неё около 80 км и примерно 1,5 часа на машине к северу от центра Бангкока. Мистер Сом и его команда заберут вас от двери: из Суварнабхуми (BKK), Донмыанг (DMK) или любого отеля Бангкока — и отвезут к руинам храмов или дальше, к вашему отелю. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Ват Махатхат — храм, где голова Будды застыла в корнях баньяна, один из самых узнаваемых образов Аюттхаи.",
+          "Ват Чайваттханарам — храм на берегу реки с высокими пранги, особенно красивый на закате.",
+          "Ват Пхра Си Санпхет — три больших ступы, когда-то стоявшие на территории королевского дворца.",
+          "Ват Локаясутхарам — огромный лежащий Будда под открытым небом."
+        ],
+        "tips": [
+          "Выезжайте из Бангкока рано утром, чтобы осмотреть храмы до полуденной жары, которая бывает сильной.",
+          "Аюттхая — классическая поездка из Бангкока на один день: водитель возит вас между храмами и вечером возвращает в город.",
+          "В храмы лучше одеваться скромно: плечи и колени должны быть закрыты."
+        ],
+        "faq": [
+          ["Сколько ехать из Бангкока в Аюттхаю на машине?", "Это около 80 км, обычно примерно 1,5 часа. В час пик при выезде из Бангкока дорога может занять чуть больше."],
+          ["Можно ли заказать встречу в аэропорту и поездку в Аюттхаю?", "Да. Команда мистера Сома встретит вас в Суварнабхуми или Донмыанг и довезёт до Аюттхаи. Водитель ждёт на месте за 30 минут до встречи, а имя водителя, машину и номер вы получите заранее."],
+          ["Стоит ли ехать в Аюттхаю из Бангкока на день с личным водителем?", "Да, это одна из самых популярных поездок на день. Водитель возит вас между несколькими храмами и вечером возвращает в ваш отель в Бангкоке. Напишите в чате, что хотите посмотреть, и мы заранее согласуем маршрут и фиксированную цену."]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากกรุงเทพฯ ไปอยุธยา",
+        "title": "รถส่วนตัวกรุงเทพฯ ไปอยุธยา เที่ยวเช้าไปเย็นกลับ",
+        "meta": "คนขับรถส่วนตัวจากกรุงเทพฯ ไปอยุธยา ระยะทางราว 80 กม. ใช้เวลาประมาณ 1 ชั่วโมงครึ่ง รับจากสนามบินหรือโรงแรม ราคาตายตัวตกลงทางแชท",
+        "intro": "อยุธยาคืออดีตราชธานีของสยาม อยู่ทางเหนือของใจกลางกรุงเทพฯ ประมาณ 80 กม. ใช้เวลาเดินทางราว 1 ชั่วโมงครึ่ง คุณสมพบ (Mr. Som) และทีมงานพร้อมรับคุณถึงหน้าประตู ไม่ว่าจะจากสนามบินสุวรรณภูมิ (BKK) ดอนเมือง (DMK) หรือโรงแรมในกรุงเทพฯ แล้วพาไปชมโบราณสถาน หรือไปส่งที่พักของคุณ ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "วัดมหาธาตุมีพระเศียรพระพุทธรูปที่ฝังอยู่ในรากต้นโพธิ์ เป็นภาพที่คนรู้จักอยุธยามากที่สุดภาพหนึ่ง",
+          "วัดไชยวัฒนารามตั้งอยู่ริมแม่น้ำ มีพระปรางค์สูงใหญ่ และสวยเป็นพิเศษยามพระอาทิตย์ตก",
+          "วัดพระศรีสรรเพชญ์มีเจดีย์ใหญ่สามองค์ ซึ่งเคยอยู่ในเขตพระราชวังหลวง",
+          "วัดโลกยสุธารามมีพระพุทธไสยาสน์องค์ใหญ่ประดิษฐานกลางแจ้ง"
+        ],
+        "tips": [
+          "ออกจากกรุงเทพฯ ตอนเช้าตรู่ เพื่อเที่ยวชมวัดก่อนแดดช่วงเที่ยงที่อาจร้อนจัด",
+          "อยุธยาเป็นทริปเช้าไปเย็นกลับยอดนิยมจากกรุงเทพฯ คนขับส่วนตัวพาไปตามวัดต่าง ๆ แล้วพากลับกรุงเทพฯ ได้ภายในวัน",
+          "แต่งกายสุภาพเมื่อเข้าวัด ควรปิดไหล่และเข่า"
+        ],
+        "faq": [
+          ["จากกรุงเทพฯ ไปอยุธยาโดยรถยนต์ใช้เวลานานเท่าไหร่", "ระยะทางประมาณ 80 กม. ใช้เวลาโดยปกติราว 1 ชั่วโมงครึ่ง หากออกจากกรุงเทพฯ ช่วงรถติด อาจใช้เวลาเพิ่มขึ้นเล็กน้อย"],
+          ["รับจากสนามบินแล้วไปอยุธยาเลยได้ไหม", "ได้ค่ะ/ครับ ทีมคุณสมพบรับคุณจากสุวรรณภูมิหรือดอนเมือง แล้วขับไปอยุธยาให้โดยตรง คนขับจะรออยู่ก่อนเวลารับ 30 นาที และเราจะส่งชื่อคนขับ รุ่นรถ และทะเบียนให้คุณล่วงหน้า"],
+          ["เที่ยวอยุธยาแบบเช้าไปเย็นกลับกับคนขับส่วนตัวดีไหม", "ดีค่ะ/ครับ เป็นหนึ่งในทริปวันเดียวที่ได้รับความนิยมมาก คนขับพาไปหลายวัดแล้วพากลับโรงแรมในกรุงเทพฯ ภายในวันเดียว บอกสถานที่ที่อยากไปทางแชท เราจะตกลงเส้นทางและราคาตายตัวกับคุณก่อนเดินทาง"]
+        ]
+      }
+    },
+    {
+      "id": "kanchanaburi",
+      "slug": "bangkok-to-kanchanaburi",
+      "en": {
+        "h1": "Private transfer from Bangkok to Kanchanaburi",
+        "title": "Bangkok to Kanchanaburi Private Driver | River Kwai",
+        "meta": "Private driver from Bangkok to Kanchanaburi and the River Kwai bridge: about 130 km, around 2 hours by car. Fixed price agreed in chat, pickup anywhere.",
+        "intro": "Kanchanaburi is a river town west of Bangkok, known for the Bridge on the River Kwai, about 130 km and roughly 2 hours by car from central Bangkok. Mr. Som and his team pick you up door to door from Suvarnabhumi (BKK), Don Mueang (DMK) or any Bangkok hotel and drive you to Kanchanaburi. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "The Bridge on the River Kwai is a famous railway bridge you can walk across.",
+          "The Death Railway line runs through the valley, and you can see its history at the local museums.",
+          "Erawan National Park has a multi-level waterfall with turquoise pools.",
+          "Kanchanaburi War Cemetery is a quiet, well-kept memorial to Allied prisoners of war."
+        ],
+        "tips": [
+          "Leave Bangkok early in the morning to have time for both the town and the national park.",
+          "Kanchanaburi works as a long day trip from Bangkok, or as an overnight stay if you want to see Erawan and the river in a relaxed way.",
+          "Erawan Waterfall is busiest at weekends and on holidays, so a weekday visit is usually calmer."
+        ],
+        "faq": [
+          ["How long does it take to get from Bangkok to Kanchanaburi by car?", "It is about 130 km and usually takes around 2 hours by car. Traffic leaving Bangkok at rush hour or on weekends can add some time."],
+          ["Can I be picked up from the airport and taken to Kanchanaburi?", "Yes. Mr. Som's team picks you up from Suvarnabhumi or Don Mueang and drives you directly to Kanchanaburi. The driver is on standby 30 minutes before pickup, and you get the driver's name, car and plate number in advance."],
+          ["Can I see the River Kwai bridge and Erawan Falls in one day?", "It is possible as a long day trip with a private driver, but it is a lot of driving and walking. Many travellers split it over two days. Tell us your plan in chat and we will agree the route and fixed price before the trip."]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Бангкока в Канчанабури с личным водителем",
+        "title": "Бангкок — Канчанабури: личный водитель, мост Квай",
+        "meta": "Личный водитель из Бангкока в Канчанабури к мосту через Квай: около 130 км, примерно 2 часа в пути. Цена фиксируется в чате, встреча где удобно.",
+        "intro": "Канчанабури — город на реке к западу от Бангкока, известный мостом через реку Квай, до него около 130 км и примерно 2 часа на машине от центра столицы. Мистер Сом и его команда заберут вас от двери: из Суварнабхуми (BKK), Донмыанг (DMK) или любого отеля Бангкока — и отвезут в Канчанабури. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Мост через реку Квай — знаменитый железнодорожный мост, по которому можно пройти пешком.",
+          "Дорога смерти (Death Railway) проходит по долине, а её историю можно узнать в местных музеях.",
+          "Национальный парк Эраван — многоярусный водопад с бирюзовыми бассейнами.",
+          "Военное кладбище Канчанабури — тихий, ухоженный мемориал военнопленных союзных армий."
+        ],
+        "tips": [
+          "Выезжайте из Бангкока рано утром, чтобы хватило времени и на город, и на национальный парк.",
+          "Канчанабури подходит как долгая поездка на один день или как вариант с ночёвкой, если хочется спокойно увидеть Эраван и реку.",
+          "На водопаде Эраван больше всего людей в выходные и праздники, в будни обычно спокойнее."
+        ],
+        "faq": [
+          ["Сколько ехать из Бангкока в Канчанабури на машине?", "Это около 130 км, обычно примерно 2 часа. В час пик и на выходных при выезде из Бангкока дорога может занять немного больше."],
+          ["Можно ли заказать встречу в аэропорту и поездку в Канчанабури?", "Да. Команда мистера Сома встретит вас в Суварнабхуми или Донмыанг и довезёт прямо до Канчанабури. Водитель ждёт на месте за 30 минут до встречи, а имя водителя, машину и номер вы получите заранее."],
+          ["Успею ли я за один день и мост через Квай, и водопад Эраван?", "С личным водителем это возможно в формате долгой поездки на день, но придётся много ехать и ходить. Многие делят её на два дня. Напишите нам свой план в чате, и мы заранее согласуем маршрут и фиксированную цену."]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากกรุงเทพฯ ไปกาญจนบุรี",
+        "title": "รถส่วนตัวกรุงเทพฯ ไปกาญจนบุรี สะพานข้ามแม่น้ำแคว",
+        "meta": "คนขับรถส่วนตัวจากกรุงเทพฯ ไปกาญจนบุรีและสะพานข้ามแม่น้ำแคว ระยะทางราว 130 กม. ใช้เวลาประมาณ 2 ชั่วโมง ราคาตายตัวตกลงทางแชท รับได้ทั่วกรุงเทพฯ",
+        "intro": "กาญจนบุรีเป็นเมืองริมแม่น้ำทางตะวันตกของกรุงเทพฯ มีชื่อเสียงจากสะพานข้ามแม่น้ำแคว ห่างจากใจกลางกรุงเทพฯ ประมาณ 130 กม. ใช้เวลาเดินทางราว 2 ชั่วโมง คุณสมพบ (Mr. Som) และทีมงานพร้อมรับคุณถึงหน้าประตู ไม่ว่าจะจากสนามบินสุวรรณภูมิ (BKK) ดอนเมือง (DMK) หรือโรงแรมในกรุงเทพฯ แล้วไปส่งที่กาญจนบุรี ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "สะพานข้ามแม่น้ำแควเป็นสะพานรถไฟชื่อดังที่เดินข้ามได้",
+          "ทางรถไฟสายมรณะทอดผ่านหุบเขา และเรียนรู้เรื่องราวได้จากพิพิธภัณฑ์ในพื้นที่",
+          "อุทยานแห่งชาติเอราวัณมีน้ำตกหลายชั้นพร้อมแอ่งน้ำสีเขียวมรกต",
+          "สุสานทหารสัมพันธมิตรกาญจนบุรีเป็นอนุสรณ์สถานเงียบสงบและดูแลอย่างดี เพื่อรำลึกถึงเชลยศึก"
+        ],
+        "tips": [
+          "ออกจากกรุงเทพฯ ตอนเช้าตรู่ เพื่อให้มีเวลาเที่ยวทั้งในเมืองและอุทยาน",
+          "กาญจนบุรีเหมาะกับทริปวันเดียวแบบยาว หรือพักค้างคืนหากอยากเที่ยวเอราวัณและริมแม่น้ำแบบสบาย ๆ",
+          "น้ำตกเอราวัณคนเยอะที่สุดในวันหยุดสุดสัปดาห์และวันหยุดนักขัตฤกษ์ วันธรรมดามักสงบกว่า"
+        ],
+        "faq": [
+          ["จากกรุงเทพฯ ไปกาญจนบุรีโดยรถยนต์ใช้เวลานานเท่าไหร่", "ระยะทางประมาณ 130 กม. ใช้เวลาโดยปกติราว 2 ชั่วโมง หากออกจากกรุงเทพฯ ช่วงรถติดหรือวันหยุด อาจใช้เวลาเพิ่มขึ้นเล็กน้อย"],
+          ["รับจากสนามบินแล้วไปกาญจนบุรีเลยได้ไหม", "ได้ค่ะ/ครับ ทีมคุณสมพบรับคุณจากสุวรรณภูมิหรือดอนเมือง แล้วขับไปส่งที่กาญจนบุรีโดยตรง คนขับจะรออยู่ก่อนเวลารับ 30 นาที และเราจะส่งชื่อคนขับ รุ่นรถ และทะเบียนให้คุณล่วงหน้า"],
+          ["เที่ยวสะพานข้ามแม่น้ำแควและน้ำตกเอราวัณในวันเดียวได้ไหม", "ทำได้เป็นทริปวันเดียวแบบยาวกับคนขับส่วนตัว แต่ต้องนั่งรถและเดินค่อนข้างมาก หลายคนจึงแบ่งเป็นสองวัน บอกแผนของคุณทางแชท เราจะตกลงเส้นทางและราคาตายตัวกับคุณก่อนเดินทาง"]
+        ]
+      }
+    },
+    {
+      "id": "kohchang",
+      "slug": "bangkok-to-koh-chang",
+      "en": {
+        "h1": "Private transfer from Bangkok to Koh Chang (Trat ferry pier)",
+        "title": "Bangkok to Koh Chang Private Transfer | Private Driver",
+        "meta": "Private driver from Bangkok to the Koh Chang ferry pier at Laem Ngop, Trat: about 310 km, around 4.5 hours by car. Fixed price agreed in chat.",
+        "intro": "Koh Chang is a large jungle island in Trat province, reached by ferry from the Laem Ngop pier, about 310 km and roughly 4.5 hours by car from central Bangkok. Mr. Som and his team pick you up door to door from Suvarnabhumi (BKK), Don Mueang (DMK) or any Bangkok hotel and drive you to the ferry pier. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "White Sand Beach is the island's most popular beach, with restaurants and bungalows.",
+          "Klong Plu Waterfall is a jungle waterfall with a natural pool where you can swim.",
+          "Lonely Beach and Kai Bae offer a more relaxed beach atmosphere.",
+          "The island is covered in rainforest and is part of a national marine park."
+        ],
+        "tips": [
+          "Ferries to the island run during the day, so leave Bangkok early in the morning to reach the pier in good time.",
+          "The drive is long, so most travellers treat Koh Chang as an overnight or multi-day trip rather than a day trip.",
+          "Our transfer goes to the Laem Ngop pier, and you then cross by ferry. Plan your connection to your island hotel in advance."
+        ],
+        "faq": [
+          ["How long does it take to get from Bangkok to Koh Chang by car?", "The drive from Bangkok to the Laem Ngop ferry pier is about 310 km and usually takes around 4.5 hours. After that you cross to the island by ferry."],
+          ["Can I be picked up from the airport and taken to the Koh Chang pier?", "Yes. Mr. Som's team picks you up from Suvarnabhumi or Don Mueang and drives you directly to the Laem Ngop ferry pier. The driver is on standby 30 minutes before pickup, and you get the driver's name, car and plate number in advance."],
+          ["Does the car go onto the island on the ferry?", "Our transfer takes you to the ferry pier at Laem Ngop, and you continue to the island by ferry. Ferries run in the daytime, so plan to arrive at the pier during the day. Ask us in chat if you have questions about your plan."]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Бангкока на Ко Чанг (пирс в Трате) с личным водителем",
+        "title": "Бангкок — Ко Чанг: трансфер с личным водителем",
+        "meta": "Личный водитель из Бангкока до парома на Ко Чанг в Лэм Нгоп, Трат: около 310 км, примерно 4,5 часа в пути. Цена фиксируется в чате.",
+        "intro": "Ко Чанг — большой остров с джунглями в провинции Трат, на него попадают на пароме от пирса Лэм Нгоп, до которого около 310 км и примерно 4,5 часа на машине от центра Бангкока. Мистер Сом и его команда заберут вас от двери: из Суварнабхуми (BKK), Донмыанг (DMK) или любого отеля Бангкока — и довезут до паромного пирса. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Уайт-Сэнд-Бич — самый популярный пляж острова, с ресторанами и бунгало.",
+          "Водопад Клонг Плу — водопад в джунглях с природным бассейном, где можно искупаться.",
+          "Лонли-Бич и Кай Бэ — пляжи с более спокойной атмосферой.",
+          "Остров покрыт тропическим лесом и входит в состав национального морского парка."
+        ],
+        "tips": [
+          "Паромы на остров ходят днём, поэтому выезжайте из Бангкока рано утром, чтобы спокойно успеть на пирс.",
+          "Дорога длинная, поэтому на Ко Чанг обычно едут с ночёвкой или на несколько дней, а не на один день.",
+          "Наш трансфер идёт до пирса Лэм Нгоп, дальше вы переправляетесь на пароме. Заранее продумайте, как будете добираться до отеля на острове."
+        ],
+        "faq": [
+          ["Сколько ехать из Бангкока на Ко Чанг на машине?", "До паромного пирса Лэм Нгоп от Бангкока около 310 км, обычно примерно 4,5 часа. Дальше на остров вы переправляетесь на пароме."],
+          ["Можно ли заказать встречу в аэропорту и поездку до пирса Ко Чанга?", "Да. Команда мистера Сома встретит вас в Суварнабхуми или Донмыанг и довезёт прямо до паромного пирса Лэм Нгоп. Водитель ждёт на месте за 30 минут до встречи, а имя водителя, машину и номер вы получите заранее."],
+          ["Машина заедет на остров на пароме?", "Наш трансфер довозит вас до пирса Лэм Нгоп, дальше на остров вы плывёте на пароме. Паромы ходят днём, так что планируйте приезд на пирс в светлое время. Если есть вопросы по вашему плану, спросите нас в чате."]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากกรุงเทพฯ ไปเกาะช้าง (ท่าเรือตราด)",
+        "title": "รถรับส่งกรุงเทพฯ ไปเกาะช้าง พร้อมคนขับส่วนตัว",
+        "meta": "คนขับรถส่วนตัวจากกรุงเทพฯ ไปท่าเรือแหลมงอบ จ.ตราด เพื่อข้ามฟากไปเกาะช้าง ระยะทางราว 310 กม. ประมาณ 4 ชั่วโมงครึ่ง ราคาตายตัวตกลงทางแชท",
+        "intro": "เกาะช้างเป็นเกาะใหญ่ปกคลุมด้วยป่าดิบ อยู่ในจังหวัดตราด ต้องข้ามฟากจากท่าเรือแหลมงอบ ซึ่งห่างจากใจกลางกรุงเทพฯ ประมาณ 310 กม. ใช้เวลาเดินทางราว 4 ชั่วโมงครึ่ง คุณสมพบ (Mr. Som) และทีมงานพร้อมรับคุณถึงหน้าประตู ไม่ว่าจะจากสนามบินสุวรรณภูมิ (BKK) ดอนเมือง (DMK) หรือโรงแรมในกรุงเทพฯ แล้วไปส่งถึงท่าเรือ ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "หาดทรายขาวเป็นชายหาดยอดนิยมที่สุดของเกาะ มีร้านอาหารและบังกะโลให้เลือกมากมาย",
+          "น้ำตกคลองพลูเป็นน้ำตกกลางป่า มีแอ่งน้ำธรรมชาติให้เล่นน้ำ",
+          "โลนลี่บีช (หาดท่าน้ำ)และหาดไก่แบ้ให้บรรยากาศชายหาดที่สบาย ๆ ผ่อนคลายกว่า",
+          "เกาะช้างปกคลุมด้วยป่าดิบ และอยู่ในเขตอุทยานแห่งชาติทางทะเล"
+        ],
+        "tips": [
+          "เรือเฟอร์รี่ไปเกาะออกในช่วงกลางวัน จึงควรออกจากกรุงเทพฯ ตั้งแต่เช้าตรู่ เพื่อไปถึงท่าเรือทันเวลา",
+          "เส้นทางค่อนข้างไกล คนส่วนใหญ่จึงไปเกาะช้างแบบพักค้างหรือหลายวัน มากกว่าเที่ยวเช้าไปเย็นกลับ",
+          "บริการของเราไปส่งถึงท่าเรือแหลมงอบ จากนั้นข้ามฟากด้วยเรือ ควรวางแผนการเดินทางต่อไปยังที่พักบนเกาะไว้ล่วงหน้า"
+        ],
+        "faq": [
+          ["จากกรุงเทพฯ ไปเกาะช้างโดยรถยนต์ใช้เวลานานเท่าไหร่", "ระยะทางจากกรุงเทพฯ ถึงท่าเรือแหลมงอบประมาณ 310 กม. ใช้เวลาโดยปกติราว 4 ชั่วโมงครึ่ง จากนั้นข้ามฟากไปเกาะด้วยเรือเฟอร์รี่"],
+          ["รับจากสนามบินแล้วไปส่งที่ท่าเรือเกาะช้างได้ไหม", "ได้ค่ะ/ครับ ทีมคุณสมพบรับคุณจากสุวรรณภูมิหรือดอนเมือง แล้วขับไปส่งถึงท่าเรือแหลมงอบโดยตรง คนขับจะรออยู่ก่อนเวลารับ 30 นาที และเราจะส่งชื่อคนขับ รุ่นรถ และทะเบียนให้คุณล่วงหน้า"],
+          ["รถจะขึ้นเรือเฟอร์รี่ไปเกาะด้วยไหม", "บริการของเราไปส่งถึงท่าเรือแหลมงอบ จากนั้นคุณข้ามฟากไปเกาะด้วยเรือเฟอร์รี่ เรือออกในช่วงกลางวัน จึงควรวางแผนให้ถึงท่าเรือในเวลากลางวัน หากมีข้อสงสัยเกี่ยวกับแผนของคุณ สอบถามเราทางแชทได้เลย"]
+        ]
+      }
+    },
+    {
+      "id": "rayong",
+      "slug": "bangkok-to-koh-samet",
+      "en": {
+        "h1": "Private transfer from Bangkok to Koh Samet (Ban Phe pier)",
+        "title": "Bangkok to Koh Samet Private Transfer | Private Driver",
+        "meta": "Private driver from Bangkok to Ban Phe pier for Koh Samet: about 200 km, around 3 hours by car. Pickup from airport or hotel, fixed price agreed in chat.",
+        "intro": "Koh Samet is a small island with white-sand beaches, reached by boat from Ban Phe pier in Rayong, about 200 km and roughly 3 hours by car from central Bangkok. Mr. Som and his team pick you up door to door from Suvarnabhumi (BKK), Don Mueang (DMK) or any Bangkok hotel and drive you directly to the pier. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "Sai Kaew Beach is the island's main beach, with soft white sand and clear water.",
+          "Ao Phrao is a quieter bay on the west coast, popular for sunsets.",
+          "Ao Wai and the southern bays have calm water and a relaxed feel.",
+          "Koh Samet lies within a national park, and the island is small enough to explore easily."
+        ],
+        "tips": [
+          "Boats to Koh Samet run during the day, so leave Bangkok in the morning to reach Ban Phe pier in good time.",
+          "Koh Samet suits a short stay of one or more nights, and it is also popular for a long weekend.",
+          "Our transfer goes to Ban Phe pier, and you cross to the island by boat. Plan which pier or beach your hotel is near before you go."
+        ],
+        "faq": [
+          ["How long does it take to get from Bangkok to Koh Samet by car?", "The drive from Bangkok to Ban Phe pier is about 200 km and usually takes around 3 hours. After that you take a boat to the island, which takes a short time."],
+          ["Can I be picked up from the airport and taken to Ban Phe pier?", "Yes. Mr. Som's team picks you up from Suvarnabhumi or Don Mueang and drives you directly to Ban Phe pier. The driver is on standby 30 minutes before pickup, and you get the driver's name, car and plate number in advance."],
+          ["Do I need a boat to get to Koh Samet?", "Yes. Our transfer takes you to Ban Phe pier in Rayong, and from there you cross to Koh Samet by boat. Boats run in the daytime, so plan to arrive at the pier during the day. Ask us in chat if you want help planning your timing."]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Бангкока на Ко Самет (пирс Бан Пхе) с личным водителем",
+        "title": "Бангкок — Ко Самет: трансфер с личным водителем",
+        "meta": "Личный водитель из Бангкока до пирса Бан Пхе для Ко Самет: около 200 км, примерно 3 часа в пути. Встреча в аэропорту или у отеля, цена фиксируется в чате.",
+        "intro": "Ко Самет — небольшой остров с белоснежными пляжами, на него плывут на лодке от пирса Бан Пхе в провинции Районг, до которого около 200 км и примерно 3 часа на машине от центра Бангкока. Мистер Сом и его команда заберут вас от двери: из Суварнабхуми (BKK), Донмыанг (DMK) или любого отеля Бангкока — и довезут прямо до пирса. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Пляж Сай Кэу — главный пляж острова с мягким белым песком и чистой водой.",
+          "Ао Пхрао — более тихая бухта на западном берегу, популярная из-за закатов.",
+          "Ао Вай и бухты на юге — спокойная вода и расслабленная атмосфера.",
+          "Ко Самет находится на территории национального парка, остров небольшой, и его легко обойти."
+        ],
+        "tips": [
+          "Лодки на Ко Самет ходят днём, поэтому выезжайте из Бангкока утром, чтобы спокойно успеть на пирс Бан Пхе.",
+          "На Ко Самет хорошо ехать на одну-несколько ночей, и особенно популярны поездки на длинные выходные.",
+          "Наш трансфер идёт до пирса Бан Пхе, дальше вы плывёте на остров на лодке. Заранее узнайте, у какого пирса или пляжа находится ваш отель."
+        ],
+        "faq": [
+          ["Сколько ехать из Бангкока на Ко Самет на машине?", "До пирса Бан Пхе от Бангкока около 200 км, обычно примерно 3 часа. Дальше на остров вы плывёте на лодке, это недолго."],
+          ["Можно ли заказать встречу в аэропорту и поездку до пирса Бан Пхе?", "Да. Команда мистера Сома встретит вас в Суварнабхуми или Донмыанг и довезёт прямо до пирса Бан Пхе. Водитель ждёт на месте за 30 минут до встречи, а имя водителя, машину и номер вы получите заранее."],
+          ["Нужна ли лодка, чтобы попасть на Ко Самет?", "Да. Наш трансфер довозит вас до пирса Бан Пхе в Районге, а оттуда на Ко Самет вы плывёте на лодке. Лодки ходят днём, так что планируйте приезд на пирс в светлое время. Если нужна помощь с расчётом времени, спросите нас в чате."]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากกรุงเทพฯ ไปเกาะเสม็ด (ท่าเรือบ้านเพ)",
+        "title": "รถรับส่งกรุงเทพฯ ไปเกาะเสม็ด พร้อมคนขับส่วนตัว",
+        "meta": "คนขับรถส่วนตัวจากกรุงเทพฯ ไปท่าเรือบ้านเพเพื่อไปเกาะเสม็ด ระยะทางราว 200 กม. ใช้เวลาประมาณ 3 ชั่วโมง รับจากสนามบินหรือโรงแรม ราคาตายตัวตกลงทางแชท",
+        "intro": "เกาะเสม็ดเป็นเกาะเล็ก ๆ ที่มีหาดทรายขาว ต้องนั่งเรือจากท่าเรือบ้านเพ จังหวัดระยอง ซึ่งห่างจากใจกลางกรุงเทพฯ ประมาณ 200 กม. ใช้เวลาเดินทางราว 3 ชั่วโมง คุณสมพบ (Mr. Som) และทีมงานพร้อมรับคุณถึงหน้าประตู ไม่ว่าจะจากสนามบินสุวรรณภูมิ (BKK) ดอนเมือง (DMK) หรือโรงแรมในกรุงเทพฯ แล้วไปส่งถึงท่าเรือโดยตรง ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "หาดทรายแก้วเป็นชายหาดหลักของเกาะ ทรายขาวละเอียดและน้ำใส",
+          "อ่าวพร้าวเป็นอ่าวเงียบสงบทางฝั่งตะวันตก ได้รับความนิยมสำหรับชมพระอาทิตย์ตก",
+          "อ่าววงเดือนและอ่าวทางตอนใต้มีน้ำทะเลสงบ บรรยากาศผ่อนคลาย",
+          "เกาะเสม็ดอยู่ในเขตอุทยานแห่งชาติ และเป็นเกาะเล็กที่เดินทางสำรวจได้ง่าย"
+        ],
+        "tips": [
+          "เรือไปเกาะเสม็ดออกในช่วงกลางวัน จึงควรออกจากกรุงเทพฯ ตอนเช้า เพื่อไปถึงท่าเรือบ้านเพทันเวลา",
+          "เกาะเสม็ดเหมาะกับการพักสั้น ๆ หนึ่งคืนขึ้นไป และเป็นที่นิยมสำหรับทริปวันหยุดยาว",
+          "บริการของเราไปส่งถึงท่าเรือบ้านเพ จากนั้นข้ามไปเกาะด้วยเรือ ควรเช็กไว้ก่อนว่าที่พักของคุณอยู่ใกล้ท่าเรือหรือชายหาดใด"
+        ],
+        "faq": [
+          ["จากกรุงเทพฯ ไปเกาะเสม็ดโดยรถยนต์ใช้เวลานานเท่าไหร่", "ระยะทางจากกรุงเทพฯ ถึงท่าเรือบ้านเพประมาณ 200 กม. ใช้เวลาโดยปกติราว 3 ชั่วโมง จากนั้นนั่งเรือไปเกาะอีกช่วงสั้น ๆ"],
+          ["รับจากสนามบินแล้วไปส่งที่ท่าเรือบ้านเพได้ไหม", "ได้ค่ะ/ครับ ทีมคุณสมพบรับคุณจากสุวรรณภูมิหรือดอนเมือง แล้วขับไปส่งถึงท่าเรือบ้านเพโดยตรง คนขับจะรออยู่ก่อนเวลารับ 30 นาที และเราจะส่งชื่อคนขับ รุ่นรถ และทะเบียนให้คุณล่วงหน้า"],
+          ["ไปเกาะเสม็ดต้องนั่งเรือหรือไม่", "ต้องนั่งเรือค่ะ/ครับ บริการของเราไปส่งถึงท่าเรือบ้านเพ จังหวัดระยอง จากนั้นข้ามไปเกาะเสม็ดด้วยเรือ เรือออกในช่วงกลางวัน จึงควรวางแผนให้ถึงท่าเรือในเวลากลางวัน หากต้องการให้ช่วยวางแผนเวลา สอบถามเราทางแชทได้เลย"]
+        ]
+      }
+    }
+  ]
+}
