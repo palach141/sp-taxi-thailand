@@ -16,10 +16,16 @@ if(P.places&&byId('pn')){
     routes.forEach(function(e){e.classList.toggle('on',e.dataset.r===id)});
   };
   pins.forEach(function(e){
-    e.addEventListener('click',function(){pick(e.dataset.id)});
     e.addEventListener('keydown',function(k){if(k.key==='Enter'||k.key===' '){k.preventDefault();pick(e.dataset.id)}});
   });
   btns.forEach(function(e){e.addEventListener('click',function(){pick(e.dataset.id)})});
+  // tap anywhere on the map → nearest point (crowded pins around Bangkok stay easy to hit)
+  var svg=d.querySelector('.map__svg');
+  svg.addEventListener('click',function(ev){
+    var m=svg.getScreenCTM();if(!m)return;var pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;pt=pt.matrixTransform(m.inverse());
+    var best=null,bd=1e9;P.places.forEach(function(p){var q=Math.hypot(p.x-pt.x,p.y-pt.y);if(q<bd){bd=q;best=p}});
+    if(best&&bd<70)pick(best.id);
+  });
   pick('pattaya');
 }
 // booking form → WhatsApp message

@@ -12,6 +12,7 @@ const DOMAIN = (existsSync('CNAME') ? readFileSync('CNAME', 'utf8').trim() : '')
 const SITE = DOMAIN ? `https://${DOMAIN}/` : 'https://palach141.github.io/sp-taxi-thailand/';
 const LANGS = [['en', ''], ['ru', 'ru/'], ['th', 'th/']];
 const LABEL = { en: 'EN', ru: 'RU', th: 'ไทย' };
+const RPHOTO = existsSync('data/route-photos.json') ? JSON.parse(readFileSync('data/route-photos.json', 'utf8')) : {};
 const BIZ = SITE + '#business', SOM = SITE + '#mr-som';
 
 const wa = (text) => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
@@ -30,9 +31,10 @@ const I = {
 const MARK = '<svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#e3b04b"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="#0f2a23" stroke-width="1.2"/><text x="20" y="27.5" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="700" fill="#0f2a23">S</text><path d="M9 31.5h22" stroke="#0f2a23" stroke-width="1.2" stroke-dasharray="2.5 2"/></svg>';
 
 const GALLERY = [
-  ['g8', 'Thai Airways plane park'], ['g4', 'Guests relaxing on a day trip'], ['g26', 'Selfie with guests'],
+  ['g8', 'Guests at the Thai Airways plane park'], ['g4', 'Guests relaxing on a day trip'], ['g26', 'Mr. Som with guests'],
   ['g10', 'Take Me Home farm'], ['g2', 'Guests by the car'], ['g6', 'Group photo in the mountains'],
   ['g24', 'Visiting a temple'], ['g25', 'Airport pickup'], ['g33', 'Toyota Innova at a temple'],
+  ['g18', 'Mr. Som with a guest'], ['g21', 'Temple hall'], ['g12', 'Plane park in the countryside'],
 ];
 
 const css = readFileSync('src/style.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/ ?([{}:;,>]) ?/g, '$1').trim();
@@ -57,7 +59,7 @@ const bizNode = (t) => ({ '@type': ['TaxiService', 'LocalBusiness'], '@id': BIZ,
 const faqNode = (url, lang, faq) => ({ '@type': 'FAQPage', '@id': url + '#faq', inLanguage: lang, mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 
 // ---------- shared page parts
-function head({ lang, url, alts, base, title, desc, ld, preload = '', noindex = false }) {
+function head({ lang, url, alts, base, title, desc, ld, preload = '', noindex = false, og = 'img/og.jpg' }) {
   const t = T[lang];
   const fontPre = lang === 'th' ? '' : `<link rel="preload" as="font" type="font/woff2" crossorigin href="${base}fonts/${lang === 'ru' ? 'pf-cyr' : 'pf-latin'}.woff2">\n`;
   return `<!doctype html>
@@ -74,8 +76,8 @@ ${noindex ? '' : `<link rel="canonical" href="${url}">
 ${alts.map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${u}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${alts[0][1]}">
 `}<meta property="og:type" content="website"><meta property="og:site_name" content="SP Taxi Thailand — Mr. Som"><meta property="og:locale" content="${{ en: 'en_US', ru: 'ru_RU', th: 'th_TH' }[lang]}"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${url}">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f2a23'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='18' font-weight='700' text-anchor='middle' fill='%23e3b04b'%3ES%3C/text%3E%3C/svg%3E">
+<meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}${og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${url}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23e3b04b'/%3E%3Ccircle cx='20' cy='20' r='16' fill='none' stroke='%230f2a23' stroke-width='1.4'/%3E%3Ctext x='20' y='27.5' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%230f2a23'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="${base}img/icon-180.png">
 ${fontPre}${preload}<style>${fontCss(base)}${css}</style>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ''}
@@ -176,7 +178,8 @@ function page(lang, path) {
   const book = wa(t.waText);
   const url = SITE + path;
   const alts = LANGS.map(([l, p]) => [l, SITE + p]);
-  const places = MAP.places.map((p) => ({ id: p.id, x: p.x, y: p.y, h: p.hours, n: p.name[lang], d: p.desc[lang] }));
+  const NUDGE = { suvarnabhumi: [12, 8], damnoen: [-12, -8], maeklong: [6, 14], ayutthaya: [0, -6] };
+  const places = MAP.places.map((p) => ({ id: p.id, x: +(p.x + (NUDGE[p.id] || [0, 0])[0]).toFixed(1), y: +(p.y + (NUDGE[p.id] || [0, 0])[1]).toFixed(1), h: p.hours, n: p.name[lang], d: p.desc[lang] }));
   const bkk = places.find((p) => p.id === 'bangkok');
   const dest = MAP.places.filter((p) => !['bangkok', 'suvarnabhumi'].includes(p.id));
 
@@ -258,7 +261,7 @@ ${bookSection(lang)}
     <svg class="map__svg" viewBox="${MAP.viewBox}" role="img" aria-label="${esc(t.mapTitle)}">
       <path class="land" d="${MAP.path}"/>
       <g class="routes">${places.filter((p) => p.id !== 'bangkok' && p.id !== 'suvarnabhumi').map((p) => `<path pathLength="100" data-r="${p.id}" d="M${bkk.x} ${bkk.y}Q${((bkk.x + p.x) / 2 + (p.y - bkk.y) * 0.18).toFixed(1)} ${((bkk.y + p.y) / 2 - (p.x - bkk.x) * 0.18).toFixed(1)} ${p.x} ${p.y}"/>`).join('')}</g>
-      <g class="pins">${places.map((p) => `<g class="pin${p.id === 'bangkok' ? ' pin--home' : ''}" data-id="${p.id}" transform="translate(${p.x} ${p.y})" tabindex="0" role="button" aria-label="${esc(p.n)}"><circle r="22" class="hit"/><circle r="${p.id === 'bangkok' ? 9 : 6.5}" class="dot"/></g>`).join('')}</g>
+      <g class="pins">${places.map((p) => `<g class="pin${p.id === 'bangkok' ? ' pin--home' : ''}" data-id="${p.id}" transform="translate(${p.x} ${p.y})" tabindex="0" role="button" aria-label="${esc(p.n)}"><circle r="14" class="hit"/><circle r="${p.id === 'bangkok' ? 9 : 6.5}" class="dot"/></g>`).join('')}</g>
     </svg>
   </div>
 </section>
@@ -290,7 +293,7 @@ ${bookSection(lang)}
     <h2>${t.revTitle}</h2>
     <p>${t.revLead}</p>
     ${t.reviews.length ? `<ul class="reviews">${t.reviews.map((r) => `<li><blockquote>${r.text}</blockquote><p class="who">${r.name}${r.from ? ` · ${r.from}` : ''}</p></li>`).join('')}</ul>` : ''}
-    <ul class="wall">${GALLERY.map(([f, a], i) => `<li${i === 0 ? ' class="big"' : ''}><img src="${base}img/${f}.webp" alt="${a}" loading="lazy" decoding="async" width="414" height="414"></li>`).join('')}</ul>
+    <ul class="wall">${GALLERY.map(([f, a]) => `<li><img src="${base}img/${f}.webp" alt="${a}" loading="lazy" decoding="async" width="414" height="414"></li>`).join('')}</ul>
     <div class="cta-row">
       <a class="btn btn--ghost" href="${FB}" target="_blank" rel="noopener">${I.fb}<span>${t.revFb}</span></a>
     </div>
@@ -319,7 +322,7 @@ function routePage(lang, path, route) {
   const faq = [...c.faq, t.faq[1], t.faq[5]];
   const ld = { '@context': 'https://schema.org', '@graph': [
     bizNode(t),
-    { '@type': 'Service', '@id': url + '#service', name: c.h1, description: c.meta, serviceType: 'Private transfer', provider: { '@id': BIZ }, url,
+    { '@type': 'Service', '@id': url + '#service', name: c.h1, description: c.meta, serviceType: 'Private transfer', provider: { '@id': BIZ }, url, ...(RPHOTO[route.id] ? { image: `${SITE}img/route-${route.id}-1400.webp` } : {}),
       areaServed: [{ '@type': 'City', name: 'Bangkok' }, { '@type': 'Place', name: p.name.en, geo: { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng } }],
       availableChannel: { '@type': 'ServiceChannel', serviceUrl: 'https://wa.me/' + PHONE, servicePhone: '+' + PHONE } },
     { '@type': 'WebPage', '@id': url + '#page', url, name: c.title, description: c.meta, inLanguage: lang, isPartOf: { '@id': SITE + '#website' }, about: { '@id': url + '#service' } },
@@ -327,7 +330,9 @@ function routePage(lang, path, route) {
     faqNode(url, lang, faq),
   ] };
 
-  return `${head({ lang, url, alts, base, title: c.title, desc: c.meta, ld })}
+  const ph = RPHOTO[route.id];
+  const ogFile = `img/og/${route.slug}-${lang}.jpg`;
+  return `${head({ lang, url, alts, base, title: c.title, desc: c.meta, ld, og: existsSync(ogFile) ? ogFile : 'img/og.jpg' })}
 ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + route.slug + '/']), book })}
 
 <main id="main">
@@ -345,6 +350,7 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + route.
     </dl>
     ${ctaRow(t, book)}
     <p class="note"><i class="dot"></i>${t.heroNote}</p>
+    ${ph ? `<figure class="rphoto"><img src="${base}img/route-${route.id}-1400.webp" srcset="${base}img/route-${route.id}-760.webp 760w, ${base}img/route-${route.id}-1400.webp 1400w" sizes="(min-width:1200px) 1160px, 94vw" width="${ph.w}" height="${ph.h}" alt="${esc(ph.alt[lang])}" style="object-position:50% ${ph.focusY ?? 50}%" decoding="async"><figcaption>${esc(ph.alt[lang])} · <a href="${ph.page}" rel="noopener nofollow">${esc(ph.author)}</a>, <a href="${ph.licenseUrl}" rel="noopener nofollow license">${esc(ph.license)}</a></figcaption></figure>` : ''}
   </div>
 </section>
 
