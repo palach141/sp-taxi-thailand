@@ -297,3 +297,13 @@ h1,h2,h3{font-weight:700}
 .rphoto figcaption{font-size:.72rem;color:#8fa39a;margin-top:8px}
 .rphoto a{color:inherit}
 @media (min-width:900px){.rphoto img{aspect-ratio:21/9}}
+
+/* rebrand + mobile CTA row */
+.brand small{text-transform:uppercase;letter-spacing:.16em}
+blockquote cite{display:block;margin-top:10px;font:600 .82rem var(--sans);font-style:normal;color:var(--mut)}
+blockquote cite:before{content:"— "}
+@media (max-width:699px){
+ .cta-row .btn--wa{flex:1 1 100%;justify-content:center}
+ .cta-row .btn--ghost{flex:1 1 0;justify-content:center;padding:0 12px;min-width:0}
+ .hero .cta-row .btn--ghost:last-child{flex:2 1 0}
+}

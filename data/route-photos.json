@@ -96,5 +96,19 @@
     "focusY": 55,
     "w": 1400,
     "h": 934
+  },
+  "bangkok": {
+    "author": "Manoonp",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wat_Arun_on_Twilight.jpg",
+    "alt": {
+      "en": "Wat Arun lit up at twilight across the Chao Phraya River in Bangkok",
+      "ru": "Ват Арун в вечерней подсветке на берегу реки Чао Прайя в Бангкоке в сумерках",
+      "th": "วัดอรุณราชวรารามส่องไฟยามพลบค่ำริมแม่น้ำเจ้าพระยา กรุงเทพฯ"
+    },
+    "w": 1400,
+    "h": 934,
+    "focusY": 45
   }
 }

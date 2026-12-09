@@ -1,0 +1,580 @@
+{
+  "routes": [
+    {
+      "slug": "suvarnabhumi-airport-to-pattaya",
+      "en": {
+        "h1": "Private transfer from Suvarnabhumi Airport to Pattaya",
+        "title": "Suvarnabhumi Airport to Pattaya Private Transfer",
+        "meta": "Suvarnabhumi (BKK) to Pattaya is about 120 km, roughly 1.5 hours by car. Private driver straight to your hotel, fixed price agreed in chat.",
+        "intro": "Suvarnabhumi Airport (BKK) is the closest Bangkok airport to Pattaya: about 120 km and roughly 1.5 hours by car. Mr. Som and his team collect you after landing and drive you directly to your hotel or condo in Pattaya, with no changes of vehicle on the way. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "The route heads east from the airport onto the main highways towards Chonburi and then down the coast to Pattaya.",
+          "On a quiet road the drive takes about 1.5 hours; at busy times, for example Friday evening or the end of a holiday weekend, allow extra time.",
+          "The driver is on standby 30 minutes before pickup. When you book, send your flight number so we know when you land.",
+          "A sedan (Toyota Altis, Camry) suits one to three travellers; for a family or a group with more luggage, choose a 7-seat SUV/MPV (Fortuner, Innova) or a VIP van."
+        ],
+        "tips": [
+          "After a long flight it is easier to go straight to the hotel and rest, so give us the exact hotel name or map pin when booking.",
+          "If your hotel is in North, Central or South Pattaya, tell us in chat; the district changes the last stretch of the drive.",
+          "Arriving late at night is fine: the service runs 24/7, so just tell us your landing time."
+        ],
+        "faq": [
+          [
+            "How long does it take from Suvarnabhumi Airport to Pattaya?",
+            "It is about 120 km and usually takes around 1.5 hours by car. Heavy traffic on the way out of the airport area can add some time."
+          ],
+          [
+            "Where will the driver meet me at Suvarnabhumi?",
+            "The driver is on standby 30 minutes before pickup, and you receive the driver's name, car and plate number in advance. Send your flight number when booking and we will arrange the exact meeting point with you in chat."
+          ],
+          [
+            "Can the driver take me to a hotel anywhere in Pattaya?",
+            "Yes. Mr. Som's team drives to any hotel, condo or address in Pattaya. Share the name or a map pin in WhatsApp, LINE or by phone when booking."
+          ]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из аэропорта Суварнабхуми в Паттайю",
+        "title": "Суварнабхуми — Паттайя: трансфер с водителем",
+        "meta": "От Суварнабхуми (BKK) до Паттайи около 120 км, примерно 1,5 часа на машине. Личный водитель до отеля, цена фиксируется в чате заранее.",
+        "intro": "Суварнабхуми (BKK) — самый близкий к Паттайе аэропорт Бангкока: около 120 км и примерно 1,5 часа в дороге. Мистер Сом и его команда встретят вас после прилёта и довезут прямо до отеля или кондо в Паттайе, без пересадок. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "От аэропорта дорога идёт на восток по магистралям в сторону Чонбури, а дальше вдоль побережья до Паттайи.",
+          "Когда трасса свободна, в пути около 1,5 часа; в пятницу вечером или в конце длинных выходных лучше заложить запас.",
+          "Водитель ждёт на месте за 30 минут до встречи. При заказе пришлите номер рейса, чтобы мы знали время вашего прилёта.",
+          "Седан (Toyota Altis, Camry) подойдёт для одного-трёх человек; семье или компании с багажом лучше взять 7-местный SUV/минивэн (Fortuner, Innova) или VIP-вэн."
+        ],
+        "tips": [
+          "После долгого перелёта проще сразу ехать в отель и отдыхать, поэтому при заказе укажите точное название отеля или метку на карте.",
+          "Если отель в северной, центральной или южной части Паттайи, напишите нам в чате: от района зависит финальный отрезок пути.",
+          "Прилетать поздно ночью не страшно: мы работаем круглосуточно, просто сообщите время посадки."
+        ],
+        "faq": [
+          [
+            "Сколько ехать от Суварнабхуми до Паттайи?",
+            "Это около 120 км, обычно примерно 1,5 часа на машине. Если на выезде из района аэропорта пробки, дорога может занять чуть больше."
+          ],
+          [
+            "Где в Суварнабхуми меня встретит водитель?",
+            "Водитель ждёт на месте за 30 минут до встречи, а его имя, машину и номер вы получите заранее. Пришлите номер рейса при заказе, и точное место встречи мы согласуем с вами в чате."
+          ],
+          [
+            "Можно ли поехать в любой отель Паттайи?",
+            "Да, команда мистера Сома отвезёт вас в любой отель, кондо или по любому адресу в Паттайе. Напишите название или метку на карте в WhatsApp, LINE или по телефону."
+          ]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากสนามบินสุวรรณภูมิ ไปพัทยา",
+        "title": "รถรับส่งสนามบินสุวรรณภูมิ ไปพัทยา คนขับส่วนตัว",
+        "meta": "จากสุวรรณภูมิ (BKK) ไปพัทยา ระยะทางราว 120 กม. ใช้เวลาประมาณ 1.5 ชั่วโมง คนขับส่วนตัวไปส่งถึงโรงแรม ราคาตายตัวตกลงกันทางแชท",
+        "intro": "สนามบินสุวรรณภูมิ (BKK) เป็นสนามบินของกรุงเทพฯ ที่อยู่ใกล้พัทยามากที่สุด ระยะทางประมาณ 120 กม. ใช้เวลาเดินทางราว 1.5 ชั่วโมง Mr. Som และทีมงานจะรับคุณหลังลงเครื่อง แล้วขับไปส่งถึงโรงแรมหรือคอนโดในพัทยาโดยตรง ไม่ต้องเปลี่ยนรถระหว่างทาง ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "เส้นทางมุ่งไปทางตะวันออกจากสนามบิน ขึ้นทางหลวงสายหลักไปทางชลบุรี แล้วลงมาตามแนวชายฝั่งสู่พัทยา",
+          "หากถนนโล่ง ใช้เวลาราว 1.5 ชั่วโมง แต่ช่วงเย็นวันศุกร์หรือปลายสัปดาห์วันหยุดยาว ควรเผื่อเวลาเพิ่ม",
+          "คนขับจะรออยู่ก่อนเวลารับ 30 นาที ตอนจองแนะนำให้ส่งเลขที่เที่ยวบินมาด้วย เพื่อให้เรารู้เวลาที่คุณลงเครื่อง",
+          "ซีดาน (Toyota Altis, Camry) เหมาะกับผู้โดยสาร 1-3 คน ส่วนครอบครัวหรือกลุ่มที่มีสัมภาระมาก เลือกรถ SUV/MPV 7 ที่นั่ง (Fortuner, Innova) หรือรถตู้ VIP ได้"
+        ],
+        "tips": [
+          "หลังเดินทางด้วยเที่ยวบินยาว การตรงไปโรงแรมเพื่อพักผ่อนเลยจะสบายที่สุด ตอนจองจึงควรแจ้งชื่อโรงแรมหรือปักหมุดแผนที่ให้ชัดเจน",
+          "หากโรงแรมอยู่พัทยาเหนือ พัทยากลาง หรือพัทยาใต้ ช่วยบอกเราทางแชท เพราะโซนที่พักมีผลกับช่วงสุดท้ายของเส้นทาง",
+          "ถึงสนามบินดึกก็ไม่ต้องกังวล บริการของเรารับตลอด 24 ชั่วโมง เพียงแจ้งเวลาที่เครื่องลง"
+        ],
+        "faq": [
+          [
+            "จากสนามบินสุวรรณภูมิไปพัทยาใช้เวลาเท่าไร",
+            "ระยะทางประมาณ 120 กม. โดยปกติใช้เวลาราว 1.5 ชั่วโมงด้วยรถยนต์ หากรถติดช่วงออกจากย่านสนามบิน อาจใช้เวลาเพิ่มขึ้นเล็กน้อย"
+          ],
+          [
+            "คนขับจะรอรับที่จุดไหนในสุวรรณภูมิ",
+            "คนขับจะรออยู่ก่อนเวลารับ 30 นาที และเราจะส่งชื่อคนขับ รุ่นรถ และทะเบียนให้คุณล่วงหน้า ส่งเลขที่เที่ยวบินมาตอนจอง แล้วเราจะนัดจุดพบที่แน่นอนกับคุณทางแชท"
+          ],
+          [
+            "ไปส่งโรงแรมที่ไหนในพัทยาก็ได้ใช่ไหม",
+            "ได้ ทีม Mr. Som ไปส่งได้ทุกโรงแรม คอนโด หรือที่อยู่ในพัทยา เพียงแจ้งชื่อสถานที่หรือปักหมุดแผนที่ทาง WhatsApp, LINE หรือโทรศัพท์ตอนจอง"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "suvarnabhumi-airport-to-hua-hin",
+      "en": {
+        "h1": "Private transfer from Suvarnabhumi Airport to Hua Hin",
+        "title": "Suvarnabhumi Airport to Hua Hin Private Driver",
+        "meta": "Suvarnabhumi (BKK) to Hua Hin is about 220 km, around 3 hours by car. One private driver to your hotel, no changes, fixed price agreed in chat.",
+        "intro": "Hua Hin is a seaside town south-west of Bangkok, about 220 km and around 3 hours from Suvarnabhumi Airport (BKK). Instead of changing between buses, trains or taxis after a flight, you ride with one driver from the arrivals hall to your hotel door. Mr. Som's team agrees the fixed price with you in chat before the trip.",
+        "highlights": [
+          "The route leaves the airport area, crosses to the western side of Bangkok and then follows the main highway south along the Gulf of Thailand.",
+          "Plan on about 3 hours in normal conditions; crossing Bangkok in the morning or evening rush can make the first part slower.",
+          "The driver is on standby 30 minutes before pickup. Send your flight number when booking so the pickup matches your landing.",
+          "For a long ride the roomy cars are worth considering: a 7-seat SUV/MPV (Fortuner, Innova) for families, a VIP van for groups of up to 10."
+        ],
+        "tips": [
+          "This is a longer drive, so if you are hungry or need a break, tell the driver and a stop can be arranged along the way.",
+          "Landing in the afternoon means crossing the city at peak hours; it helps to keep the evening free and not plan a dinner reservation too tightly.",
+          "Hua Hin is a popular weekend escape for Bangkok residents, so Friday and Sunday evenings are the busiest times on the road."
+        ],
+        "faq": [
+          [
+            "How long does it take from Suvarnabhumi Airport to Hua Hin?",
+            "It is about 220 km and usually takes around 3 hours by car. Rush-hour traffic around Bangkok or a busy weekend can add some time."
+          ],
+          [
+            "How does pickup work at the airport for the Hua Hin ride?",
+            "The driver is on standby 30 minutes before pickup. You get the driver's name, car and plate number in advance, and if you send your flight number when booking, we can match the pickup to your arrival."
+          ],
+          [
+            "Is it better to go to Hua Hin straight from the airport or stay a night in Bangkok first?",
+            "Both work. Many travellers go directly if they land in the morning or afternoon; after a very late flight some prefer to rest in Bangkok first. Tell us your landing time in chat and we will arrange it either way."
+          ]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Суварнабхуми в Хуахин с личным водителем",
+        "title": "Суварнабхуми — Хуахин: личный водитель",
+        "meta": "От Суварнабхуми (BKK) до Хуахина около 220 км, примерно 3 часа в пути. Один водитель до отеля без пересадок, цена фиксируется в чате.",
+        "intro": "Хуахин — курортный городок на побережье к юго-западу от Бангкока, до него около 220 км и примерно 3 часа от Суварнабхуми (BKK). После перелёта не нужно пересаживаться с автобуса на поезд или такси: вы едете с одним водителем от зала прилёта до дверей отеля. Цену мистер Сом и его команда согласуют с вами в чате до поездки.",
+        "highlights": [
+          "От аэропорта маршрут идёт через западную часть Бангкока, а потом по главной трассе на юг вдоль Сиамского залива.",
+          "В обычных условиях дорога занимает около 3 часов; утром и вечером при выезде через Бангкок первый отрезок может быть медленнее.",
+          "Водитель ждёт на месте за 30 минут до встречи. Пришлите номер рейса при заказе, чтобы встреча совпала с вашим прилётом.",
+          "На такую дорогу удобнее взять просторную машину: 7-местный SUV/минивэн (Fortuner, Innova) для семьи или VIP-вэн для компании до 10 человек."
+        ],
+        "tips": [
+          "Дорога долгая, так что если захотите перекусить или размяться, скажите водителю, и остановку по пути можно устроить.",
+          "Если вы прилетаете днём, город придётся пересекать в часы пик, поэтому не планируйте на вечер ужин по жёсткому графику.",
+          "Хуахин — любимое место выходных у жителей Бангкока, поэтому в пятницу и воскресенье вечером трасса загружена сильнее всего."
+        ],
+        "faq": [
+          [
+            "Сколько ехать от Суварнабхуми до Хуахина?",
+            "Это около 220 км, обычно примерно 3 часа на машине. В час пик вокруг Бангкока или в загруженные выходные дорога может занять больше."
+          ],
+          [
+            "Как проходит встреча в аэропорту, если еду в Хуахин?",
+            "Водитель ждёт на месте за 30 минут до встречи, имя водителя, машину и номер вы получите заранее. Если при заказе пришлёте номер рейса, мы подстроим встречу под ваш прилёт."
+          ],
+          [
+            "Лучше ехать в Хуахин сразу из аэропорта или переночевать в Бангкоке?",
+            "Подходят оба варианта. Если прилетаете утром или днём, многие едут сразу; после очень позднего рейса кто-то предпочитает сначала отдохнуть в Бангкоке. Напишите нам время посадки в чате, и мы организуем любой вариант."
+          ]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากสนามบินสุวรรณภูมิ ไปหัวหิน",
+        "title": "รถรับส่งสนามบินสุวรรณภูมิ ไปหัวหิน คนขับส่วนตัว",
+        "meta": "จากสุวรรณภูมิ (BKK) ไปหัวหิน ระยะทางราว 220 กม. ใช้เวลาประมาณ 3 ชั่วโมง คนขับคนเดียวถึงโรงแรม ไม่ต้องเปลี่ยนรถ ราคาตายตัวตกลงทางแชท",
+        "intro": "หัวหินเป็นเมืองตากอากาศริมทะเลทางตะวันตกเฉียงใต้ของกรุงเทพฯ ห่างจากสนามบินสุวรรณภูมิ (BKK) ประมาณ 220 กม. ใช้เวลาราว 3 ชั่วโมง หลังลงเครื่องไม่ต้องต่อรถบัส รถไฟ หรือแท็กซี่ไปมา เพราะคุณเดินทางกับคนขับคนเดียวตั้งแต่ชั้นผู้โดยสารขาเข้าจนถึงหน้าโรงแรม ทีม Mr. Som ตกลงราคาตายตัวกับคุณทางแชทก่อนเดินทาง",
+        "highlights": [
+          "เส้นทางออกจากย่านสนามบิน ข้ามไปฝั่งตะวันตกของกรุงเทพฯ แล้วใช้ทางหลวงสายหลักลงใต้ไปตามอ่าวไทย",
+          "ในสภาพการจราจรปกติใช้เวลาราว 3 ชั่วโมง แต่ช่วงเช้าและเย็นที่รถติดในกรุงเทพฯ ช่วงแรกของเส้นทางอาจช้ากว่าปกติ",
+          "คนขับจะรออยู่ก่อนเวลารับ 30 นาที ตอนจองส่งเลขที่เที่ยวบินมาด้วย เพื่อให้เวลารับตรงกับเวลาที่คุณลงเครื่อง",
+          "ระยะทางไกลแบบนี้ ควรพิจารณารถที่นั่งสบาย เช่น SUV/MPV 7 ที่นั่ง (Fortuner, Innova) สำหรับครอบครัว หรือรถตู้ VIP สำหรับกลุ่มสูงสุด 10 ที่นั่ง"
+        ],
+        "tips": [
+          "เส้นทางค่อนข้างไกล หากหิวหรืออยากพักระหว่างทาง แจ้งคนขับได้ เราจัดแวะระหว่างทางให้ได้",
+          "หากลงเครื่องช่วงบ่าย จะต้องข้ามกรุงเทพฯ ในช่วงรถติด จึงไม่ควรนัดมื้อค่ำไว้แน่นจนเกินไป",
+          "หัวหินเป็นที่พักผ่อนช่วงสุดสัปดาห์ยอดนิยมของคนกรุงเทพฯ ช่วงเย็นวันศุกร์และเย็นวันอาทิตย์จึงเป็นเวลาที่ถนนคับคั่งที่สุด"
+        ],
+        "faq": [
+          [
+            "จากสนามบินสุวรรณภูมิไปหัวหินใช้เวลาเท่าไร",
+            "ระยะทางประมาณ 220 กม. โดยปกติใช้เวลาราว 3 ชั่วโมงด้วยรถยนต์ หากเจอรถติดช่วงเร่งด่วนรอบกรุงเทพฯ หรือวันหยุดที่คนเดินทางเยอะ อาจใช้เวลาเพิ่มขึ้น"
+          ],
+          [
+            "การรับที่สนามบินเพื่อไปหัวหินทำอย่างไร",
+            "คนขับจะรออยู่ก่อนเวลารับ 30 นาที และคุณจะได้รับชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้า หากส่งเลขที่เที่ยวบินมาตอนจอง เราจะจัดเวลารับให้ตรงกับเวลาที่คุณมาถึง"
+          ],
+          [
+            "ควรไปหัวหินจากสนามบินเลย หรือพักในกรุงเทพฯ สักคืนก่อนดี",
+            "ทำได้ทั้งสองแบบ หลายท่านที่ลงเครื่องช่วงเช้าหรือบ่ายเลือกไปเลย ส่วนผู้ที่ลงเครื่องดึกมากอาจเลือกพักในกรุงเทพฯ ก่อน บอกเวลาที่เครื่องลงทางแชท แล้วเราจัดให้ได้ทั้งสองแบบ"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "don-mueang-airport-to-pattaya",
+      "en": {
+        "h1": "Private transfer from Don Mueang Airport to Pattaya",
+        "title": "Don Mueang Airport to Pattaya Private Transfer",
+        "meta": "Don Mueang (DMK) to Pattaya is about 160 km, roughly 2.5 hours by car. Private driver to your hotel, fixed price agreed in chat before the trip.",
+        "intro": "Don Mueang Airport (DMK) lies on the northern side of Bangkok, so the ride to Pattaya is longer than from Suvarnabhumi: about 160 km and roughly 2.5 hours by car. Mr. Som and his team take you from the terminal straight to your Pattaya hotel. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "The route first crosses the eastern side of Bangkok and then joins the highways towards Chonburi and the Pattaya coast.",
+          "Expect about 2.5 hours in normal traffic; the Bangkok section is the part that varies most, especially in the morning and evening rush.",
+          "The driver is on standby 30 minutes before pickup. Many DMK flights are domestic or regional, so send your flight number when booking to match the pickup to your landing.",
+          "A sedan (Toyota Altis, Camry) is comfortable for one to three people; choose a 7-seat SUV/MPV (Fortuner, Innova) or a VIP van for bigger groups."
+        ],
+        "tips": [
+          "Since the ride is longer, a morning arrival usually gives you the smoothest run; evening arrivals meet more traffic in the city.",
+          "Check which terminal your flight uses and put it in your message, as it helps the driver find you quickly.",
+          "If you have a flight back from Don Mueang later in the trip, book the return ride in advance too so the pickup time is already agreed."
+        ],
+        "faq": [
+          [
+            "How long does it take from Don Mueang Airport to Pattaya?",
+            "It is about 160 km and usually takes around 2.5 hours by car. Traffic on the Bangkok part of the route can make it a bit longer at rush hour."
+          ],
+          [
+            "Is Don Mueang farther from Pattaya than Suvarnabhumi?",
+            "Yes. Don Mueang is on the north side of Bangkok, so you cross more of the city before reaching the Pattaya highways. That is why it is about 160 km and around 2.5 hours, compared with about 120 km from Suvarnabhumi."
+          ],
+          [
+            "How do I book a pickup from Don Mueang?",
+            "Write to us on WhatsApp, LINE or by phone with your date, time, flight number and Pattaya hotel. The driver is on standby 30 minutes before pickup, and you receive the driver's name, car and plate number in advance."
+          ]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из аэропорта Донмыанг в Паттайю",
+        "title": "Донмыанг — Паттайя: трансфер с личным водителем",
+        "meta": "От Донмыанга (DMK) до Паттайи около 160 км, примерно 2,5 часа на машине. Личный водитель до отеля, цена фиксируется в чате заранее.",
+        "intro": "Донмыанг (DMK) находится на севере Бангкока, поэтому дорога в Паттайю длиннее, чем от Суварнабхуми: около 160 км и примерно 2,5 часа на машине. Мистер Сом и его команда заберут вас у терминала и отвезут прямо к отелю в Паттайе. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Сначала маршрут пересекает восточную часть Бангкока, затем выходит на трассы в сторону Чонбури и побережья Паттайи.",
+          "В обычных условиях в пути около 2,5 часа; сильнее всего время меняется на бангкокском участке, особенно утром и вечером.",
+          "Водитель ждёт на месте за 30 минут до встречи. Многие рейсы в Донмыанг внутренние или региональные, так что пришлите номер рейса при заказе, чтобы встреча совпала с посадкой.",
+          "Седан (Toyota Altis, Camry) удобен для одного-трёх человек; для большой компании возьмите 7-местный SUV/минивэн (Fortuner, Innova) или VIP-вэн."
+        ],
+        "tips": [
+          "Дорога длиннее, поэтому утренний прилёт обычно самый спокойный; вечером в городе больше пробок.",
+          "Уточните, каким терминалом вы прилетаете, и напишите об этом в сообщении: так водителю проще вас найти.",
+          "Если из Донмыанга у вас будет обратный рейс, закажите обратную поездку заранее, чтобы время встречи было уже согласовано."
+        ],
+        "faq": [
+          [
+            "Сколько ехать от Донмыанга до Паттайи?",
+            "Это около 160 км, обычно примерно 2,5 часа на машине. В час пик на бангкокском участке дорога может занять чуть больше."
+          ],
+          [
+            "Донмыанг дальше от Паттайи, чем Суварнабхуми?",
+            "Да. Донмыанг на севере Бангкока, так что до трасс на Паттайю нужно проехать больше по городу. Поэтому здесь около 160 км и примерно 2,5 часа, а от Суварнабхуми около 120 км."
+          ],
+          [
+            "Как заказать встречу в Донмыанге?",
+            "Напишите нам в WhatsApp, LINE или позвоните: укажите дату, время, номер рейса и отель в Паттайе. Водитель ждёт на месте за 30 минут до встречи, а имя, машину и номер вы получите заранее."
+          ]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากสนามบินดอนเมือง ไปพัทยา",
+        "title": "รถรับส่งสนามบินดอนเมือง ไปพัทยา คนขับส่วนตัว",
+        "meta": "จากดอนเมือง (DMK) ไปพัทยา ระยะทางราว 160 กม. ใช้เวลาประมาณ 2.5 ชั่วโมง คนขับส่วนตัวไปส่งถึงโรงแรม ราคาตายตัวตกลงทางแชทก่อนเดินทาง",
+        "intro": "สนามบินดอนเมือง (DMK) อยู่ทางตอนเหนือของกรุงเทพฯ เส้นทางไปพัทยาจึงไกลกว่าจากสุวรรณภูมิ ระยะทางประมาณ 160 กม. ใช้เวลาราว 2.5 ชั่วโมง Mr. Som และทีมงานรับคุณจากอาคารผู้โดยสารแล้วไปส่งถึงโรงแรมในพัทยาโดยตรง ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "เส้นทางเริ่มด้วยการข้ามฝั่งตะวันออกของกรุงเทพฯ ก่อนเข้าทางหลวงมุ่งหน้าชลบุรีและชายฝั่งพัทยา",
+          "ในสภาพการจราจรปกติใช้เวลาราว 2.5 ชั่วโมง ช่วงในกรุงเทพฯ เป็นส่วนที่เวลาเปลี่ยนแปลงมากที่สุด โดยเฉพาะช่วงเช้าและเย็น",
+          "คนขับจะรออยู่ก่อนเวลารับ 30 นาที เที่ยวบินที่ดอนเมืองหลายเที่ยวเป็นเที่ยวบินในประเทศหรือภูมิภาค ตอนจองจึงควรส่งเลขที่เที่ยวบินเพื่อให้เวลารับตรงกับเวลาที่เครื่องลง",
+          "ซีดาน (Toyota Altis, Camry) นั่งสบายสำหรับ 1-3 คน หากเดินทางเป็นกลุ่มใหญ่ เลือกรถ SUV/MPV 7 ที่นั่ง (Fortuner, Innova) หรือรถตู้ VIP ได้"
+        ],
+        "tips": [
+          "เนื่องจากระยะทางไกลกว่า การถึงสนามบินช่วงเช้ามักราบรื่นที่สุด ส่วนช่วงเย็นจะเจอรถติดในเมืองมากกว่า",
+          "ตรวจสอบว่าเที่ยวบินของคุณใช้อาคารผู้โดยสารใด แล้วบอกในข้อความ จะช่วยให้คนขับหาคุณเจอได้เร็วขึ้น",
+          "หากมีเที่ยวบินขากลับที่ดอนเมืองในภายหลัง ควรจองรถขากลับล่วงหน้าไว้เลย เพื่อให้ตกลงเวลารับกันเรียบร้อยแล้ว"
+        ],
+        "faq": [
+          [
+            "จากสนามบินดอนเมืองไปพัทยาใช้เวลาเท่าไร",
+            "ระยะทางประมาณ 160 กม. โดยปกติใช้เวลาราว 2.5 ชั่วโมงด้วยรถยนต์ หากรถติดในช่วงเร่งด่วนบริเวณกรุงเทพฯ อาจใช้เวลาเพิ่มขึ้นเล็กน้อย"
+          ],
+          [
+            "ดอนเมืองไกลจากพัทยากว่าสุวรรณภูมิหรือไม่",
+            "ไกลกว่า เพราะดอนเมืองอยู่ทางเหนือของกรุงเทพฯ ต้องผ่านตัวเมืองมากกว่าก่อนจะถึงทางหลวงไปพัทยา จึงเป็นระยะทางราว 160 กม. ใช้เวลาประมาณ 2.5 ชั่วโมง ขณะที่จากสุวรรณภูมิประมาณ 120 กม."
+          ],
+          [
+            "จะจองรถรับที่ดอนเมืองได้อย่างไร",
+            "ส่งข้อความหาเราทาง WhatsApp, LINE หรือโทรศัพท์ พร้อมวันที่ เวลา เลขที่เที่ยวบิน และโรงแรมในพัทยา คนขับจะรออยู่ก่อนเวลารับ 30 นาที และเราจะส่งชื่อคนขับ รุ่นรถ และทะเบียนให้ล่วงหน้า"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "suvarnabhumi-airport-to-bangkok",
+      "en": {
+        "h1": "Private transfer from Suvarnabhumi Airport to Bangkok hotels",
+        "title": "Suvarnabhumi Airport to Bangkok Hotel Transfer",
+        "meta": "Suvarnabhumi (BKK) to Bangkok city hotels is about 30 km, about 45 minutes by car. Private driver to your door, fixed price agreed in chat.",
+        "intro": "Suvarnabhumi Airport (BKK) is about 30 km east of central Bangkok, and the drive to most city hotels takes about 45 minutes. Mr. Som and his team take you from the airport directly to your hotel or any address in the city. The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "The airport connects to the city by expressways, so the ride is mostly on fast roads until the last streets near your hotel.",
+          "The drive takes about 45 minutes when traffic is light; at morning and evening rush hours the same distance can take noticeably longer.",
+          "The driver is on standby 30 minutes before pickup. Send your flight number when booking so the pickup matches your arrival.",
+          "A sedan (Toyota Altis, Camry) fits solo travellers and couples; a 7-seat SUV/MPV (Fortuner, Innova) or a VIP van suits families and groups."
+        ],
+        "tips": [
+          "Send the hotel name and a map pin when booking, since Bangkok hotels can sit on narrow side streets that are easy to confuse.",
+          "Late-night arrivals are covered too, as the service works around the clock.",
+          "If you are heading to another city after Bangkok, ask us in chat about the next ride so both trips can be arranged together."
+        ],
+        "faq": [
+          [
+            "How long does it take from Suvarnabhumi Airport to central Bangkok?",
+            "It is about 30 km and usually about 45 minutes by car. In rush hour it can take longer, so allow extra time if you have a fixed appointment."
+          ],
+          [
+            "Can the driver take me to any hotel or address in Bangkok?",
+            "Yes. Mr. Som's team drives to any hotel, apartment or address in the city. Send the name or a map pin in WhatsApp, LINE or by phone."
+          ],
+          [
+            "What if my flight lands late or I have a delay?",
+            "The service runs 24/7 and the driver is on standby 30 minutes before pickup. If you send your flight number when booking, we know your planned landing time; you can also message us in chat if your plans change."
+          ]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Суварнабхуми в отель Бангкока",
+        "title": "Суварнабхуми — отели Бангкока: трансфер",
+        "meta": "От Суварнабхуми (BKK) до отелей Бангкока около 30 км, примерно 45 минут на машине. Личный водитель до двери, цена фиксируется в чате.",
+        "intro": "Суварнабхуми (BKK) находится примерно в 30 км к востоку от центра Бангкока, и до большинства городских отелей ехать около 45 минут. Мистер Сом и его команда довезут вас от аэропорта прямо до отеля или любого адреса в городе. Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Аэропорт связан с городом скоростными магистралями, поэтому почти весь путь идёт по быстрым дорогам, а медленнее становится только возле самого отеля.",
+          "При свободных дорогах дорога занимает около 45 минут; утром и вечером в часы пик то же расстояние может занять заметно больше.",
+          "Водитель ждёт на месте за 30 минут до встречи. Пришлите номер рейса при заказе, чтобы встреча совпала с вашим прилётом.",
+          "Седан (Toyota Altis, Camry) подойдёт одиночным путешественникам и парам; семье или компании лучше взять 7-местный SUV/минивэн (Fortuner, Innova) или VIP-вэн."
+        ],
+        "tips": [
+          "При заказе пришлите название отеля и метку на карте: бангкокские отели часто прячутся в узких переулках, и их легко перепутать.",
+          "Поздний ночной прилёт тоже не проблема: мы работаем круглосуточно.",
+          "Если после Бангкока вы поедете в другой город, спросите в чате про следующую поездку: две дороги удобнее согласовать вместе."
+        ],
+        "faq": [
+          [
+            "Сколько ехать от Суварнабхуми до центра Бангкока?",
+            "Это около 30 км, обычно примерно 45 минут на машине. В час пик может быть дольше, так что при важной встрече заложите запас."
+          ],
+          [
+            "Можно ли поехать в любой отель или по любому адресу в Бангкоке?",
+            "Да, команда мистера Сома отвезёт вас в любой отель, апартаменты или по любому адресу в городе. Пришлите название или метку на карте в WhatsApp, LINE или по телефону."
+          ],
+          [
+            "Что делать, если рейс прилетает поздно или задерживается?",
+            "Мы работаем круглосуточно, а водитель ждёт на месте за 30 минут до встречи. Если при заказе вы пришлёте номер рейса, мы будем знать плановое время посадки; если планы изменятся, просто напишите нам в чате."
+          ]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากสนามบินสุวรรณภูมิ ไปโรงแรมในกรุงเทพฯ",
+        "title": "รถรับส่งสุวรรณภูมิ ไปโรงแรมในกรุงเทพฯ",
+        "meta": "จากสุวรรณภูมิ (BKK) ไปโรงแรมในกรุงเทพฯ ระยะทางราว 30 กม. ใช้เวลาประมาณ 45 นาที คนขับส่วนตัวส่งถึงหน้าประตู ราคาตายตัวตกลงทางแชท",
+        "intro": "สนามบินสุวรรณภูมิ (BKK) อยู่ห่างจากใจกลางกรุงเทพฯ ไปทางตะวันออกราว 30 กม. ใช้เวลาเดินทางไปโรงแรมส่วนใหญ่ในเมืองประมาณ 45 นาที Mr. Som และทีมงานจะพาคุณจากสนามบินไปถึงโรงแรมหรือที่อยู่ใดก็ได้ในเมืองโดยตรง ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "สนามบินเชื่อมกับตัวเมืองด้วยทางด่วน เส้นทางส่วนใหญ่จึงเป็นถนนที่รถวิ่งได้เร็ว จะช้าลงก็เมื่อเข้าซอยใกล้โรงแรม",
+          "หากการจราจรโล่ง ใช้เวลาราว 45 นาที แต่ช่วงเช้าและเย็นที่รถติด ระยะทางเท่าเดิมอาจใช้เวลานานขึ้นอย่างเห็นได้ชัด",
+          "คนขับจะรออยู่ก่อนเวลารับ 30 นาที ตอนจองส่งเลขที่เที่ยวบินมาด้วย เพื่อให้เวลารับตรงกับเวลาที่คุณมาถึง",
+          "ซีดาน (Toyota Altis, Camry) เหมาะกับผู้เดินทางคนเดียวหรือคู่รัก ส่วนครอบครัวและกลุ่มควรเลือกรถ SUV/MPV 7 ที่นั่ง (Fortuner, Innova) หรือรถตู้ VIP"
+        ],
+        "tips": [
+          "ตอนจองให้ส่งชื่อโรงแรมและปักหมุดแผนที่มาด้วย เพราะโรงแรมในกรุงเทพฯ มักอยู่ในซอยแคบ ๆ ที่สับสนได้ง่าย",
+          "ถึงดึกก็ไม่เป็นปัญหา เพราะบริการของเรารับตลอด 24 ชั่วโมง",
+          "หากหลังจากกรุงเทพฯ คุณจะเดินทางต่อไปเมืองอื่น สอบถามเรื่องรถเที่ยวถัดไปทางแชทได้ จะได้จัดสองเที่ยวไว้ด้วยกัน"
+        ],
+        "faq": [
+          [
+            "จากสนามบินสุวรรณภูมิไปใจกลางกรุงเทพฯ ใช้เวลาเท่าไร",
+            "ระยะทางประมาณ 30 กม. โดยปกติใช้เวลาประมาณ 45 นาทีด้วยรถยนต์ ช่วงรถติดอาจนานกว่านั้น หากมีนัดสำคัญควรเผื่อเวลาเพิ่ม"
+          ],
+          [
+            "ไปส่งโรงแรมหรือที่อยู่ไหนในกรุงเทพฯ ก็ได้ใช่ไหม",
+            "ได้ ทีม Mr. Som ไปส่งได้ทุกโรงแรม อพาร์ตเมนต์ หรือที่อยู่ในเมือง เพียงส่งชื่อสถานที่หรือปักหมุดแผนที่ทาง WhatsApp, LINE หรือโทรศัพท์"
+          ],
+          [
+            "ถ้าเครื่องลงดึกหรือล่าช้าต้องทำอย่างไร",
+            "บริการของเรารับตลอด 24 ชั่วโมง และคนขับจะรออยู่ก่อนเวลารับ 30 นาที หากส่งเลขที่เที่ยวบินมาตอนจอง เราจะรู้เวลาที่เครื่องกำหนดลง และถ้าแผนเปลี่ยนก็แจ้งเราทางแชทได้เลย"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "pattaya-to-suvarnabhumi-airport",
+      "en": {
+        "h1": "Private transfer from Pattaya to Suvarnabhumi Airport",
+        "title": "Pattaya to Suvarnabhumi Airport Private Transfer",
+        "meta": "Pattaya to Suvarnabhumi (BKK) is about 120 km, roughly 1.5 hours by car. Private driver from your hotel, fixed price agreed in chat in advance.",
+        "intro": "The ride from Pattaya to Suvarnabhumi Airport (BKK) is about 120 km and roughly 1.5 hours by car. Mr. Som's driver picks you up at your hotel or any address in Pattaya and takes you to the departures hall, so you can check out and go without arranging anything on the day. The price is fixed and agreed in chat beforehand.",
+        "highlights": [
+          "The route goes north from Pattaya along the main highways towards Bangkok and exits near the airport.",
+          "The drive takes about 1.5 hours on a clear road, though Sunday afternoons and evenings after long weekends are busier.",
+          "The driver is on standby 30 minutes before pickup, and you receive the driver's name, car and plate number in advance.",
+          "A sedan (Toyota Altis, Camry) is enough for one to three travellers with luggage; for a family or a group, a 7-seat SUV/MPV (Fortuner, Innova) or a VIP van gives more room."
+        ],
+        "tips": [
+          "As general advice, plan to arrive at the airport about 3 hours before an international flight, and set the pickup time in Pattaya with that in mind.",
+          "Avoid cutting it fine: add a buffer for traffic on top of the 1.5 hours, especially on Sunday or after a public holiday.",
+          "Book the ride in advance, ideally when you book the arrival transfer, so your departure time is already settled."
+        ],
+        "faq": [
+          [
+            "How long does it take from Pattaya to Suvarnabhumi Airport?",
+            "It is about 120 km and usually takes around 1.5 hours by car. Traffic near Bangkok can add time, so leave a buffer."
+          ],
+          [
+            "What time should I leave Pattaya for an international flight?",
+            "As a general rule, arrive at the airport about 3 hours before an international flight. Count back from that time, add the 1.5 hours of driving and a margin for traffic, and tell us your flight time in chat so we can agree the pickup together."
+          ],
+          [
+            "Where does the driver pick me up in Pattaya?",
+            "At your hotel, condo or any address you give us. The driver is on standby 30 minutes before pickup, and you get the driver's name, car and plate number beforehand."
+          ]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Паттайи в аэропорт Суварнабхуми",
+        "title": "Паттайя — Суварнабхуми: трансфер в аэропорт",
+        "meta": "От Паттайи до Суварнабхуми (BKK) около 120 км, примерно 1,5 часа на машине. Личный водитель от отеля, цена фиксируется в чате заранее.",
+        "intro": "От Паттайи до Суварнабхуми (BKK) около 120 км, примерно 1,5 часа на машине. Водитель мистера Сома заберёт вас у отеля или с любого адреса в Паттайе и довезёт до зала вылета, так что в день выезда не придётся ни о чём договариваться. Цена фиксированная, мы согласовываем её в чате заранее.",
+        "highlights": [
+          "Из Паттайи маршрут идёт на север по главным трассам в сторону Бангкока и сворачивает к аэропорту.",
+          "На свободной дороге в пути около 1,5 часа, но в воскресенье днём и вечером, а также после длинных выходных трасса загружена сильнее.",
+          "Водитель ждёт на месте за 30 минут до встречи, а имя водителя, машину и номер вы получите заранее.",
+          "Седана (Toyota Altis, Camry) хватит для одного-трёх человек с багажом; семье или компании будет просторнее в 7-местном SUV/минивэне (Fortuner, Innova) или VIP-вэне."
+        ],
+        "tips": [
+          "Общее правило: на международный рейс приезжайте в аэропорт примерно за 3 часа до вылета и выбирайте время подачи в Паттайе с учётом этого.",
+          "Не рассчитывайте впритык: к 1,5 часа в пути добавьте запас на пробки, особенно в воскресенье или после праздников.",
+          "Закажите поездку заранее, лучше сразу вместе с трансфером по прилёте, чтобы время выезда уже было согласовано."
+        ],
+        "faq": [
+          [
+            "Сколько ехать из Паттайи в Суварнабхуми?",
+            "Это около 120 км, обычно примерно 1,5 часа на машине. Возле Бангкока бывают пробки, так что оставьте запас."
+          ],
+          [
+            "Во сколько выезжать из Паттайи на международный рейс?",
+            "Как правило, в аэропорт стоит приезжать примерно за 3 часа до международного рейса. Отсчитайте от этого времени 1,5 часа дороги и запас на пробки, а время вылета напишите нам в чате, и мы вместе назначим время подачи."
+          ],
+          [
+            "Откуда водитель заберёт меня в Паттайе?",
+            "От вашего отеля, кондо или с любого адреса, который вы укажете. Водитель ждёт на месте за 30 минут до встречи, а его имя, машину и номер вы получите заранее."
+          ]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากพัทยา ไปสนามบินสุวรรณภูมิ",
+        "title": "รถรับส่งพัทยา ไปสนามบินสุวรรณภูมิ คนขับส่วนตัว",
+        "meta": "จากพัทยาไปสุวรรณภูมิ (BKK) ระยะทางราว 120 กม. ใช้เวลาประมาณ 1.5 ชั่วโมง คนขับส่วนตัวรับถึงโรงแรม ราคาตายตัวตกลงกันทางแชทล่วงหน้า",
+        "intro": "จากพัทยาไปสนามบินสุวรรณภูมิ (BKK) ระยะทางประมาณ 120 กม. ใช้เวลาราว 1.5 ชั่วโมง คนขับของ Mr. Som จะไปรับคุณที่โรงแรมหรือที่อยู่ใดก็ได้ในพัทยา แล้วไปส่งที่ชั้นผู้โดยสารขาออก เช็กเอาต์แล้วออกเดินทางได้เลย ไม่ต้องหารถในวันเดินทาง ราคาตายตัวและตกลงกันทางแชทล่วงหน้า",
+        "highlights": [
+          "เส้นทางมุ่งขึ้นเหนือจากพัทยาตามทางหลวงสายหลักไปทางกรุงเทพฯ แล้วแยกเข้าสนามบิน",
+          "หากถนนโล่งใช้เวลาราว 1.5 ชั่วโมง แต่ช่วงบ่ายและเย็นวันอาทิตย์ หรือหลังวันหยุดยาว รถมักติดกว่าปกติ",
+          "คนขับจะรออยู่ก่อนเวลารับ 30 นาที และคุณจะได้รับชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้า",
+          "ซีดาน (Toyota Altis, Camry) เพียงพอสำหรับ 1-3 คนพร้อมสัมภาระ ส่วนครอบครัวหรือกลุ่ม รถ SUV/MPV 7 ที่นั่ง (Fortuner, Innova) หรือรถตู้ VIP จะกว้างขวางกว่า"
+        ],
+        "tips": [
+          "คำแนะนำทั่วไปคือควรถึงสนามบินก่อนเที่ยวบินระหว่างประเทศประมาณ 3 ชั่วโมง แล้วกำหนดเวลารับที่พัทยาโดยคำนึงถึงเรื่องนี้",
+          "อย่าเผื่อเวลาน้อยเกินไป ควรบวกเวลาสำหรับรถติดเพิ่มจาก 1.5 ชั่วโมง โดยเฉพาะวันอาทิตย์หรือหลังวันหยุดนักขัตฤกษ์",
+          "จองรถล่วงหน้า ควรจองพร้อมกับรถรับตอนมาถึง เพื่อให้เวลาออกเดินทางเรียบร้อยตั้งแต่ต้น"
+        ],
+        "faq": [
+          [
+            "จากพัทยาไปสนามบินสุวรรณภูมิใช้เวลาเท่าไร",
+            "ระยะทางประมาณ 120 กม. โดยปกติใช้เวลาราว 1.5 ชั่วโมงด้วยรถยนต์ บริเวณใกล้กรุงเทพฯ อาจรถติด จึงควรเผื่อเวลาไว้"
+          ],
+          [
+            "ควรออกจากพัทยากี่โมงสำหรับเที่ยวบินระหว่างประเทศ",
+            "โดยทั่วไปควรถึงสนามบินก่อนเที่ยวบินระหว่างประเทศประมาณ 3 ชั่วโมง ให้นับย้อนจากเวลานั้น บวกเวลาเดินทาง 1.5 ชั่วโมงและเผื่อรถติด แล้วแจ้งเวลาเที่ยวบินทางแชท เราจะกำหนดเวลารับร่วมกับคุณ"
+          ],
+          [
+            "คนขับจะรับที่ไหนในพัทยา",
+            "ที่โรงแรม คอนโด หรือที่อยู่ใดก็ได้ที่คุณแจ้ง คนขับจะรออยู่ก่อนเวลารับ 30 นาที และคุณจะได้รับชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้า"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "hua-hin-to-bangkok",
+      "en": {
+        "h1": "Private transfer from Hua Hin to Bangkok",
+        "title": "Hua Hin to Bangkok Private Driver Transfer",
+        "meta": "Hua Hin to Bangkok is about 200 km, around 3 hours by car. Private driver to city hotels or the airports, fixed price agreed in chat beforehand.",
+        "intro": "Hua Hin is about 200 km from Bangkok, around 3 hours by car. Mr. Som's driver collects you at your Hua Hin hotel and takes you to a Bangkok hotel, any address in the city or either airport, Suvarnabhumi (BKK) or Don Mueang (DMK). The price is fixed and agreed in chat before the trip.",
+        "highlights": [
+          "The drive heads north from Hua Hin on the main highway and enters Bangkok from the south-west side.",
+          "It takes about 3 hours in normal traffic; Sunday afternoon and evening, when weekend visitors return to the city, is usually the slowest time.",
+          "The driver is on standby 30 minutes before pickup. For an airport drop-off, send your flight number when booking.",
+          "A sedan (Toyota Altis, Camry) suits one to three travellers; a 7-seat SUV/MPV (Fortuner, Innova) or a VIP van of up to 10 seats is more comfortable for families and groups on a long ride."
+        ],
+        "tips": [
+          "If you are going to an airport, remember that Suvarnabhumi and Don Mueang are on opposite sides of Bangkok, so check which one your flight uses.",
+          "For an international flight, plan to be at the airport about 3 hours before departure and set your Hua Hin pickup time accordingly, with extra time for traffic.",
+          "Leaving earlier on Sunday helps to stay ahead of the return traffic, and booking the ride in advance fixes your pickup time."
+        ],
+        "faq": [
+          [
+            "How long does it take from Hua Hin to Bangkok by car?",
+            "It is about 200 km and usually takes around 3 hours. Heavy traffic on Sunday evenings or near Bangkok can make it longer."
+          ],
+          [
+            "Can I be taken from Hua Hin straight to the airport?",
+            "Yes, to Suvarnabhumi (BKK) or Don Mueang (DMK). Tell us your flight time and number in chat and we will agree a pickup time that leaves enough buffer; the driver is on standby 30 minutes before pickup."
+          ],
+          [
+            "Can the driver drop me at a hotel in Bangkok instead?",
+            "Yes. Mr. Som's team drives to any hotel or address in Bangkok. Send the name or a map pin via WhatsApp, LINE or by phone, and you will get the driver's name, car and plate number in advance."
+          ]
+        ]
+      },
+      "ru": {
+        "h1": "Трансфер из Хуахина в Бангкок с личным водителем",
+        "title": "Хуахин — Бангкок: трансфер с водителем",
+        "meta": "От Хуахина до Бангкока около 200 км, примерно 3 часа на машине. Личный водитель до отеля или аэропорта, цена фиксируется в чате заранее.",
+        "intro": "От Хуахина до Бангкока около 200 км, примерно 3 часа на машине. Водитель мистера Сома заберёт вас из отеля в Хуахине и довезёт до отеля в Бангкоке, по любому адресу в городе или до любого из аэропортов: Суварнабхуми (BKK) или Донмыанг (DMK). Цена фиксированная, мы согласовываем её в чате до поездки.",
+        "highlights": [
+          "Из Хуахина путь идёт на север по главной трассе, а в Бангкок вы въезжаете с юго-западной стороны.",
+          "В обычных условиях дорога занимает около 3 часов; медленнее всего обычно в воскресенье днём и вечером, когда гости выходных возвращаются в город.",
+          "Водитель ждёт на месте за 30 минут до встречи. Если едете в аэропорт, пришлите номер рейса при заказе.",
+          "Седан (Toyota Altis, Camry) подойдёт для одного-трёх человек; на долгой дороге семье или компании удобнее 7-местный SUV/минивэн (Fortuner, Innova) или VIP-вэн до 10 мест."
+        ],
+        "tips": [
+          "Если едете в аэропорт, помните, что Суварнабхуми и Донмыанг находятся по разные стороны Бангкока, так что уточните, откуда летит ваш рейс.",
+          "На международный рейс приезжайте в аэропорт примерно за 3 часа до вылета и выбирайте время подачи в Хуахине с этим расчётом, добавив запас на пробки.",
+          "В воскресенье лучше выехать пораньше, чтобы опередить поток возвращающихся, а заказ заранее фиксирует время подачи."
+        ],
+        "faq": [
+          [
+            "Сколько ехать из Хуахина в Бангкок на машине?",
+            "Это около 200 км, обычно примерно 3 часа. В воскресенье вечером или ближе к Бангкоку из-за пробок дорога может занять дольше."
+          ],
+          [
+            "Можно ли поехать из Хуахина сразу в аэропорт?",
+            "Да, в Суварнабхуми (BKK) или в Донмыанг (DMK). Напишите нам в чате время и номер рейса, и мы согласуем время подачи с достаточным запасом; водитель ждёт на месте за 30 минут до встречи."
+          ],
+          [
+            "А если мне нужно в отель в Бангкоке?",
+            "Тоже можно: команда мистера Сома отвезёт вас в любой отель или по любому адресу в городе. Пришлите название или метку на карте в WhatsApp, LINE или по телефону, а имя водителя, машину и номер получите заранее."
+          ]
+        ]
+      },
+      "th": {
+        "h1": "รถรับส่งส่วนตัวจากหัวหิน ไปกรุงเทพฯ",
+        "title": "รถรับส่งหัวหิน ไปกรุงเทพฯ คนขับส่วนตัว",
+        "meta": "จากหัวหินไปกรุงเทพฯ ระยะทางราว 200 กม. ใช้เวลาประมาณ 3 ชั่วโมง คนขับส่วนตัวไปส่งโรงแรมหรือสนามบิน ราคาตายตัวตกลงกันทางแชทล่วงหน้า",
+        "intro": "หัวหินห่างจากกรุงเทพฯ ประมาณ 200 กม. ใช้เวลาเดินทางราว 3 ชั่วโมง คนขับของ Mr. Som จะไปรับคุณที่โรงแรมในหัวหิน แล้วไปส่งที่โรงแรมในกรุงเทพฯ ที่อยู่ใดก็ได้ในเมือง หรือสนามบินสุวรรณภูมิ (BKK) และดอนเมือง (DMK) ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+        "highlights": [
+          "เส้นทางมุ่งขึ้นเหนือจากหัวหินตามทางหลวงสายหลัก และเข้ากรุงเทพฯ จากฝั่งตะวันตกเฉียงใต้",
+          "ในสภาพการจราจรปกติใช้เวลาราว 3 ชั่วโมง ช่วงที่ช้าที่สุดมักเป็นบ่ายและเย็นวันอาทิตย์ ที่คนเที่ยววันหยุดทยอยกลับเข้าเมือง",
+          "คนขับจะรออยู่ก่อนเวลารับ 30 นาที หากไปส่งที่สนามบิน ตอนจองส่งเลขที่เที่ยวบินมาด้วย",
+          "ซีดาน (Toyota Altis, Camry) เหมาะกับ 1-3 คน ส่วนครอบครัวหรือกลุ่ม การเดินทางไกลจะสบายกว่าด้วยรถ SUV/MPV 7 ที่นั่ง (Fortuner, Innova) หรือรถตู้ VIP สูงสุด 10 ที่นั่ง"
+        ],
+        "tips": [
+          "หากไปสนามบิน อย่าลืมว่าสุวรรณภูมิกับดอนเมืองอยู่คนละฝั่งของกรุงเทพฯ ควรตรวจสอบว่าเที่ยวบินของคุณใช้สนามบินใด",
+          "สำหรับเที่ยวบินระหว่างประเทศ ควรถึงสนามบินก่อนเวลาบินประมาณ 3 ชั่วโมง แล้วกำหนดเวลารับที่หัวหินโดยเผื่อเวลารถติดเพิ่ม",
+          "ถ้าออกเดินทางเช้าขึ้นในวันอาทิตย์ จะช่วยหนีรถติดขากลับได้ และการจองล่วงหน้าทำให้เวลารับแน่นอน"
+        ],
+        "faq": [
+          [
+            "จากหัวหินไปกรุงเทพฯ ด้วยรถยนต์ใช้เวลาเท่าไร",
+            "ระยะทางประมาณ 200 กม. โดยปกติใช้เวลาราว 3 ชั่วโมง หากรถติดหนักในเย็นวันอาทิตย์หรือบริเวณใกล้กรุงเทพฯ อาจใช้เวลานานขึ้น"
+          ],
+          [
+            "ให้ไปส่งที่สนามบินจากหัวหินเลยได้ไหม",
+            "ได้ ทั้งสุวรรณภูมิ (BKK) และดอนเมือง (DMK) บอกเวลาและเลขที่เที่ยวบินทางแชท เราจะกำหนดเวลารับให้เหลือเวลาเผื่อเพียงพอ คนขับจะรออยู่ก่อนเวลารับ 30 นาที"
+          ],
+          [
+            "ให้ไปส่งที่โรงแรมในกรุงเทพฯ แทนได้ไหม",
+            "ได้ ทีม Mr. Som ไปส่งได้ทุกโรงแรมหรือที่อยู่ในกรุงเทพฯ ส่งชื่อสถานที่หรือปักหมุดแผนที่ทาง WhatsApp, LINE หรือโทรศัพท์ แล้วคุณจะได้รับชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้า"
+          ]
+        ]
+      }
+    }
+  ]
+}

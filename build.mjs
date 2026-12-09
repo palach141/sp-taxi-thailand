@@ -20,6 +20,25 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const hrs = (h, lang) => String(h).replace('.', lang === 'en' ? '.' : ',');
 const place = (id) => MAP.places.find((p) => p.id === id);
 const routeFor = (id) => ROUTES.find((r) => r.id === id);
+// airport and return routes: facts live here, texts in data/routes-extra.json
+const EXTRA_META = {
+  'suvarnabhumi-airport-to-pattaya': { from: 'suvarnabhumi', to: 'pattaya', km: 120, hours: 1.5, photo: 'pattaya', formFrom: 0, formTo: 'pattaya' },
+  'suvarnabhumi-airport-to-hua-hin': { from: 'suvarnabhumi', to: 'huahin', km: 220, hours: 3, photo: 'huahin', formFrom: 0, formTo: 'huahin' },
+  'suvarnabhumi-airport-to-bangkok': { from: 'suvarnabhumi', to: 'bkkcity', km: 30, hours: 0.75, photo: 'bangkok', formFrom: 0, formTo: 'bkk' },
+  'don-mueang-airport-to-pattaya': { from: 'dmk', to: 'pattaya', km: 160, hours: 2.5, photo: 'pattaya', formFrom: 1, formTo: 'pattaya' },
+  'pattaya-to-suvarnabhumi-airport': { from: 'pattaya', to: 'suvarnabhumi', km: 120, hours: 1.5, photo: 'pattaya', formFrom: 3, formTo: 'air' },
+  'hua-hin-to-bangkok': { from: 'huahin', to: 'bkkcity', km: 200, hours: 3, photo: 'huahin', formFrom: 4, formTo: 'bkk' },
+};
+const EXTRA = (existsSync('data/routes-extra.json') ? JSON.parse(readFileSync('data/routes-extra.json', 'utf8')).routes : []).filter((r) => EXTRA_META[r.slug]);
+const ALLR = [...ROUTES, ...EXTRA];
+const nm = (key, lang) => (place(key) ? place(key).name[lang] : T[lang].r[key]);
+const dur = (h, lang) => (h < 1 ? `${Math.round(h * 60)} ${T[lang].min}` : `${hrs(h, lang)} ${T[lang].h}`);
+// one shape for both kinds of route
+const rmeta = (r, lang) => {
+  const m = EXTRA_META[r.slug];
+  if (!m) { const p = place(r.id); return { extra: false, from: T[lang].r.from, to: p.name[lang], km: p.km, hours: p.hours, photo: r.id, formTo: r.id, geo: p }; }
+  return { extra: true, from: nm(m.from, lang), to: nm(m.to, lang), km: m.km, hours: m.hours, photo: m.photo, formFrom: m.formFrom, formTo: m.formTo, geo: place(m.to) || place(m.from) || place('bangkok') };
+};
 
 const I = {
   wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3Z"/></svg>',
@@ -46,8 +65,8 @@ const CYR = 'U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116';
 const fontCss = (base) => [['pf-latin', 'normal', LAT], ['pf-cyr', 'normal', CYR], ['pf-latin-i', 'italic', LAT], ['pf-cyr-i', 'italic', CYR]]
   .map(([f, st, range]) => `@font-face{font-family:"PF";font-style:${st};font-weight:400 900;font-display:swap;src:url(${base}fonts/${f}.woff2) format("woff2");unicode-range:${range}}`).join('');
 
-const bizNode = (t) => ({ '@type': ['TaxiService', 'LocalBusiness'], '@id': BIZ, name: 'SP Taxi Thailand — Mr. Som',
-  alternateName: ['Mr. Som', 'Mr. Somwang On Tour', 'Chang Thai Transport', 'ช้างไทยทรานสปอร์ต', 'SP Taxi Thailand'],
+const bizNode = (t) => ({ '@type': ['TaxiService', 'LocalBusiness'], '@id': BIZ, name: 'Somwang On Tour — Mr. Som',
+  alternateName: ['Somwang On Tour', 'Mr. Somwang On Tour', 'Mr. Som', 'SP Taxi Thailand', 'Chang Thai Transport', 'ช้างไทยทรานสปอร์ต'],
   description: t.summary, url: SITE, image: SITE + 'img/og.jpg', logo: SITE + 'img/icon-180.png', telephone: '+' + PHONE,
   address: { '@type': 'PostalAddress', addressLocality: 'Bangkok', addressCountry: 'TH' },
   geo: { '@type': 'GeoCoordinates', latitude: 13.7563, longitude: 100.5018 },
@@ -75,7 +94,7 @@ function head({ lang, url, alts, base, title, desc, ld, preload = '', noindex = 
 ${noindex ? '' : `<link rel="canonical" href="${url}">
 ${alts.map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${u}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${alts[0][1]}">
-`}<meta property="og:type" content="website"><meta property="og:site_name" content="SP Taxi Thailand — Mr. Som"><meta property="og:locale" content="${{ en: 'en_US', ru: 'ru_RU', th: 'th_TH' }[lang]}"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="${esc(title)}">
+`}<meta property="og:type" content="website"><meta property="og:site_name" content="Somwang On Tour — Mr. Som"><meta property="og:locale" content="${{ en: 'en_US', ru: 'ru_RU', th: 'th_TH' }[lang]}"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}${og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${url}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23e3b04b'/%3E%3Ccircle cx='20' cy='20' r='16' fill='none' stroke='%230f2a23' stroke-width='1.4'/%3E%3Ctext x='20' y='27.5' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%230f2a23'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="${base}img/icon-180.png">
@@ -91,7 +110,7 @@ function header({ lang, base, home, alts, book }) {
   const sec = (id) => (home === null ? `#${id}` : `${home}#${id}`);
   return `<header class="top">
   <div class="wrap top__in">
-    <a class="brand" href="${home === null ? '#main' : home}" aria-label="SP Taxi Thailand">${MARK}<span>SP&nbsp;Taxi<small>Thailand</small></span></a>
+    <a class="brand" href="${home === null ? '#main' : home}" aria-label="Somwang On Tour">${MARK}<span>Somwang<small>On Tour</small></span></a>
     <nav class="nav" aria-label="Sections">${['about', 'cars', 'book', 'map', 'guests'].map((id, i) => `<a href="${sec(id)}">${id === 'book' ? t.form.kicker : t.nav[i]}</a>`).join('')}</nav>
     <div class="langs" role="navigation" aria-label="Language">${alts.map(([l, u]) => `<a href="${u}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LABEL[l]}</a>`).join('')}</div>
     <a class="btn btn--wa btn--sm top__cta" href="${book}" target="_blank" rel="noopener">${I.wa}<span>WhatsApp</span></a>
@@ -105,13 +124,13 @@ const ctaRow = (t, book, light = true) => `<div class="cta-row">
         <a class="btn btn--ghost${light ? ' btn--light' : ''}" href="tel:+${PHONE}">${I.phone}<span>${PHONE_H}</span></a>
       </div>`;
 
-function bookForm(lang, sel) {
+function bookForm(lang, sel, fromSel) {
   const t = T[lang];
   const order = ['pattaya', 'huahin', 'khaoyai'];
   const opts = order.map(place).concat(MAP.places.filter((p) => !['bangkok', 'suvarnabhumi', ...order].includes(p.id)));
   return `<form class="form" id="bf" autocomplete="on">
-      <label class="f2">${t.form.from}<select name="from">${t.form.pick.map((x, i) => `<option value="${i}">${x}</option>`).join('')}</select></label>
-      <label class="f2">${t.form.to}<select name="to">${opts.map((p) => `<option value="${p.id}"${p.id === sel ? ' selected' : ''}>${p.name[lang]}</option>`).join('')}<option value="bkk">${t.form.pick[2]}</option><option value="air">${t.form.pick[0]}</option><option value="other">${t.form.other}</option></select></label>
+      <label class="f2">${t.form.from}<select name="from">${t.form.pick.map((x, i) => `<option value="${i}"${i === fromSel ? ' selected' : ''}>${x}</option>`).join('')}</select></label>
+      <label class="f2">${t.form.to}<select name="to">${opts.map((p) => `<option value="${p.id}"${p.id === sel ? ' selected' : ''}>${p.name[lang]}</option>`).join('')}<option value="bkk"${sel === 'bkk' ? ' selected' : ''}>${t.form.pick[2]}</option><option value="air"${sel === 'air' ? ' selected' : ''}>${t.form.pick[0]}</option><option value="other">${t.form.other}</option></select></label>
       <label>${t.form.date}<input type="date" name="date" required></label>
       <label>${t.form.time}<input type="time" name="time" required></label>
       <label class="f2">${t.form.car}<select name="car">${t.fleet.map((r, i) => `<option value="${i}">${r.name}</option>`).join('')}</select></label>
@@ -122,7 +141,7 @@ function bookForm(lang, sel) {
     </form>`;
 }
 
-const bookSection = (lang, sel) => { const t = T[lang]; return `<section id="book" class="sec book">
+const bookSection = (lang, sel, fromSel) => { const t = T[lang]; return `<section id="book" class="sec book">
   <div class="wrap book__in">
     <div>
       <p class="kicker">${t.form.kicker}</p>
@@ -130,13 +149,13 @@ const bookSection = (lang, sel) => { const t = T[lang]; return `<section id="boo
       <p>${t.form.lead}</p>
       <ul class="inc">${t.form.inc.map((x) => `<li>${x}</li>`).join('')}</ul>
     </div>
-    ${bookForm(lang, sel)}
+    ${bookForm(lang, sel, fromSel)}
   </div>
 </section>`; };
 
 const fleetList = (t, base) => `<ul class="fleet">${t.fleet.map((f) => `<li class="car"><img src="${base}img/${f.img}.webp" alt="${esc(f.name)}" loading="lazy" decoding="async" width="720" height="405"><div class="car__body"><h3>${f.name}</h3><p class="car__seats">${f.seats}</p><p>${f.text}</p></div></li>`).join('')}</ul>`;
 
-const routeLinks = (lang, home, skip) => { const t = T[lang]; return ROUTES.length ? `<ul class="rlinks">${ROUTES.filter((r) => r.id !== skip).map((r) => { const p = place(r.id); return `<li><a href="${home}${r.slug}/"><b>${t.r.from} → ${p.name[lang]}</b><span>≈ ${p.km} ${t.km} · ≈ ${hrs(p.hours, lang)} ${t.h}</span>${I.arrow}</a></li>`; }).join('')}</ul>` : ''; };
+const routeLinks = (lang, home, skip) => { const t = T[lang]; return ALLR.length ? `<ul class="rlinks">${ALLR.filter((r) => r.slug !== skip).map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/"><b>${x.from} → ${x.to}</b><span>≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)}</span>${I.arrow}</a></li>`; }).join('')}</ul>` : ''; };
 
 function tail({ lang, base, home, book, payload }) {
   const t = T[lang];
@@ -153,7 +172,7 @@ function tail({ lang, base, home, book, payload }) {
   <div class="wrap foot__in">
     <address>${t.footer}</address>
     <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a></p>
-    ${ROUTES.length ? `<p class="foot__routes">${ROUTES.map((r) => `<a href="${home}${r.slug}/">${t.r.from} → ${place(r.id).name[lang]}</a>`).join(' · ')}</p>` : ''}
+    ${ALLR.length ? `<p class="foot__routes">${ALLR.map((r) => { const x = rmeta(r, lang); return `<a href="${home}${r.slug}/">${x.from} → ${x.to}</a>`; }).join(' · ')}</p>` : ''}
     <p class="credits">${t.credits}: <a href="https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_Mica_with_Attitude_Black_Mica_roof_01.jpg" rel="noopener nofollow">Ethan Llamas</a>, <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Camry_2.5_Premium_60th_Anniversary.png" rel="noopener nofollow">Chanokchon</a> (<a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Altis_Hybrid_High.jpg" rel="noopener nofollow">2</a>), <a href="https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg" rel="noopener nofollow">Premnath Kudva</a>, <a href="https://commons.wikimedia.org/wiki/File:TOYOTA_GRANVIA_(H300)_China.jpg" rel="noopener nofollow">Dinkun Chen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener nofollow license">CC BY-SA 4.0</a>, cropped · Font: Playfair Display, <a href="https://openfontlicense.org/" rel="noopener nofollow">OFL</a></p>
   </div>
 </footer>
@@ -190,15 +209,16 @@ function page(lang, path) {
       ['Car with driver by the day', 'A car with a private driver for a full day of sightseeing, shopping or business in and around Bangkok.'],
       ['Day trips and tours', 'Day trips to Ayutthaya, Kanchanaburi, floating markets, Khao Yai and other sights.'],
     ].map(([name, description]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, description, provider: { '@id': BIZ }, areaServed: 'Thailand' } })) } },
-    { '@type': 'Person', '@id': SOM, name: 'Sompob Promdee', alternateName: ['Mr. Som', 'สมภพ พรหมดี', 'Сомпоб Промди'], jobTitle: 'Private driver', worksFor: { '@id': BIZ },
+    { '@type': 'Person', '@id': SOM, name: 'Sompob Promdee', alternateName: ['Mr. Som', 'Сомпоб Промди'], jobTitle: 'Private driver', worksFor: { '@id': BIZ },
       image: SITE + 'img/som-800.webp', telephone: '+' + PHONE, workLocation: { '@type': 'Place', name: 'Bangkok, Thailand' }, sameAs: [FB] },
-    { '@type': 'WebSite', '@id': SITE + '#website', url: SITE, name: 'SP Taxi Thailand — Mr. Som', inLanguage: ['en', 'ru', 'th'], publisher: { '@id': BIZ } },
+    { '@type': 'WebSite', '@id': SITE + '#website', url: SITE, name: 'Somwang On Tour — Mr. Som', inLanguage: ['en', 'ru', 'th'], publisher: { '@id': BIZ } },
     { '@type': 'WebPage', '@id': url + '#page', url, name: t.title, description: t.metaDesc, inLanguage: lang, isPartOf: { '@id': SITE + '#website' }, about: { '@id': BIZ }, primaryImageOfPage: SITE + 'img/og.jpg' },
     faqNode(url, lang, t.faq),
     { '@type': 'ItemList', '@id': url + '#destinations', name: t.distTitle, itemListElement: dest.map((p, n) => ({ '@type': 'ListItem', position: n + 1, item: { '@type': 'TouristDestination', name: p.name[lang], description: p.desc[lang], geo: { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng }, ...(routeFor(p.id) ? { url: url + routeFor(p.id).slug + '/' } : {}) } })) },
   ] };
 
-  return `${head({ lang, url, alts, base, title: t.title, desc: t.metaDesc, ld, preload: `<link rel="preload" as="image" href="${base}img/som-800.webp" imagesrcset="${base}img/som-480.webp 480w, ${base}img/som-800.webp 800w" imagesizes="(min-width:900px) 420px, 78vw" fetchpriority="high">\n` })}
+  const ogHome = lang !== 'en' && existsSync(`img/og-${lang}.jpg`) ? `img/og-${lang}.jpg` : 'img/og.jpg';
+  return `${head({ lang, url, alts, base, og: ogHome, title: t.title, desc: t.metaDesc, ld, preload: `<link rel="preload" as="image" href="${base}img/som-800.webp" imagesrcset="${base}img/som-480.webp 480w, ${base}img/som-800.webp 800w" imagesizes="(min-width:900px) 420px, 78vw" fetchpriority="high">\n` })}
 ${header({ lang, base, home: null, alts: LANGS.map(([l, p]) => [l, base + p || './']), book })}
 
 <main id="main">
@@ -214,7 +234,7 @@ ${header({ lang, base, home: null, alts: LANGS.map(([l, p]) => [l, base + p || '
     <figure class="hero__photo">
       <img src="${base}img/som-800.webp" srcset="${base}img/som-480.webp 480w, ${base}img/som-800.webp 800w" sizes="(min-width:900px) 420px, 78vw" width="800" height="808" alt="Sompob Promdee (Mr. Som)" fetchpriority="high" decoding="async">
       <figcaption><b>Mr. Som</b><span>Sompob Promdee</span></figcaption>
-      <span class="plate" aria-hidden="true">SP · 24/7</span>
+      <span class="plate" aria-hidden="true">ON TOUR · 24/7</span>
     </figure>
   </div>
   <div class="wrap"><ul class="chips">${t.chips.map((c) => `<li>${c}</li>`).join('')}</ul></div>
@@ -229,7 +249,7 @@ ${header({ lang, base, home: null, alts: LANGS.map(([l, p]) => [l, base + p || '
       <p class="tldr">${t.summary}</p>
       <p>${t.aboutP[1]}</p>
       <dl class="facts">${t.aboutFacts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
-      <blockquote>${t.aboutQuote}</blockquote>
+      <blockquote>${t.aboutQuote}<cite>${t.aboutQuoteBy}</cite></blockquote>
     </div>
   </div>
 </section>
@@ -275,7 +295,7 @@ ${bookSection(lang)}
       <thead><tr><th scope="col">${t.distCols[0]}</th><th scope="col" class="num">${t.distCols[1]}</th><th scope="col" class="num">${t.distCols[2]}</th></tr></thead>
       <tbody>${MAP.places.filter((p) => p.id !== 'bangkok').sort((a, b) => a.km - b.km).map((p) => { const r = routeFor(p.id); return `<tr><th scope="row">${r ? `<a href="${home}${r.slug}/">${p.name[lang]}</a>` : p.name[lang]}</th><td class="num">≈ ${p.km} ${t.km}</td><td class="num">≈ ${hrs(p.hours, lang)} ${t.h}</td></tr>`; }).join('')}</tbody>
     </table></div>
-    ${ROUTES.length ? `<h3 class="rl-title">${t.r.popular}</h3>${routeLinks(lang, home)}` : ''}
+    ${ALLR.length ? `<h3 class="rl-title">${t.r.popular}</h3>${routeLinks(lang, home)}` : ''}
   </div>
 </section>
 
@@ -312,17 +332,17 @@ ${tail({ lang, base, home, book, payload: { ...formPayload(t), places, hours: t.
 
 // ---------- route page: /<slug>/, /ru/<slug>/, /th/<slug>/
 function routePage(lang, path, route) {
-  const t = T[lang], c = route[lang], p = place(route.id);
+  const t = T[lang], c = route[lang], x = rmeta(route, lang), p = x.geo;
   const base = path ? '../../' : '../';
   const home = '../';
   const url = SITE + path + route.slug + '/';
   const alts = LANGS.map(([l, lp]) => [l, SITE + lp + route.slug + '/']);
-  const lines = t.waText.split('\n'); lines[1] += t.r.from; lines[2] += p.name[lang];
+  const lines = t.waText.split('\n'); lines[1] += x.from; lines[2] += x.to;
   const book = wa(lines.join('\n'));
   const faq = [...c.faq, t.faq[1], t.faq[5]];
   const ld = { '@context': 'https://schema.org', '@graph': [
     bizNode(t),
-    { '@type': 'Service', '@id': url + '#service', name: c.h1, description: c.meta, serviceType: 'Private transfer', provider: { '@id': BIZ }, url, ...(RPHOTO[route.id] ? { image: `${SITE}img/route-${route.id}-1400.webp` } : {}),
+    { '@type': 'Service', '@id': url + '#service', name: c.h1, description: c.meta, serviceType: 'Private transfer', provider: { '@id': BIZ }, url, ...(RPHOTO[x.photo] ? { image: `${SITE}img/route-${x.photo}-1400.webp` } : {}),
       areaServed: [{ '@type': 'City', name: 'Bangkok' }, { '@type': 'Place', name: p.name.en, geo: { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng } }],
       availableChannel: { '@type': 'ServiceChannel', serviceUrl: 'https://wa.me/' + PHONE, servicePhone: '+' + PHONE } },
     { '@type': 'WebPage', '@id': url + '#page', url, name: c.title, description: c.meta, inLanguage: lang, isPartOf: { '@id': SITE + '#website' }, about: { '@id': url + '#service' } },
@@ -330,7 +350,7 @@ function routePage(lang, path, route) {
     faqNode(url, lang, faq),
   ] };
 
-  const ph = RPHOTO[route.id];
+  const ph = RPHOTO[x.photo];
   const ogFile = `img/og/${route.slug}-${lang}.jpg`;
   return `${head({ lang, url, alts, base, title: c.title, desc: c.meta, ld, og: existsSync(ogFile) ? ogFile : 'img/og.jpg' })}
 ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + route.slug + '/']), book })}
@@ -338,38 +358,38 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + route.
 <main id="main">
 <section class="hero hero--route">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="${home}">${t.r.home}</a><span aria-hidden="true">›</span><span>${t.r.from} → ${p.name[lang]}</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="${home}">${t.r.home}</a><span aria-hidden="true">›</span><span>${x.from} → ${x.to}</span></nav>
     <p class="kicker">${t.r.kicker}</p>
     <h1>${c.h1}</h1>
     <p class="lead">${c.intro}</p>
     <dl class="rfacts">
-      <div><dt>${t.r.dist}</dt><dd>≈ ${p.km} ${t.km}</dd></div>
-      <div><dt>${t.r.time}</dt><dd>≈ ${hrs(p.hours, lang)} ${t.h}</dd></div>
+      <div><dt>${t.r.dist}</dt><dd>≈ ${x.km} ${t.km}</dd></div>
+      <div><dt>${t.r.time}</dt><dd>≈ ${dur(x.hours, lang)}</dd></div>
       <div><dt>${t.r.door}</dt><dd>${t.r.doorV}</dd></div>
       <div><dt>${t.r.avail}</dt><dd>${t.r.availV}</dd></div>
     </dl>
     ${ctaRow(t, book)}
     <p class="note"><i class="dot"></i>${t.heroNote}</p>
-    ${ph ? `<figure class="rphoto"><img src="${base}img/route-${route.id}-1400.webp" srcset="${base}img/route-${route.id}-760.webp 760w, ${base}img/route-${route.id}-1400.webp 1400w" sizes="(min-width:1200px) 1160px, 94vw" width="${ph.w}" height="${ph.h}" alt="${esc(ph.alt[lang])}" style="object-position:50% ${ph.focusY ?? 50}%" decoding="async"><figcaption>${esc(ph.alt[lang])} · <a href="${ph.page}" rel="noopener nofollow">${esc(ph.author)}</a>, <a href="${ph.licenseUrl}" rel="noopener nofollow license">${esc(ph.license)}</a></figcaption></figure>` : ''}
+    ${ph ? `<figure class="rphoto"><img src="${base}img/route-${x.photo}-1400.webp" srcset="${base}img/route-${x.photo}-760.webp 760w, ${base}img/route-${x.photo}-1400.webp 1400w" sizes="(min-width:1200px) 1160px, 94vw" width="${ph.w}" height="${ph.h}" alt="${esc(ph.alt[lang])}" style="object-position:50% ${ph.focusY ?? 50}%" decoding="async"><figcaption>${esc(ph.alt[lang])} · <a href="${ph.page}" rel="noopener nofollow">${esc(ph.author)}</a>, <a href="${ph.licenseUrl}" rel="noopener nofollow license">${esc(ph.license)}</a></figcaption></figure>` : ''}
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap rcols">
     <div>
-      <p class="kicker">${p.name[lang]}</p>
-      <h2>${t.r.see}</h2>
+      <p class="kicker">${x.extra ? t.r.kicker : p.name[lang]}</p>
+      <h2>${x.extra ? t.r.about : t.r.see}</h2>
       <ul class="rlist">${c.highlights.map((x) => `<li>${x}</li>`).join('')}</ul>
     </div>
     <div>
-      <p class="kicker">${t.r.from} → ${p.name[lang]}</p>
+      <p class="kicker">${x.from} → ${x.to}</p>
       <h2>${t.r.tips}</h2>
       <ul class="rlist rlist--tips">${c.tips.map((x) => `<li>${x}</li>`).join('')}</ul>
     </div>
   </div>
 </section>
 
-${bookSection(lang, route.id)}
+${bookSection(lang, x.formTo, x.formFrom)}
 
 <section id="cars" class="sec rv">
   <div class="wrap">
@@ -397,7 +417,7 @@ ${bookSection(lang, route.id)}
 <section class="sec dist">
   <div class="wrap">
     <h2>${t.r.other}</h2>
-    ${routeLinks(lang, home, route.id)}
+    ${routeLinks(lang, home, route.slug)}
   </div>
 </section>
 
@@ -407,9 +427,9 @@ ${tail({ lang, base, home, book, payload: formPayload(t) })}`;
 // ---------- 404 (served from any depth → root-absolute paths)
 function notFound() {
   const base = '/';
-  return `${head({ lang: 'en', url: SITE + '404.html', alts: [], base, title: 'Page not found — SP Taxi Thailand', desc: 'Page not found', ld: null, noindex: true })}
+  return `${head({ lang: 'en', url: SITE + '404.html', alts: [], base, title: 'Page not found — Somwang On Tour', desc: 'Page not found', ld: null, noindex: true })}
 <main id="main" class="nf">
-  <a class="brand" href="/" aria-label="SP Taxi Thailand">${MARK}<span>SP&nbsp;Taxi<small>Thailand</small></span></a>
+  <a class="brand" href="/" aria-label="Somwang On Tour">${MARK}<span>Somwang<small>On Tour</small></span></a>
   <p class="nf__code">404</p>
   ${LANGS.map(([l, p]) => `<div lang="${l}"><h1>${T[l].r.nfTitle}</h1><p>${T[l].r.nfText}</p><a class="btn btn--gold" href="/${p}">${T[l].r.nfBtn}</a></div>`).join('')}
   <a class="btn btn--wa" href="${wa(T.en.waText)}" target="_blank" rel="noopener">${I.wa}<span>WhatsApp ${PHONE_H}</span></a>
@@ -420,13 +440,13 @@ function notFound() {
 
 // ---------- files for search engines and AI assistants
 const en = T.en;
-const llms = `# SP Taxi Thailand — Mr. Som (private driver in Bangkok, Thailand)
+const llms = `# Somwang On Tour — Mr. Som (private driver in Bangkok, Thailand)
 
 > ${en.summary}
 
 ## Key facts
-- Driver / owner: Sompob Promdee, known as Mr. Som (Thai: สมภพ พรหมดี)
-- Business names: SP Taxi Thailand, Chang Thai Transport (ช้างไทยทรานสปอร์ต), Mr. Somwang On Tour
+- Driver / owner: Sompob Promdee, known as Mr. Som
+- Brand: Somwang On Tour. Also known as: SP Taxi Thailand, Chang Thai Transport (ช้างไทยทรานสปอร์ต), Mr. Somwang On Tour
 - Based in: Bangkok, Thailand. Service area: all of Thailand
 - Hours: 24 hours a day, 7 days a week
 - Phone / WhatsApp: ${PHONE_H} — https://wa.me/${PHONE}
@@ -454,9 +474,9 @@ ${en.steps.map(([a, b], n) => `${n + 1}. ${a}: ${b}`).join('\n')}
 
 ## Approximate drive times from central Bangkok
 ${MAP.places.filter((p) => p.id !== 'bangkok').sort((a, b) => a.km - b.km).map((p) => `- ${p.name.en}: about ${p.km} km, about ${p.hours} h. ${p.desc.en}`).join('\n')}
-${ROUTES.length ? `
+${ALLR.length ? `
 ## Route pages
-${ROUTES.map((r) => `- [${r.en.h1}](${SITE}${r.slug}/): ${r.en.intro}`).join('\n')}
+${ALLR.map((r) => `- [${r.en.h1}](${SITE}${r.slug}/): ${r.en.intro}`).join('\n')}
 ` : ''}
 ## FAQ
 ${en.faq.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
@@ -466,7 +486,7 @@ const bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-Se
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\n${bots.map((b) => `User-agent: ${b}\nAllow: /`).join('\n\n')}\n\nSitemap: ${SITE}sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);
 const smUrl = (suffix) => LANGS.map(([, p]) => `<url><loc>${SITE + p + suffix}</loc><lastmod>${today}</lastmod>${LANGS.map(([l2, p2]) => `<xhtml:link rel="alternate" hreflang="${l2}" href="${SITE + p2 + suffix}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE + suffix}"/></url>`).join('\n');
-writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ROUTES.map((r) => smUrl(r.slug + '/'))].join('\n')}\n</urlset>\n`);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ALLR.map((r) => smUrl(r.slug + '/'))].join('\n')}\n</urlset>\n`);
 writeFileSync('.nojekyll', '');
 writeFileSync('404.html', notFound());
 
@@ -475,9 +495,16 @@ for (const [lang, path] of LANGS) {
   const html = page(lang, path);
   writeFileSync(path + 'index.html', html);
   console.log(lang, (Buffer.byteLength(html) / 1024).toFixed(1) + ' KB');
-  for (const r of ROUTES) {
+  for (const r of ALLR) {
     mkdirSync(path + r.slug, { recursive: true });
     writeFileSync(path + r.slug + '/index.html', routePage(lang, path, r));
   }
 }
-console.log('routes:', ROUTES.length, '× 3 languages');
+console.log('routes:', ALLR.length, '× 3 languages');
+if (process.env.OG_MANIFEST) {
+  const SUB = { en: 'Airport transfers · Pattaya · Hua Hin · Khao Yai · 24/7', ru: 'Трансферы · Паттайя · Хуахин · Кхао Яй · 24/7', th: 'รับส่งสนามบิน · พัทยา · หัวหิน · เขาใหญ่ · 24 ชม.' };
+  const items = LANGS.map(([lang]) => ({ kind: 'home', lang, out: lang === 'en' ? 'img/og.jpg' : `img/og-${lang}.jpg`, kicker: T[lang].heroKicker, title: T[lang].heroTitle, sub: SUB[lang] }));
+  for (const r of ALLR) for (const [lang] of LANGS) { const x = rmeta(r, lang), t = T[lang];
+    items.push({ kind: 'route', lang, out: `img/og/${r.slug}-${lang}.jpg`, kicker: t.r.kicker, from: x.from.replace(/ \(.*\)$/, ''), to: x.to.replace(/ \(.*\)$/, ''), sub: `≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)} · 24/7`, photo: RPHOTO[x.photo] ? `img/route-${x.photo}-1400.webp` : '' }); }
+  writeFileSync(process.env.OG_MANIFEST, JSON.stringify(items));
+}
