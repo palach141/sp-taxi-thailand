@@ -32,6 +32,17 @@ const EXTRA_META = {
 };
 const EXTRA = (existsSync('data/routes-extra.json') ? JSON.parse(readFileSync('data/routes-extra.json', 'utf8')).routes : []).filter((r) => EXTRA_META[r.slug]);
 const ALLR = [...ROUTES, ...EXTRA];
+// blog: facts here, texts in data/blog-*.json
+const BLOG_META = {
+  'suvarnabhumi-to-pattaya-options': { photo: 'pattaya', related: ['suvarnabhumi-airport-to-pattaya', 'bangkok-to-pattaya', 'pattaya-to-suvarnabhumi-airport'], date: '2026-12-09' },
+  'ayutthaya-day-trip-by-car': { photo: 'ayutthaya', related: ['bangkok-to-ayutthaya', 'bangkok-to-kanchanaburi'], date: '2026-12-09' },
+  'private-driver-vs-taxi-thailand': { photo: 'bangkok', related: ['suvarnabhumi-airport-to-bangkok', 'bangkok-to-pattaya', 'bangkok-to-hua-hin'], date: '2026-12-09' },
+  'khao-yai-weekend-by-car': { photo: 'khaoyai', related: ['bangkok-to-khao-yai', 'bangkok-to-ayutthaya'], date: '2026-12-09' },
+  'bangkok-to-hua-hin-stops': { photo: 'huahin', related: ['bangkok-to-hua-hin', 'suvarnabhumi-airport-to-hua-hin', 'hua-hin-to-bangkok'], date: '2026-12-09' },
+  'floating-and-railway-markets-morning': { photo: 'damnoen', related: ['bangkok-to-kanchanaburi', 'bangkok-to-hua-hin'], date: '2026-12-09' },
+};
+const POSTS_RAW = ['data/blog-a.json', 'data/blog-b.json'].flatMap((f) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).posts : []));
+const POSTS = Object.keys(BLOG_META).map((slug) => POSTS_RAW.find((p) => p.slug === slug)).filter(Boolean);
 const nm = (key, lang) => (place(key) ? place(key).name[lang] : T[lang].r[key]);
 const dur = (h, lang) => (h < 1 ? `${Math.round(h * 60)} ${T[lang].min}` : `${hrs(h, lang)} ${T[lang].h}`);
 // one shape for both kinds of route
@@ -112,7 +123,7 @@ function header({ lang, base, home, alts, book }) {
   return `<header class="top">
   <div class="wrap top__in">
     <a class="brand" href="${home === null ? '#main' : home}" aria-label="Somwang On Tour">${MARK}<span>Somwang<small>On Tour</small></span></a>
-    <nav class="nav" aria-label="Sections">${['about', 'cars', 'book', 'map', 'guests'].map((id, i) => `<a href="${sec(id)}">${id === 'book' ? t.form.kicker : t.nav[i]}</a>`).join('')}</nav>
+    <nav class="nav" aria-label="Sections">${['about', 'cars', 'book', 'map', 'guests'].map((id, i) => `<a href="${sec(id)}">${id === 'book' ? t.form.kicker : t.nav[i]}</a>`).join('')}${POSTS.length ? `<a href="${home === null ? '' : home}blog/">${t.b.nav}</a>` : ''}</nav>
     <div class="langs" role="navigation" aria-label="Language">${alts.map(([l, u]) => `<a href="${u}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LABEL[l]}</a>`).join('')}</div>
     <a class="btn btn--wa btn--sm top__cta" href="${book}" target="_blank" rel="noopener">${I.wa}<span>WhatsApp</span></a>
   </div>
@@ -173,7 +184,7 @@ function tail({ lang, base, home, book, payload }) {
 <footer class="foot">
   <div class="wrap foot__in">
     <address>${t.footer}</address>
-    <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a></p>
+    <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a>${POSTS.length ? ` · <a href="${home}blog/">${t.b.nav}</a>` : ''}</p>
     ${ALLR.length ? `<p class="foot__routes">${ALLR.map((r) => { const x = rmeta(r, lang); return `<a href="${home}${r.slug}/">${x.from} → ${x.to}</a>`; }).join(' · ')}</p>` : ''}
     <p class="credits">${t.credits}: <a href="https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_Mica_with_Attitude_Black_Mica_roof_01.jpg" rel="noopener nofollow">Ethan Llamas</a>, <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Camry_2.5_Premium_60th_Anniversary.png" rel="noopener nofollow">Chanokchon</a> (<a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Altis_Hybrid_High.jpg" rel="noopener nofollow">2</a>), <a href="https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg" rel="noopener nofollow">Premnath Kudva</a>, <a href="https://commons.wikimedia.org/wiki/File:TOYOTA_GRANVIA_(H300)_China.jpg" rel="noopener nofollow">Dinkun Chen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener nofollow license">CC BY-SA 4.0</a>, cropped · Font: Playfair Display, <a href="https://openfontlicense.org/" rel="noopener nofollow">OFL</a></p>
   </div>
@@ -322,7 +333,16 @@ ${bookSection(lang)}
   </div>
 </section>
 
-<section class="sec faq">
+${POSTS.length ? `<section class="sec rv">
+  <div class="wrap">
+    <p class="kicker">${t.b.kicker}</p>
+    <h2>${t.b.homeTitle}</h2>
+    ${postCards(lang, base, home + 'blog/', POSTS.slice(0, 3))}
+    <div class="cta-row"><a class="btn btn--ghost" href="${home}blog/"><span>${t.b.all}</span>${I.arrow}</a></div>
+  </div>
+</section>
+
+` : ''}<section class="sec faq">
   <div class="wrap faq__in">
     <h2>${t.faqTitle}</h2>
     <div>${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
@@ -426,6 +446,94 @@ ${bookSection(lang, x.formTo, x.formFrom)}
 ${tail({ lang, base, home, book, payload: formPayload(t) })}`;
 }
 
+// ---------- blog
+const pPhoto = (post) => (RPHOTO[BLOG_META[post.slug].photo] ? BLOG_META[post.slug].photo : 'bangkok');
+const fmtDate = (iso, lang) => new Intl.DateTimeFormat({ en: 'en-GB', ru: 'ru-RU', th: 'th-TH' }[lang], { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(iso + 'T00:00:00Z'));
+const readMin = (c) => { const txt = [c.lead, ...c.takeaways, ...c.sections.flatMap((x) => [x.h, ...(x.p || []), ...(x.list || [])])].join(' '); return Math.max(2, Math.round(/[\u0E00-\u0E7F]/.test(txt) ? txt.length / 700 : txt.split(/\s+/).length / 190)); };
+function postCards(lang, base, blogHome, posts) {
+  const t = T[lang];
+  return `<ul class="posts">${posts.map((post) => { const c = post[lang], ph = pPhoto(post); return `<li><a href="${blogHome}${post.slug}/"><img src="${base}img/route-${ph}-760.webp" alt="" loading="lazy" decoding="async" width="760" height="507"><div><h3>${c.title}</h3><p>${c.lead}</p><span>${t.b.read}${I.arrow}</span></div></a></li>`; }).join('')}</ul>`;
+}
+
+function blogIndex(lang, path) {
+  const t = T[lang], base = path ? '../../' : '../', home = '../', book = wa(t.waText);
+  const url = SITE + path + 'blog/';
+  const alts = LANGS.map(([l, lp]) => [l, SITE + lp + 'blog/']);
+  const ld = { '@context': 'https://schema.org', '@graph': [bizNode(t),
+    { '@type': 'Blog', '@id': url + '#blog', url, name: `${t.b.title} — Somwang On Tour`, description: t.b.lead, inLanguage: lang, publisher: { '@id': BIZ },
+      blogPost: POSTS.map((p) => ({ '@type': 'BlogPosting', headline: p[lang].title, url: url + p.slug + '/', datePublished: BLOG_META[p.slug].date })) },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.r.home, item: SITE + path }, { '@type': 'ListItem', position: 2, name: t.b.nav, item: url }] }] };
+  return `${head({ lang, url, alts, base, title: `${t.b.title} — ${t.b.nav} | Somwang On Tour`, desc: t.b.lead, ld })}
+${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'blog/']), book })}
+
+<main id="main">
+<section class="hero hero--route">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="${home}">${t.r.home}</a><span aria-hidden="true">›</span><span>${t.b.nav}</span></nav>
+    <p class="kicker">${t.b.kicker}</p>
+    <h1>${t.b.title}</h1>
+    <p class="lead">${t.b.lead}</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    ${postCards(lang, base, '', POSTS)}
+  </div>
+</section>
+
+${tail({ lang, base, home, book, payload: formPayload(t) })}`;
+}
+
+function blogPost(lang, path, post) {
+  const t = T[lang], c = post[lang], m = BLOG_META[post.slug], ph = pPhoto(post), pm = RPHOTO[ph];
+  const base = path ? '../../../' : '../../', home = '../../', book = wa(t.waText);
+  const url = SITE + path + 'blog/' + post.slug + '/';
+  const alts = LANGS.map(([l, lp]) => [l, SITE + lp + 'blog/' + post.slug + '/']);
+  const ogFile = `img/og/blog-${post.slug}-${lang}.jpg`;
+  const related = m.related.map((s) => ALLR.find((r) => r.slug === s)).filter(Boolean);
+  const ld = { '@context': 'https://schema.org', '@graph': [bizNode(t),
+    { '@type': 'BlogPosting', '@id': url + '#post', headline: c.title, description: c.meta, inLanguage: lang, datePublished: m.date, dateModified: m.date,
+      image: `${SITE}img/route-${ph}-1400.webp`, author: { '@id': BIZ }, publisher: { '@id': BIZ }, mainEntityOfPage: url, articleSection: 'Travel in Thailand' },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.r.home, item: SITE + path }, { '@type': 'ListItem', position: 2, name: t.b.nav, item: SITE + path + 'blog/' }, { '@type': 'ListItem', position: 3, name: c.title, item: url }] },
+    faqNode(url, lang, c.faq)] };
+  return `${head({ lang, url, alts, base, title: `${c.metaTitle} | Somwang On Tour`, desc: c.meta, ld, og: existsSync(ogFile) ? ogFile : 'img/og.jpg' })}
+${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'blog/' + post.slug + '/']), book })}
+
+<main id="main">
+<article>
+<section class="hero hero--route hero--post">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="${home}">${t.r.home}</a><span aria-hidden="true">›</span><a href="../">${t.b.nav}</a></nav>
+    <p class="kicker"><time datetime="${m.date}">${fmtDate(m.date, lang)}</time> · ${readMin(c)} ${t.b.minRead} · ${t.b.by}</p>
+    <h1>${c.title}</h1>
+    <p class="lead">${c.lead}</p>
+    ${pm ? `<figure class="rphoto"><img src="${base}img/route-${ph}-1400.webp" srcset="${base}img/route-${ph}-760.webp 760w, ${base}img/route-${ph}-1400.webp 1400w" sizes="(min-width:1200px) 1160px, 94vw" width="${pm.w}" height="${pm.h}" alt="${esc(pm.alt[lang])}" style="object-position:50% ${pm.focusY ?? 50}%" decoding="async"><figcaption>${esc(pm.alt[lang])} · <a href="${pm.page}" rel="noopener nofollow">${esc(pm.author)}</a>, <a href="${pm.licenseUrl}" rel="noopener nofollow license">${esc(pm.license)}</a></figcaption></figure>` : ''}
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap post">
+    <aside class="tk"><h2>${t.b.key}</h2><ul>${c.takeaways.map((x) => `<li>${x}</li>`).join('')}</ul></aside>
+    ${c.sections.map((x) => `<h2>${x.h}</h2>${(x.p || []).map((y) => `<p>${y}</p>`).join('')}${x.list && x.list.length ? `<ul>${x.list.map((y) => `<li>${y}</li>`).join('')}</ul>` : ''}`).join('\n    ')}
+    <div class="post__cta"><p>${t.b.cta}</p>${ctaRow(t, book, false)}</div>
+    <h2>${t.b.faq}</h2>
+    <div class="faq">${c.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
+  </div>
+</section>
+</article>
+
+${related.length ? `<section class="sec dist">
+  <div class="wrap">
+    <h2>${t.b.related}</h2>
+    <ul class="rlinks">${related.map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/"><b>${x.from} → ${x.to}</b><span>≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)}</span>${I.arrow}</a></li>`; }).join('')}</ul>
+    <div class="cta-row" style="margin-top:22px"><a class="btn btn--ghost" href="../"><span>${t.b.all}</span>${I.arrow}</a></div>
+  </div>
+</section>
+
+` : ''}${tail({ lang, base, home, book, payload: formPayload(t) })}`;
+}
+
 // ---------- 404 (served from any depth → root-absolute paths)
 function notFound() {
   const base = '/';
@@ -481,6 +589,9 @@ ${MAP.places.filter((p) => p.id !== 'bangkok').sort((a, b) => a.km - b.km).map((
 ${ALLR.length ? `
 ## Route pages
 ${ALLR.map((r) => `- [${r.en.h1}](${SITE}${r.slug}/): ${r.en.intro}`).join('\n')}
+` : ''}${POSTS.length ? `
+## Blog articles
+${POSTS.map((p) => `- [${p.en.title}](${SITE}blog/${p.slug}/): ${p.en.lead}`).join('\n')}
 ` : ''}
 ## FAQ
 ${en.faq.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
@@ -490,7 +601,7 @@ const bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-Se
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\n${bots.map((b) => `User-agent: ${b}\nAllow: /`).join('\n\n')}\n\nSitemap: ${SITE}sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);
 const smUrl = (suffix) => LANGS.map(([, p]) => `<url><loc>${SITE + p + suffix}</loc><lastmod>${today}</lastmod>${LANGS.map(([l2, p2]) => `<xhtml:link rel="alternate" hreflang="${l2}" href="${SITE + p2 + suffix}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE + suffix}"/></url>`).join('\n');
-writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ALLR.map((r) => smUrl(r.slug + '/'))].join('\n')}\n</urlset>\n`);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ALLR.map((r) => smUrl(r.slug + '/')), ...(POSTS.length ? [smUrl('blog/'), ...POSTS.map((p) => smUrl('blog/' + p.slug + '/'))] : [])].join('\n')}\n</urlset>\n`);
 writeFileSync('.nojekyll', '');
 writeFileSync('404.html', notFound());
 
@@ -499,16 +610,22 @@ for (const [lang, path] of LANGS) {
   const html = page(lang, path);
   writeFileSync(path + 'index.html', html);
   console.log(lang, (Buffer.byteLength(html) / 1024).toFixed(1) + ' KB');
+  if (POSTS.length) {
+    mkdirSync(path + 'blog', { recursive: true });
+    writeFileSync(path + 'blog/index.html', blogIndex(lang, path));
+    for (const p of POSTS) { mkdirSync(path + 'blog/' + p.slug, { recursive: true }); writeFileSync(path + 'blog/' + p.slug + '/index.html', blogPost(lang, path, p)); }
+  }
   for (const r of ALLR) {
     mkdirSync(path + r.slug, { recursive: true });
     writeFileSync(path + r.slug + '/index.html', routePage(lang, path, r));
   }
 }
-console.log('routes:', ALLR.length, '× 3 languages');
+console.log('routes:', ALLR.length, '× 3 languages; posts:', POSTS.length);
 if (process.env.OG_MANIFEST) {
   const SUB = { en: 'Airport transfers · Pattaya · Hua Hin · Khao Yai · 24/7', ru: 'Трансферы · Паттайя · Хуахин · Кхао Яй · 24/7', th: 'รับส่งสนามบิน · พัทยา · หัวหิน · เขาใหญ่ · 24 ชม.' };
   const items = LANGS.map(([lang]) => ({ kind: 'home', lang, out: lang === 'en' ? 'img/og.jpg' : `img/og-${lang}.jpg`, kicker: T[lang].heroKicker, title: T[lang].heroTitle, sub: SUB[lang] }));
   for (const r of ALLR) for (const [lang] of LANGS) { const x = rmeta(r, lang), t = T[lang];
     items.push({ kind: 'route', lang, out: `img/og/${r.slug}-${lang}.jpg`, kicker: t.r.kicker, from: x.from.replace(/ \(.*\)$/, ''), to: x.to.replace(/ \(.*\)$/, ''), sub: `≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)} · 24/7`, photo: RPHOTO[x.photo] ? `img/route-${x.photo}-1400.webp` : '' }); }
+  for (const p of POSTS) for (const [lang] of LANGS) items.push({ kind: 'post', lang, out: `img/og/blog-${p.slug}-${lang}.jpg`, kicker: T[lang].b.kicker, title: p[lang].title, photo: `img/route-${pPhoto(p)}-1400.webp` });
   writeFileSync(process.env.OG_MANIFEST, JSON.stringify(items));
 }

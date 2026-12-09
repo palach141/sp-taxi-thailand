@@ -270,7 +270,22 @@
    "bkkcity": "Bangkok"
   },
   "aboutQuoteBy": "Guests from Russia",
-  "min": "min"
+  "min": "min",
+  "b": {
+   "nav": "Blog",
+   "kicker": "Blog",
+   "title": "Notes from the road",
+   "lead": "Practical guides to getting around Thailand by car: airport arrivals, day trips from Bangkok and routes worth the drive.",
+   "read": "Read the article",
+   "minRead": "min read",
+   "key": "In short",
+   "related": "Routes from this article",
+   "all": "All articles",
+   "homeTitle": "From the blog",
+   "by": "Somwang On Tour team",
+   "faq": "Quick questions",
+   "cta": "Planning this trip? Tell Mr. Som your dates and he will suggest the car and the timing."
+  }
  },
  "ru": {
   "htmlLang": "ru",
@@ -543,7 +558,22 @@
    "bkkcity": "Бангкок"
   },
   "aboutQuoteBy": "Гости из России",
-  "min": "мин"
+  "min": "мин",
+  "b": {
+   "nav": "Блог",
+   "kicker": "Блог",
+   "title": "Заметки с дороги",
+   "lead": "Практичные гиды о том, как передвигаться по Таиланду на машине: прилёт в аэропорт, поездки на день из Бангкока и маршруты, ради которых стоит ехать.",
+   "read": "Читать статью",
+   "minRead": "мин чтения",
+   "key": "Коротко",
+   "related": "Маршруты из статьи",
+   "all": "Все статьи",
+   "homeTitle": "Из блога",
+   "by": "Команда Somwang On Tour",
+   "faq": "Короткие вопросы",
+   "cta": "Планируете такую поездку? Напишите мистеру Сому даты — он подскажет машину и время выезда."
+  }
  },
  "th": {
   "htmlLang": "th",
@@ -816,6 +846,21 @@
    "bkkcity": "กรุงเทพฯ"
   },
   "aboutQuoteBy": "ลูกค้าจากรัสเซีย",
-  "min": "นาที"
+  "min": "นาที",
+  "b": {
+   "nav": "บล็อก",
+   "kicker": "บล็อก",
+   "title": "บันทึกจากการเดินทาง",
+   "lead": "คู่มือการเดินทางในประเทศไทยด้วยรถยนต์ ทั้งการเดินทางจากสนามบิน ทริปไปเช้าเย็นกลับจากกรุงเทพฯ และเส้นทางที่น่าขับไปเที่ยว",
+   "read": "อ่านบทความ",
+   "minRead": "นาทีในการอ่าน",
+   "key": "สรุปสั้นๆ",
+   "related": "เส้นทางในบทความนี้",
+   "all": "บทความทั้งหมด",
+   "homeTitle": "จากบล็อก",
+   "by": "ทีมงาน Somwang On Tour",
+   "faq": "คำถามสั้นๆ",
+   "cta": "กำลังวางแผนทริปนี้อยู่ใช่ไหม แจ้งวันเดินทางกับ Mr. Som แล้วรับคำแนะนำเรื่องรถและเวลาออกเดินทาง"
+  }
  }
 }

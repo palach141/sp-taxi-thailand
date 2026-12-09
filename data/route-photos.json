@@ -110,5 +110,19 @@
     "w": 1400,
     "h": 934,
     "focusY": 45
+  },
+  "damnoen": {
+    "author": "AramilFeraxa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C5%82ywaj%C4%85cy_targ_Damnoen_Saduak_2.jpg",
+    "alt": {
+      "en": "Boats under colourful umbrellas on the canal at Damnoen Saduak Floating Market",
+      "ru": "Лодки под яркими зонтами на канале плавучего рынка Дамноен Садуак",
+      "th": "เรือใต้ร่มสีสันสดใสในคลองตลาดน้ำดำเนินสะดวก"
+    },
+    "w": 1400,
+    "h": 934,
+    "focusY": 55
   }
 }
