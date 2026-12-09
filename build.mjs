@@ -1,5 +1,5 @@
 // Static build: node build.mjs → index.html (EN), ru/index.html, th/index.html
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 
 const T = JSON.parse(readFileSync('src/i18n.json', 'utf8'));
 const MAP = JSON.parse(readFileSync('data/map.json', 'utf8'));
@@ -7,7 +7,8 @@ const PHONE = '66988269957';
 const PHONE_H = '+66 98 826 9957';
 const LINE = 'https://line.me/ti/p/P3WwRhX7dP';
 const FB = 'https://www.facebook.com/Sompobpromdee';
-const SITE = process.env.SITE || 'https://palach141.github.io/sp-taxi-thailand/';
+const DOMAIN = (existsSync('CNAME') ? readFileSync('CNAME', 'utf8').trim() : '');
+const SITE = DOMAIN ? `https://${DOMAIN}/` : 'https://palach141.github.io/sp-taxi-thailand/';
 const LANGS = [['en', ''], ['ru', 'ru/'], ['th', 'th/']];
 const LABEL = { en: 'EN', ru: 'RU', th: 'ไทย' };
 
@@ -60,6 +61,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(t.title)}">
 <meta property="og:description" content="${esc(t.metaDesc)}"><meta property="og:image" content="${SITE}img/og.jpg"><meta property="og:url" content="${url}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f2a23'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='18' font-weight='700' text-anchor='middle' fill='%23e3b04b'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="${base}img/icon-180.png">
 <link rel="preload" as="image" href="${base}img/som-800.webp" imagesrcset="${base}img/som-480.webp 480w, ${base}img/som-800.webp 800w" imagesizes="(min-width:900px) 420px, 78vw" fetchpriority="high">
 <style>${css}</style>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
@@ -68,7 +70,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
 <a class="skip" href="#main">Skip</a>
 <header class="top">
   <div class="wrap top__in">
-    <a class="brand" href="${base}${path}" aria-label="SP Taxi Thailand"><span class="brand__mark">S</span><span>SP&nbsp;Taxi<small>Thailand</small></span></a>
+    <a class="brand" href="${base}${path}" aria-label="SP Taxi Thailand"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#e3b04b"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="#0f2a23" stroke-width="1.2"/><text x="20" y="27.5" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="700" fill="#0f2a23">S</text><path d="M9 31.5h22" stroke="#0f2a23" stroke-width="1.2" stroke-dasharray="2.5 2"/></svg><span>SP&nbsp;Taxi<small>Thailand</small></span></a>
     <nav class="nav" aria-label="Sections">${['about', 'cars', 'prices', 'map', 'guests'].map((id, i) => `<a href="#${id}">${t.nav[i]}</a>`).join('')}</nav>
     <div class="langs" role="navigation" aria-label="Language">${LANGS.map(([l, p]) => `<a href="${base}${p}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LABEL[l]}</a>`).join('')}</div>
     <a class="btn btn--wa btn--sm top__cta" href="${book}" target="_blank" rel="noopener">${I.wa}<span>WhatsApp</span></a>
@@ -97,7 +99,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
   <div class="wrap"><ul class="chips">${t.chips.map((c) => `<li>${c}</li>`).join('')}</ul></div>
 </section>
 
-<section id="about" class="sec about">
+<section id="about" class="sec about rv">
   <div class="wrap about__in">
     <figure class="about__photo"><img src="${base}img/car-innova-520.webp" srcset="${base}img/car-innova-520.webp 520w, ${base}img/car-innova-900.webp 900w" sizes="(min-width:900px) 460px, 92vw" width="520" height="514" alt="Mr. Som with his Toyota" loading="lazy" decoding="async"></figure>
     <div>
@@ -110,7 +112,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
   </div>
 </section>
 
-<section id="cars" class="sec">
+<section id="cars" class="sec rv">
   <div class="wrap">
     <p class="kicker">${t.fleetKicker}</p>
     <h2>${t.fleetTitle}</h2>
@@ -128,8 +130,31 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
         <tbody>${t.priceRows.map((r) => `<tr>${r.map((c, i) => (i ? `<td class="num">${c}<small>฿</small></td>` : `<th scope="row">${c}</th>`)).join('')}</tr>`).join('')}</tbody>
       </table>
     </div>
+    <ul class="inc">${t.form.inc.map((x) => `<li>${x}</li>`).join('')}</ul>
     <p class="fine">${t.priceNote}</p>
-    <a class="btn btn--gold" href="${book}" target="_blank" rel="noopener">${I.wa}<span>${t.priceCta}</span></a>
+    <a class="btn btn--gold" href="#book"><span>${t.priceCta}</span>${I.arrow}</a>
+  </div>
+</section>
+
+<section id="book" class="sec book">
+  <div class="wrap book__in">
+    <div>
+      <p class="kicker">${t.form.kicker}</p>
+      <h2>${t.form.title}</h2>
+      <p>${t.form.lead}</p>
+      <div class="quote" id="quote" aria-live="polite"></div>
+    </div>
+    <form class="form" id="bf" autocomplete="on">
+      <label class="f2">${t.form.from}<select name="from">${t.form.pick.map((x, i) => `<option value="${i}">${x}</option>`).join('')}</select></label>
+      <label class="f2">${t.form.to}<select name="to">${['pattaya', 'huahin', 'khaoyai'].map((id) => places.find((p) => p.id === id)).concat(places.filter((p) => !['bangkok', 'suvarnabhumi', 'pattaya', 'huahin', 'khaoyai'].includes(p.id))).map((p) => `<option value="${p.id}">${p.n}</option>`).join('')}<option value="bkk">${t.form.pick[2]}</option><option value="air">${t.form.pick[0]}</option><option value="other">${t.form.other}</option></select></label>
+      <label>${t.form.date}<input type="date" name="date" required></label>
+      <label>${t.form.time}<input type="time" name="time" required></label>
+      <label class="f2">${t.form.car}<select name="car">${t.priceRows.map((r, i) => `<option value="${i}">${r[0]}</option>`).join('')}</select></label>
+      <label>${t.form.pax}<select name="pax">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => `<option${n === 2 ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+      <label>${t.form.bags}<select name="bags">${[0, 1, 2, 3, 4, 5, 6, 8, 10].map((n) => `<option${n === 2 ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+      <label class="f2">${t.form.note}<input type="text" name="note" maxlength="140" placeholder="TG 123"></label>
+      <button class="btn btn--wa f2" type="submit">${I.wa}<span>${t.form.send}</span></button>
+    </form>
   </div>
 </section>
 
@@ -149,13 +174,13 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
     </div>
     <svg class="map__svg" viewBox="${MAP.viewBox}" role="img" aria-label="${esc(t.mapTitle)}">
       <path class="land" d="${MAP.path}"/>
-      <g class="routes">${places.filter((p) => p.id !== 'bangkok' && p.id !== 'suvarnabhumi').map((p) => `<path data-r="${p.id}" d="M${bkk.x} ${bkk.y}Q${((bkk.x + p.x) / 2 + (p.y - bkk.y) * 0.18).toFixed(1)} ${((bkk.y + p.y) / 2 - (p.x - bkk.x) * 0.18).toFixed(1)} ${p.x} ${p.y}"/>`).join('')}</g>
+      <g class="routes">${places.filter((p) => p.id !== 'bangkok' && p.id !== 'suvarnabhumi').map((p) => `<path pathLength="100" data-r="${p.id}" d="M${bkk.x} ${bkk.y}Q${((bkk.x + p.x) / 2 + (p.y - bkk.y) * 0.18).toFixed(1)} ${((bkk.y + p.y) / 2 - (p.x - bkk.x) * 0.18).toFixed(1)} ${p.x} ${p.y}"/>`).join('')}</g>
       <g class="pins">${places.map((p) => `<g class="pin${p.id === 'bangkok' ? ' pin--home' : ''}" data-id="${p.id}" transform="translate(${p.x} ${p.y})" tabindex="0" role="button" aria-label="${esc(p.n)}"><circle r="22" class="hit"/><circle r="${p.id === 'bangkok' ? 9 : 6.5}" class="dot"/></g>`).join('')}</g>
     </svg>
   </div>
 </section>
 
-<section class="sec steps">
+<section class="sec steps rv">
   <div class="wrap">
     <p class="kicker">${t.stepsKicker}</p>
     <h2>${t.stepsTitle}</h2>
@@ -163,7 +188,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
   </div>
 </section>
 
-<section id="guests" class="sec guests">
+<section id="guests" class="sec guests rv">
   <div class="wrap">
     <p class="kicker">${t.revKicker}</p>
     <h2>${t.revTitle}</h2>
@@ -207,7 +232,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
   <a class="btn btn--wa" href="${book}" target="_blank" rel="noopener">${I.wa}<span>${t.book}</span></a>
   <a class="dock__call" href="tel:+${PHONE}" aria-label="${t.call}">${I.phone}</a>
 </nav>
-<script>window.P=${JSON.stringify({ places, hours: t.mapHours, wa: `https://wa.me/${PHONE}?text=`, waText: t.waText })};${js}</script>
+<script>window.P=${JSON.stringify({ places, hours: t.mapHours, wa: `https://wa.me/${PHONE}?text=`, waText: t.waText, f: { ...t.form, inc: undefined }, rows: t.priceRows, cols: t.priceCols })};${js}</script>
 </body>
 </html>`;
 }

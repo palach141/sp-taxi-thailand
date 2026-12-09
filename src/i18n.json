@@ -170,7 +170,41 @@
   "ctaLead": "Write to Mr. Som on WhatsApp — the answer usually comes within minutes.",
   "footer": "SP Taxi Thailand · Chang Thai Transport · Bangkok",
   "lineLabel": "LINE",
-  "fbLabel": "Facebook"
+  "fbLabel": "Facebook",
+  "form": {
+   "kicker": "Booking",
+   "title": "Plan your ride in 20 seconds",
+   "lead": "Fill in the trip — we'll open WhatsApp with a ready message for Mr. Som.",
+   "from": "Pickup",
+   "to": "Destination",
+   "date": "Date",
+   "time": "Time",
+   "car": "Car",
+   "pax": "Passengers",
+   "bags": "Bags",
+   "note": "Flight number or comment",
+   "send": "Send to WhatsApp",
+   "fixed": "Fixed price",
+   "onReq": "Price on request — Mr. Som replies within minutes",
+   "perCar": "per car, one way",
+   "pick": [
+    "Suvarnabhumi Airport (BKK)",
+    "Don Mueang Airport (DMK)",
+    "Bangkok hotel / address",
+    "Pattaya",
+    "Hua Hin",
+    "Other"
+   ],
+   "other": "Other",
+   "msgHead": "Hello Mr. Som! Booking request from your website:",
+   "msgPrice": "Price on site",
+   "inc": [
+    "Driver & fuel",
+    "Fixed price agreed before the trip",
+    "Driver on site 30 min early",
+    "Name, car & plate sent in advance"
+   ]
+  }
  },
  "ru": {
   "htmlLang": "ru",
@@ -343,7 +377,41 @@
   "ctaLead": "Напишите мистеру Сому в WhatsApp — обычно он отвечает за несколько минут.",
   "footer": "SP Taxi Thailand · Chang Thai Transport · Бангкок",
   "lineLabel": "LINE",
-  "fbLabel": "Facebook"
+  "fbLabel": "Facebook",
+  "form": {
+   "kicker": "Бронирование",
+   "title": "Соберите поездку за 20 секунд",
+   "lead": "Заполните поездку — откроем WhatsApp с готовым сообщением мистеру Сому.",
+   "from": "Откуда",
+   "to": "Куда",
+   "date": "Дата",
+   "time": "Время",
+   "car": "Машина",
+   "pax": "Пассажиры",
+   "bags": "Чемоданы",
+   "note": "Номер рейса или комментарий",
+   "send": "Отправить в WhatsApp",
+   "fixed": "Фиксированная цена",
+   "onReq": "Цена по запросу — мистер Сом ответит за пару минут",
+   "perCar": "за машину, в одну сторону",
+   "pick": [
+    "Аэропорт Суварнабхуми (BKK)",
+    "Аэропорт Донмыанг (DMK)",
+    "Отель / адрес в Бангкоке",
+    "Паттайя",
+    "Хуахин",
+    "Другое"
+   ],
+   "other": "Другое",
+   "msgHead": "Здравствуйте, мистер Сом! Заявка с вашего сайта:",
+   "msgPrice": "Цена на сайте",
+   "inc": [
+    "Водитель и топливо",
+    "Цена фиксируется до поездки",
+    "Водитель на месте за 30 минут",
+    "Имя, машина и номер — заранее"
+   ]
+  }
  },
  "th": {
   "htmlLang": "th",
@@ -516,6 +584,40 @@
   "ctaLead": "ทักคุณส้มทาง WhatsApp ได้เลย ปกติตอบภายในไม่กี่นาที",
   "footer": "SP Taxi Thailand · ช้างไทยทรานสปอร์ต · กรุงเทพฯ",
   "lineLabel": "LINE",
-  "fbLabel": "Facebook"
+  "fbLabel": "Facebook",
+  "form": {
+   "kicker": "จองรถ",
+   "title": "วางแผนการเดินทางใน 20 วินาที",
+   "lead": "กรอกรายละเอียด แล้วเราจะเปิด WhatsApp พร้อมข้อความถึงคุณส้มให้ทันที",
+   "from": "จุดรับ",
+   "to": "จุดหมาย",
+   "date": "วันที่",
+   "time": "เวลา",
+   "car": "รถ",
+   "pax": "ผู้โดยสาร",
+   "bags": "กระเป๋า",
+   "note": "เที่ยวบินหรือหมายเหตุ",
+   "send": "ส่งทาง WhatsApp",
+   "fixed": "ราคาเหมา",
+   "onReq": "สอบถามราคา คุณส้มตอบภายในไม่กี่นาที",
+   "perCar": "ต่อคัน เที่ยวเดียว",
+   "pick": [
+    "สนามบินสุวรรณภูมิ (BKK)",
+    "สนามบินดอนเมือง (DMK)",
+    "โรงแรม / ที่อยู่ในกรุงเทพฯ",
+    "พัทยา",
+    "หัวหิน",
+    "อื่นๆ"
+   ],
+   "other": "อื่นๆ",
+   "msgHead": "สวัสดีครับ/ค่ะ คุณส้ม จองรถจากเว็บไซต์:",
+   "msgPrice": "ราคาบนเว็บไซต์",
+   "inc": [
+    "รวมคนขับและน้ำมัน",
+    "ตกลงราคาก่อนเดินทาง",
+    "รถสแตนบายก่อน 30 นาที",
+    "แจ้งชื่อ รถ และทะเบียนล่วงหน้า"
+   ]
+  }
  }
 }
