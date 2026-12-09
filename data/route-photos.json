@@ -1,0 +1,100 @@
+{
+  "pattaya": {
+    "author": "Mustang Joe",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sanctuary_of_Truth,_Pattaya,_Thailand_(54151119640).jpg",
+    "alt": {
+      "en": "The Sanctuary of Truth, a carved teak temple on the Pattaya shoreline under a blue sky",
+      "ru": "Храм Истины — резной деревянный храм на берегу в Паттайе под голубым небом",
+      "th": "ปราสาทสัจธรรม ปราสาทไม้แกะสลักริมทะเลพัทยา ใต้ท้องฟ้าสีคราม"
+    },
+    "focusY": 45,
+    "w": 1400,
+    "h": 1005
+  },
+  "huahin": {
+    "author": "Bjørn Erik Pedersen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hua_Hin_public_beach_at_sunrise,_2017.jpg",
+    "alt": {
+      "en": "Sunrise over the sea at Hua Hin public beach with rocks in the surf",
+      "ru": "Рассвет над морем на городском пляже Хуахина, камни в прибое",
+      "th": "พระอาทิตย์ขึ้นเหนือทะเลที่หาดหัวหิน มีโขดหินริมคลื่น"
+    },
+    "focusY": 55,
+    "w": 1400,
+    "h": 932
+  },
+  "khaoyai": {
+    "author": "Nawit science",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haew_Suwat_Waterfall_Khao-Yai02.jpg",
+    "alt": {
+      "en": "Haew Suwat waterfall seen through a cave opening in Khao Yai National Park",
+      "ru": "Водопад Хэу Сувату, вид из грота в национальном парке Кхао Яй",
+      "th": "น้ำตกเหวสุวัต อุทยานแห่งชาติเขาใหญ่ มองผ่านปากถ้ำ"
+    },
+    "focusY": 50,
+    "w": 1400,
+    "h": 935
+  },
+  "ayutthaya": {
+    "author": "JJ Harrison",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wat_Chai_Watthanaram_-_Ayutthaya.jpg",
+    "alt": {
+      "en": "Floodlit brick prangs of Wat Chaiwatthanaram in Ayutthaya at twilight",
+      "ru": "Подсвеченные кирпичные пранги Ват Чайваттханарам в Аюттхае в сумерках",
+      "th": "เจดีย์อิฐวัดไชยวัฒนาราม อยุธยา ยามพลบค่ำ"
+    },
+    "focusY": 50,
+    "w": 1400,
+    "h": 933
+  },
+  "kanchanaburi": {
+    "author": "Supanut Arunoprayote",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Erawan_Waterfall_(Level_2).jpg",
+    "alt": {
+      "en": "Turquoise pool and cascades at Erawan Waterfall, Kanchanaburi",
+      "ru": "Бирюзовая заводь и каскады водопада Эраван, Канчанабури",
+      "th": "สระน้ำสีเทอร์ควอยซ์และน้ำตกเอราวัณ กาญจนบุรี"
+    },
+    "focusY": 50,
+    "w": 1400,
+    "h": 934
+  },
+  "kohchang": {
+    "author": "Brandon Ray Minieri",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Island_In_Ko_Chang.jpg",
+    "alt": {
+      "en": "A green island in turquoise water off Koh Chang under a blue sky",
+      "ru": "Зелёный остров в бирюзовой воде у Ко Чанга под голубым небом",
+      "th": "เกาะสีเขียวกลางทะเลสีเทอร์ควอยซ์ใกล้เกาะช้าง"
+    },
+    "focusY": 55,
+    "w": 1400,
+    "h": 935
+  },
+  "rayong": {
+    "author": "Headshop5",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:A_beach_on_Koh_Samet_on_a_sunny_day.jpg",
+    "alt": {
+      "en": "A sandy beach on Koh Samet with rocks in the foreground and turquoise sea",
+      "ru": "Песчаный пляж на Ко Самет, скалы на переднем плане и бирюзовое море",
+      "th": "ชายหาดทรายขาวบนเกาะเสม็ด มีโขดหินด้านหน้าและทะเลสีฟ้า"
+    },
+    "focusY": 55,
+    "w": 1400,
+    "h": 934
+  }
+}
