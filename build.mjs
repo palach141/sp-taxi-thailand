@@ -40,12 +40,34 @@ function page(lang, path) {
   const places = MAP.places.map((p) => ({ id: p.id, x: p.x, y: p.y, h: p.hours, n: p.name[lang], d: p.desc[lang] }));
   const bkk = places.find((p) => p.id === 'bangkok');
 
-  const ld = {
-    '@context': 'https://schema.org', '@type': 'TaxiService', name: 'SP Taxi Thailand — Mr. Som',
-    provider: { '@type': 'Person', name: 'Sompob Promdee', alternateName: 'Mr. Som' },
-    telephone: '+' + PHONE, areaServed: 'Thailand', url, image: SITE + 'img/og.jpg',
-    sameAs: [FB, LINE],
-  };
+  const biz = SITE + '#business', som = SITE + '#mr-som';
+  const dest = MAP.places.filter((p) => !['bangkok', 'suvarnabhumi'].includes(p.id));
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': ['TaxiService', 'LocalBusiness'], '@id': biz, name: 'SP Taxi Thailand — Mr. Som',
+      alternateName: ['Mr. Som', 'Mr. Somwang On Tour', 'Chang Thai Transport', 'ช้างไทยทรานสปอร์ต', 'SP Taxi Thailand'],
+      description: t.summary, url: SITE, image: SITE + 'img/og.jpg', logo: SITE + 'img/icon-180.png',
+      telephone: '+' + PHONE,
+      address: { '@type': 'PostalAddress', addressLocality: 'Bangkok', addressCountry: 'TH' },
+      geo: { '@type': 'GeoCoordinates', latitude: 13.7563, longitude: 100.5018 },
+      areaServed: [{ '@type': 'Country', name: 'Thailand' }, ...MAP.places.filter((p) => p.id !== 'suvarnabhumi').map((p) => ({ '@type': 'Place', name: p.name.en }))],
+      openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' },
+      contactPoint: [{ '@type': 'ContactPoint', contactType: 'reservations', telephone: '+' + PHONE, url: 'https://wa.me/' + PHONE, availableLanguage: ['Thai', 'English'], hoursAvailable: 'Mo-Su 00:00-23:59' }],
+      founder: { '@id': som }, employee: { '@id': som },
+      sameAs: [FB, LINE, 'https://sptaxithailand.blogspot.com/', 'https://changthaitransport.simdif.com/'],
+      hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Private driver services in Thailand', itemListElement: [
+        ['Airport transfer', 'Private transfers from and to Suvarnabhumi (BKK), Don Mueang (DMK) and U-Tapao (UTP) airports.'],
+        ['Intercity private transfer', 'Door-to-door rides from Bangkok to Pattaya, Hua Hin, Khao Yai and any province in Thailand.'],
+        ['Car with driver by the day', 'A car with a private driver for a full day of sightseeing, shopping or business in and around Bangkok.'],
+        ['Day trips and tours', 'Day trips to Ayutthaya, Kanchanaburi, floating markets, Khao Yai and other sights.'],
+      ].map(([name, description]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, description, provider: { '@id': biz }, areaServed: 'Thailand' } })) } },
+    { '@type': 'Person', '@id': som, name: 'Sompob Promdee', alternateName: ['Mr. Som', 'สมภพ พรหมดี', 'Сомпоб Промди'], jobTitle: 'Private driver', worksFor: { '@id': biz },
+      image: SITE + 'img/som-800.webp', telephone: '+' + PHONE, workLocation: { '@type': 'Place', name: 'Bangkok, Thailand' }, sameAs: [FB] },
+    { '@type': 'WebSite', '@id': SITE + '#website', url: SITE, name: 'SP Taxi Thailand — Mr. Som', inLanguage: ['en', 'ru', 'th'], publisher: { '@id': biz } },
+    { '@type': 'WebPage', '@id': url + '#page', url, name: t.title, description: t.metaDesc, inLanguage: lang, isPartOf: { '@id': SITE + '#website' }, about: { '@id': biz }, primaryImageOfPage: SITE + 'img/og.jpg' },
+    { '@type': 'FAQPage', '@id': url + '#faq', inLanguage: lang, mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    { '@type': 'ItemList', '@id': url + '#destinations', name: t.distTitle, itemListElement: dest.map((p, n) => ({ '@type': 'ListItem', position: n + 1, item: { '@type': 'TouristDestination', name: p.name[lang], description: p.desc[lang], geo: { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng } } })) },
+  ] };
+
 
   return `<!doctype html>
 <html lang="${t.htmlLang}">
@@ -54,11 +76,13 @@ function page(lang, path) {
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${t.title}</title>
 <meta name="description" content="${esc(t.metaDesc)}">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="author" content="Sompob Promdee (Mr. Som)">
 <meta name="theme-color" content="#0f2a23">
 <link rel="canonical" href="${url}">
 ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${SITE}">
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(t.title)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SP Taxi Thailand — Mr. Som"><meta property="og:locale" content="${{ en: 'en_US', ru: 'ru_RU', th: 'th_TH' }[lang]}"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="${esc(t.title)}">
 <meta property="og:description" content="${esc(t.metaDesc)}"><meta property="og:image" content="${SITE}img/og.jpg"><meta property="og:url" content="${url}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f2a23'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='18' font-weight='700' text-anchor='middle' fill='%23e3b04b'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="${base}img/icon-180.png">
@@ -105,7 +129,8 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
     <div>
       <p class="kicker">${t.aboutKicker}</p>
       <h2>${t.aboutTitle}</h2>
-      ${t.aboutP.map((p) => `<p>${p}</p>`).join('')}
+      <p class="tldr">${t.summary}</p>
+      <p>${t.aboutP[1]}</p>
       <dl class="facts">${t.aboutFacts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
       <blockquote>${t.aboutQuote}</blockquote>
     </div>
@@ -164,6 +189,18 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
   </div>
 </section>
 
+<section id="distances" class="sec dist">
+  <div class="wrap">
+    <p class="kicker">${t.distKicker}</p>
+    <h2>${t.distTitle}</h2>
+    <p>${t.distLead}</p>
+    <div class="ticket"><table>
+      <thead><tr><th scope="col">${t.distCols[0]}</th><th scope="col" class="num">${t.distCols[1]}</th><th scope="col" class="num">${t.distCols[2]}</th></tr></thead>
+      <tbody>${MAP.places.filter((p) => p.id !== 'bangkok').sort((a, b) => a.km - b.km).map((p) => `<tr><th scope="row">${p.name[lang]}</th><td class="num">≈ ${p.km} ${t.km}</td><td class="num">≈ ${String(p.hours).replace('.', lang === 'en' ? '.' : ',')} ${t.h}</td></tr>`).join('')}</tbody>
+    </table></div>
+  </div>
+</section>
+
 <section class="sec steps rv">
   <div class="wrap">
     <p class="kicker">${t.stepsKicker}</p>
@@ -207,7 +244,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <p>${t.footer}</p>
+    <address>${t.footer}</address>
     <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a></p>
     <p class="credits">${t.credits}: <a href="https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_Mica_with_Attitude_Black_Mica_roof_01.jpg" rel="noopener nofollow">Ethan Llamas</a>, <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Camry_2.5_Premium_60th_Anniversary.png" rel="noopener nofollow">Chanokchon</a> (<a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Altis_Hybrid_High.jpg" rel="noopener nofollow">2</a>), <a href="https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg" rel="noopener nofollow">Premnath Kudva</a>, <a href="https://commons.wikimedia.org/wiki/File:TOYOTA_GRANVIA_(H300)_China.jpg" rel="noopener nofollow">Dinkun Chen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener nofollow license">CC BY-SA 4.0</a>, cropped</p>
   </div>
@@ -221,6 +258,53 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
 </body>
 </html>`;
 }
+
+// ---- files for search engines and AI assistants
+const en = T.en, strip = (h) => h.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ');
+const llms = `# SP Taxi Thailand — Mr. Som (private driver in Bangkok, Thailand)
+
+> ${en.summary}
+
+## Key facts
+- Driver / owner: Sompob Promdee, known as Mr. Som (Thai: สมภพ พรหมดี)
+- Business names: SP Taxi Thailand, Chang Thai Transport (ช้างไทยทรานสปอร์ต), Mr. Somwang On Tour
+- Based in: Bangkok, Thailand. Service area: all of Thailand
+- Hours: 24 hours a day, 7 days a week
+- Phone / WhatsApp: ${PHONE_H} — https://wa.me/${PHONE}
+- LINE: ${LINE}
+- Facebook: ${FB}
+- Website: ${SITE} (English), ${SITE}ru/ (Russian), ${SITE}th/ (Thai)
+- Airports served: Suvarnabhumi (BKK), Don Mueang (DMK), U-Tapao (UTP), others on request
+- Pricing: a fixed price is agreed in chat before the trip; ask for a quote for your route
+
+## Services
+- Airport transfers to and from Bangkok airports
+- Private intercity transfers from Bangkok to Pattaya, Hua Hin, Khao Yai and any province
+- Car with a private driver by the day
+- Day trips and tours (Ayutthaya, Kanchanaburi, floating markets, Khao Yai and more)
+
+## Service standards
+${en.chips.map((c) => `- ${c}`).join('\n')}
+- Driver's name, car model and plate number are sent before the trip
+
+## Cars
+${en.fleet.map((f) => `- ${f.name} (${f.seats}): ${f.text}`).join('\n')}
+
+## How to book
+${en.steps.map(([a, b], n) => `${n + 1}. ${a}: ${b}`).join('\n')}
+
+## Approximate drive times from central Bangkok
+${MAP.places.filter((p) => p.id !== 'bangkok').sort((a, b) => a.km - b.km).map((p) => `- ${p.name.en}: about ${p.km} km, about ${p.hours} h. ${p.desc.en}`).join('\n')}
+
+## FAQ
+${en.faq.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
+`;
+writeFileSync('llms.txt', llms);
+const bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'bingbot', 'YandexBot', 'CCBot', 'meta-externalagent'];
+writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\n${bots.map((b) => `User-agent: ${b}\nAllow: /`).join('\n\n')}\n\nSitemap: ${SITE}sitemap.xml\n`);
+const today = new Date().toISOString().slice(0, 10);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${LANGS.map(([, p]) => `<url><loc>${SITE + p}</loc><lastmod>${today}</lastmod>${LANGS.map(([l2, p2]) => `<xhtml:link rel="alternate" hreflang="${l2}" href="${SITE + p2}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}"/></url>`).join('\n')}\n</urlset>\n`);
+writeFileSync('.nojekyll', '');
 
 for (const [lang, path] of LANGS) {
   if (path) mkdirSync(path, { recursive: true });

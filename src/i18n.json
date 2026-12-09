@@ -1,8 +1,8 @@
 {
  "en": {
   "htmlLang": "en",
-  "title": "Mr. Som — Private Driver in Thailand · Airport Transfers & Day Trips | SP Taxi Thailand",
-  "metaDesc": "Book Mr. Som, a private driver in Bangkok: Suvarnabhumi & Don Mueang transfers, Pattaya, Hua Hin, Khao Yai and trips anywhere in Thailand. Fortuner, Camry, VIP van. 24/7 on WhatsApp.",
+  "title": "Private Driver in Bangkok & Thailand — Mr. Som | Airport Transfers, Pattaya, Hua Hin",
+  "metaDesc": "Mr. Som (Sompob Promdee) is a private driver in Bangkok. Airport transfers from Suvarnabhumi and Don Mueang, trips to Pattaya, Hua Hin, Khao Yai and anywhere in Thailand. Sedan, SUV or VIP van, 24/7. Book on WhatsApp +66 98 826 9957.",
   "waText": "Hello Mr. Som! I'd like to book a ride.\nFrom: \nTo: \nDate & time: \nPassengers / bags: ",
   "nav": [
    "About",
@@ -151,19 +151,47 @@
   "revFb": "More photos & reviews on Facebook",
   "revLeave": "Leave a review",
   "reviews": [],
-  "faqTitle": "Quick answers",
+  "faqTitle": "Questions travellers ask",
   "faq": [
+   [
+    "Who is Mr. Som?",
+    "Mr. Som is Sompob Promdee, a private driver based in Bangkok. He runs SP Taxi Thailand and Chang Thai Transport, a team of drivers offering airport transfers, intercity rides and day trips all over Thailand, 24 hours a day."
+   ],
+   [
+    "How do I book a private driver in Bangkok?",
+    "Send Mr. Som a message on WhatsApp (+66 98 826 9957), LINE or call. Give the pickup point, destination, date, time, number of passengers and bags. You get a price, agree it before the trip, and receive the driver's name, car and plate number in advance."
+   ],
+   [
+    "How do I get from Suvarnabhumi Airport to Pattaya?",
+    "The easiest way is a private transfer: a car with a driver takes you door to door in about 2 hours. Book ahead on WhatsApp with your flight number, and the driver will be on standby 30 minutes before pickup."
+   ],
+   [
+    "Which airports do you serve?",
+    "Suvarnabhumi (BKK) and Don Mueang (DMK) in Bangkok, U-Tapao (UTP) near Pattaya, and other airports across Thailand on request."
+   ],
+   [
+    "What cars are available?",
+    "Sedans (Toyota Altis, Toyota Camry), 7-seat SUVs and MPVs (Toyota Fortuner, Toyota Innova) and VIP vans with up to 10 seats. Tell us the number of passengers and bags and we suggest the right car."
+   ],
+   [
+    "Is the price fixed?",
+    "Yes. You agree the price in chat before the trip, so there are no surprises at the end. Ask for a quote on WhatsApp for your exact route."
+   ],
    [
     "How fast can you pick me up?",
     "For urgent calls the nearest car is sent right away — usually 15–30 minutes in Bangkok. For bookings the driver is on site 30 minutes early."
    ],
    [
     "Do you only work in Bangkok?",
-    "No. Transfers and tours go to any province: Pattaya, Hua Hin, Khao Yai, Kanchanaburi, Chiang Mai, the islands' piers and more."
+    "No. Transfers and tours go to any province: Pattaya, Hua Hin, Khao Yai, Ayutthaya, Kanchanaburi, Chiang Mai, the piers for Koh Chang and Koh Samet, and more."
    ],
    [
-    "Can I book a whole day?",
-    "Yes — car with driver by the day for city tours, shopping or temple trips. Send your plan on WhatsApp for a price."
+    "Can I book a car with a driver for a whole day?",
+    "Yes — a car with a driver by the day for city tours, shopping, temples or a day trip out of Bangkok. Send your plan on WhatsApp for a price."
+   ],
+   [
+    "Can I choose a female driver?",
+    "Yes. When you book, you can ask for a male or a female driver."
    ]
   ],
   "ctaTitle": "Where are we going?",
@@ -205,12 +233,23 @@
     "Name, car & plate sent in advance"
    ]
   },
-  "credits": "Car photos"
+  "credits": "Car photos",
+  "distKicker": "Distances",
+  "distTitle": "Drive times from Bangkok",
+  "distLead": "Approximate road distance and driving time by private car from central Bangkok. Traffic can add time.",
+  "distCols": [
+   "Destination",
+   "Distance",
+   "Drive time"
+  ],
+  "km": "km",
+  "h": "h",
+  "summary": "Mr. Som (Sompob Promdee) is a private driver based in Bangkok who runs SP Taxi Thailand and Chang Thai Transport. He and his team provide airport transfers, intercity rides and day trips anywhere in Thailand, 24 hours a day, in sedans, 7-seat SUVs and VIP vans with up to 10 seats. Booking is by WhatsApp, LINE or phone: +66 98 826 9957."
  },
  "ru": {
   "htmlLang": "ru",
-  "title": "Мистер Сом — личный водитель в Таиланде · трансферы и поездки | SP Taxi Thailand",
-  "metaDesc": "Личный водитель в Бангкоке: трансферы из Суварнабхуми и Донмыанга, Паттайя, Хуахин, Кхао Яй и поездки по всему Таиланду. Fortuner, Camry, VIP-минивэн. 24/7 в WhatsApp.",
+  "title": "Личный водитель в Бангкоке и по Таиланду — мистер Сом | трансферы, Паттайя, Хуахин",
+  "metaDesc": "Мистер Сом (Сомпоб Промди) — личный водитель в Бангкоке. Трансферы из аэропортов Суварнабхуми и Донмыанг, поездки в Паттайю, Хуахин, Кхао Яй и по всему Таиланду. Седан, внедорожник или VIP-минивэн, 24/7. WhatsApp +66 98 826 9957.",
   "waText": "Здравствуйте, мистер Сом! Хочу заказать поездку.\nОткуда: \nКуда: \nДата и время: \nПассажиров / чемоданов: ",
   "nav": [
    "О водителе",
@@ -359,19 +398,47 @@
   "revFb": "Больше фото и отзывов в Facebook",
   "revLeave": "Оставить отзыв",
   "reviews": [],
-  "faqTitle": "Коротко о главном",
+  "faqTitle": "Вопросы путешественников",
   "faq": [
+   [
+    "Кто такой мистер Сом?",
+    "Мистер Сом — это Сомпоб Промди, личный водитель из Бангкока. Он руководит SP Taxi Thailand и Chang Thai Transport — командой водителей, которая круглосуточно делает трансферы из аэропортов, междугородние поездки и экскурсии по всему Таиланду."
+   ],
+   [
+    "Как заказать личного водителя в Бангкоке?",
+    "Напишите мистеру Сому в WhatsApp (+66 98 826 9957), LINE или позвоните. Укажите, откуда и куда ехать, дату, время, число пассажиров и чемоданов. Вам назовут цену, вы согласуете её до поездки и заранее получите имя водителя, машину и номер."
+   ],
+   [
+    "Как добраться из аэропорта Суварнабхуми в Паттайю?",
+    "Проще всего на частном трансфере: машина с водителем довезёт от двери до двери примерно за 2 часа. Забронируйте заранее в WhatsApp и укажите номер рейса — водитель будет на месте за 30 минут до встречи."
+   ],
+   [
+    "Какие аэропорты вы обслуживаете?",
+    "Суварнабхуми (BKK) и Донмыанг (DMK) в Бангкоке, У-Тапао (UTP) рядом с Паттайей и другие аэропорты Таиланда по запросу."
+   ],
+   [
+    "Какие машины есть?",
+    "Седаны (Toyota Altis, Toyota Camry), 7-местные внедорожники и минивэны (Toyota Fortuner, Toyota Innova) и VIP-минивэны до 10 мест. Скажите, сколько вас и сколько багажа, — подберём машину."
+   ],
+   [
+    "Цена фиксированная?",
+    "Да. Цена согласуется в переписке до поездки, поэтому сюрпризов в конце не будет. Точную стоимость вашего маршрута спросите в WhatsApp."
+   ],
    [
     "Как быстро вы приедете?",
     "По срочному вызову отправляем ближайшую машину — по Бангкоку обычно 15–30 минут. При бронировании водитель на месте за 30 минут."
    ],
    [
     "Вы работаете только в Бангкоке?",
-    "Нет. Трансферы и туры в любую провинцию: Паттайя, Хуахин, Кхао Яй, Канчанабури, Чиангмай, пирсы на острова и не только."
+    "Нет. Трансферы и туры в любую провинцию: Паттайя, Хуахин, Кхао Яй, Аюттхая, Канчанабури, Чиангмай, пирсы на Ко Чанг и Ко Самет и не только."
    ],
    [
-    "Можно взять машину на весь день?",
-    "Да — машина с водителем на день для экскурсий по городу, шопинга или храмов. Пришлите план в WhatsApp, назовём цену."
+    "Можно взять машину с водителем на весь день?",
+    "Да — машина с водителем на день для экскурсий по городу, шопинга, храмов или поездки за город. Пришлите план в WhatsApp, назовём цену."
+   ],
+   [
+    "Можно выбрать водителя-женщину?",
+    "Да. При заказе можно попросить водителя-мужчину или женщину."
    ]
   ],
   "ctaTitle": "Куда поедем?",
@@ -413,12 +480,23 @@
     "Имя, машина и номер — заранее"
    ]
   },
-  "credits": "Фото автомобилей"
+  "credits": "Фото автомобилей",
+  "distKicker": "Расстояния",
+  "distTitle": "Сколько ехать из Бангкока",
+  "distLead": "Примерное расстояние по дороге и время в пути на машине из центра Бангкока. Пробки могут добавить времени.",
+  "distCols": [
+   "Куда",
+   "Расстояние",
+   "В пути"
+  ],
+  "km": "км",
+  "h": "ч",
+  "summary": "Мистер Сом (Сомпоб Промди) — личный водитель из Бангкока, руководит SP Taxi Thailand и Chang Thai Transport. Он и его команда делают трансферы из аэропортов, междугородние поездки и экскурсии по всему Таиланду круглосуточно: седаны, 7-местные внедорожники и VIP-минивэны до 10 мест. Заказ через WhatsApp, LINE или по телефону: +66 98 826 9957."
  },
  "th": {
   "htmlLang": "th",
-  "title": "มิสเตอร์ส้ม — รถเหมาพร้อมคนขับทั่วไทย รับส่งสนามบิน 24 ชม. | SP Taxi Thailand",
-  "metaDesc": "รถเหมาพร้อมคนขับ รับส่งสนามบินสุวรรณภูมิ ดอนเมือง ไปพัทยา หัวหิน เขาใหญ่ และทุกจังหวัดทั่วไทย ฟอร์จูนเนอร์ คัมรี่ รถตู้ VIP จองได้ 24 ชั่วโมงทาง WhatsApp และ LINE",
+  "title": "รถเหมาพร้อมคนขับ กรุงเทพฯ และทั่วไทย — มิสเตอร์ส้ม | รับส่งสนามบิน พัทยา หัวหิน",
+  "metaDesc": "มิสเตอร์ส้ม (สมภพ พรหมดี) รถเหมาพร้อมคนขับในกรุงเทพฯ รับส่งสนามบินสุวรรณภูมิ ดอนเมือง ไปพัทยา หัวหิน เขาใหญ่ และทุกจังหวัดทั่วไทย รถเก๋ง SUV หรือรถตู้ VIP บริการ 24 ชม. WhatsApp +66 98 826 9957",
   "waText": "สวัสดีครับ/ค่ะ คุณส้ม ต้องการจองรถ\nรับที่: \nส่งที่: \nวันและเวลา: \nจำนวนผู้โดยสาร / กระเป๋า: ",
   "nav": [
    "เกี่ยวกับเรา",
@@ -570,16 +648,44 @@
   "faqTitle": "คำถามที่พบบ่อย",
   "faq": [
    [
+    "มิสเตอร์ส้มคือใคร?",
+    "มิสเตอร์ส้ม คือคุณสมภพ พรหมดี คนขับรถส่วนตัวในกรุงเทพฯ ดูแล SP Taxi Thailand และช้างไทยทรานสปอร์ต ทีมคนขับที่ให้บริการรับส่งสนามบิน เหมารถไปต่างจังหวัด และพาเที่ยวทั่วไทยตลอด 24 ชั่วโมง"
+   ],
+   [
+    "จองรถเหมาพร้อมคนขับในกรุงเทพฯ ได้อย่างไร?",
+    "ทักคุณส้มทาง WhatsApp (+66 98 826 9957) LINE หรือโทร แจ้งจุดรับ จุดส่ง วันและเวลา จำนวนผู้โดยสารและกระเป๋า รับราคาและตกลงก่อนเดินทาง จากนั้นจะได้รับชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้า"
+   ],
+   [
+    "จากสนามบินสุวรรณภูมิไปพัทยาไปอย่างไร?",
+    "สะดวกที่สุดคือเหมารถส่วนตัว รถพร้อมคนขับส่งถึงที่พักในเวลาประมาณ 2 ชั่วโมง จองล่วงหน้าทาง WhatsApp พร้อมแจ้งเที่ยวบิน รถจะไปสแตนบายก่อนเวลานัด 30 นาที"
+   ],
+   [
+    "ให้บริการสนามบินไหนบ้าง?",
+    "สุวรรณภูมิ (BKK) และดอนเมือง (DMK) ในกรุงเทพฯ อู่ตะเภา (UTP) ใกล้พัทยา และสนามบินอื่นๆ ทั่วประเทศตามที่ลูกค้าต้องการ"
+   ],
+   [
+    "มีรถอะไรให้บริการบ้าง?",
+    "รถเก๋ง (Toyota Altis, Toyota Camry) รถ 7 ที่นั่ง (Toyota Fortuner, Toyota Innova) และรถตู้ VIP สูงสุด 10 ที่นั่ง แจ้งจำนวนผู้โดยสารและกระเป๋า เราจะแนะนำรถที่เหมาะสม"
+   ],
+   [
+    "ราคาเป็นราคาเหมาหรือไม่?",
+    "ใช่ ตกลงราคากันในแชตก่อนเดินทาง ไม่มีค่าใช้จ่ายแอบแฝง สอบถามราคาเส้นทางของคุณได้ทาง WhatsApp"
+   ],
+   [
     "รถมารับได้เร็วแค่ไหน?",
     "งานด่วนเราส่งรถคันที่ใกล้ที่สุดทันที ในกรุงเทพฯ ประมาณ 15–30 นาที งานจองล่วงหน้ารถไปสแตนบายก่อน 30 นาที"
    ],
    [
     "ให้บริการเฉพาะกรุงเทพฯ หรือไม่?",
-    "ไม่ใช่ เราไปทุกจังหวัด พัทยา หัวหิน เขาใหญ่ กาญจนบุรี เชียงใหม่ ท่าเรือไปเกาะต่างๆ และอื่นๆ"
+    "ไม่ใช่ เราไปทุกจังหวัด พัทยา หัวหิน เขาใหญ่ อยุธยา กาญจนบุรี เชียงใหม่ ท่าเรือไปเกาะช้างและเกาะเสม็ด และอื่นๆ"
    ],
    [
-    "เหมารถทั้งวันได้ไหม?",
-    "ได้ เหมารถพร้อมคนขับรายวัน เที่ยวในเมือง ช้อปปิ้ง หรือไหว้พระ ส่งแผนการเดินทางทาง WhatsApp เพื่อรับราคา"
+    "เหมารถพร้อมคนขับทั้งวันได้ไหม?",
+    "ได้ เหมารถพร้อมคนขับรายวัน เที่ยวในเมือง ช้อปปิ้ง ไหว้พระ หรือเที่ยวต่างจังหวัดแบบไปเช้าเย็นกลับ ส่งแผนการเดินทางทาง WhatsApp เพื่อรับราคา"
+   ],
+   [
+    "เลือกคนขับผู้หญิงได้ไหม?",
+    "ได้ ตอนจองสามารถเลือกคนขับผู้ชายหรือผู้หญิงได้"
    ]
   ],
   "ctaTitle": "ไปไหนดี?",
@@ -621,6 +727,17 @@
     "แจ้งชื่อ รถ และทะเบียนล่วงหน้า"
    ]
   },
-  "credits": "ภาพรถยนต์"
+  "credits": "ภาพรถยนต์",
+  "distKicker": "ระยะทาง",
+  "distTitle": "ระยะทางและเวลาเดินทางจากกรุงเทพฯ",
+  "distLead": "ระยะทางและเวลาเดินทางโดยประมาณด้วยรถส่วนตัวจากใจกลางกรุงเทพฯ การจราจรอาจทำให้ใช้เวลานานขึ้น",
+  "distCols": [
+   "จุดหมาย",
+   "ระยะทาง",
+   "เวลาเดินทาง"
+  ],
+  "km": "กม.",
+  "h": "ชม.",
+  "summary": "มิสเตอร์ส้ม (สมภพ พรหมดี) เป็นคนขับรถส่วนตัวในกรุงเทพฯ ดูแล SP Taxi Thailand และช้างไทยทรานสปอร์ต ให้บริการรับส่งสนามบิน เหมารถไปต่างจังหวัด และพาเที่ยวทั่วประเทศไทยตลอด 24 ชั่วโมง มีรถเก๋ง รถ SUV 7 ที่นั่ง และรถตู้ VIP สูงสุด 10 ที่นั่ง จองทาง WhatsApp LINE หรือโทร +66 98 826 9957"
  }
 }
