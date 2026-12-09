@@ -79,7 +79,7 @@ blockquote{margin:0;padding:18px 22px;background:var(--paper2);border-left:4px s
 /* fleet */
 .fleet{list-style:none;padding:0;margin:34px 0 0;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-right:-20px;padding-right:20px}
 .car{flex:0 0 78%;scroll-snap-align:start;background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--paper2)}
-.car img{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--paper2)}
+.car img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--paper2);transition:transform .5s}.car:hover img{transform:scale(1.04)}.car:first-child img{object-position:50% 30%}.credits{flex-basis:100%;font-size:.72rem;opacity:.7}
 .car__body{padding:18px 20px 20px}
 .car__body p{font-size:.95rem;color:var(--mut);margin:0}
 .car__seats{font-weight:700;color:var(--gold2)!important;font-size:.85rem!important;margin-bottom:8px!important}

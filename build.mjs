@@ -116,7 +116,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
   <div class="wrap">
     <p class="kicker">${t.fleetKicker}</p>
     <h2>${t.fleetTitle}</h2>
-    <ul class="fleet">${t.fleet.map((f) => `<li class="car"><img src="${base}img/${f.img}.webp" alt="${esc(f.name)}" loading="lazy" decoding="async" width="520" height="340"><div class="car__body"><h3>${f.name}</h3><p class="car__seats">${f.seats}</p><p>${f.text}</p></div></li>`).join('')}</ul>
+    <ul class="fleet">${t.fleet.map((f) => `<li class="car"><img src="${base}img/${f.img}.webp" alt="${esc(f.name)}" loading="lazy" decoding="async" width="720" height="405"><div class="car__body"><h3>${f.name}</h3><p class="car__seats">${f.seats}</p><p>${f.text}</p></div></li>`).join('')}</ul>
   </div>
 </section>
 
@@ -209,6 +209,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
   <div class="wrap foot__in">
     <p>${t.footer}</p>
     <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a></p>
+    <p class="credits">${t.credits}: <a href="https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_Mica_with_Attitude_Black_Mica_roof_01.jpg" rel="noopener nofollow">Ethan Llamas</a>, <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Camry_2.5_Premium_60th_Anniversary.png" rel="noopener nofollow">Chanokchon</a> (<a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Altis_Hybrid_High.jpg" rel="noopener nofollow">2</a>) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener nofollow license">CC BY-SA 4.0</a>, cropped</p>
   </div>
 </footer>
 

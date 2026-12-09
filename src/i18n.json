@@ -54,19 +54,19 @@
     "text": "Comfortable sedan or MPV for couples and families. The easy choice for airport transfers."
    },
    {
-    "img": "altis",
+    "img": "car-altis",
     "name": "Toyota Altis",
     "seats": "Sedan",
     "text": "Quiet, economical sedan for city rides and short trips."
    },
    {
-    "img": "camry",
+    "img": "car-camry",
     "name": "Toyota Camry",
     "seats": "Business sedan",
     "text": "Business-class sedan with soft seats for long roads."
    },
    {
-    "img": "fortuner",
+    "img": "car-fortuner",
     "name": "Toyota Fortuner",
     "seats": "SUV · 7 seats",
     "text": "High 7-seat SUV for groups, golf bags and mountain roads to Khao Yai."
@@ -204,7 +204,8 @@
     "Driver on site 30 min early",
     "Name, car & plate sent in advance"
    ]
-  }
+  },
+  "credits": "Car photos"
  },
  "ru": {
   "htmlLang": "ru",
@@ -261,19 +262,19 @@
     "text": "Удобный седан или минивэн для пар и семей. Лучший вариант для трансфера из аэропорта."
    },
    {
-    "img": "altis",
+    "img": "car-altis",
     "name": "Toyota Altis",
     "seats": "Седан",
     "text": "Тихий экономичный седан для поездок по городу и недалеко."
    },
    {
-    "img": "camry",
+    "img": "car-camry",
     "name": "Toyota Camry",
     "seats": "Бизнес-седан",
     "text": "Седан бизнес-класса с мягкими креслами для длинных дорог."
    },
    {
-    "img": "fortuner",
+    "img": "car-fortuner",
     "name": "Toyota Fortuner",
     "seats": "Внедорожник · 7 мест",
     "text": "Высокий 7-местный внедорожник для компаний, гольф-сумок и горных дорог Кхао Яя."
@@ -411,7 +412,8 @@
     "Водитель на месте за 30 минут",
     "Имя, машина и номер — заранее"
    ]
-  }
+  },
+  "credits": "Фото автомобилей"
  },
  "th": {
   "htmlLang": "th",
@@ -468,19 +470,19 @@
     "text": "รถเก๋งหรือรถ 7 ที่นั่งสำหรับคู่รักและครอบครัว เหมาะกับรับส่งสนามบิน"
    },
    {
-    "img": "altis",
+    "img": "car-altis",
     "name": "Toyota Altis",
     "seats": "รถเก๋ง",
     "text": "รถเก๋งเงียบ ประหยัด สำหรับในเมืองและระยะใกล้"
    },
    {
-    "img": "camry",
+    "img": "car-camry",
     "name": "Toyota Camry",
     "seats": "รถเก๋งระดับผู้บริหาร",
     "text": "รถเก๋งระดับผู้บริหาร เบาะนุ่ม นั่งสบายตลอดทางไกล"
    },
    {
-    "img": "fortuner",
+    "img": "car-fortuner",
     "name": "Toyota Fortuner",
     "seats": "SUV · 7 ที่นั่ง",
     "text": "รถ SUV 7 ที่นั่ง สำหรับกลุ่มเพื่อน ถุงกอล์ฟ และทางขึ้นเขาใหญ่"
@@ -618,6 +620,7 @@
     "รถสแตนบายก่อน 30 นาที",
     "แจ้งชื่อ รถ และทะเบียนล่วงหน้า"
    ]
-  }
+  },
+  "credits": "ภาพรถยนต์"
  }
 }
