@@ -71,7 +71,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
 <header class="top">
   <div class="wrap top__in">
     <a class="brand" href="${base}${path}" aria-label="SP Taxi Thailand"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#e3b04b"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="#0f2a23" stroke-width="1.2"/><text x="20" y="27.5" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="700" fill="#0f2a23">S</text><path d="M9 31.5h22" stroke="#0f2a23" stroke-width="1.2" stroke-dasharray="2.5 2"/></svg><span>SP&nbsp;Taxi<small>Thailand</small></span></a>
-    <nav class="nav" aria-label="Sections">${['about', 'cars', 'prices', 'map', 'guests'].map((id, i) => `<a href="#${id}">${t.nav[i]}</a>`).join('')}</nav>
+    <nav class="nav" aria-label="Sections">${['about', 'cars', 'book', 'map', 'guests'].map((id, i) => `<a href="#${id}">${id === 'book' ? t.form.kicker : t.nav[i]}</a>`).join('')}</nav>
     <div class="langs" role="navigation" aria-label="Language">${LANGS.map(([l, p]) => `<a href="${base}${p}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LABEL[l]}</a>`).join('')}</div>
     <a class="btn btn--wa btn--sm top__cta" href="${book}" target="_blank" rel="noopener">${I.wa}<span>WhatsApp</span></a>
   </div>
@@ -120,36 +120,20 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
   </div>
 </section>
 
-<section id="prices" class="sec prices">
-  <div class="wrap">
-    <p class="kicker">${t.priceKicker}</p>
-    <h2>${t.priceTitle}</h2>
-    <div class="ticket" role="region" aria-label="${esc(t.priceTitle)}" tabindex="0">
-      <table>
-        <thead><tr>${t.priceCols.map((c, i) => `<th scope="col"${i ? ' class="num"' : ''}>${i ? `<small>BKK →</small>` : ''}${c}</th>`).join('')}</tr></thead>
-        <tbody>${t.priceRows.map((r) => `<tr>${r.map((c, i) => (i ? `<td class="num">${c}<small>฿</small></td>` : `<th scope="row">${c}</th>`)).join('')}</tr>`).join('')}</tbody>
-      </table>
-    </div>
-    <ul class="inc">${t.form.inc.map((x) => `<li>${x}</li>`).join('')}</ul>
-    <p class="fine">${t.priceNote}</p>
-    <a class="btn btn--gold" href="#book"><span>${t.priceCta}</span>${I.arrow}</a>
-  </div>
-</section>
-
 <section id="book" class="sec book">
   <div class="wrap book__in">
     <div>
       <p class="kicker">${t.form.kicker}</p>
       <h2>${t.form.title}</h2>
       <p>${t.form.lead}</p>
-      <div class="quote" id="quote" aria-live="polite"></div>
+      <ul class="inc">${t.form.inc.map((x) => `<li>${x}</li>`).join('')}</ul>
     </div>
     <form class="form" id="bf" autocomplete="on">
       <label class="f2">${t.form.from}<select name="from">${t.form.pick.map((x, i) => `<option value="${i}">${x}</option>`).join('')}</select></label>
       <label class="f2">${t.form.to}<select name="to">${['pattaya', 'huahin', 'khaoyai'].map((id) => places.find((p) => p.id === id)).concat(places.filter((p) => !['bangkok', 'suvarnabhumi', 'pattaya', 'huahin', 'khaoyai'].includes(p.id))).map((p) => `<option value="${p.id}">${p.n}</option>`).join('')}<option value="bkk">${t.form.pick[2]}</option><option value="air">${t.form.pick[0]}</option><option value="other">${t.form.other}</option></select></label>
       <label>${t.form.date}<input type="date" name="date" required></label>
       <label>${t.form.time}<input type="time" name="time" required></label>
-      <label class="f2">${t.form.car}<select name="car">${t.priceRows.map((r, i) => `<option value="${i}">${r[0]}</option>`).join('')}</select></label>
+      <label class="f2">${t.form.car}<select name="car">${t.fleet.map((r, i) => `<option value="${i}">${r.name}</option>`).join('')}</select></label>
       <label>${t.form.pax}<select name="pax">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => `<option${n === 2 ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
       <label>${t.form.bags}<select name="bags">${[0, 1, 2, 3, 4, 5, 6, 8, 10].map((n) => `<option${n === 2 ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
       <label class="f2">${t.form.note}<input type="text" name="note" maxlength="140" placeholder="TG 123"></label>
@@ -232,7 +216,7 @@ ${LANGS.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE + p}
   <a class="btn btn--wa" href="${book}" target="_blank" rel="noopener">${I.wa}<span>${t.book}</span></a>
   <a class="dock__call" href="tel:+${PHONE}" aria-label="${t.call}">${I.phone}</a>
 </nav>
-<script>window.P=${JSON.stringify({ places, hours: t.mapHours, wa: `https://wa.me/${PHONE}?text=`, waText: t.waText, f: { ...t.form, inc: undefined }, rows: t.priceRows, cols: t.priceCols })};${js}</script>
+<script>window.P=${JSON.stringify({ places, hours: t.mapHours, wa: `https://wa.me/${PHONE}?text=`, waText: t.waText, f: { ...t.form, inc: undefined, fixed: undefined, onReq: undefined, perCar: undefined, msgPrice: undefined, pick: undefined, title: undefined, lead: undefined } })};${js}</script>
 </body>
 </html>`;
 }
