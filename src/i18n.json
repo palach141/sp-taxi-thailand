@@ -1,0 +1,521 @@
+{
+ "en": {
+  "htmlLang": "en",
+  "title": "Mr. Som — Private Driver in Thailand · Airport Transfers & Day Trips | SP Taxi Thailand",
+  "metaDesc": "Book Mr. Som, a private driver in Bangkok: Suvarnabhumi & Don Mueang transfers, Pattaya, Hua Hin, Khao Yai and trips anywhere in Thailand. Fortuner, Camry, VIP van. 24/7 on WhatsApp.",
+  "waText": "Hello Mr. Som! I'd like to book a ride.\nFrom: \nTo: \nDate & time: \nPassengers / bags: ",
+  "nav": [
+   "About",
+   "Cars",
+   "Prices",
+   "Map",
+   "Reviews"
+  ],
+  "book": "Book on WhatsApp",
+  "call": "Call",
+  "heroKicker": "Private driver · Bangkok & all Thailand",
+  "heroTitle": "Your own driver<br>in Thailand — <em>Mr.&nbsp;Som</em>",
+  "heroLead": "Airport pickups, transfers to Pattaya and Hua Hin, day trips to temples and national parks. A clean car, a calm driver and a fixed price agreed before you go.",
+  "heroNote": "Replies in minutes · 24/7",
+  "chips": [
+   "Waiting 30 min before pickup",
+   "Urgent car in 15–30 min",
+   "4, 7 & 10 seats",
+   "Male or female driver"
+  ],
+  "aboutKicker": "Who drives you",
+  "aboutTitle": "Sompob Promdee — everyone calls him Mr.&nbsp;Som",
+  "aboutP": [
+   "Mr. Som runs SP Taxi Thailand and Chang Thai Transport — a small Bangkok team of private drivers that takes travellers from the airport to the beach, to the mountains and anywhere else in the country.",
+   "He meets you himself or sends a trusted driver from his network, always with the driver's name, car and plate number sent in advance. Guests from the Philippines, Russia and many other countries come back and recommend him to friends."
+  ],
+  "aboutFacts": [
+   [
+    "24/7",
+    "bookings and urgent calls"
+   ],
+   [
+    "77",
+    "provinces — any route in Thailand"
+   ],
+   [
+    "3",
+    "airports: BKK, DMK, U-Tapao"
+   ]
+  ],
+  "aboutQuote": "We were driven by Mr. Som ourselves — on time, careful on the road and genuinely kind. That's why this site exists.",
+  "fleetKicker": "Cars",
+  "fleetTitle": "Pick the car for your trip",
+  "fleet": [
+   {
+    "img": "car-innova-520",
+    "name": "Private Taxi",
+    "seats": "4 or 7 seats",
+    "text": "Comfortable sedan or MPV for couples and families. The easy choice for airport transfers."
+   },
+   {
+    "img": "altis",
+    "name": "Toyota Altis",
+    "seats": "Sedan",
+    "text": "Quiet, economical sedan for city rides and short trips."
+   },
+   {
+    "img": "camry",
+    "name": "Toyota Camry",
+    "seats": "Business sedan",
+    "text": "Business-class sedan with soft seats for long roads."
+   },
+   {
+    "img": "fortuner",
+    "name": "Toyota Fortuner",
+    "seats": "SUV · 7 seats",
+    "text": "High 7-seat SUV for groups, golf bags and mountain roads to Khao Yai."
+   },
+   {
+    "img": "van-vip-700",
+    "name": "Luxury VIP Van",
+    "seats": "Van · 10 seats",
+    "text": "Captain chairs, ambient light and space for everyone — the party on wheels."
+   }
+  ],
+  "priceKicker": "Prices",
+  "priceTitle": "Fixed prices from Suvarnabhumi Airport",
+  "priceNote": "Prices in Thai baht per car, one way, including the driver and fuel. Tolls and other routes — ask on WhatsApp, the quote is fixed before the trip.",
+  "priceCols": [
+   "Car",
+   "Pattaya",
+   "Hua Hin",
+   "Khao Yai"
+  ],
+  "priceRows": [
+   [
+    "Private Taxi",
+    "1,500",
+    "2,000",
+    "2,500"
+   ],
+   [
+    "Toyota Fortuner",
+    "1,800",
+    "2,500",
+    "3,000"
+   ],
+   [
+    "Toyota Camry",
+    "2,000",
+    "2,500",
+    "3,500"
+   ],
+   [
+    "Toyota Altis",
+    "2,000",
+    "3,000",
+    "3,500"
+   ],
+   [
+    "Luxury VIP Van",
+    "3,000",
+    "4,500",
+    "5,000"
+   ]
+  ],
+  "priceCta": "Get a quote for my route",
+  "mapKicker": "Where we go",
+  "mapTitle": "From Bangkok to anywhere in Thailand",
+  "mapLead": "Tap a point on the map to see the place and the drive time.",
+  "mapHours": "≈ {h} h drive from Bangkok",
+  "mapAsk": "Book this trip",
+  "stepsKicker": "How booking works",
+  "stepsTitle": "Four messages and the car is yours",
+  "steps": [
+   [
+    "Send the route",
+    "Pickup point, destination, date, time, passengers and bags."
+   ],
+   [
+    "Choose the car",
+    "Sedan, SUV or VIP van — and a male or female driver if you like."
+   ],
+   [
+    "Get a fixed price",
+    "You agree the price before the trip. No meter surprises."
+   ],
+   [
+    "Meet your driver",
+    "Name, car and plate in advance. The driver waits 30 minutes early."
+   ]
+  ],
+  "revKicker": "Guests",
+  "revTitle": "Trips with Mr. Som",
+  "revLead": "Real photos from Mr. Som's trips with his guests.",
+  "revFb": "More photos & reviews on Facebook",
+  "revLeave": "Leave a review",
+  "reviews": [],
+  "faqTitle": "Quick answers",
+  "faq": [
+   [
+    "How fast can you pick me up?",
+    "For urgent calls the nearest car is sent right away — usually 15–30 minutes in Bangkok. For bookings the driver is on site 30 minutes early."
+   ],
+   [
+    "Do you only work in Bangkok?",
+    "No. Transfers and tours go to any province: Pattaya, Hua Hin, Khao Yai, Kanchanaburi, Chiang Mai, the islands' piers and more."
+   ],
+   [
+    "Can I book a whole day?",
+    "Yes — car with driver by the day for city tours, shopping or temple trips. Send your plan on WhatsApp for a price."
+   ]
+  ],
+  "ctaTitle": "Where are we going?",
+  "ctaLead": "Write to Mr. Som on WhatsApp — the answer usually comes within minutes.",
+  "footer": "SP Taxi Thailand · Chang Thai Transport · Bangkok",
+  "lineLabel": "LINE",
+  "fbLabel": "Facebook"
+ },
+ "ru": {
+  "htmlLang": "ru",
+  "title": "Мистер Сом — личный водитель в Таиланде · трансферы и поездки | SP Taxi Thailand",
+  "metaDesc": "Личный водитель в Бангкоке: трансферы из Суварнабхуми и Донмыанга, Паттайя, Хуахин, Кхао Яй и поездки по всему Таиланду. Fortuner, Camry, VIP-минивэн. 24/7 в WhatsApp.",
+  "waText": "Здравствуйте, мистер Сом! Хочу заказать поездку.\nОткуда: \nКуда: \nДата и время: \nПассажиров / чемоданов: ",
+  "nav": [
+   "О водителе",
+   "Машины",
+   "Цены",
+   "Карта",
+   "Отзывы"
+  ],
+  "book": "Забронировать в WhatsApp",
+  "call": "Позвонить",
+  "heroKicker": "Личный водитель · Бангкок и весь Таиланд",
+  "heroTitle": "Свой водитель<br>в Таиланде — <em>мистер&nbsp;Сом</em>",
+  "heroLead": "Встреча в аэропорту, трансфер в Паттайю и Хуахин, поездки к храмам и в нацпарки. Чистая машина, спокойный водитель и цена, которую согласуете заранее.",
+  "heroNote": "Отвечает за пару минут · 24/7",
+  "chips": [
+   "Ждёт на месте за 30 минут",
+   "Срочно — машина за 15–30 мин",
+   "4, 7 и 10 мест",
+   "Водитель-мужчина или женщина"
+  ],
+  "aboutKicker": "Кто вас везёт",
+  "aboutTitle": "Сомпоб Промди — для всех просто мистер&nbsp;Сом",
+  "aboutP": [
+   "Мистер Сом руководит SP Taxi Thailand и Chang Thai Transport — небольшой бангкокской командой частных водителей. Они возят путешественников из аэропорта на море, в горы и в любой уголок страны.",
+   "Он встречает гостей сам или отправляет проверенного водителя из своей команды — имя, машину и номер вы получаете заранее. Гости с Филиппин, из России и многих других стран возвращаются к нему снова и советуют друзьям."
+  ],
+  "aboutFacts": [
+   [
+    "24/7",
+    "заказы и срочные вызовы"
+   ],
+   [
+    "77",
+    "провинций — любой маршрут по стране"
+   ],
+   [
+    "3",
+    "аэропорта: BKK, DMK, У-Тапао"
+   ]
+  ],
+  "aboutQuote": "Мистер Сом возил нас сам — пунктуальный, аккуратный на дороге и по-настоящему добрый. Поэтому и появился этот сайт.",
+  "fleetKicker": "Машины",
+  "fleetTitle": "Выберите машину под поездку",
+  "fleet": [
+   {
+    "img": "car-innova-520",
+    "name": "Private Taxi",
+    "seats": "4 или 7 мест",
+    "text": "Удобный седан или минивэн для пар и семей. Лучший вариант для трансфера из аэропорта."
+   },
+   {
+    "img": "altis",
+    "name": "Toyota Altis",
+    "seats": "Седан",
+    "text": "Тихий экономичный седан для поездок по городу и недалеко."
+   },
+   {
+    "img": "camry",
+    "name": "Toyota Camry",
+    "seats": "Бизнес-седан",
+    "text": "Седан бизнес-класса с мягкими креслами для длинных дорог."
+   },
+   {
+    "img": "fortuner",
+    "name": "Toyota Fortuner",
+    "seats": "Внедорожник · 7 мест",
+    "text": "Высокий 7-местный внедорожник для компаний, гольф-сумок и горных дорог Кхао Яя."
+   },
+   {
+    "img": "van-vip-700",
+    "name": "VIP-минивэн",
+    "seats": "Минивэн · 10 мест",
+    "text": "Кресла-капитаны, подсветка и место для всех — вечеринка на колёсах."
+   }
+  ],
+  "priceKicker": "Цены",
+  "priceTitle": "Фиксированные цены из аэропорта Суварнабхуми",
+  "priceNote": "Цены в батах за машину в одну сторону, водитель и топливо включены. Платные дороги и другие маршруты — уточняйте в WhatsApp, цена фиксируется до поездки.",
+  "priceCols": [
+   "Машина",
+   "Паттайя",
+   "Хуахин",
+   "Кхао Яй"
+  ],
+  "priceRows": [
+   [
+    "Private Taxi",
+    "1 500",
+    "2 000",
+    "2 500"
+   ],
+   [
+    "Toyota Fortuner",
+    "1 800",
+    "2 500",
+    "3 000"
+   ],
+   [
+    "Toyota Camry",
+    "2 000",
+    "2 500",
+    "3 500"
+   ],
+   [
+    "Toyota Altis",
+    "2 000",
+    "3 000",
+    "3 500"
+   ],
+   [
+    "VIP-минивэн",
+    "3 000",
+    "4 500",
+    "5 000"
+   ]
+  ],
+  "priceCta": "Узнать цену моего маршрута",
+  "mapKicker": "Куда возим",
+  "mapTitle": "Из Бангкока — в любую точку Таиланда",
+  "mapLead": "Нажмите на точку на карте — покажем место и время в пути.",
+  "mapHours": "≈ {h} ч в пути из Бангкока",
+  "mapAsk": "Заказать эту поездку",
+  "stepsKicker": "Как заказать",
+  "stepsTitle": "Четыре сообщения — и машина ваша",
+  "steps": [
+   [
+    "Напишите маршрут",
+    "Откуда, куда, дата, время, сколько человек и чемоданов."
+   ],
+   [
+    "Выберите машину",
+    "Седан, внедорожник или VIP-минивэн — и водителя-мужчину или женщину."
+   ],
+   [
+    "Получите цену",
+    "Цена согласуется до поездки. Никаких сюрпризов со счётчиком."
+   ],
+   [
+    "Встречайте водителя",
+    "Имя, машина и номер — заранее. Водитель на месте за 30 минут."
+   ]
+  ],
+  "revKicker": "Гости",
+  "revTitle": "Поездки с мистером Сомом",
+  "revLead": "Настоящие фото из поездок мистера Сома с его гостями.",
+  "revFb": "Больше фото и отзывов в Facebook",
+  "revLeave": "Оставить отзыв",
+  "reviews": [],
+  "faqTitle": "Коротко о главном",
+  "faq": [
+   [
+    "Как быстро вы приедете?",
+    "По срочному вызову отправляем ближайшую машину — по Бангкоку обычно 15–30 минут. При бронировании водитель на месте за 30 минут."
+   ],
+   [
+    "Вы работаете только в Бангкоке?",
+    "Нет. Трансферы и туры в любую провинцию: Паттайя, Хуахин, Кхао Яй, Канчанабури, Чиангмай, пирсы на острова и не только."
+   ],
+   [
+    "Можно взять машину на весь день?",
+    "Да — машина с водителем на день для экскурсий по городу, шопинга или храмов. Пришлите план в WhatsApp, назовём цену."
+   ]
+  ],
+  "ctaTitle": "Куда поедем?",
+  "ctaLead": "Напишите мистеру Сому в WhatsApp — обычно он отвечает за несколько минут.",
+  "footer": "SP Taxi Thailand · Chang Thai Transport · Бангкок",
+  "lineLabel": "LINE",
+  "fbLabel": "Facebook"
+ },
+ "th": {
+  "htmlLang": "th",
+  "title": "มิสเตอร์ส้ม — รถเหมาพร้อมคนขับทั่วไทย รับส่งสนามบิน 24 ชม. | SP Taxi Thailand",
+  "metaDesc": "รถเหมาพร้อมคนขับ รับส่งสนามบินสุวรรณภูมิ ดอนเมือง ไปพัทยา หัวหิน เขาใหญ่ และทุกจังหวัดทั่วไทย ฟอร์จูนเนอร์ คัมรี่ รถตู้ VIP จองได้ 24 ชั่วโมงทาง WhatsApp และ LINE",
+  "waText": "สวัสดีครับ/ค่ะ คุณส้ม ต้องการจองรถ\nรับที่: \nส่งที่: \nวันและเวลา: \nจำนวนผู้โดยสาร / กระเป๋า: ",
+  "nav": [
+   "เกี่ยวกับเรา",
+   "รถ",
+   "ราคา",
+   "แผนที่",
+   "รีวิว"
+  ],
+  "book": "จองทาง WhatsApp",
+  "call": "โทร",
+  "heroKicker": "รถเหมาพร้อมคนขับ · กรุงเทพฯ และทั่วไทย",
+  "heroTitle": "คนขับส่วนตัว<br>ของคุณในไทย — <em>มิสเตอร์ส้ม</em>",
+  "heroLead": "รับส่งสนามบิน เหมารถไปพัทยา หัวหิน เที่ยววัดและอุทยานแห่งชาติ รถสะอาด คนขับสุภาพ ตกลงราคาก่อนเดินทาง",
+  "heroNote": "ตอบไวภายในไม่กี่นาที · 24 ชม.",
+  "chips": [
+   "รถไปสแตนบายก่อน 30 นาที",
+   "งานด่วน รถถึงใน 15–30 นาที",
+   "รถ 4, 7 และ 10 ที่นั่ง",
+   "เลือกคนขับชายหรือหญิงได้"
+  ],
+  "aboutKicker": "ใครขับให้คุณ",
+  "aboutTitle": "สมภพ พรหมดี — ลูกค้าเรียกว่า มิสเตอร์ส้ม",
+  "aboutP": [
+   "คุณส้มดูแล SP Taxi Thailand และช้างไทยทรานสปอร์ต ทีมรถเหมาพร้อมคนขับจากกรุงเทพฯ ที่พานักท่องเที่ยวจากสนามบินไปทะเล ภูเขา และทุกที่ทั่วประเทศ",
+   "คุณส้มไปรับเองหรือส่งคนขับที่ไว้ใจได้ในทีม พร้อมแจ้งชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้าทุกครั้ง ลูกค้าจากฟิลิปปินส์ รัสเซีย และอีกหลายประเทศกลับมาใช้บริการซ้ำและบอกต่อเพื่อน"
+  ],
+  "aboutFacts": [
+   [
+    "24/7",
+    "รับจองและงานด่วน"
+   ],
+   [
+    "77",
+    "จังหวัด ไปได้ทุกเส้นทาง"
+   ],
+   [
+    "3",
+    "สนามบิน: สุวรรณภูมิ ดอนเมือง อู่ตะเภา"
+   ]
+  ],
+  "aboutQuote": "คุณส้มเคยขับรถพาเราเที่ยวเอง ตรงเวลา ขับรถระมัดระวัง และใจดีมาก เว็บไซต์นี้จึงเกิดขึ้น",
+  "fleetKicker": "รถของเรา",
+  "fleetTitle": "เลือกรถให้เหมาะกับการเดินทาง",
+  "fleet": [
+   {
+    "img": "car-innova-520",
+    "name": "แท็กซี่ไพรเวท",
+    "seats": "4 หรือ 7 ที่นั่ง",
+    "text": "รถเก๋งหรือรถ 7 ที่นั่งสำหรับคู่รักและครอบครัว เหมาะกับรับส่งสนามบิน"
+   },
+   {
+    "img": "altis",
+    "name": "Toyota Altis",
+    "seats": "รถเก๋ง",
+    "text": "รถเก๋งเงียบ ประหยัด สำหรับในเมืองและระยะใกล้"
+   },
+   {
+    "img": "camry",
+    "name": "Toyota Camry",
+    "seats": "รถเก๋งระดับผู้บริหาร",
+    "text": "รถเก๋งระดับผู้บริหาร เบาะนุ่ม นั่งสบายตลอดทางไกล"
+   },
+   {
+    "img": "fortuner",
+    "name": "Toyota Fortuner",
+    "seats": "SUV · 7 ที่นั่ง",
+    "text": "รถ SUV 7 ที่นั่ง สำหรับกลุ่มเพื่อน ถุงกอล์ฟ และทางขึ้นเขาใหญ่"
+   },
+   {
+    "img": "van-vip-700",
+    "name": "รถตู้ VIP",
+    "seats": "รถตู้ · 10 ที่นั่ง",
+    "text": "เบาะกัปตัน ไฟบรรยากาศ กว้างขวางสำหรับทั้งกลุ่ม"
+   }
+  ],
+  "priceKicker": "ราคา",
+  "priceTitle": "ราคาเหมาจากสนามบินสุวรรณภูมิ",
+  "priceNote": "ราคาเป็นบาทต่อคัน เที่ยวเดียว รวมคนขับและน้ำมัน ค่าทางด่วนและเส้นทางอื่น สอบถามทาง WhatsApp ตกลงราคาก่อนเดินทาง",
+  "priceCols": [
+   "รถ",
+   "พัทยา",
+   "หัวหิน",
+   "เขาใหญ่"
+  ],
+  "priceRows": [
+   [
+    "แท็กซี่ไพรเวท",
+    "1,500",
+    "2,000",
+    "2,500"
+   ],
+   [
+    "Toyota Fortuner",
+    "1,800",
+    "2,500",
+    "3,000"
+   ],
+   [
+    "Toyota Camry",
+    "2,000",
+    "2,500",
+    "3,500"
+   ],
+   [
+    "Toyota Altis",
+    "2,000",
+    "3,000",
+    "3,500"
+   ],
+   [
+    "รถตู้ VIP",
+    "3,000",
+    "4,500",
+    "5,000"
+   ]
+  ],
+  "priceCta": "สอบถามราคาเส้นทางของฉัน",
+  "mapKicker": "เราไปที่ไหนบ้าง",
+  "mapTitle": "จากกรุงเทพฯ ไปได้ทุกที่ทั่วไทย",
+  "mapLead": "แตะจุดบนแผนที่เพื่อดูสถานที่และเวลาเดินทาง",
+  "mapHours": "≈ {h} ชม. จากกรุงเทพฯ",
+  "mapAsk": "จองทริปนี้",
+  "stepsKicker": "ขั้นตอนการจอง",
+  "stepsTitle": "ส่งข้อความ 4 ครั้ง ก็ได้รถแล้ว",
+  "steps": [
+   [
+    "แจ้งเส้นทาง",
+    "จุดรับ จุดส่ง วันและเวลา จำนวนผู้โดยสารและกระเป๋า"
+   ],
+   [
+    "เลือกรถ",
+    "รถเก๋ง SUV หรือรถตู้ VIP เลือกคนขับชายหรือหญิงได้"
+   ],
+   [
+    "รับราคา",
+    "ตกลงราคาก่อนเดินทาง ไม่มีค่าใช้จ่ายแอบแฝง"
+   ],
+   [
+    "พบคนขับ",
+    "แจ้งชื่อ รุ่นรถ และทะเบียนล่วงหน้า รถไปสแตนบายก่อน 30 นาที"
+   ]
+  ],
+  "revKicker": "ลูกค้าของเรา",
+  "revTitle": "ทริปกับมิสเตอร์ส้ม",
+  "revLead": "ภาพจริงจากการเดินทางของคุณส้มกับลูกค้า",
+  "revFb": "ดูภาพและรีวิวเพิ่มเติมใน Facebook",
+  "revLeave": "เขียนรีวิว",
+  "reviews": [],
+  "faqTitle": "คำถามที่พบบ่อย",
+  "faq": [
+   [
+    "รถมารับได้เร็วแค่ไหน?",
+    "งานด่วนเราส่งรถคันที่ใกล้ที่สุดทันที ในกรุงเทพฯ ประมาณ 15–30 นาที งานจองล่วงหน้ารถไปสแตนบายก่อน 30 นาที"
+   ],
+   [
+    "ให้บริการเฉพาะกรุงเทพฯ หรือไม่?",
+    "ไม่ใช่ เราไปทุกจังหวัด พัทยา หัวหิน เขาใหญ่ กาญจนบุรี เชียงใหม่ ท่าเรือไปเกาะต่างๆ และอื่นๆ"
+   ],
+   [
+    "เหมารถทั้งวันได้ไหม?",
+    "ได้ เหมารถพร้อมคนขับรายวัน เที่ยวในเมือง ช้อปปิ้ง หรือไหว้พระ ส่งแผนการเดินทางทาง WhatsApp เพื่อรับราคา"
+   ]
+  ],
+  "ctaTitle": "ไปไหนดี?",
+  "ctaLead": "ทักคุณส้มทาง WhatsApp ได้เลย ปกติตอบภายในไม่กี่นาที",
+  "footer": "SP Taxi Thailand · ช้างไทยทรานสปอร์ต · กรุงเทพฯ",
+  "lineLabel": "LINE",
+  "fbLabel": "Facebook"
+ }
+}
