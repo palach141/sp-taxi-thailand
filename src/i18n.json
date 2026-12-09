@@ -48,7 +48,7 @@
   "fleetTitle": "Pick the car for your trip",
   "fleet": [
    {
-    "img": "car-innova-520",
+    "img": "car-innova-taxi",
     "name": "Private Taxi",
     "seats": "4 or 7 seats",
     "text": "Comfortable sedan or MPV for couples and families. The easy choice for airport transfers."
@@ -72,7 +72,7 @@
     "text": "High 7-seat SUV for groups, golf bags and mountain roads to Khao Yai."
    },
    {
-    "img": "van-vip-700",
+    "img": "car-van",
     "name": "Luxury VIP Van",
     "seats": "Van · 10 seats",
     "text": "Captain chairs, ambient light and space for everyone — the party on wheels."
@@ -256,7 +256,7 @@
   "fleetTitle": "Выберите машину под поездку",
   "fleet": [
    {
-    "img": "car-innova-520",
+    "img": "car-innova-taxi",
     "name": "Private Taxi",
     "seats": "4 или 7 мест",
     "text": "Удобный седан или минивэн для пар и семей. Лучший вариант для трансфера из аэропорта."
@@ -280,7 +280,7 @@
     "text": "Высокий 7-местный внедорожник для компаний, гольф-сумок и горных дорог Кхао Яя."
    },
    {
-    "img": "van-vip-700",
+    "img": "car-van",
     "name": "VIP-минивэн",
     "seats": "Минивэн · 10 мест",
     "text": "Кресла-капитаны, подсветка и место для всех — вечеринка на колёсах."
@@ -464,7 +464,7 @@
   "fleetTitle": "เลือกรถให้เหมาะกับการเดินทาง",
   "fleet": [
    {
-    "img": "car-innova-520",
+    "img": "car-innova-taxi",
     "name": "แท็กซี่ไพรเวท",
     "seats": "4 หรือ 7 ที่นั่ง",
     "text": "รถเก๋งหรือรถ 7 ที่นั่งสำหรับคู่รักและครอบครัว เหมาะกับรับส่งสนามบิน"
@@ -488,7 +488,7 @@
     "text": "รถ SUV 7 ที่นั่ง สำหรับกลุ่มเพื่อน ถุงกอล์ฟ และทางขึ้นเขาใหญ่"
    },
    {
-    "img": "van-vip-700",
+    "img": "car-van",
     "name": "รถตู้ VIP",
     "seats": "รถตู้ · 10 ที่นั่ง",
     "text": "เบาะกัปตัน ไฟบรรยากาศ กว้างขวางสำหรับทั้งกลุ่ม"
