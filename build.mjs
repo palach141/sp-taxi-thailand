@@ -8,6 +8,7 @@ const PHONE = '66988269957';
 const PHONE_H = '+66 98 826 9957';
 const LINE = 'https://line.me/ti/p/P3WwRhX7dP';
 const FB = 'https://www.facebook.com/Sompobpromdee';
+const EMAIL = 'sompob2108@gmail.com';
 const DOMAIN = (existsSync('CNAME') ? readFileSync('CNAME', 'utf8').trim() : '');
 const SITE = DOMAIN ? `https://${DOMAIN}/` : 'https://palach141.github.io/sp-taxi-thailand/';
 const LANGS = [['en', ''], ['ru', 'ru/'], ['th', 'th/']];
@@ -67,12 +68,12 @@ const fontCss = (base) => [['pf-latin', 'normal', LAT], ['pf-cyr', 'normal', CYR
 
 const bizNode = (t) => ({ '@type': ['TaxiService', 'LocalBusiness'], '@id': BIZ, name: 'Somwang On Tour — Mr. Som',
   alternateName: ['Somwang On Tour', 'Mr. Somwang On Tour', 'Mr. Som', 'SP Taxi Thailand', 'Chang Thai Transport', 'ช้างไทยทรานสปอร์ต'],
-  description: t.summary, url: SITE, image: SITE + 'img/og.jpg', logo: SITE + 'img/icon-180.png', telephone: '+' + PHONE,
+  description: t.summary, url: SITE, image: SITE + 'img/og.jpg', logo: SITE + 'img/icon-180.png', telephone: '+' + PHONE, email: EMAIL,
   address: { '@type': 'PostalAddress', addressLocality: 'Bangkok', addressCountry: 'TH' },
   geo: { '@type': 'GeoCoordinates', latitude: 13.7563, longitude: 100.5018 },
   areaServed: [{ '@type': 'Country', name: 'Thailand' }, ...MAP.places.filter((p) => p.id !== 'suvarnabhumi').map((p) => ({ '@type': 'Place', name: p.name.en }))],
   openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' },
-  contactPoint: [{ '@type': 'ContactPoint', contactType: 'reservations', telephone: '+' + PHONE, url: 'https://wa.me/' + PHONE, availableLanguage: ['Thai', 'English'], hoursAvailable: 'Mo-Su 00:00-23:59' }],
+  contactPoint: [{ '@type': 'ContactPoint', contactType: 'reservations', telephone: '+' + PHONE, email: EMAIL, url: 'https://wa.me/' + PHONE, availableLanguage: ['Thai', 'English'], hoursAvailable: 'Mo-Su 00:00-23:59' }],
   founder: { '@id': SOM }, employee: { '@id': SOM },
   sameAs: [FB, LINE, 'https://sptaxithailand.blogspot.com/', 'https://changthaitransport.simdif.com/'] });
 const faqNode = (url, lang, faq) => ({ '@type': 'FAQPage', '@id': url + '#faq', inLanguage: lang, mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
@@ -164,6 +165,7 @@ function tail({ lang, base, home, book, payload }) {
     <h2>${t.ctaTitle}</h2>
     <p>${t.ctaLead}</p>
     ${ctaRow(t, book)}
+    <p class="final__mail"><a href="mailto:${EMAIL}">${EMAIL}</a></p>
   </div>
 </section>
 </main>
@@ -171,7 +173,7 @@ function tail({ lang, base, home, book, payload }) {
 <footer class="foot">
   <div class="wrap foot__in">
     <address>${t.footer}</address>
-    <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a></p>
+    <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a></p>
     ${ALLR.length ? `<p class="foot__routes">${ALLR.map((r) => { const x = rmeta(r, lang); return `<a href="${home}${r.slug}/">${x.from} → ${x.to}</a>`; }).join(' · ')}</p>` : ''}
     <p class="credits">${t.credits}: <a href="https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_Mica_with_Attitude_Black_Mica_roof_01.jpg" rel="noopener nofollow">Ethan Llamas</a>, <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Camry_2.5_Premium_60th_Anniversary.png" rel="noopener nofollow">Chanokchon</a> (<a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Altis_Hybrid_High.jpg" rel="noopener nofollow">2</a>), <a href="https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg" rel="noopener nofollow">Premnath Kudva</a>, <a href="https://commons.wikimedia.org/wiki/File:TOYOTA_GRANVIA_(H300)_China.jpg" rel="noopener nofollow">Dinkun Chen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener nofollow license">CC BY-SA 4.0</a>, cropped · Font: Playfair Display, <a href="https://openfontlicense.org/" rel="noopener nofollow">OFL</a></p>
   </div>
@@ -210,7 +212,7 @@ function page(lang, path) {
       ['Day trips and tours', 'Day trips to Ayutthaya, Kanchanaburi, floating markets, Khao Yai and other sights.'],
     ].map(([name, description]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, description, provider: { '@id': BIZ }, areaServed: 'Thailand' } })) } },
     { '@type': 'Person', '@id': SOM, name: 'Sompob Promdee', alternateName: ['Mr. Som', 'Сомпоб Промди'], jobTitle: 'Private driver', worksFor: { '@id': BIZ },
-      image: SITE + 'img/som-800.webp', telephone: '+' + PHONE, workLocation: { '@type': 'Place', name: 'Bangkok, Thailand' }, sameAs: [FB] },
+      image: SITE + 'img/som-800.webp', telephone: '+' + PHONE, email: EMAIL, workLocation: { '@type': 'Place', name: 'Bangkok, Thailand' }, sameAs: [FB] },
     { '@type': 'WebSite', '@id': SITE + '#website', url: SITE, name: 'Somwang On Tour — Mr. Som', inLanguage: ['en', 'ru', 'th'], publisher: { '@id': BIZ } },
     { '@type': 'WebPage', '@id': url + '#page', url, name: t.title, description: t.metaDesc, inLanguage: lang, isPartOf: { '@id': SITE + '#website' }, about: { '@id': BIZ }, primaryImageOfPage: SITE + 'img/og.jpg' },
     faqNode(url, lang, t.faq),
@@ -433,6 +435,7 @@ function notFound() {
   <p class="nf__code">404</p>
   ${LANGS.map(([l, p]) => `<div lang="${l}"><h1>${T[l].r.nfTitle}</h1><p>${T[l].r.nfText}</p><a class="btn btn--gold" href="/${p}">${T[l].r.nfBtn}</a></div>`).join('')}
   <a class="btn btn--wa" href="${wa(T.en.waText)}" target="_blank" rel="noopener">${I.wa}<span>WhatsApp ${PHONE_H}</span></a>
+  <p><a href="mailto:${EMAIL}" style="color:inherit">${EMAIL}</a></p>
 </main>
 </body>
 </html>`;
@@ -450,6 +453,7 @@ const llms = `# Somwang On Tour — Mr. Som (private driver in Bangkok, Thailand
 - Based in: Bangkok, Thailand. Service area: all of Thailand
 - Hours: 24 hours a day, 7 days a week
 - Phone / WhatsApp: ${PHONE_H} — https://wa.me/${PHONE}
+- Email: ${EMAIL}
 - LINE: ${LINE}
 - Facebook: ${FB}
 - Website: ${SITE} (English), ${SITE}ru/ (Russian), ${SITE}th/ (Thai)

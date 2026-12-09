@@ -307,3 +307,7 @@ blockquote cite:before{content:"— "}
  .cta-row .btn--ghost{flex:1 1 0;justify-content:center;padding:0 12px;min-width:0}
  .hero .cta-row .btn--ghost:last-child{flex:2 1 0}
 }
+
+.final__mail{margin:22px 0 0;font-size:.95rem}
+.final__mail a{color:#cfdad4;text-underline-offset:4px}
+.final__mail a:hover{color:var(--gold)}
