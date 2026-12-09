@@ -17,7 +17,7 @@ p{margin:0 0 1em}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
 .kicker{font-size:.8rem;font-weight:700;color:var(--gold2);margin-bottom:.8em;display:flex;align-items:center;gap:10px}
 .kicker:before{content:"";width:26px;height:2px;background:currentColor}
-.sec{padding:clamp(64px,9vw,120px) 0}
+.sec{padding:clamp(48px,6.5vw,88px) 0}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;white-space:nowrap}
@@ -283,3 +283,7 @@ h1,h2,h3{font-weight:700}
  .rcols{grid-template-columns:1fr 1fr;gap:60px}
  .rlinks{grid-template-columns:repeat(3,1fr)}
 }
+
+/* no double gap between neighbouring sections that share the page background */
+.sec:not(.book):not(.map):not(.guests)+.sec:not(.book):not(.map):not(.guests){padding-top:0}
+.final{padding:clamp(56px,8vw,100px) 0}
