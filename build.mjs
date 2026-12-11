@@ -61,12 +61,7 @@ const I = {
 };
 const MARK = '<svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#e3b04b"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="#0f2a23" stroke-width="1.2"/><text x="20" y="27.5" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="700" fill="#0f2a23">S</text><path d="M9 31.5h22" stroke="#0f2a23" stroke-width="1.2" stroke-dasharray="2.5 2"/></svg>';
 
-const GALLERY = [
-  ['g8', 'Guests at the Thai Airways plane park'], ['g4', 'Guests relaxing on a day trip'], ['g26', 'Mr. Som with guests'],
-  ['g10', 'Take Me Home farm'], ['g2', 'Guests by the car'], ['g6', 'Group photo in the mountains'],
-  ['g24', 'Visiting a temple'], ['g25', 'Airport pickup'], ['g33', 'Toyota Innova at a temple'],
-  ['g18', 'Mr. Som with a guest'], ['g21', 'Temple hall'], ['g12', 'Plane park in the countryside'],
-];
+const GUESTS = existsSync('data/guests.json') ? JSON.parse(readFileSync('data/guests.json', 'utf8')) : [];
 
 const css = readFileSync('src/style.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/ ?([{}:;,>]) ?/g, '$1').trim();
 const js = readFileSync('src/app.js', 'utf8');
@@ -326,8 +321,9 @@ ${bookSection(lang)}
     <h2>${t.revTitle}</h2>
     <p>${t.revLead}</p>
     ${t.reviews.length ? `<ul class="reviews">${t.reviews.map((r) => `<li><blockquote>${r.text}</blockquote><p class="who">${r.name}${r.from ? ` · ${r.from}` : ''}</p></li>`).join('')}</ul>` : ''}
-    <ul class="wall">${GALLERY.map(([f, a]) => `<li><img src="${base}img/${f}.webp" alt="${a}" loading="lazy" decoding="async" width="414" height="414"></li>`).join('')}</ul>
+    <ul class="wall">${GUESTS.slice(0, 12).map((g) => `<li><a href="${home}guests/"><img src="${base}img/guests/${g.f}-480.webp" alt="${esc(t.g.alt[g.k])}" loading="lazy" decoding="async" width="480" height="480"></a></li>`).join('')}</ul>
     <div class="cta-row">
+      <a class="btn btn--gold" href="${home}guests/"><span>${t.g.all.replace('{n}', GUESTS.length)}</span>${I.arrow}</a>
       <a class="btn btn--ghost" href="${FB}" target="_blank" rel="noopener">${I.fb}<span>${t.revFb}</span></a>
     </div>
   </div>
@@ -440,6 +436,37 @@ ${bookSection(lang, x.formTo, x.formFrom)}
   <div class="wrap">
     <h2>${t.r.other}</h2>
     ${routeLinks(lang, home, route.slug)}
+  </div>
+</section>
+
+${tail({ lang, base, home, book, payload: formPayload(t) })}`;
+}
+
+// ---------- guests gallery: /guests/, /ru/guests/, /th/guests/
+function guestsPage(lang, path) {
+  const t = T[lang], base = path ? '../../' : '../', home = '../', book = wa(t.waText);
+  const url = SITE + path + 'guests/';
+  const alts = LANGS.map(([l, lp]) => [l, SITE + lp + 'guests/']);
+  const ld = { '@context': 'https://schema.org', '@graph': [bizNode(t),
+    { '@type': 'ImageGallery', '@id': url + '#gallery', url, name: `${t.g.title} — Somwang On Tour`, description: t.g.lead, inLanguage: lang, about: { '@id': BIZ },
+      image: GUESTS.map((g) => ({ '@type': 'ImageObject', contentUrl: `${SITE}img/guests/${g.f}-1280.webp`, thumbnailUrl: `${SITE}img/guests/${g.f}-480.webp`, caption: t.g.alt[g.k] })) },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.r.home, item: SITE + path }, { '@type': 'ListItem', position: 2, name: t.g.title, item: url }] }] };
+  return `${head({ lang, url, alts, base, title: `${t.g.title} — ${GUESTS.length} | Somwang On Tour`, desc: t.g.lead, ld })}
+${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'guests/']), book })}
+
+<main id="main">
+<section class="hero hero--route">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="${home}">${t.r.home}</a><span aria-hidden="true">›</span><span>${t.g.title}</span></nav>
+    <p class="kicker">${t.revKicker} · ${GUESTS.length}</p>
+    <h1>${t.g.title}</h1>
+    <p class="lead">${t.g.lead}</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="gal" data-close="${esc(t.g.close)}" data-prev="${esc(t.g.prev)}" data-next="${esc(t.g.next)}">${GUESTS.map((g, i) => `<a href="${base}img/guests/${g.f}-1280.webp"><img src="${base}img/guests/${g.f}-480.webp" alt="${esc(t.g.alt[g.k])}" width="${g.w}" height="${g.h}" ${i < 6 ? 'decoding="async"' : 'loading="lazy" decoding="async"'}></a>`).join('')}</div>
   </div>
 </section>
 
@@ -564,6 +591,7 @@ const llms = `# Somwang On Tour — Mr. Som (private driver in Bangkok, Thailand
 - Email: ${EMAIL}
 - LINE: ${LINE}
 - Facebook: ${FB}
+- Guest photo gallery: ${SITE}guests/
 - Website: ${SITE} (English), ${SITE}ru/ (Russian), ${SITE}th/ (Thai)
 - Airports served: Suvarnabhumi (BKK), Don Mueang (DMK), U-Tapao (UTP), others on request
 - Pricing: a fixed price is agreed in chat before the trip; ask for a quote for your route
@@ -601,7 +629,7 @@ const bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-Se
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\n${bots.map((b) => `User-agent: ${b}\nAllow: /`).join('\n\n')}\n\nSitemap: ${SITE}sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);
 const smUrl = (suffix) => LANGS.map(([, p]) => `<url><loc>${SITE + p + suffix}</loc><lastmod>${today}</lastmod>${LANGS.map(([l2, p2]) => `<xhtml:link rel="alternate" hreflang="${l2}" href="${SITE + p2 + suffix}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE + suffix}"/></url>`).join('\n');
-writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ALLR.map((r) => smUrl(r.slug + '/')), ...(POSTS.length ? [smUrl('blog/'), ...POSTS.map((p) => smUrl('blog/' + p.slug + '/'))] : [])].join('\n')}\n</urlset>\n`);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ALLR.map((r) => smUrl(r.slug + '/')), ...(GUESTS.length ? [smUrl('guests/')] : []), ...(POSTS.length ? [smUrl('blog/'), ...POSTS.map((p) => smUrl('blog/' + p.slug + '/'))] : [])].join('\n')}\n</urlset>\n`);
 writeFileSync('.nojekyll', '');
 writeFileSync('404.html', notFound());
 
@@ -610,6 +638,7 @@ for (const [lang, path] of LANGS) {
   const html = page(lang, path);
   writeFileSync(path + 'index.html', html);
   console.log(lang, (Buffer.byteLength(html) / 1024).toFixed(1) + ' KB');
+  if (GUESTS.length) { mkdirSync(path + 'guests', { recursive: true }); writeFileSync(path + 'guests/index.html', guestsPage(lang, path)); }
   if (POSTS.length) {
     mkdirSync(path + 'blog', { recursive: true });
     writeFileSync(path + 'blog/index.html', blogIndex(lang, path));

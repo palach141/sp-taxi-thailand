@@ -285,6 +285,20 @@
    "by": "Somwang On Tour team",
    "faq": "Quick questions",
    "cta": "Planning this trip? Tell Mr. Som your dates and he will suggest the car and the timing."
+  },
+  "g": {
+   "title": "Guests of Mr. Som",
+   "lead": "Real photos from trips with our guests: airport pickups, days on the road and places we visited together across Thailand.",
+   "all": "All {n} photos",
+   "alt": {
+    "airport": "Guests of Mr. Som at the airport pickup",
+    "car": "Guests in the car on a trip with Mr. Som",
+    "trip": "Guests of Mr. Som on a trip in Thailand",
+    "view": "A place visited on a trip with Mr. Som"
+   },
+   "close": "Close",
+   "prev": "Previous photo",
+   "next": "Next photo"
   }
  },
  "ru": {
@@ -573,6 +587,20 @@
    "by": "Команда Somwang On Tour",
    "faq": "Короткие вопросы",
    "cta": "Планируете такую поездку? Напишите мистеру Сому даты — он подскажет машину и время выезда."
+  },
+  "g": {
+   "title": "Гости мистера Сома",
+   "lead": "Настоящие фото из поездок с нашими гостями: встречи в аэропорту, дни в дороге и места по всему Таиланду, где мы побывали вместе.",
+   "all": "Все {n} фото",
+   "alt": {
+    "airport": "Гости мистера Сома при встрече в аэропорту",
+    "car": "Гости в машине во время поездки с мистером Сомом",
+    "trip": "Гости мистера Сома в поездке по Таиланду",
+    "view": "Место, где мы побывали в поездке с мистером Сомом"
+   },
+   "close": "Закрыть",
+   "prev": "Предыдущее фото",
+   "next": "Следующее фото"
   }
  },
  "th": {
@@ -861,6 +889,20 @@
    "by": "ทีมงาน Somwang On Tour",
    "faq": "คำถามสั้นๆ",
    "cta": "กำลังวางแผนทริปนี้อยู่ใช่ไหม แจ้งวันเดินทางกับ Mr. Som แล้วรับคำแนะนำเรื่องรถและเวลาออกเดินทาง"
+  },
+  "g": {
+   "title": "ลูกค้าของ Mr. Som",
+   "lead": "ภาพจริงจากการเดินทางกับลูกค้าของเรา ทั้งการรับที่สนามบิน ระหว่างทาง และสถานที่ต่างๆ ทั่วไทยที่เราไปด้วยกัน",
+   "all": "ดูทั้งหมด {n} ภาพ",
+   "alt": {
+    "airport": "ลูกค้าของ Mr. Som ขณะรับที่สนามบิน",
+    "car": "ลูกค้าในรถระหว่างเดินทางกับ Mr. Som",
+    "trip": "ลูกค้าของ Mr. Som ระหว่างเที่ยวในประเทศไทย",
+    "view": "สถานที่ที่ไปเที่ยวกับ Mr. Som"
+   },
+   "close": "ปิด",
+   "prev": "ภาพก่อนหน้า",
+   "next": "ภาพถัดไป"
   }
  }
 }
