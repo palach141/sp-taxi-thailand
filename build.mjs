@@ -11,7 +11,9 @@ const FB = 'https://www.facebook.com/Sompobpromdee';
 const EMAIL = 'sompob2108@gmail.com';
 // Review links. Leave a link empty until the profile really exists (an empty link hides its button).
 // Trustpilot, once the business profile is created: tp: 'https://www.trustpilot.com/evaluate/somwangontour.vip'
-const REVIEW = { tp: '', g: '', ta: '' };
+const REVIEW = { tp: 'https://www.trustpilot.com/evaluate/somwangontour.vip', g: '', ta: '' };
+// Trustpilot business unit id, for a TrustBox widget once there are reviews to show
+const TP_UNIT = '6b28c49c89ba15a480002ab0';
 const TP_PAGE = REVIEW.tp ? 'https://www.trustpilot.com/review/somwangontour.vip' : '';
 const DOMAIN = (existsSync('CNAME') ? readFileSync('CNAME', 'utf8').trim() : '');
 const SITE = DOMAIN ? `https://${DOMAIN}/` : 'https://palach141.github.io/sp-taxi-thailand/';
