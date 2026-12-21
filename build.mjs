@@ -172,7 +172,7 @@ const fleetList = (t, base) => `<ul class="fleet">${t.fleet.map((f) => `<li clas
 
 const routeLinks = (lang, home, skip) => { const t = T[lang]; return ALLR.length ? `<ul class="rlinks">${ALLR.filter((r) => r.slug !== skip).map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/"><b>${x.from} → ${x.to}</b><span>≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)}</span>${I.arrow}</a></li>`; }).join('')}</ul>` : ''; };
 
-function tail({ lang, base, home, book, payload }) {
+function tail({ lang, base, home, book, payload, strip = true }) {
   const t = T[lang];
   return `<section class="final">
   <div class="wrap final__in">
@@ -184,7 +184,14 @@ function tail({ lang, base, home, book, payload }) {
 </section>
 </main>
 
-<footer class="foot">
+${strip && REVIEW.tp ? `<aside class="tpstrip">
+  <div class="wrap">
+    <p>${t.rvw.strip}</p>
+    <a class="btn btn--tpo" href="${REVIEW.tp}" target="_blank" rel="noopener">${I.star}<span>${t.rvw.stripBtn}</span></a>
+  </div>
+</aside>
+
+` : ''}<footer class="foot">
   <div class="wrap foot__in">
     <address>${t.footer}</address>
     <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a>${POSTS.length ? ` · <a href="${home}blog/">${t.b.nav}</a>` : ''} · <a href="${home}review/">${t.rvw.btn}</a></p>
@@ -466,7 +473,7 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'revie
     <p class="kicker">${t.revKicker}</p>
     <h1>${t.rvw.title}</h1>
     <p class="lead">${t.rvw.lead}</p>
-    <div class="review__btns">${btns.map(([k, cls]) => `<a class="btn ${cls}" href="${REVIEW[k]}" target="_blank" rel="noopener">${I.star}<span>${t.rvw[k]}</span></a>`).join('')}<a class="btn ${btns.length ? 'btn--ghost btn--light' : 'btn--wa'}" href="${wa(t.rvw.waText)}" target="_blank" rel="noopener">${I.wa}<span>${t.rvw.wa}</span></a></div>
+    <div class="review__btns">${btns.map(([k, cls]) => `<a class="btn ${cls}" href="${REVIEW[k]}" target="_blank" rel="noopener">${I.star}<span>${t.rvw[k]}</span></a>`).join('')}${btns.length ? '' : `<a class="btn btn--wa" href="${wa(t.rvw.waText)}" target="_blank" rel="noopener">${I.wa}<span>${t.rvw.wa}</span></a>`}</div>
     <p class="note">${t.rvw.honest}</p>
   </div>
 </section>
@@ -482,7 +489,7 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'revie
   </div>
 </section>
 
-${tail({ lang, base, home, book, payload: formPayload(t) })}`;
+${tail({ lang, base, home, book, payload: formPayload(t), strip: false })}`;
 }
 
 // ---------- guests gallery: /guests/, /ru/guests/, /th/guests/

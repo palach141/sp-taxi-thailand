@@ -316,7 +316,9 @@
    "btn": "Leave a review",
    "honest": "Please write honestly — good or bad. Real feedback helps us improve.",
    "wa": "Send your review on WhatsApp",
-   "waText": "Hello Mr. Som! Here is my review of the trip:\n"
+   "waText": "Hello Mr. Som! Here is my review of the trip:\n",
+   "strip": "Travelled with Mr. Som? Tell other travellers how it went — one minute on Trustpilot.",
+   "stripBtn": "Review us on Trustpilot"
   }
  },
  "ru": {
@@ -636,7 +638,9 @@
    "btn": "Оставить отзыв",
    "honest": "Пишите честно — и хорошее, и плохое. Настоящие отзывы помогают нам становиться лучше.",
    "wa": "Отправить отзыв в WhatsApp",
-   "waText": "Здравствуйте, мистер Сом! Мой отзыв о поездке:\n"
+   "waText": "Здравствуйте, мистер Сом! Мой отзыв о поездке:\n",
+   "strip": "Ездили с мистером Сомом? Расскажите другим путешественникам, как всё прошло, — одна минута на Trustpilot.",
+   "stripBtn": "Оставить отзыв на Trustpilot"
   }
  },
  "th": {
@@ -956,7 +960,9 @@
    "btn": "เขียนรีวิว",
    "honest": "เขียนตามความจริงได้เลย ทั้งข้อดีและข้อที่ควรปรับปรุง รีวิวจริงช่วยให้เราพัฒนาบริการ",
    "wa": "ส่งรีวิวทาง WhatsApp",
-   "waText": "สวัสดีครับ/ค่ะ Mr. Som นี่คือรีวิวการเดินทางของฉัน:\n"
+   "waText": "สวัสดีครับ/ค่ะ Mr. Som นี่คือรีวิวการเดินทางของฉัน:\n",
+   "strip": "เคยเดินทางกับ Mr. Som ไหม เล่าประสบการณ์ให้นักเดินทางคนอื่นได้ในหนึ่งนาทีบน Trustpilot",
+   "stripBtn": "รีวิวเราบน Trustpilot"
   }
  }
 }
