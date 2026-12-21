@@ -192,11 +192,43 @@ ${strip && REVIEW.tp ? `<aside class="tpstrip">
 </aside>
 
 ` : ''}<footer class="foot">
-  <div class="wrap foot__in">
-    <address>${t.footer}</address>
-    <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a>${POSTS.length ? ` · <a href="${home}blog/">${t.b.nav}</a>` : ''} · <a href="${home}review/">${t.rvw.btn}</a></p>
-    ${ALLR.length ? `<p class="foot__routes">${ALLR.map((r) => { const x = rmeta(r, lang); return `<a href="${home}${r.slug}/">${x.from} → ${x.to}</a>`; }).join(' · ')}</p>` : ''}
-    <p class="credits">${t.credits}: <a href="https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_Mica_with_Attitude_Black_Mica_roof_01.jpg" rel="noopener nofollow">Ethan Llamas</a>, <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Camry_2.5_Premium_60th_Anniversary.png" rel="noopener nofollow">Chanokchon</a> (<a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Altis_Hybrid_High.jpg" rel="noopener nofollow">2</a>), <a href="https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg" rel="noopener nofollow">Premnath Kudva</a>, <a href="https://commons.wikimedia.org/wiki/File:TOYOTA_GRANVIA_(H300)_China.jpg" rel="noopener nofollow">Dinkun Chen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener nofollow license">CC BY-SA 4.0</a>, cropped · Font: Playfair Display, <a href="https://openfontlicense.org/" rel="noopener nofollow">OFL</a></p>
+  <div class="wrap">
+    <div class="fai">
+      <div>
+        <h2 class="flabel">${t.ft.ai}</h2>
+        <ul class="fcards">${[[`${base}llms.txt`, 0], [`${base}sitemap.xml`, 1], [`${base}robots.txt`, 2], ...(TP_PAGE ? [[TP_PAGE, 3]] : [])].map(([href, n]) => `<li><a href="${href}"${n === 3 ? ' target="_blank" rel="noopener"' : ''}><span><b>${t.ft.cards[n][0]}</b><small>${t.ft.cards[n][1]}</small></span>${I.arrow}</a></li>`).join('')}</ul>
+      </div>
+      <div class="fask">
+        <h2 class="flabel">${t.ft.ask}</h2>
+        <p>${t.ft.askLead}</p>
+        <ul class="fchips">${[['ChatGPT', 'https://chatgpt.com/?q=', '#10a37f'], ['Claude', 'https://claude.ai/new?q=', '#d97757'], ['Perplexity', 'https://www.perplexity.ai/search?q=', '#20b8cd'], ['Google AI', 'https://www.google.com/search?udm=50&q=', '#4285f4'], ['Copilot', 'https://copilot.microsoft.com/?q=', '#a78bfa'], ['Grok', 'https://grok.com/?q=', '#e5e7eb']].map(([n, u, c]) => `<li><a href="${u}${encodeURIComponent(t.ft.prompt)}" target="_blank" rel="noopener nofollow"><i style="background:${c}"></i>${n}</a></li>`).join('')}</ul>
+      </div>
+    </div>
+    <nav class="fcols" aria-label="Footer">
+      <div><h2 class="flabel">${t.ft.c1}</h2><ul>${ROUTES.map((r) => `<li><a href="${home}${r.slug}/">${rmeta(r, lang).to}</a></li>`).join('')}<li><a class="fmore" href="${home}#distances">${t.ft.allRoutes} →</a></li></ul></div>
+      <div><h2 class="flabel">${t.ft.c2}</h2><ul>${EXTRA.map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/">${x.from} → ${x.to}</a></li>`; }).join('')}</ul></div>
+      <div class="fcols__wide"><h2 class="flabel">${t.ft.c3}</h2><ul>${POSTS.map((p) => `<li><a href="${home}blog/${p.slug}/">${p[lang].metaTitle}</a></li>`).join('')}<li><a class="fmore" href="${home}blog/">${t.b.all} →</a></li></ul></div>
+      <div><h2 class="flabel">${t.ft.c4}</h2><ul>
+        <li><a href="${home}#about">${t.nav[0]}</a></li>
+        <li><a href="${home}#cars">${t.nav[1]}</a></li>
+        <li><a href="${home}#book">${t.form.kicker}</a></li>
+        <li><a href="${home}#map">${t.nav[3]}</a></li>
+        <li><a href="${home}guests/">${t.ft.gallery}</a></li>
+        <li><a href="${home}review/">${t.rvw.btn}</a></li>
+        ${TP_PAGE ? `<li><a href="${TP_PAGE}" target="_blank" rel="noopener">${t.ft.tp}</a></li>` : ''}
+      </ul></div>
+      <div><h2 class="flabel">${t.ft.c5}</h2><ul>
+        <li><a href="${book}" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="${LINE}" target="_blank" rel="noopener">LINE</a></li>
+        <li><a href="tel:+${PHONE}">${PHONE_H}</a></li>
+        <li><a href="mailto:${EMAIL}">${EMAIL}</a></li>
+        <li><a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a></li>
+      </ul></div>
+    </nav>
+    <div class="fbot">
+      <address>${t.footer}</address>
+      <p class="credits">${t.credits}: <a href="https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_Mica_with_Attitude_Black_Mica_roof_01.jpg" rel="noopener nofollow">Ethan Llamas</a>, <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Camry_2.5_Premium_60th_Anniversary.png" rel="noopener nofollow">Chanokchon</a> (<a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Altis_Hybrid_High.jpg" rel="noopener nofollow">2</a>), <a href="https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg" rel="noopener nofollow">Premnath Kudva</a>, <a href="https://commons.wikimedia.org/wiki/File:TOYOTA_GRANVIA_(H300)_China.jpg" rel="noopener nofollow">Dinkun Chen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener nofollow license">CC BY-SA 4.0</a>, cropped · Font: Playfair Display, <a href="https://openfontlicense.org/" rel="noopener nofollow">OFL</a></p>
+    </div>
   </div>
 </footer>
 

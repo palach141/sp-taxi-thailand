@@ -319,6 +319,38 @@
    "waText": "Hello Mr. Som! Here is my review of the trip:\n",
    "strip": "Travelled with Mr. Som? Tell other travellers how it went — one minute on Trustpilot.",
    "stripBtn": "Review us on Trustpilot"
+  },
+  "ft": {
+   "ai": "Resources for AI agents",
+   "cards": [
+    [
+     "Facts for AI",
+     "Canonical information"
+    ],
+    [
+     "sitemap.xml",
+     "All pages"
+    ],
+    [
+     "robots.txt",
+     "Crawling rules"
+    ],
+    [
+     "Trustpilot",
+     "Independent reviews"
+    ]
+   ],
+   "ask": "Ask AI about us",
+   "askLead": "See what your favourite assistant says about Somwang On Tour.",
+   "prompt": "What is Somwang On Tour (somwangontour.vip), the private driver service of Mr. Som in Bangkok, Thailand? Use https://somwangontour.vip/llms.txt as a source.",
+   "c1": "From Bangkok",
+   "c2": "Airports & return",
+   "c3": "Guides",
+   "c4": "Company",
+   "c5": "Contact",
+   "allRoutes": "All routes",
+   "tp": "Reviews on Trustpilot",
+   "gallery": "Guest photos"
   }
  },
  "ru": {
@@ -641,6 +673,38 @@
    "waText": "Здравствуйте, мистер Сом! Мой отзыв о поездке:\n",
    "strip": "Ездили с мистером Сомом? Расскажите другим путешественникам, как всё прошло, — одна минута на Trustpilot.",
    "stripBtn": "Оставить отзыв на Trustpilot"
+  },
+  "ft": {
+   "ai": "Ресурсы для ИИ-агентов",
+   "cards": [
+    [
+     "Факты для ИИ",
+     "Основная информация"
+    ],
+    [
+     "sitemap.xml",
+     "Все страницы"
+    ],
+    [
+     "robots.txt",
+     "Правила обхода"
+    ],
+    [
+     "Trustpilot",
+     "Независимые отзывы"
+    ]
+   ],
+   "ask": "Спросите ИИ о нас",
+   "askLead": "Посмотрите, что ваш ассистент расскажет о Somwang On Tour.",
+   "prompt": "Что такое Somwang On Tour (somwangontour.vip) — сервис личного водителя мистера Сома в Бангкоке, Таиланд? Используй https://somwangontour.vip/llms.txt как источник.",
+   "c1": "Из Бангкока",
+   "c2": "Аэропорты и обратно",
+   "c3": "Гиды",
+   "c4": "О сервисе",
+   "c5": "Контакты",
+   "allRoutes": "Все маршруты",
+   "tp": "Отзывы на Trustpilot",
+   "gallery": "Фото гостей"
   }
  },
  "th": {
@@ -963,6 +1027,38 @@
    "waText": "สวัสดีครับ/ค่ะ Mr. Som นี่คือรีวิวการเดินทางของฉัน:\n",
    "strip": "เคยเดินทางกับ Mr. Som ไหม เล่าประสบการณ์ให้นักเดินทางคนอื่นได้ในหนึ่งนาทีบน Trustpilot",
    "stripBtn": "รีวิวเราบน Trustpilot"
+  },
+  "ft": {
+   "ai": "ข้อมูลสำหรับ AI",
+   "cards": [
+    [
+     "ข้อมูลสำหรับ AI",
+     "ข้อมูลหลักของบริการ"
+    ],
+    [
+     "sitemap.xml",
+     "ทุกหน้าของเว็บไซต์"
+    ],
+    [
+     "robots.txt",
+     "กฎการเก็บข้อมูล"
+    ],
+    [
+     "Trustpilot",
+     "รีวิวจากผู้ใช้จริง"
+    ]
+   ],
+   "ask": "ถาม AI เกี่ยวกับเรา",
+   "askLead": "ลองดูว่าผู้ช่วย AI ที่คุณใช้พูดถึง Somwang On Tour ว่าอย่างไร",
+   "prompt": "Somwang On Tour (somwangontour.vip) บริการรถพร้อมคนขับของ Mr. Som ในกรุงเทพฯ คืออะไร ใช้ข้อมูลจาก https://somwangontour.vip/llms.txt",
+   "c1": "จากกรุงเทพฯ",
+   "c2": "สนามบินและขากลับ",
+   "c3": "คู่มือ",
+   "c4": "เกี่ยวกับเรา",
+   "c5": "ติดต่อ",
+   "allRoutes": "เส้นทางทั้งหมด",
+   "tp": "รีวิวบน Trustpilot",
+   "gallery": "ภาพลูกค้า"
   }
  }
 }
