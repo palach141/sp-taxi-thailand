@@ -57,6 +57,16 @@ if(gal){
   };
   links.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();open(i)})});
 }
+// share bars
+d.querySelectorAll('.share').forEach(function(bar){
+  var url=bar.dataset.url,copy=bar.querySelector('.share__copy'),nat=bar.querySelector('.share__native'),label=copy.textContent;
+  copy.addEventListener('click',function(){
+    var done=function(){copy.textContent=copy.dataset.done;setTimeout(function(){copy.textContent=label},2000)};
+    var old=function(){var t=d.createElement('textarea');t.value=url;t.style.position='fixed';t.style.opacity='0';d.body.appendChild(t);t.select();var ok=false;try{ok=d.execCommand('copy')}catch(e){}t.remove();if(ok)done()};
+    if(navigator.clipboard){navigator.clipboard.writeText(url).then(done,old)}else{old()}
+  });
+  if(navigator.share){nat.hidden=false;nat.addEventListener('click',function(){navigator.share({title:bar.dataset.title,url:url}).catch(function(){})})}
+});
 // soft reveal
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
   d.documentElement.classList.add('js-rv');

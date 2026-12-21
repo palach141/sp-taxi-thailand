@@ -290,7 +290,8 @@
    "plan": "Your plan",
    "limits": "What this guide cannot tell you",
    "sources": "Sources",
-   "checked": "Sources checked on"
+   "checked": "Sources checked on",
+   "author": "Mr. Som's private-driver team in Bangkok. This guide is compiled from the official and published sources listed below."
   },
   "g": {
    "title": "Guests of Mr. Som",
@@ -361,7 +362,29 @@
   "destKicker": "Popular routes",
   "destTitle": "Where do you want to go?",
   "destMore": "Airport and return transfers",
-  "skip": "Skip to content"
+  "skip": "Skip to content",
+  "au": {
+   "nav": "About the author",
+   "role": "Private-driver team in Bangkok, led by Mr. Som",
+   "title": "Mr. Som and Somwang On Tour",
+   "lead": "Who is behind these guides and how they are put together.",
+   "p1": "Somwang On Tour is the private-driver service of Sompob Promdee, known to guests as Mr. Som. He and his team are based in Bangkok and drive travellers from the airports to beaches, parks and old capitals across Thailand, 24 hours a day.",
+   "howTitle": "How our guides are made",
+   "how": [
+    "The Somwang On Tour team compiles each guide from official sites and published sources.",
+    "Long guides list their sources at the end, with the date they were checked.",
+    "Timetables, opening hours and fees change, so the guides point you to the official source instead of quoting them.",
+    "A guide is not a promise about road conditions on your day: ask before you travel."
+   ],
+   "fixTitle": "Spotted something out of date?",
+   "fix": "Tell us and we will correct it.",
+   "latest": "Latest guides",
+   "share": "Share",
+   "copy": "Copy link",
+   "copied": "Link copied",
+   "about": "About the author",
+   "more": "More"
+  }
  },
  "ru": {
   "htmlLang": "ru",
@@ -654,7 +677,8 @@
    "plan": "Ваш план",
    "limits": "Чего этот гид не скажет",
    "sources": "Источники",
-   "checked": "Источники проверены"
+   "checked": "Источники проверены",
+   "author": "Команда личного водителя мистера Сома в Бангкоке. Гид составлен по официальным и опубликованным источникам из списка ниже."
   },
   "g": {
    "title": "Гости мистера Сома",
@@ -725,7 +749,29 @@
   "destKicker": "Популярные маршруты",
   "destTitle": "Куда хотите поехать?",
   "destMore": "Трансферы из аэропортов и обратно",
-  "skip": "Перейти к содержанию"
+  "skip": "Перейти к содержанию",
+  "au": {
+   "nav": "Об авторе",
+   "role": "Команда личных водителей в Бангкоке под руководством мистера Сома",
+   "title": "Мистер Сом и Somwang On Tour",
+   "lead": "Кто стоит за этими гидами и как они составляются.",
+   "p1": "Somwang On Tour — сервис личного водителя Сомпоба Промди, гости зовут его мистер Сом. Он и его команда работают в Бангкоке и круглосуточно возят путешественников из аэропортов на пляжи, в национальные парки и древние столицы Таиланда.",
+   "howTitle": "Как составляются гиды",
+   "how": [
+    "Команда Somwang On Tour собирает каждый гид по официальным сайтам и опубликованным источникам.",
+    "В конце больших гидов указаны источники и дата проверки.",
+    "Расписания, часы работы и сборы меняются, поэтому гиды отсылают к официальному источнику, а не называют цифры.",
+    "Гид не гарантирует обстановку на дороге в ваш день: уточняйте перед поездкой."
+   ],
+   "fixTitle": "Заметили устаревшее?",
+   "fix": "Напишите нам, и мы исправим.",
+   "latest": "Свежие гиды",
+   "share": "Поделиться",
+   "copy": "Скопировать ссылку",
+   "copied": "Ссылка скопирована",
+   "about": "Об авторе",
+   "more": "Подробнее"
+  }
  },
  "th": {
   "htmlLang": "th",
@@ -1018,7 +1064,8 @@
    "plan": "แผนของคุณ",
    "limits": "สิ่งที่คู่มือนี้บอกไม่ได้",
    "sources": "แหล่งข้อมูล",
-   "checked": "ตรวจสอบแหล่งข้อมูลเมื่อ"
+   "checked": "ตรวจสอบแหล่งข้อมูลเมื่อ",
+   "author": "ทีมคนขับรถส่วนตัวของ Mr. Som ในกรุงเทพฯ คู่มือนี้เรียบเรียงจากแหล่งข้อมูลทางการและที่เผยแพร่ตามรายการด้านล่าง"
   },
   "g": {
    "title": "ลูกค้าของ Mr. Som",
@@ -1089,6 +1136,28 @@
   "destKicker": "เส้นทางยอดนิยม",
   "destTitle": "อยากไปที่ไหน",
   "destMore": "รับส่งสนามบินและขากลับ",
-  "skip": "ข้ามไปยังเนื้อหา"
+  "skip": "ข้ามไปยังเนื้อหา",
+  "au": {
+   "nav": "เกี่ยวกับผู้เขียน",
+   "role": "ทีมคนขับรถส่วนตัวในกรุงเทพฯ นำโดย Mr. Som",
+   "title": "Mr. Som และ Somwang On Tour",
+   "lead": "ใครอยู่เบื้องหลังคู่มือเหล่านี้ และเรียบเรียงอย่างไร",
+   "p1": "Somwang On Tour คือบริการรถพร้อมคนขับของ Sompob Promdee ที่ลูกค้าเรียกว่า Mr. Som ทีมงานอยู่ในกรุงเทพฯ และรับส่งนักเดินทางจากสนามบินไปยังทะเล อุทยาน และเมืองเก่าทั่วประเทศไทยตลอด 24 ชั่วโมง",
+   "howTitle": "คู่มือของเราจัดทำอย่างไร",
+   "how": [
+    "ทีม Somwang On Tour เรียบเรียงคู่มือแต่ละเรื่องจากเว็บไซต์ทางการและแหล่งข้อมูลที่เผยแพร่",
+    "คู่มือฉบับยาวมีรายการแหล่งข้อมูลและวันที่ตรวจสอบไว้ท้ายเรื่อง",
+    "ตารางเวลา เวลาเปิดปิด และค่าธรรมเนียมเปลี่ยนแปลงได้ คู่มือจึงแนะนำให้ตรวจสอบกับแหล่งทางการ",
+    "คู่มือไม่ได้รับประกันสภาพถนนในวันเดินทาง ควรสอบถามก่อนออกเดินทาง"
+   ],
+   "fixTitle": "พบข้อมูลที่ล้าสมัย?",
+   "fix": "แจ้งเราได้ แล้วเราจะแก้ไข",
+   "latest": "คู่มือล่าสุด",
+   "share": "แชร์",
+   "copy": "คัดลอกลิงก์",
+   "copied": "คัดลอกแล้ว",
+   "about": "เกี่ยวกับผู้เขียน",
+   "more": "อ่านเพิ่มเติม"
+  }
  }
 }
