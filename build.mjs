@@ -112,12 +112,13 @@ ${alts.map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${u}">`).joi
 `}<meta property="og:type" content="website"><meta property="og:site_name" content="Somwang On Tour — Mr. Som"><meta property="og:locale" content="${{ en: 'en_US', ru: 'ru_RU', th: 'th_TH' }[lang]}"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}${og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${url}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23e3b04b'/%3E%3Ccircle cx='20' cy='20' r='16' fill='none' stroke='%230f2a23' stroke-width='1.4'/%3E%3Ctext x='20' y='27.5' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%230f2a23'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="${base}favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="${base}img/icon-180.png">
 ${fontPre}${preload}<style>${fontCss(base)}${css}</style>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ''}
 </head>
 <body class="l-${lang}">
-<a class="skip" href="#main">Skip</a>`;
+<a class="skip" href="#main">${t.skip}</a>`;
 }
 
 function header({ lang, base, home, alts, book }) {
@@ -244,6 +245,22 @@ ${strip && REVIEW.tp ? `<aside class="tpstrip">
 
 const formPayload = (t) => ({ wa: `https://wa.me/${PHONE}?text=`, waText: t.waText, f: { from: t.form.from, to: t.form.to, date: t.form.date, car: t.form.car, pax: t.form.pax, bags: t.form.bags, note: t.form.note, msgHead: t.form.msgHead } });
 
+// ---------- destination photo cards (home)
+function destSection(lang, base, home) {
+  const t = T[lang];
+  const cards = [...ROUTES, ...EXTRA.filter((r) => r.slug === 'suvarnabhumi-airport-to-bangkok')].filter((r) => RPHOTO[rmeta(r, lang).photo]);
+  const rest = EXTRA.filter((r) => r.slug !== 'suvarnabhumi-airport-to-bangkok');
+  if (!cards.length) return '';
+  return `<section id="routes" class="sec dest">
+  <div class="wrap">
+    <p class="kicker">${t.destKicker}</p>
+    <h2>${t.destTitle}</h2>
+    <ul class="dest__grid">${cards.map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/"><img src="${base}img/route-${x.photo}-760.webp" alt="${esc(RPHOTO[x.photo].alt[lang])}" loading="lazy" decoding="async" width="760" height="507"><span class="dest__txt"><small>${x.from} →</small><b>${x.to}</b><i>≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)}</i></span></a></li>`; }).join('')}</ul>
+    ${rest.length ? `<p class="dest__more"><b>${t.destMore}:</b> ${rest.map((r) => { const x = rmeta(r, lang); return `<a href="${home}${r.slug}/">${x.from} → ${x.to}</a>`; }).join('')}</p>` : ''}
+  </div>
+</section>`;
+}
+
 // ---------- home page
 function page(lang, path) {
   const t = T[lang];
@@ -294,6 +311,8 @@ ${header({ lang, base, home: null, alts: LANGS.map(([l, p]) => [l, base + p || '
   </div>
   <div class="wrap"><ul class="chips">${t.chips.map((c) => `<li>${c}</li>`).join('')}</ul></div>
 </section>
+
+${destSection(lang, base, home)}
 
 <section id="about" class="sec about rv">
   <div class="wrap about__in">
@@ -346,11 +365,15 @@ ${bookSection(lang)}
     <p class="kicker">${t.distKicker}</p>
     <h2>${t.distTitle}</h2>
     <p>${t.distLead}</p>
-    <div class="ticket"><table>
+    ${(() => {
+      const rows = MAP.places.filter((p) => p.id !== 'bangkok').sort((a, b) => a.km - b.km);
+      const half = Math.ceil(rows.length / 2);
+      const tbl = (part, cls) => `<div class="ticket${cls}"><table>
       <thead><tr><th scope="col">${t.distCols[0]}</th><th scope="col" class="num">${t.distCols[1]}</th><th scope="col" class="num">${t.distCols[2]}</th></tr></thead>
-      <tbody>${MAP.places.filter((p) => p.id !== 'bangkok').sort((a, b) => a.km - b.km).map((p) => { const r = routeFor(p.id); return `<tr><th scope="row">${r ? `<a href="${home}${r.slug}/">${p.name[lang]}</a>` : p.name[lang]}</th><td class="num">≈ ${p.km} ${t.km}</td><td class="num">≈ ${hrs(p.hours, lang)} ${t.h}</td></tr>`; }).join('')}</tbody>
-    </table></div>
-    ${ALLR.length ? `<h3 class="rl-title">${t.r.popular}</h3>${routeLinks(lang, home)}` : ''}
+      <tbody>${part.map((p) => { const r = routeFor(p.id); return `<tr><th scope="row">${r ? `<a href="${home}${r.slug}/">${p.name[lang]}</a>` : p.name[lang]}</th><td class="num">≈ ${p.km} ${t.km}</td><td class="num">≈ ${dur(p.hours, lang)}</td></tr>`; }).join('')}</tbody>
+    </table></div>`;
+      return `<div class="dist__grid">${tbl(rows.slice(0, half), '')}${tbl(rows.slice(half), ' ticket--2')}</div>`;
+    })()}
   </div>
 </section>
 

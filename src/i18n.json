@@ -2,7 +2,7 @@
  "en": {
   "htmlLang": "en",
   "title": "Somwang On Tour — Private Driver in Bangkok & Thailand | Mr. Som",
-  "metaDesc": "Mr. Som (Sompob Promdee) is a private driver in Bangkok. Airport transfers from Suvarnabhumi and Don Mueang, trips to Pattaya, Hua Hin, Khao Yai and anywhere in Thailand. Sedan, SUV or VIP van, 24/7. Book on WhatsApp +66 98 826 9957.",
+  "metaDesc": "Mr. Som is a private driver in Bangkok: airport transfers from Suvarnabhumi and Don Mueang, trips to Pattaya, Hua Hin, Khao Yai and all Thailand. 24/7.",
   "waText": "Hello Mr. Som! I'd like to book a ride.\nFrom: \nTo: \nDate & time: \nPassengers / bags: ",
   "nav": [
    "About",
@@ -351,12 +351,16 @@
    "allRoutes": "All routes",
    "tp": "Reviews on Trustpilot",
    "gallery": "Guest photos"
-  }
+  },
+  "destKicker": "Popular routes",
+  "destTitle": "Where do you want to go?",
+  "destMore": "Airport and return transfers",
+  "skip": "Skip to content"
  },
  "ru": {
   "htmlLang": "ru",
-  "title": "Somwang On Tour — личный водитель в Бангкоке и по Таиланду | мистер Сом",
-  "metaDesc": "Мистер Сом (Сомпоб Промди) — личный водитель в Бангкоке. Трансферы из аэропортов Суварнабхуми и Донмыанг, поездки в Паттайю, Хуахин, Кхао Яй и по всему Таиланду. Седан, внедорожник или VIP-минивэн, 24/7. WhatsApp +66 98 826 9957.",
+  "title": "Somwang On Tour — личный водитель в Бангкоке | мистер Сом",
+  "metaDesc": "Мистер Сом — личный водитель в Бангкоке: трансферы из Суварнабхуми и Донмыанга, Паттайя, Хуахин, Кхао Яй и весь Таиланд. Круглосуточно.",
   "waText": "Здравствуйте, мистер Сом! Хочу заказать поездку.\nОткуда: \nКуда: \nДата и время: \nПассажиров / чемоданов: ",
   "nav": [
    "О водителе",
@@ -705,12 +709,16 @@
    "allRoutes": "Все маршруты",
    "tp": "Отзывы на Trustpilot",
    "gallery": "Фото гостей"
-  }
+  },
+  "destKicker": "Популярные маршруты",
+  "destTitle": "Куда хотите поехать?",
+  "destMore": "Трансферы из аэропортов и обратно",
+  "skip": "Перейти к содержанию"
  },
  "th": {
   "htmlLang": "th",
   "title": "Somwang On Tour — รถเหมาพร้อมคนขับ กรุงเทพฯ และทั่วไทย | Mr. Som",
-  "metaDesc": "Mr. Som (Sompob Promdee) รถเหมาพร้อมคนขับในกรุงเทพฯ รับส่งสนามบินสุวรรณภูมิ ดอนเมือง ไปพัทยา หัวหิน เขาใหญ่ และทุกจังหวัดทั่วไทย รถเก๋ง SUV หรือรถตู้ VIP บริการ 24 ชม. WhatsApp +66 98 826 9957",
+  "metaDesc": "Mr. Som รถเหมาพร้อมคนขับในกรุงเทพฯ รับส่งสนามบินสุวรรณภูมิ ดอนเมือง ไปพัทยา หัวหิน เขาใหญ่ และทั่วไทย บริการ 24 ชม. จองทาง WhatsApp",
   "waText": "สวัสดีครับ/ค่ะ Mr. Som ต้องการจองรถ\nรับที่: \nส่งที่: \nวันและเวลา: \nจำนวนผู้โดยสาร / กระเป๋า: ",
   "nav": [
    "เกี่ยวกับเรา",
@@ -1059,6 +1067,10 @@
    "allRoutes": "เส้นทางทั้งหมด",
    "tp": "รีวิวบน Trustpilot",
    "gallery": "ภาพลูกค้า"
-  }
+  },
+  "destKicker": "เส้นทางยอดนิยม",
+  "destTitle": "อยากไปที่ไหน",
+  "destMore": "รับส่งสนามบินและขากลับ",
+  "skip": "ข้ามไปยังเนื้อหา"
  }
 }
