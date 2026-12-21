@@ -284,7 +284,13 @@
    "homeTitle": "From the blog",
    "by": "Somwang On Tour team",
    "faq": "Quick questions",
-   "cta": "Planning this trip? Tell Mr. Som your dates and he will suggest the car and the timing."
+   "cta": "Planning this trip? Tell Mr. Som your dates and he will suggest the car and the timing.",
+   "toc": "On this page",
+   "scen": "Three example situations",
+   "plan": "Your plan",
+   "limits": "What this guide cannot tell you",
+   "sources": "Sources",
+   "checked": "Sources checked on"
   },
   "g": {
    "title": "Guests of Mr. Som",
@@ -642,7 +648,13 @@
    "homeTitle": "Из блога",
    "by": "Команда Somwang On Tour",
    "faq": "Короткие вопросы",
-   "cta": "Планируете такую поездку? Напишите мистеру Сому даты — он подскажет машину и время выезда."
+   "cta": "Планируете такую поездку? Напишите мистеру Сому даты — он подскажет машину и время выезда.",
+   "toc": "Содержание",
+   "scen": "Три примера",
+   "plan": "Ваш план",
+   "limits": "Чего этот гид не скажет",
+   "sources": "Источники",
+   "checked": "Источники проверены"
   },
   "g": {
    "title": "Гости мистера Сома",
@@ -1000,7 +1012,13 @@
    "homeTitle": "จากบล็อก",
    "by": "ทีมงาน Somwang On Tour",
    "faq": "คำถามสั้นๆ",
-   "cta": "กำลังวางแผนทริปนี้อยู่ใช่ไหม แจ้งวันเดินทางกับ Mr. Som แล้วรับคำแนะนำเรื่องรถและเวลาออกเดินทาง"
+   "cta": "กำลังวางแผนทริปนี้อยู่ใช่ไหม แจ้งวันเดินทางกับ Mr. Som แล้วรับคำแนะนำเรื่องรถและเวลาออกเดินทาง",
+   "toc": "สารบัญ",
+   "scen": "ตัวอย่างสามสถานการณ์",
+   "plan": "แผนของคุณ",
+   "limits": "สิ่งที่คู่มือนี้บอกไม่ได้",
+   "sources": "แหล่งข้อมูล",
+   "checked": "ตรวจสอบแหล่งข้อมูลเมื่อ"
   },
   "g": {
    "title": "ลูกค้าของ Mr. Som",

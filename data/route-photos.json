@@ -124,5 +124,47 @@
     "w": 1400,
     "h": 934,
     "focusY": 55
+  },
+  "airport": {
+    "author": "Supanut Arunoprayote",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Suvarnabhumi_Airport_Terminal_C_interior_(I).jpg",
+    "alt": {
+      "en": "The vaulted steel-and-glass concourse of Suvarnabhumi Airport in Bangkok",
+      "ru": "Сводчатый терминал из стали и стекла в аэропорту Суварнабхуми в Бангкоке",
+      "th": "อาคารผู้โดยสารโครงเหล็กและกระจกของท่าอากาศยานสุวรรณภูมิ"
+    },
+    "w": 1400,
+    "h": 942,
+    "focusY": 50
+  },
+  "night": {
+    "author": "aotaro from Yokohama, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Highway_interchange_at_night_(35517755855).jpg",
+    "alt": {
+      "en": "Bangkok expressway interchange glowing at night with the city skyline",
+      "ru": "Ночная развязка скоростных дорог Бангкока и огни города",
+      "th": "ทางด่วนต่างระดับในกรุงเทพฯ ยามค่ำคืนพร้อมแสงไฟเมือง"
+    },
+    "w": 1400,
+    "h": 788,
+    "focusY": 60
+  },
+  "palace": {
+    "author": "Nawit science",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_Buddha.jpg",
+    "alt": {
+      "en": "Wat Phra Kaew and the Grand Palace walls reflected in a puddle in Bangkok",
+      "ru": "Ват Пхра Кео и стены Большого дворца в Бангкоке с отражением в луже",
+      "th": "วัดพระแก้วและกำแพงพระบรมมหาราชวังสะท้อนบนผิวน้ำ"
+    },
+    "w": 1400,
+    "h": 935,
+    "focusY": 45
   }
 }
