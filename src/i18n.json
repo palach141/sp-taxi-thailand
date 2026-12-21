@@ -299,6 +299,24 @@
    "close": "Close",
    "prev": "Previous photo",
    "next": "Next photo"
+  },
+  "rvw": {
+   "title": "How was your trip with Mr. Som?",
+   "lead": "Your review takes one minute and helps other travellers choose a driver they can trust.",
+   "tp": "Write a review on Trustpilot",
+   "g": "Write a review on Google",
+   "ta": "Write a review on Tripadvisor",
+   "tipsTitle": "Not sure what to write?",
+   "tips": [
+    "Where you travelled and when",
+    "How the pickup and the drive went",
+    "Whether you would recommend Mr. Som to a friend"
+   ],
+   "thanks": "Thank you for travelling with Somwang On Tour.",
+   "btn": "Leave a review",
+   "honest": "Please write honestly — good or bad. Real feedback helps us improve.",
+   "wa": "Send your review on WhatsApp",
+   "waText": "Hello Mr. Som! Here is my review of the trip:\n"
   }
  },
  "ru": {
@@ -601,6 +619,24 @@
    "close": "Закрыть",
    "prev": "Предыдущее фото",
    "next": "Следующее фото"
+  },
+  "rvw": {
+   "title": "Как прошла поездка с мистером Сомом?",
+   "lead": "Отзыв займёт минуту и поможет другим путешественникам выбрать водителя, которому можно доверять.",
+   "tp": "Написать отзыв на Trustpilot",
+   "g": "Написать отзыв в Google",
+   "ta": "Написать отзыв на Tripadvisor",
+   "tipsTitle": "Не знаете, что написать?",
+   "tips": [
+    "Куда и когда вы ездили",
+    "Как прошли встреча и дорога",
+    "Посоветуете ли вы мистера Сома друзьям"
+   ],
+   "thanks": "Спасибо, что путешествовали с Somwang On Tour.",
+   "btn": "Оставить отзыв",
+   "honest": "Пишите честно — и хорошее, и плохое. Настоящие отзывы помогают нам становиться лучше.",
+   "wa": "Отправить отзыв в WhatsApp",
+   "waText": "Здравствуйте, мистер Сом! Мой отзыв о поездке:\n"
   }
  },
  "th": {
@@ -903,6 +939,24 @@
    "close": "ปิด",
    "prev": "ภาพก่อนหน้า",
    "next": "ภาพถัดไป"
+  },
+  "rvw": {
+   "title": "การเดินทางกับ Mr. Som เป็นอย่างไรบ้าง",
+   "lead": "การเขียนรีวิวใช้เวลาเพียงหนึ่งนาที และช่วยให้นักเดินทางคนอื่นเลือกคนขับที่ไว้ใจได้",
+   "tp": "เขียนรีวิวบน Trustpilot",
+   "g": "เขียนรีวิวบน Google",
+   "ta": "เขียนรีวิวบน Tripadvisor",
+   "tipsTitle": "ไม่รู้จะเขียนอะไรดี",
+   "tips": [
+    "เดินทางไปที่ไหนและเมื่อไร",
+    "การรับและการเดินทางเป็นอย่างไร",
+    "จะแนะนำ Mr. Som ให้เพื่อนหรือไม่"
+   ],
+   "thanks": "ขอบคุณที่เดินทางกับ Somwang On Tour",
+   "btn": "เขียนรีวิว",
+   "honest": "เขียนตามความจริงได้เลย ทั้งข้อดีและข้อที่ควรปรับปรุง รีวิวจริงช่วยให้เราพัฒนาบริการ",
+   "wa": "ส่งรีวิวทาง WhatsApp",
+   "waText": "สวัสดีครับ/ค่ะ Mr. Som นี่คือรีวิวการเดินทางของฉัน:\n"
   }
  }
 }

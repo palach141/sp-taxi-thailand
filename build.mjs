@@ -9,6 +9,10 @@ const PHONE_H = '+66 98 826 9957';
 const LINE = 'https://line.me/ti/p/P3WwRhX7dP';
 const FB = 'https://www.facebook.com/Sompobpromdee';
 const EMAIL = 'sompob2108@gmail.com';
+// Review links. Leave a link empty until the profile really exists (an empty link hides its button).
+// Trustpilot, once the business profile is created: tp: 'https://www.trustpilot.com/evaluate/somwangontour.vip'
+const REVIEW = { tp: '', g: '', ta: '' };
+const TP_PAGE = REVIEW.tp ? 'https://www.trustpilot.com/review/somwangontour.vip' : '';
 const DOMAIN = (existsSync('CNAME') ? readFileSync('CNAME', 'utf8').trim() : '');
 const SITE = DOMAIN ? `https://${DOMAIN}/` : 'https://palach141.github.io/sp-taxi-thailand/';
 const LANGS = [['en', ''], ['ru', 'ru/'], ['th', 'th/']];
@@ -57,6 +61,7 @@ const I = {
   phone: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h3.5l1.7 4.4-2.2 1.4a11 11 0 0 0 7.2 7.2l1.4-2.2L21 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>',
   line: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 4 3.5 7.3 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6A7.3 7.3 0 0 0 22 11c0-4.4-4.5-8-10-8Zm-3.8 10.4H6.3a.5.5 0 0 1-.5-.5V9.1a.5.5 0 0 1 1 0v3.3h1.4a.5.5 0 0 1 0 1Zm2-.5a.5.5 0 0 1-1 0V9.1a.5.5 0 0 1 1 0Zm4.6 0a.5.5 0 0 1-.9.3l-1.9-2.6v2.3a.5.5 0 0 1-1 0V9.1a.5.5 0 0 1 .9-.3l1.9 2.6V9.1a.5.5 0 0 1 1 0Zm3.1-2.4a.5.5 0 0 1 0 1h-1.4v.9h1.4a.5.5 0 0 1 0 1h-1.9a.5.5 0 0 1-.5-.5V9.1a.5.5 0 0 1 .5-.5h1.9a.5.5 0 0 1 0 1h-1.4v.9Z"/></svg>',
   fb: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4a20 20 0 0 0-2.2-.1c-2.2 0-3.8 1.3-3.8 3.8v2.4H8v3h2.5V21Z"/></svg>',
+  star: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg>',
   arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M5 12h14m-5-5 5 5-5 5"/></svg>',
 };
 const MARK = '<svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#e3b04b"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="#0f2a23" stroke-width="1.2"/><text x="20" y="27.5" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="700" fill="#0f2a23">S</text><path d="M9 31.5h22" stroke="#0f2a23" stroke-width="1.2" stroke-dasharray="2.5 2"/></svg>';
@@ -81,7 +86,7 @@ const bizNode = (t) => ({ '@type': ['TaxiService', 'LocalBusiness'], '@id': BIZ,
   openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' },
   contactPoint: [{ '@type': 'ContactPoint', contactType: 'reservations', telephone: '+' + PHONE, email: EMAIL, url: 'https://wa.me/' + PHONE, availableLanguage: ['Thai', 'English'], hoursAvailable: 'Mo-Su 00:00-23:59' }],
   founder: { '@id': SOM }, employee: { '@id': SOM },
-  sameAs: [FB, LINE, 'https://sptaxithailand.blogspot.com/', 'https://changthaitransport.simdif.com/'] });
+  sameAs: [FB, LINE, ...(TP_PAGE ? [TP_PAGE] : []), 'https://sptaxithailand.blogspot.com/', 'https://changthaitransport.simdif.com/'] });
 const faqNode = (url, lang, faq) => ({ '@type': 'FAQPage', '@id': url + '#faq', inLanguage: lang, mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 
 // ---------- shared page parts
@@ -179,7 +184,7 @@ function tail({ lang, base, home, book, payload }) {
 <footer class="foot">
   <div class="wrap foot__in">
     <address>${t.footer}</address>
-    <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a>${POSTS.length ? ` · <a href="${home}blog/">${t.b.nav}</a>` : ''}</p>
+    <p><a href="tel:+${PHONE}">${PHONE_H}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="${LINE}" target="_blank" rel="noopener">LINE</a> · <a href="${FB}" target="_blank" rel="noopener">${t.fbLabel}</a>${POSTS.length ? ` · <a href="${home}blog/">${t.b.nav}</a>` : ''} · <a href="${home}review/">${t.rvw.btn}</a></p>
     ${ALLR.length ? `<p class="foot__routes">${ALLR.map((r) => { const x = rmeta(r, lang); return `<a href="${home}${r.slug}/">${x.from} → ${x.to}</a>`; }).join(' · ')}</p>` : ''}
     <p class="credits">${t.credits}: <a href="https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_Mica_with_Attitude_Black_Mica_roof_01.jpg" rel="noopener nofollow">Ethan Llamas</a>, <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Camry_2.5_Premium_60th_Anniversary.png" rel="noopener nofollow">Chanokchon</a> (<a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Altis_Hybrid_High.jpg" rel="noopener nofollow">2</a>), <a href="https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg" rel="noopener nofollow">Premnath Kudva</a>, <a href="https://commons.wikimedia.org/wiki/File:TOYOTA_GRANVIA_(H300)_China.jpg" rel="noopener nofollow">Dinkun Chen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener nofollow license">CC BY-SA 4.0</a>, cropped · Font: Playfair Display, <a href="https://openfontlicense.org/" rel="noopener nofollow">OFL</a></p>
   </div>
@@ -324,6 +329,7 @@ ${bookSection(lang)}
     <ul class="wall">${GUESTS.slice(0, 12).map((g) => `<li><a href="${home}guests/"><img src="${base}img/guests/${g.f}-480.webp" alt="${esc(t.g.alt[g.k])}" loading="lazy" decoding="async" width="480" height="480"></a></li>`).join('')}</ul>
     <div class="cta-row">
       <a class="btn btn--gold" href="${home}guests/"><span>${t.g.all.replace('{n}', GUESTS.length)}</span>${I.arrow}</a>
+      <a class="btn btn--ghost" href="${home}review/">${I.star}<span>${t.rvw.btn}</span></a>
       <a class="btn btn--ghost" href="${FB}" target="_blank" rel="noopener">${I.fb}<span>${t.revFb}</span></a>
     </div>
   </div>
@@ -436,6 +442,40 @@ ${bookSection(lang, x.formTo, x.formFrom)}
   <div class="wrap">
     <h2>${t.r.other}</h2>
     ${routeLinks(lang, home, route.slug)}
+  </div>
+</section>
+
+${tail({ lang, base, home, book, payload: formPayload(t) })}`;
+}
+
+// ---------- leave a review: /review/, /ru/review/, /th/review/ (the link and QR Mr. Som gives to guests)
+function reviewPage(lang, path) {
+  const t = T[lang], base = path ? '../../' : '../', home = '../', book = wa(t.waText);
+  const url = SITE + path + 'review/';
+  const alts = LANGS.map(([l, lp]) => [l, SITE + lp + 'review/']);
+  const btns = [['tp', 'btn--tp'], ['g', 'btn--gold'], ['ta', 'btn--gold']].filter(([k]) => REVIEW[k]);
+  return `${head({ lang, url, alts, base, title: `${t.rvw.btn} — Somwang On Tour`, desc: t.rvw.lead, ld: { '@context': 'https://schema.org', '@graph': [bizNode(t)] } })}
+${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'review/']), book })}
+
+<main id="main">
+<section class="hero hero--route review">
+  <div class="wrap review__in">
+    <p class="kicker">${t.revKicker}</p>
+    <h1>${t.rvw.title}</h1>
+    <p class="lead">${t.rvw.lead}</p>
+    <div class="review__btns">${btns.map(([k, cls]) => `<a class="btn ${cls}" href="${REVIEW[k]}" target="_blank" rel="noopener">${I.star}<span>${t.rvw[k]}</span></a>`).join('')}<a class="btn ${btns.length ? 'btn--ghost btn--light' : 'btn--wa'}" href="${wa(t.rvw.waText)}" target="_blank" rel="noopener">${I.wa}<span>${t.rvw.wa}</span></a></div>
+    <p class="note">${t.rvw.honest}</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap review__tips">
+    <div>
+      <h2>${t.rvw.tipsTitle}</h2>
+      <ul class="rlist">${t.rvw.tips.map((x) => `<li>${x}</li>`).join('')}</ul>
+      <p class="review__thanks">${t.rvw.thanks}</p>
+    </div>
+    <figure class="about__photo"><img src="${base}img/som-480.webp" width="480" height="485" alt="Sompob Promdee (Mr. Som)" loading="lazy" decoding="async"></figure>
   </div>
 </section>
 
@@ -592,6 +632,7 @@ const llms = `# Somwang On Tour — Mr. Som (private driver in Bangkok, Thailand
 - LINE: ${LINE}
 - Facebook: ${FB}
 - Guest photo gallery: ${SITE}guests/
+- Leave a review: ${SITE}review/${TP_PAGE ? ` (Trustpilot: ${TP_PAGE})` : ''}
 - Website: ${SITE} (English), ${SITE}ru/ (Russian), ${SITE}th/ (Thai)
 - Airports served: Suvarnabhumi (BKK), Don Mueang (DMK), U-Tapao (UTP), others on request
 - Pricing: a fixed price is agreed in chat before the trip; ask for a quote for your route
@@ -629,7 +670,7 @@ const bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-Se
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\n${bots.map((b) => `User-agent: ${b}\nAllow: /`).join('\n\n')}\n\nSitemap: ${SITE}sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);
 const smUrl = (suffix) => LANGS.map(([, p]) => `<url><loc>${SITE + p + suffix}</loc><lastmod>${today}</lastmod>${LANGS.map(([l2, p2]) => `<xhtml:link rel="alternate" hreflang="${l2}" href="${SITE + p2 + suffix}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE + suffix}"/></url>`).join('\n');
-writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ALLR.map((r) => smUrl(r.slug + '/')), ...(GUESTS.length ? [smUrl('guests/')] : []), ...(POSTS.length ? [smUrl('blog/'), ...POSTS.map((p) => smUrl('blog/' + p.slug + '/'))] : [])].join('\n')}\n</urlset>\n`);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ALLR.map((r) => smUrl(r.slug + '/')), smUrl('review/'), ...(GUESTS.length ? [smUrl('guests/')] : []), ...(POSTS.length ? [smUrl('blog/'), ...POSTS.map((p) => smUrl('blog/' + p.slug + '/'))] : [])].join('\n')}\n</urlset>\n`);
 writeFileSync('.nojekyll', '');
 writeFileSync('404.html', notFound());
 
@@ -638,6 +679,7 @@ for (const [lang, path] of LANGS) {
   const html = page(lang, path);
   writeFileSync(path + 'index.html', html);
   console.log(lang, (Buffer.byteLength(html) / 1024).toFixed(1) + ' KB');
+  mkdirSync(path + 'review', { recursive: true }); writeFileSync(path + 'review/index.html', reviewPage(lang, path));
   if (GUESTS.length) { mkdirSync(path + 'guests', { recursive: true }); writeFileSync(path + 'guests/index.html', guestsPage(lang, path)); }
   if (POSTS.length) {
     mkdirSync(path + 'blog', { recursive: true });
