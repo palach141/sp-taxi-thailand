@@ -57,6 +57,15 @@ if(gal){
   };
   links.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();open(i)})});
 }
+// long guides: contents open on wide screens, "back to contents" button after scrolling
+var toc=d.querySelector('.toc details'),up=d.querySelector('.totop');
+if(toc){
+  if(innerWidth>=900)toc.open=true;
+  var nav=d.querySelector('.toc');
+  var on=function(){up.classList.toggle('show',nav.getBoundingClientRect().bottom<-300)};
+  addEventListener('scroll',on,{passive:true});on();
+  up.addEventListener('click',function(){toc.open=true});
+}
 // share bars
 d.querySelectorAll('.share').forEach(function(bar){
   var url=bar.dataset.url,copy=bar.querySelector('.share__copy'),nat=bar.querySelector('.share__native'),label=copy.textContent;

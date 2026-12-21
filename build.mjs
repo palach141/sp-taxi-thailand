@@ -716,7 +716,7 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + (post[
   <div class="wrap post">
     ${c.facts ? `<dl class="qf">${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>` : ''}
     <aside class="tk"><h2>${t.b.key}</h2><ul>${c.takeaways.map((x) => `<li>${x}</li>`).join('')}</ul></aside>
-    ${c.sections.length > 5 ? `<nav class="toc" aria-label="${t.b.toc}"><h2>${t.b.toc}</h2><ol>${c.sections.map((x, n) => `<li><a href="#s${n + 1}">${x.h}</a>${x.subsections && x.subsections.length ? `<ul>${x.subsections.map((y, k) => `<li><a href="#s${n + 1}-${k + 1}">${y.h}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ol></nav>` : ''}
+    ${c.sections.length > 5 ? `<nav class="toc" id="contents" aria-label="${t.b.toc}"><details><summary>${t.b.toc}</summary><ol>${c.sections.map((x, n) => `<li><a href="#s${n + 1}">${x.h}</a>${x.subsections && x.subsections.length ? `<ul>${x.subsections.map((y, k) => `<li><a href="#s${n + 1}-${k + 1}">${y.h}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ol></details></nav><a class="totop" href="#contents">↑ ${t.b.toc}</a>` : ''}
     ${c.sections.map((x, n) => `<h2 id="s${n + 1}">${x.h}</h2>${blockHtml(x)}${(x.subsections || []).map((y, k) => `<h3 id="s${n + 1}-${k + 1}">${y.h}</h3>${blockHtml(y)}`).join('')}`).join('\n    ')}
     ${c.scenarios ? `<h2>${t.b.scen}</h2><div class="scen">${c.scenarios.map((x) => `<div><h3>${x.who}</h3><p>${x.plan}</p></div>`).join('')}</div>` : ''}
     ${c.plan ? `<h2>${t.b.plan}</h2><ol class="pl">${c.plan.map((x) => `<li><b>${x.when}</b><p>${x.do}</p></li>`).join('')}</ol>` : ''}

@@ -1,0 +1,1297 @@
+{
+ "posts": [
+  {
+   "slug": "kanchanaburi-day-trip-by-car",
+   "en": {
+    "title": "Bangkok to Kanchanaburi by car: the River Kwai bridge, the Death Railway, Erawan and Hellfire Pass in one day",
+    "metaTitle": "Kanchanaburi day trip by car from Bangkok: full guide",
+    "meta": "Kanchanaburi is about 130 km and 2 hours by car from Bangkok. Bridge, cemeteries and museum in town, then Erawan or Hellfire Pass: routes, timings, rules.",
+    "lead": "Kanchanaburi is about 130 km west of Bangkok, roughly 2 hours by car if you leave early. In one day you can see the Bridge over the River Kwai, a war cemetery and one railway museum in town, then add one outer stop: Erawan waterfalls, roughly an hour north-west, or Hellfire Pass, about 80 km out along Highway 323. Doing both in a day means two long drives in different directions and arriving at the second after its last entry, so pick one. This guide puts the official and secondary sources side by side on distances, death tolls, trail lengths and closures, and says what to plan for where they disagree.",
+    "facts": [
+     [
+      "Distance",
+      "about 130 km from central Bangkok to Kanchanaburi town"
+     ],
+     [
+      "Drive time",
+      "about 2 hours each way; the M81 motorway, open since early 2026, shortens the middle of the route"
+     ],
+     [
+      "Town sights",
+      "bridge, Kanchanaburi War Cemetery and Thailand-Burma Railway Centre within about 3 km of each other"
+     ],
+     [
+      "Outer stop",
+      "Erawan (about an hour, north-west) or Hellfire Pass (about 80 km, about an hour, Highway 323), not both"
+     ],
+     [
+      "Leave Bangkok",
+      "early morning, ideally before 07:00"
+     ]
+    ],
+    "takeaways": [
+     "Plan on about 130 km and about 2 hours from central Bangkok; the new M81 motorway saves time between Bang Yai and Kanchanaburi but not inside the city.",
+     "The bridge, the main war cemetery and the Thailand-Burma Railway Centre fit into about three hours, and the cemetery and museum sit across the road from each other.",
+     "Erawan's falls and Hellfire Pass lie on different roads out of town (Highway 3199 and Highway 323), so one outer stop per day is the realistic plan.",
+     "Both outer sites stop admitting people by mid-afternoon, and Erawan's rangers start clearing the upper tiers before the official closing, so the morning decides how much you see.",
+     "September and October are the wettest months; in 2025 and 2026 heavy rain closed Erawan swimming, Sai Yok Noi waterfall and the weekend excursion train for days at a time.",
+     "Sources disagree on many numbers, from grave counts to trail lengths; this page shows the spread and uses the official figure for planning."
+    ],
+    "sections": [
+     {
+      "h": "How far is Kanchanaburi from Bangkok, and why do sources give different drive times?",
+      "p": [
+       "Plan on about 130 km from central Bangkok to Kanchanaburi town and about 2 hours by car when you leave early. That figure sits in the middle of what published sources say. The Commonwealth War Graves Commission gives 129 km north-west of Bangkok, Wikipedia's town article says about 120 km, and a TAT News item on River Kwai Bridge Week says 135 km. The differences come from where each source starts measuring: Bangkok is large, and a hotel on Sukhumvit is a good 20 km further from the western exits than one in Thonburi.",
+       "Drive times vary even more. Wikivoyage still says about 3 hours via Highway 4 and Highway 323, which matches the old route through Nakhon Pathom in normal daytime traffic. The Thai government's page on the Bang Yai to Kanchanaburi motorway compares about 2 hours 30 minutes on the national highway with about 50 minutes on the motorway itself, and a 2026 operator release cited by news outlets puts the motorway stretch at about 48 minutes. None of those figures includes the time it takes to get from central Bangkok to the motorway's start on the outer ring road.",
+       "For a day trip, the honest planning figure is about 2 hours each way, with a margin of half an hour to an hour on Friday evenings, Sunday afternoons and the start and end of long holiday weekends, when traffic leaving or entering Bangkok is the variable, not the distance."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "Distance Bangkok to Kanchanaburi",
+        "Time given",
+        "What it measures"
+       ],
+       "rows": [
+        [
+         "This guide (planning figure)",
+         "about 130 km",
+         "about 2 hours by car, early start",
+         "central Bangkok to town"
+        ],
+        [
+         "Commonwealth War Graves Commission",
+         "129 km north-west",
+         "not given",
+         "Bangkok to the town"
+        ],
+        [
+         "Wikipedia, Kanchanaburi",
+         "about 120 km west",
+         "not given",
+         "straight-line style figure"
+        ],
+        [
+         "TAT News, River Kwai Bridge Week",
+         "135 km west",
+         "about 3 hours by train or bus",
+         "public transport"
+        ],
+        [
+         "Wikivoyage, Kanchanaburi",
+         "not given",
+         "about 3 hours by car",
+         "Highway 4 then Highway 323"
+        ],
+        [
+         "Thai government, M81 project page",
+         "96 km of motorway",
+         "about 50 minutes on the motorway vs about 2.5 hours on the highway",
+         "Bang Yai to Kanchanaburi only"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which road does the car take: the old highways or the new M81 motorway?",
+      "p": [
+       "Until late 2025 the standard route left Bangkok on Phetkasem Road (Highway 4), passed Nakhon Pathom, and turned north-west onto Highway 323 towards Ban Pong, Tha Maka and Tha Muang before entering Kanchanaburi along Saeng Chuto Road, the town's main street. That road is still there and still sensible if you want to stop at Nakhon Pathom's great chedi on the way.",
+       "The alternative is Motorway M81, Bang Yai to Kanchanaburi. According to the Thai government's project page it is 96 km long with four to six lanes, starts at the Kanchanaphisek outer ring road in Bang Yai district of Nonthaburi, and ends at Highway 324, the Kanchanaburi to Phanom Thuan road, on the south-east side of town. The Nation reported a 24-hour trial opening on 31 October 2025, and the operating companies announced commercial operation from 16 January 2026. Its full-operation speed limit is up to 120 km/h, according to the Nation.",
+       "Which route is faster depends on where you start. From hotels on the western or northern side of Bangkok, the motorway is the obvious choice. From the river or Sukhumvit, getting to Bang Yai means crossing the city or using the ring road first, so the time saved is smaller than the headline figure suggests. A driver will choose on the day based on live traffic; it is worth saying in advance if you want the Nakhon Pathom stop, because that favours the old road."
+      ],
+      "subsections": [
+       {
+        "h": "Where are the M81 interchanges and rest stops?",
+        "p": [
+         "The government page lists eight interchanges and three service points. The service stations are useful for a toilet stop on a family trip, and the Tha Maka rest area sits roughly where the old and new routes converge before Kanchanaburi."
+        ],
+        "table": {
+         "head": [
+          "Interchange",
+          "Connects with"
+         ],
+         "rows": [
+          [
+           "Bang Yai",
+           "Highway 9 (outer ring road) and Rattanathibet Road, Highway 302"
+          ],
+          [
+           "Nakhon Chai Si",
+           "Highway 3323"
+          ],
+          [
+           "Nakhon Chai Si Junction",
+           "Motorway 91"
+          ],
+          [
+           "East Nakhon Pathom",
+           "Highway 3036"
+          ],
+          [
+           "West Nakhon Pathom",
+           "Highway 321"
+          ],
+          [
+           "Tha Maka",
+           "Highway 3394"
+          ],
+          [
+           "Tha Muang",
+           "Highway 3081"
+          ],
+          [
+           "Kanchanaburi",
+           "Highway 324"
+          ]
+         ]
+        },
+        "list": [
+         "Service stations: Nakhon Chai Si and Mueang Nakhon Pathom",
+         "Rest area: Tha Maka",
+         "Not stated by the official page: whether every service point is open around the clock"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What was the Death Railway, and how many people died building it?",
+      "p": [
+       "The Burma Railway, or Thailand-Burma Railway, was built by the Japanese army to supply its forces in Burma without the long sea route. It ran from Nong Pladuk junction near Ban Pong in Thailand, over the Three Pagodas Pass, to Thanbyuzayat in Burma. Wikipedia gives 415 km, with about 304 km in Thailand; the Commonwealth War Graves Commission gives 424 km. Work started in mid-1942, the two halves met near Konkoita on 17 October 1943, and the line was in use by the end of that year.",
+       "The workforce had two parts. Allied prisoners of war, about 60,000 of them by the Australian Department of Veterans' Affairs count and about 61,800 by Wikipedia's, came from Britain, Australia, the Netherlands East Indies and the United States. A far larger group of Asian civilian labourers, called romusha, was recruited or coerced from Malaya, Burma, the Netherlands East Indies and elsewhere: the DVA gives 180,000 to 250,000. Most deaths were among these civilians, and they have no equivalent of the Allied cemeteries, which is the single most common gap in what visitors take away.",
+       "The table shows why the numbers you read on site, in museums and online do not match. They are estimates made from incomplete records, and each body counts slightly differently. For your own understanding, the useful takeaway is the ratio: roughly one in five prisoners died, and civilian deaths were several times the prisoner total."
+      ],
+      "table": {
+       "head": [
+        "Figure",
+        "Wikipedia, Burma Railway",
+        "CWGC",
+        "DVA Hellfire Pass site"
+       ],
+       "rows": [
+        [
+         "Length of line",
+         "415 km",
+         "424 km",
+         "not given on pages opened"
+        ],
+        [
+         "Allied POWs on the railway",
+         "about 61,800",
+         "not given",
+         "more than 60,000"
+        ],
+        [
+         "POW deaths",
+         "about 12,600 (about 20%)",
+         "about 13,000",
+         "figures not shown on the page"
+        ],
+        [
+         "Asian civilian labourers",
+         "180,000 to 250,000+ (two figures in the article)",
+         "not given",
+         "about 180,000 to 250,000"
+        ],
+        [
+         "Civilian deaths",
+         "more than 90,000",
+         "80,000 to 100,000 estimated",
+         "not shown"
+        ],
+        [
+         "Completion",
+         "met 17 October 1943, opened 25 October 1943",
+         "met late October 1943, running December 1943",
+         "not stated"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What exactly will you see at the Bridge over the River Kwai?",
+      "p": [
+       "The bridge crosses the Khwae Yai river at Tha Makham, about 3 km north of the town centre; from Saeng Chuto Road you turn down towards the river along the road locally signed for the bridge. The approach is a pedestrian plaza with souvenir stalls, floating restaurants and a small station, River Kwai Bridge (Saphan Khwae Yai), on the east bank.",
+       "What you are looking at is a mix of eras. According to Wikipedia, prisoners began work at the site in late October 1942. A temporary wooden bridge about 100 m upstream took the first trains in February 1943, and the steel bridge, built from eleven curved truss spans brought from Java, followed in mid-1943. Allied air raids hit the bridges in 1945 and destroyed the rail bridges that June. After the war Japan supplied replacement spans as reparations; these are the two straight-sided, angular spans in the middle, while the round-topped spans on either side are the wartime originals. Nothing remains of the wooden bridge.",
+       "You can walk across on the plates between and beside the rails, stepping onto one of the small side platforms when a train comes. Only a few trains cross each day, and they move slowly, but the edges are open in places, so hold children's hands. The steel heats up fast; before about 10:00 is noticeably more comfortable than midday. Thirty to 45 minutes covers the walk, photographs and a look at the old locomotives displayed near the station."
+      ],
+      "subsections": [
+       {
+        "h": "What is the difference between the film and the real bridge?",
+        "p": [
+         "Pierre Boulle's 1952 novel and David Lean's 1957 film are fiction set against the railway's construction. The film was shot in Ceylon, now Sri Lanka, near Kitulgala. Boulle assumed the line crossed the river then called the Khwae just north of Kanchanaburi; in fact the bridge was built over what was then the upper Mae Klong, and that stretch was renamed Khwae Yai, meaning big river, in the 1960s, partly because of the film's fame.",
+         "The film's plot, in which a commando team blows up the bridge, did not happen; air raids did the damage. The real senior Allied officer at the bridge, Lieutenant Colonel Philip Toosey, is described in accounts as having worked to slow construction rather than to perfect it, which is the opposite of the film's Colonel Nicholson. Knowing this before you arrive explains why some visitors find the bridge itself underwhelming and the museums and cemeteries far more affecting; Rough Guides makes the same point."
+        ]
+       },
+       {
+        "h": "When is the bridge busiest, and what changes during River Kwai Bridge Week?",
+        "p": [
+         "Tour coaches from Bangkok usually reach the bridge from mid-morning onwards, so an early arrival gets you a quieter walk. Every year around late November and early December the town holds River Kwai Bridge Week, with a sound and light show at the bridge, exhibitions, concerts and a Red Cross fair; in 2020 TAT listed it as running from 27 November to 6 December. Rough Guides links the festival to the first Allied bombing of the bridge on 28 November 1944, a date that does not appear in Wikipedia's list of 1945 raids, so treat it as the festival's own framing. During the festival the bridge area is crowded and parts may be fenced for the show; it is an evening event, so it suits an overnight stay more than a day trip."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do the two war cemeteries differ, and how long does each take?",
+      "p": [
+       "Kanchanaburi War Cemetery, known locally as Don Rak, lies on Saeng Chuto Road at the northern end of town, on the left when arriving from Bangkok and almost opposite the railway station. It was created after the war by the Army Graves Service, which moved graves from camp burial grounds along the southern part of the railway; American dead were repatriated instead. It was designed by Colin St Clair Oakes and is maintained by the Commonwealth War Graves Commission. A walk along the rows takes 30 to 45 minutes; finding one particular grave goes faster with the cemetery plan the CWGC publishes online.",
+       "Chungkai War Cemetery is smaller and quieter, about 5 km from town on the west bank of the Khwae Noi, reached over a narrow bridge. Chungkai was a base camp with a prisoners' hospital and church, and the cemetery is the original burial ground the prisoners started themselves, so most of the men buried there died in that hospital. Fifteen to 30 minutes is enough, and it combines naturally with Wat Tham Khao Poon, a cave temple a little further along the same road.",
+       "Two practical points from the CWGC visitor page for Kanchanaburi War Cemetery: the main entrance building has two steps, while a service entrance beside the office has none, and the cemetery itself is level grass throughout. The pavement outside is uneven, and the CWGC warns that snakes may be present. Opening hours differ between the CWGC page and Wikivoyage, and the CWGC lists shorter hours on Saturdays, so check the CWGC page rather than relying on a guidebook."
+      ],
+      "table": {
+       "head": [
+        "Detail",
+        "Kanchanaburi War Cemetery (Don Rak)",
+        "Chungkai War Cemetery"
+       ],
+       "rows": [
+        [
+         "Location",
+         "Saeng Chuto Road, opposite the station, north end of town",
+         "about 5 km out, west bank of the Khwae Noi"
+        ],
+        [
+         "War graves",
+         "6,982 (CWGC site resource, Wikipedia, Wikivoyage)",
+         "1,739 (CWGC site resource)"
+        ],
+        [
+         "Other counts seen",
+         "6,858 identified casualties (CWGC listing)",
+         "1,692 identified (CWGC listing); 1,426 Commonwealth and 313 Dutch (CWGC history text)"
+        ],
+        [
+         "Main nationalities",
+         "British, Australian, Dutch; also Canada, India, New Zealand and others",
+         "British, Dutch, Australian and others"
+        ],
+        [
+         "Origin",
+         "concentration cemetery built after the war",
+         "burial ground started by prisoners at the camp hospital"
+        ],
+        [
+         "Memorials",
+         "Kanchanaburi Memorial (11 men of the Indian Army) in the entrance building; two graves holding ashes of about 300 men from Nieke camp",
+         "none separate"
+        ],
+        [
+         "Time to allow",
+         "30 to 45 minutes",
+         "15 to 30 minutes"
+        ],
+        [
+         "Access notes",
+         "two steps at main entrance, step-free service entrance, level lawn",
+         "narrow access road; ask your driver about parking"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which railway museum should you choose if you only have time for one?",
+      "p": [
+       "Kanchanaburi has three museums that tell the railway story, and they are very different in quality and focus. On a car day with an outer stop, there is realistically time for one, and for most visitors that should be the Thailand-Burma Railway Centre on Jaokannun Road, directly beside the war cemetery. It is a privately funded museum and research centre run by Rod Beattie, an Australian railway historian who also managed the Kanchanaburi and Chungkai cemeteries for the CWGC and personally traced and cleared long abandoned stretches of the line. Wikipedia lists it among museums established in 2003; other sources say 2002.",
+       "The exhibition runs in a sensible order: the Japanese advance through South-East Asia and the transport of prisoners, a mock-up of the steel boxcars they travelled in, the planning and construction of the line with tools recovered along the route in the late 1990s, then geography, living conditions, deaths and the end of the railway. Allow at least an hour.",
+       "The JEATH War Museum, founded in 1977 by the abbot of Wat Chaichumphon (also written Wat Chaichumpol) at the meeting of the Khwae Yai and Khwae Noi, is the older and simpler option. Its name stands for Japan, England, Australia, America, Thailand and Holland, and its displays are in reconstructed bamboo huts with prisoners' drawings, photographs, tools and maps; photography is not allowed in one section. The World War II Museum and Art Gallery right beside the bridge is a different, privately run collection that Wikivoyage describes as poorly maintained, although its upper floors give a good view of the bridge."
+      ],
+      "table": {
+       "head": [
+        "Museum",
+        "Where",
+        "What it does well",
+        "Time",
+        "Choose it if"
+       ],
+       "rows": [
+        [
+         "Thailand-Burma Railway Centre",
+         "Jaokannun Road, beside Kanchanaburi War Cemetery",
+         "clear chronology, maps, models, recovered artefacts, research behind it",
+         "at least 1 hour",
+         "you want one museum that explains everything"
+        ],
+        [
+         "JEATH War Museum",
+         "Wat Chaichumphon, Pak Phraek area, about 1 km south of centre",
+         "atmosphere of bamboo huts, prisoners' own drawings",
+         "30 to 45 minutes",
+         "you have already seen the Railway Centre or stay overnight"
+        ],
+        [
+         "World War II Museum and Art Gallery",
+         "about 50 m from the bridge",
+         "rooftop view of the bridge, mixed collection",
+         "20 to 30 minutes",
+         "you are at the bridge anyway and want the view"
+        ],
+        [
+         "Hellfire Pass Interpretive Centre",
+         "about 80 km out, Highway 323",
+         "first-person audio accounts at the actual cutting",
+         "2 to 4 hours with the walk",
+         "your outer stop is history rather than waterfalls"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Can you ride the Death Railway on a car day, and which section is worth it?",
+      "p": [
+       "Yes, and the combination of a short train ride with a car waiting further up the line is one of the most practical ways to see the railway. About 130 km of the original line is still in use, from Nong Pladuk junction through Kanchanaburi, over the bridge and up the Khwae Noi valley to Nam Tok. The State Railway of Thailand reopened it in stages after the war: Nong Pladuk to Kanchanaburi in 1948 or 1949 depending on the source, Kanchanaburi to Wang Pho, including the Tham Krasae trestle, on 1 April 1952, and Wang Pho to Nam Tok on 1 July 1958.",
+       "Regular services on the line are third class only with fan and open windows, and according to Seat61 they need no reservation: you buy a ticket at the station before departure. There are only a few trains a day in each direction, they are often late, and the timetable changes, so a car day works well when you pick one train and build everything else around it. The scenic section is the one beyond Kanchanaburi: Seat61 gives about 2 hours from Kanchanaburi to Nam Tok, and the most dramatic stretch, along the cliff above the Khwae Noi, comes around Tham Krasae and Wang Pho in the second half of that ride.",
+       "On weekends and holidays the SRT also runs an excursion railcar from Bangkok to Nam Tok and the Sai Yok Noi waterfall halt, mainly for Thai day-trippers, with advance booking through the SRT D-Ticket site. It is not reliable in the rainy season: the Nation reported that excursion trains 909/910 were cancelled on 3 and 4 October 2026 after flash floods near Nam Tok, and in late November 2026 the same train started from Bang Sue Junction instead of Hua Lamphong because of a marathon. Check the SRT announcement the day before."
+      ],
+      "table": {
+       "head": [
+        "Station or halt",
+        "Line km (SRT chainage)",
+        "Why it matters on a car day"
+       ],
+       "rows": [
+        [
+         "Kanchanaburi",
+         "117.05",
+         "main town station, opposite the war cemetery"
+        ],
+        [
+         "Saphan Khwae Yai (River Kwai Bridge)",
+         "120.02",
+         "the bridge; board here to ride across it"
+        ],
+        [
+         "Tha Kilen",
+         "161.95",
+         "rural station before the cliff section; a meeting point for cars"
+        ],
+        [
+         "Saphan Tham Krasae",
+         "173.87",
+         "halt at the cliff trestle and the cave"
+        ],
+        [
+         "Wang Pho",
+         "178.10",
+         "station just beyond the viaduct; easy for a car to reach"
+        ],
+        [
+         "Nam Tok",
+         "194.24",
+         "end of regular services; about 20 km from Hellfire Pass"
+        ],
+        [
+         "Nam Tok Sai Yok Noi",
+         "195.60",
+         "weekend excursion train only; beside the waterfall"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do you combine one train ride with the car?",
+        "p": [
+         "Two patterns work. For a history day, the car drops you at River Kwai Bridge station, you ride across the bridge and up to Tham Krasae or Wang Pho, which Seat61's timings put at roughly an hour and a half from Kanchanaburi, and the car, which has driven ahead on Highway 323, meets you at the station. You then continue by road to Hellfire Pass. For a reverse pattern, Seat61 suggests visiting Hellfire Pass by car in the morning and being dropped at Nam Tok for an afternoon train down the line.",
+         "Agree the meeting station precisely, share a live location, and keep the train ticket and a phone charged. Because trains are often late, the driver should wait at the station rather than at the viaduct, where parking is tight."
+        ]
+       },
+       {
+        "h": "Is there something new to know about Bangkok stations for this line?",
+        "p": [
+         "Regular trains to Kanchanaburi leave from Thonburi station on the west bank, while the weekend excursion railcar uses Hua Lamphong. Seat61 reports that regular trains will move from Thonburi to Bang Sue from 15 March 2027; the other pages opened for this guide did not confirm that change, so treat it as unconfirmed and check the SRT before booking a rail-and-car combination after that date."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What is at Tham Krasae and the Wang Pho viaduct?",
+      "p": [
+       "The Wang Pho viaduct, also called the Wampo viaduct or the Tham Krasae bridge, is a wooden trestle about 400 m long that carries the railway along a cliff face above the Khwae Noi in Sai Yok district. According to Wikipedia it was built in March and April 1943 in 17 days and nights by about 700 British, 600 Australian and 450 Dutch prisoners plus Thai labourers. It has been heavily repaired since and still carries trains, which slow to walking pace on it.",
+       "Krasae cave sits beside the track part-way along; it now holds a Buddha image and a small shrine, and a local guide site says it served as shelter and a field hospital during construction. TAT describes a restaurant and souvenir shop by the halt. Outside train times, visitors walk along the trestle on the sleepers to the cave. A local guide site points out that there is no barrier between the walkway and the drop to the river in places, so this is not a walk for small children who will not hold a hand, and nobody should be on the trestle when a train is due.",
+       "By road it is about 55 km north-west of town on Highway 323 and then a side road, so it fits on the way to Hellfire Pass or as a stand-alone detour of half a day from town. Allow 45 minutes to an hour on site. When a train is about to pass, the area fills quickly with people who drove out to photograph it; arriving between trains is calmer."
+      ]
+     },
+     {
+      "h": "How does a visit to Erawan waterfalls actually work, tier by tier?",
+      "p": [
+       "Erawan National Park covers about 550 square kilometres of the Tenasserim hills, became Thailand's 12th national park in June 1975, and recorded over half a million visitors in 2024, according to Wikipedia. The falls are on the park's east side, close to the visitor centre and car park. The waterfall has seven named tiers rising through forest, and its name comes from the three-headed white elephant of Hindu mythology, which the top tier is said to resemble.",
+       "The trail from the visitor centre to the seventh tier is about 1.5 km, but it climbs throughout and the character changes as you go. The first tier is a few hundred metres from the visitor centre, and electric carts run partway towards the lower tiers. Tiers one to three are the family zone: paved or boardwalk paths, benches, changing rooms near the bottom, and the largest pools. Above tier four the path becomes steeper, with roots, wet rock and wooden ladders, and the last stretch to tier seven involves scrambling up rock, although Thai National Parks reports a recently added concrete path for wet conditions. A steady walker reaches the top in about an hour without stops; with swimming, most people spend 2.5 to 4 hours on site.",
+       "The pools are full of small fish, including garra rufa, the so-called doctor fish, that nibble at feet. Some children love it, some climb straight out. Swimming is allowed in the pools along the trail when the park permits it; see below for when it does not."
+      ],
+      "subsections": [
+       {
+        "h": "Which rules catch visitors out at Erawan?",
+        "list": [
+         "Food is not allowed beyond the second tier. Drinks bottles are checked at a post around tier two and must be brought back down; the system exists to stop plastic litter on the upper trail.",
+         "Entry stops by mid-afternoon, and rangers begin moving people down from the top tiers earlier than the official closing time, so an arrival after lunch may get you only the lower half.",
+         "The upper tiers are closed after heavy rain or when rangers judge the path unsafe, most often in the wet season.",
+         "During Songkran in mid-April the falls become a water-fight venue; keep phones and cameras in waterproof bags.",
+         "Hornets have been reported around the top tier by Wikivoyage contributors; move away calmly if you see a nest.",
+         "Carry a passport or a copy of it; park staff may ask foreign visitors for identity at the entrance."
+        ]
+       },
+       {
+        "h": "When does Erawan close swimming, and how do you find out?",
+        "p": [
+         "In September 2025 the park head announced that all swimming was suspended from 16 September because continuous rain had raised the water and the current was unusually strong; visitors could still walk the trails under staff guidance, and updates were posted on the park's official Facebook page. Thai National Parks notes that the heaviest rain falls in September and October and continues into November. If your trip falls in those months and swimming is the point, check the park's Facebook page the evening before and have Hellfire Pass as a fallback."
+        ]
+       }
+      ],
+      "table": {
+       "head": [
+        "Point",
+        "Wikipedia",
+        "Thai National Parks",
+        "TAT News (2018)",
+        "What to plan for"
+       ],
+       "rows": [
+        [
+         "Distance from Kanchanaburi town",
+         "about 50 km north-west",
+         "about 70 km",
+         "not given; via Highway 3199",
+         "roughly an hour's drive"
+        ],
+        [
+         "Distance from Bangkok",
+         "not given",
+         "about 200 km",
+         "not given",
+         "about 3 hours back to Bangkok from the park"
+        ],
+        [
+         "Park area",
+         "about 550 sq km",
+         "about 550 sq km",
+         "about 600 sq km",
+         "irrelevant for a day visit; you see the east edge"
+        ],
+        [
+         "Trail to tier 7",
+         "1.5 km",
+         "nearly 1.5 km",
+         "not given",
+         "about an hour up without stops"
+        ],
+        [
+         "District",
+         "spans Sai Yok, Si Sawat and Mueang",
+         "not given",
+         "Si Sawat",
+         "the falls are reached from Highway 3199"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What does a visit to Hellfire Pass involve, step by step?",
+      "p": [
+       "The Hellfire Pass Interpretive Centre is run by the Australian Department of Veterans' Affairs with the Royal Thai Armed Forces Development Command, on land at Tha Sao, Sai Yok district, beside Highway 323. The official planning page gives about 80 km and about an hour from Kanchanaburi, warns that parts of the road wind and climb with few service stations, and asks drivers to enter the centre's full English name into navigation, because shorter names can lead to the wrong place. The car park has room for over 90 vehicles.",
+       "The order on site is simple. You start in the exhibition on the upper level, which uses backlit panels with prisoners' photographs and sketches and a short film that runs on a loop. On the lower floor you collect an audio player and earbuds, leaving one identity document per family or group as security; devices cannot be reserved, are handed out first come first served until mid-afternoon, and come in Thai, English and Dutch. The recordings are former prisoners describing the work, and listening at the numbered points along the trail is the core of the visit. The audio files and transcripts are also on the DVA website if you want to listen in the car on the way.",
+       "From the centre, steps lead down to the old rail bed and along it to Konyu cutting, the cutting the prisoners called Hellfire Pass, where a memorial stands. Beyond it the long trail continues past smaller cuttings, a high embankment and the sites of former trestle bridges to a turnaround at Hintok Road. A viewing platform looks out over the Khwae Noi valley."
+      ],
+      "table": {
+       "head": [
+        "Walk",
+        "Distance (DVA)",
+        "Time (DVA)",
+        "Fitness",
+        "Notes"
+       ],
+       "rows": [
+        [
+         "Short walk to the memorial in Konyu cutting",
+         "about 500 m one way (FAQ); 485 m on the planning map",
+         "40 to 50 minutes return (planning page); 45 minutes to 1 hour (FAQ)",
+         "moderate",
+         "the walk most visitors do; steps down from the centre"
+        ],
+        [
+         "Long walk to Hintok Road",
+         "2.6 km one way, about 5.2 km return",
+         "about 1.5 hours each way, up to 3 hours return",
+         "high",
+         "two-way safety radio required; little shade; no pick-up at the end"
+        ],
+        [
+         "Buggy to the cutting",
+         "not given",
+         "about 30 to 40 minutes there and back",
+         "for those who need it",
+         "for older visitors and people with health or mobility limits, plus one companion"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Can a driver collect long-trail walkers at Hintok Road?",
+        "p": [
+         "The DVA FAQ says a private driver can wait at the end of the long trail on Hintok Road if this is arranged in advance, and warns that the last 3 to 4 km is a local road with steep bends. That turns the long walk into a one-way 2.6 km walk and saves about 1.5 hours, which on a day trip can be the difference between doing it and not. The centre itself offers no pick-up there."
+        ]
+       },
+       {
+        "h": "When is Hellfire Pass closed?",
+        "p": [
+         "The centre is open daily with fixed daytime hours, and nobody can go onto the trail before the morning cleaning is finished. It closes on New Year's Day, the three Songkran days in mid-April, 5 December, a block of days around Christmas and New Year's Eve, and for annual maintenance during roughly the first three weeks of May, with exact dates varying each year. After extreme rainfall in late 2026, the centre's news page reported rock scaling on the trail brought forward for safety. Check the DVA FAQ and news pages before committing the day, especially in May and after heavy rain."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What happened at Hellfire Pass itself, and why do the figures differ?",
+      "p": [
+       "Konyu cutting was the largest rock cutting on the whole railway, driven through a ridge of the Tenasserim hills above the Khwae Noi. Wikipedia gives it as about 75 m long and 25 m deep; the DVA pages opened for this guide do not give dimensions. The name Hellfire came from the sight of starved men working through the night by the light of fires and torches, which prisoners said looked like hell. The Thai name, Chong Khao Khat, roughly means cut-through mountain pass, and it is the name to give a bus conductor.",
+       "The DVA history page says work started on 25 April 1943, Anzac Day, and that from July prisoners worked shifts of 12 to 18 hours with no rest day, the period they called the speedo, until the section was finished in August 1943. Australian and British prisoners did most of the cutting by hand, breaking solid rock with hammers and chisels, and the DVA says the death rate there was higher than on other parts of the line. Wikipedia states that 69 men were beaten to death during the roughly six weeks the cutting took; the DVA's own dates span more than three months, so the six-week figure probably refers to the most intense phase rather than the whole job.",
+       "Just beyond the cutting lay the Hintok camps. Wikipedia records that the mountain camp was commanded by Weary Dunlop, that a cholera outbreak there in June 1943 killed 57 Australian prisoners, and that the timber trestle the prisoners called the Pack of Cards bridge collapsed three times during construction. The DVA notes six trestle bridges between Konyu and Hintok; only their sites remain."
+      ],
+      "table": {
+       "head": [
+        "Point",
+        "Wikipedia, Hellfire Pass",
+        "DVA (Hellfire Pass website)",
+        "Other"
+       ],
+       "rows": [
+        [
+         "Distance from Kanchanaburi",
+         "not given",
+         "about 80 km (FAQ, planning page); about 100 km on the homepage",
+         "Wikivoyage: about 80 km"
+        ],
+        [
+         "Distance from Nam Tok station",
+         "about 18 km",
+         "about 20 km",
+         "Seat61 notes inconsistent figures"
+        ],
+        [
+         "Start of work on the cutting",
+         "not given",
+         "25 April 1943",
+         ""
+        ],
+        [
+         "Duration",
+         "about six weeks",
+         "April to August 1943, speedo from July",
+         ""
+        ],
+        [
+         "Centre opened",
+         "infobox: 24 April 1996",
+         "officially opened 1998",
+         "both mention Prime Minister John Howard"
+        ],
+        [
+         "First dawn service",
+         "Anzac Day 1990",
+         "annual from 1998",
+         ""
+        ],
+        [
+         "Long trail",
+         "not given",
+         "2.6 km one way",
+         "TAT News: 2.5 km nature walk"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Erawan or Hellfire Pass: how do you choose?",
+      "p": [
+       "Decide by what the group will remember. Erawan is a nature and water day: forest, turquoise pools, swimming, fish, and a climb that can be as short or as long as you like. Hellfire Pass is a history day, quiet and often emotional, built around first-person recordings at the place where the work was done. They also differ in crowds, weather risk and walking, which is often what settles it for families and older travellers.",
+       "There is no good way to do both. Erawan is reached via Highway 3199 to the north, Hellfire Pass via Highway 323 to the north-west, and there is no fast link between them; Wikivoyage notes there is no public bus connection either. With both, you would arrive at the second site with an hour or less before last entry and drive back to Bangkok in the dark. If the group is split, the train-and-car pattern towards Hellfire Pass with Tham Krasae on the way covers more history, while Erawan with a short town circuit covers more for children."
+      ],
+      "table": {
+       "head": [
+        "Factor",
+        "Erawan waterfalls",
+        "Hellfire Pass"
+       ],
+       "rows": [
+        [
+         "Road from town",
+         "Highway 3199 north",
+         "Highway 323 north-west"
+        ],
+        [
+         "Drive from town",
+         "roughly an hour",
+         "about an hour, about 80 km"
+        ],
+        [
+         "Time on site",
+         "2.5 to 4 hours",
+         "1.5 to 3 hours (up to 4 with the long trail)"
+        ],
+        [
+         "Walking",
+         "1.5 km uphill to tier 7; lower tiers easy",
+         "500 m with steps for the short walk; 5.2 km return for the long one"
+        ],
+        [
+         "Crowds",
+         "heavy on weekends and Thai holidays",
+         "rarely crowded except around Anzac Day and school visits"
+        ],
+        [
+         "Wet-season risk",
+         "swimming or upper tiers may close",
+         "trail slippery; rock work after heavy rain"
+        ],
+        [
+         "Annual closures",
+         "open daily, including holidays, per Thai National Parks",
+         "several public holidays and about three weeks in May"
+        ],
+        [
+         "Mobility help",
+         "carts towards the lower tiers",
+         "buggy to the cutting for those who need it"
+        ],
+        [
+         "Combines with",
+         "Wat Tham Sua or Mueang Sing only with an early start",
+         "Tham Krasae, Sai Yok Noi, Mueang Sing, Nam Tok train"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What else is along Highway 323 on the way to Hellfire Pass?",
+      "p": [
+       "Highway 323 follows the Khwae Noi valley north-west from Kanchanaburi towards Thong Pha Phum and Sangkhla Buri, and several stops sit on or near it. None is worth a separate trip from Bangkok on its own, but one of them can fill a gap while you wait for a train or break a long drive.",
+       "Mueang Sing Historical Park, at Tambon Sing in Sai Yok district on a bend of the Khwae Noi, protects the laterite remains of a walled Khmer town. Wikipedia describes a rectangular site about 880 m by 1,400 m enclosed by a 7 m laterite wall, moats and ramparts, with a central sanctuary in the Bayon style associated with the reign of Jayavarman VII in the late 12th and early 13th centuries; other sources, including TAT News, describe the temples as 13th to 14th century. The park opened to the public in 1997. Allow 45 minutes; it is a side road off the main route, so add about half an hour of driving.",
+       "Sai Yok Noi waterfall, also called Khao Phang, sits right beside the highway in Sai Yok National Park, close to Nam Tok station and to the Sai Yok Noi halt used by the weekend excursion train. Its limestone steps fall about 15 m. It is pleasant in the wet season and can be little more than a damp rock face in the dry months, and it is also the one that closes in floods: the Nation reported that the national park closed it temporarily on 27 September 2026. Sai Yok Yai, the larger fall dropping straight into the Khwae Noi, is about 40 km further on, too far for a day trip combined with Hellfire Pass."
+      ]
+     },
+     {
+      "h": "Which stops on the way out of Bangkok are worth breaking the drive for?",
+      "p": [
+       "Phra Pathom Chedi in Nakhon Pathom, roughly a third of the way to Kanchanaburi on the old road, is the obvious one. Its spire reaches about 120 m, which Wikipedia says makes it the tallest stupa in Thailand. A chedi stood here in the Dvaravati period, and the present orange-tiled dome was rebuilt in the 19th century after the future King Mongkut found the ruins as a monk; work finished in 1870. A walk around the terrace takes 20 to 30 minutes. It is a better stop on the way back than on the way out, because the morning is when you want to be at the bridge before the coaches.",
+       "Wat Tham Sua, the tiger cave temple, stands on a hill in Tha Muang district, south of Kanchanaburi town and close to the motorway's Tha Muang interchange. Its large seated golden Buddha and tall chedi are visible from far across the rice fields. Visitors climb a long staircase guarded by naga balustrades, or use a small funicular when it is running; recent visitor reports disagree on whether it is in service, so expect to walk. Do not confuse it with the former Tiger Temple elsewhere in the province, which Wikivoyage flags for animal welfare concerns.",
+       "In town itself, Pak Phraek Road along the river near JEATH keeps some pre-war shophouses, and TAT has promoted a Sunday walking street there. For a car day it is more a five-minute drive-past than a stop."
+      ]
+     },
+     {
+      "h": "Which month suits the trip, and what changes with the weather?",
+      "p": [
+       "Kanchanaburi is one of the hotter places in central Thailand. The World Meteorological Organization normals for 1991 to 2020, as cited by Wikipedia, give an average daily high of 38 C in April and above 35 C from February to May, with highs of 31 to 33 C from October to January. Lows drop to about 20 C in December and January, which makes early mornings on the bridge noticeably pleasant.",
+       "Rain falls mainly from May to October. September and October are the wettest months by a wide margin, with over 200 mm each and rain on about 12 to 14 days a month on average; those are the months when Erawan swimming, Sai Yok Noi and the excursion train have been suspended in recent years. The dry, cooler window from roughly November to January is the most comfortable for walking at Hellfire Pass and on the bridge, and is also high season, so Erawan is busier."
+      ],
+      "table": {
+       "head": [
+        "Months",
+        "Average high / low (WMO 1991-2020)",
+        "Rain",
+        "What it means for the day"
+       ],
+       "rows": [
+        [
+         "December to January",
+         "about 32-33 C / 20 C",
+         "under 10 mm, almost no rainy days",
+         "coolest mornings; Erawan busy in holiday weeks; Hellfire Pass closed around Christmas and New Year"
+        ],
+        [
+         "February to April",
+         "35-38 C / 22-26 C",
+         "low, rising in April",
+         "midday heat is the main problem; do walking early, falls lower in the dry season"
+        ],
+        [
+         "May to August",
+         "34-36 C / 25-26 C",
+         "about 100-140 mm, rain on about 10 days a month",
+         "greener, fuller falls; afternoon showers; Hellfire Pass maintenance closure in early May"
+        ],
+        [
+         "September to October",
+         "32-34 C / 24-25 C",
+         "over 200 mm, rain on 12-14 days",
+         "highest risk of swimming bans, trail closures and train cancellations"
+        ],
+        [
+         "November",
+         "about 32 C / 22 C",
+         "about 45 mm",
+         "rains ending; River Kwai Bridge Week starts late in the month"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which dates on the calendar change the plan?",
+        "list": [
+         "Songkran, 13 to 15 April: Hellfire Pass is closed, and Erawan turns into a water-fight venue.",
+         "Anzac Day, 25 April: Hellfire Pass holds a dawn service; the site opens in the small hours, registration is encouraged, and it suits only travellers staying in Kanchanaburi the night before.",
+         "First three weeks of May: Hellfire Pass annual maintenance closure, exact dates vary.",
+         "5 December and the days around Christmas and New Year: Hellfire Pass closed.",
+         "Late November to early December: River Kwai Bridge Week, with crowds and evening shows at the bridge.",
+         "Long Thai holiday weekends: queues and distant parking at Erawan, and heavy traffic on the return to Bangkok."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What does a realistic schedule look like for each kind of day?",
+      "p": [
+       "The three schedules below assume a 06:30 to 07:00 departure from central Bangkok and about 2 hours to town. Times on site are the ones used throughout this guide; driving times between sites are rounded. The pattern that makes all three work is the same: town sights first while it is cool and quiet, the outer stop in the late morning and early afternoon, and leaving the outer stop by mid-afternoon so you are not driving into Bangkok at the peak of the evening rush."
+      ],
+      "subsections": [
+       {
+        "h": "Town sights plus Erawan",
+        "table": {
+         "head": [
+          "Block",
+          "What you do",
+          "Notes"
+         ],
+         "rows": [
+          [
+           "Early morning",
+           "Leave Bangkok",
+           "about 2 hours to town"
+          ],
+          [
+           "Mid-morning",
+           "Bridge, then war cemetery and Thailand-Burma Railway Centre",
+           "about 2.5 hours in total"
+          ],
+          [
+           "Late morning",
+           "Drive to Erawan on Highway 3199",
+           "roughly an hour; lunch near the park entrance"
+          ],
+          [
+           "Early afternoon",
+           "Waterfall trail and swimming",
+           "lower tiers first if with children; top tiers close earlier"
+          ],
+          [
+           "Mid to late afternoon",
+           "Drive back to Bangkok",
+           "about 3 hours from the park"
+          ]
+         ]
+        }
+       },
+       {
+        "h": "Town sights plus Hellfire Pass, with Tham Krasae",
+        "table": {
+         "head": [
+          "Block",
+          "What you do",
+          "Notes"
+         ],
+         "rows": [
+          [
+           "Early morning",
+           "Leave Bangkok",
+           "about 2 hours to town"
+          ],
+          [
+           "Mid-morning",
+           "Bridge and cemetery; Railway Centre if time allows",
+           "1.5 to 2.5 hours"
+          ],
+          [
+           "Late morning",
+           "Drive Highway 323 to Tham Krasae",
+           "about 55 km; walk the trestle between trains"
+          ],
+          [
+           "Midday",
+           "Continue to Hellfire Pass, lunch on the way",
+           "the centre is about 80 km from town"
+          ],
+          [
+           "Early afternoon",
+           "Exhibition, audio guide, short walk",
+           "collect the audio player before it stops being issued"
+          ],
+          [
+           "Mid-afternoon",
+           "Drive back to Bangkok",
+           "the longest return of the three, about 3 hours or more"
+          ]
+         ]
+        }
+       },
+       {
+        "h": "Train-and-car railway day",
+        "table": {
+         "head": [
+          "Block",
+          "What you do",
+          "Notes"
+         ],
+         "rows": [
+          [
+           "Early morning",
+           "Leave Bangkok",
+           "check the SRT train time the evening before"
+          ],
+          [
+           "Morning",
+           "War cemetery and Railway Centre while waiting for the train",
+           "both are minutes from the station"
+          ],
+          [
+           "Late morning",
+           "Board at River Kwai Bridge station, ride across the bridge to Tham Krasae or Wang Pho",
+           "car drives ahead on Highway 323"
+          ],
+          [
+           "Early afternoon",
+           "Meet the car at the station; Hellfire Pass short walk or Sai Yok Noi",
+           "choose by remaining time"
+          ],
+          [
+           "Late afternoon",
+           "Drive back to Bangkok",
+           "trains are often late, so keep a buffer"
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "h": "How much do weekdays, weekends and group size change the day?",
+      "p": [
+       "Weekdays are calmer at every site. Thai National Parks describes Erawan as busy every day and very crowded at weekends and on public holidays, with long queues and parking far from the entrance on long holidays. Hellfire Pass gets school groups in term time; its news page reported more than a thousand school visitors in October 2026, so a weekday is not automatically quiet there, but school groups tend to be there in the middle of the day.",
+       "Weekends add the excursion train, which brings a pulse of Thai day-trippers to the bridge, Tham Krasae and Sai Yok Noi at predictable times. If you want photographs of an empty trestle, avoid the half hour around the excursion train's passing.",
+       "Group size matters more than people expect. Groups of more than 20 are asked to book Hellfire Pass in advance. A group of six to ten in one van moves faster between sites than two cars that have to find each other in car parks, and it keeps everyone on the same schedule at the cemetery, where splitting up wastes time. For four or more with luggage, a 7-seat SUV or MPV is more comfortable than a sedan on the 4 to 5 hours of total driving."
+      ]
+     },
+     {
+      "h": "How suitable is the day for children, older travellers and people with limited mobility?",
+      "p": [
+       "The town sights are the easiest part. Kanchanaburi War Cemetery is level lawn with a step-free service entrance beside the office and benches in several places, according to the CWGC. The Thailand-Burma Railway Centre is indoors and air-conditioned. The bridge is the awkward one: you walk on steel plates between and beside rails, with open edges in places, so it suits steady walkers and children who hold hands.",
+       "Hellfire Pass is better provided for than many people assume. The buggy runs to the cutting for older visitors and people with health or mobility limits, with one companion, and family members walk alongside. The trail itself is gravel with steps, and the DVA says strollers and wheeled carriers may not suit it; it allows backpack carriers. Pets on a leash are allowed in the centre and on the trail, an unusual rule at a memorial site.",
+       "Erawan's lower tiers are manageable for most ages, with carts running part of the way and paved paths to the first pools. Above tier four it is a different walk, slippery and steep, and not for anyone unsteady. For young children, the realistic plan is tiers one to three with long swims; for teenagers, tier seven is a goal worth the climb when it is open."
+      ],
+      "list": [
+       "Carry-on for children: swimwear, a dry change, and water shoes for the slippery pool edges at Erawan.",
+       "For older travellers: ask for the Hellfire Pass buggy at reception on arrival, and schedule the cemetery early when it is coolest.",
+       "For wheelchair users: the cemetery and the Railway Centre are realistic; the bridge, the Tham Krasae trestle and the Erawan trail beyond the first tiers are not.",
+       "Car sickness: the last stretches to Hellfire Pass and Hintok Road wind and climb, according to the DVA, so sit children by a window and stop if needed."
+      ]
+     },
+     {
+      "h": "Train, bus, organised tour or private car: which is the better choice?",
+      "p": [
+       "Public transport works well for Kanchanaburi town and badly for the outer sights on the same day. Wikivoyage lists first-class buses from Bangkok's Southern Bus Terminal at Sai Tai in Thonburi running frequently through the day and taking about 2 hours; older second-class routes take about 3. Trains from Thonburi take about 2 hours 45 minutes to 3 hours, according to Seat61, and only two a day leave Bangkok. If you only want the bridge, the cemetery and a museum, or you are staying overnight, the bus or train is the sensible choice, and the train is part of the experience.",
+       "The outer sights are where it breaks down. Wikivoyage gives about 90 minutes by local bus from Kanchanaburi to Erawan, with a limited set of return times posted at the stop. For Hellfire Pass, the DVA describes Kanchanaburi to Sangkhla Buri or Thong Pha Phum buses taking 1.5 to 2 hours, roughly hourly but irregular returns from the stop opposite the entrance, and minivans that will not stop for you on the way back. Doing either from Bangkok and back in a day by public transport is possible but tight.",
+       "Group tours from Bangkok bundle the bridge, a cemetery and Erawan or a train ride into a fixed schedule with a larger group, which suits solo travellers. A private car makes sense when you want the outer stop, a train-and-car combination, or your own order of stops. Somwang On Tour, Mr. Som's Bangkok-based service, runs day trips like this with sedans (Toyota Altis, Camry), 7-seat SUVs and MPVs (Fortuner, Innova) and VIP vans up to 10 seats, with the price fixed and agreed in chat before the trip."
+      ],
+      "table": {
+       "head": [
+        "Option",
+        "Bangkok to town",
+        "Reaching Erawan or Hellfire Pass",
+        "Fits"
+       ],
+       "rows": [
+        [
+         "Train from Thonburi",
+         "about 2.75 to 3 hours; two departures a day",
+         "Hellfire Pass via Nam Tok and a local taxi; Erawan not by rail",
+         "town sights, overnight stays, rail enthusiasts"
+        ],
+        [
+         "Bus from Southern Terminal",
+         "about 2 hours (first class)",
+         "local buses, about 90 minutes to Erawan, 1.5 to 2 hours to Hellfire Pass",
+         "town sights, independent travellers with time"
+        ],
+        [
+         "Group tour",
+         "set by the operator",
+         "included, on a fixed schedule",
+         "solo travellers, no planning"
+        ],
+        [
+         "Private car",
+         "about 2 hours",
+         "about an hour from town to either",
+         "families, groups, rail-and-car days, any custom order"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What should you pack and wear?",
+      "list": [
+       "Shoulders and knees covered for the cemeteries and any temple; a light scarf or long shirt in the car is enough.",
+       "Sturdy closed shoes with grip for Hellfire Pass; the DVA recommends ankle support and slip-resistant soles for the long walk.",
+       "Swimwear, a small towel and a dry change of clothes for Erawan; the changing rooms are near the bottom tiers.",
+       "A refillable bottle you are willing to carry back down at Erawan, and plenty of water for Hellfire Pass, where the long walk has little shade.",
+       "Sun hat, high-factor sunscreen and sunglasses; the bridge and the cemetery are exposed.",
+       "Insect repellent, especially for the trail and the forest at Erawan.",
+       "A passport or ID card: the Hellfire Pass audio player is lent against one identity document per family.",
+       "A waterproof bag for phones in the wet season and at Songkran."
+      ]
+     },
+     {
+      "h": "What usually goes wrong, and how do you fix it?",
+      "table": {
+       "head": [
+        "Problem",
+        "Why it happens",
+        "Fix"
+       ],
+       "rows": [
+        [
+         "Arriving at Erawan or Hellfire Pass after last entry",
+         "late start from Bangkok or trying to add a second outer stop",
+         "leave before 07:00; pick one outer stop"
+        ],
+        [
+         "Upper Erawan tiers already closed",
+         "rangers clear the top tiers before closing time, or they are shut after rain",
+         "go up first, swim on the way down"
+        ],
+        [
+         "Navigation leads to the wrong place near Hellfire Pass",
+         "short or Thai names match other locations",
+         "enter the centre's full English name, as the DVA advises"
+        ],
+        [
+         "Missed or late train on a rail-and-car day",
+         "few trains, frequent delays, timetable changes",
+         "check SRT the evening before; meet the car at a station, not the viaduct"
+        ],
+        [
+         "No audio guide at Hellfire Pass",
+         "devices are first come, first served and stop being issued by mid-afternoon",
+         "arrive by early afternoon; download the DVA audio files in advance"
+        ],
+        [
+         "Site closed on arrival",
+         "Hellfire Pass holiday or May maintenance; Erawan or Sai Yok Noi flood closure",
+         "check DVA FAQ, park Facebook page and news the day before"
+        ],
+        [
+         "Stuck in traffic returning to Bangkok",
+         "Sunday evenings, holiday weekends, rain",
+         "start back by mid-afternoon, or stay overnight on a holiday weekend"
+        ],
+        [
+         "Feeling the cemetery was rushed",
+         "it was squeezed between other stops",
+         "visit it before the museum, not after the outer stop"
+        ]
+       ]
+      }
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "A couple interested mainly in the war history",
+      "plan": "Leave Bangkok at 06:30 and go straight to the bridge while it is quiet, then the war cemetery and the Thailand-Burma Railway Centre across the road. Drive Highway 323 to Hellfire Pass, stopping at Tham Krasae if the train timing allows a walk on the trestle. At the centre, collect the audio player and arrange for the driver to wait at Hintok Road so the long trail becomes a 2.6 km one-way walk. Start back by mid-afternoon; Nakhon Pathom's chedi is an optional stop on the old road home."
+     },
+     {
+      "who": "A family with two children who want to swim",
+      "plan": "Do the bridge in half an hour and the cemetery briefly, skipping the museum, and head up Highway 3199 to Erawan so you are on the trail before the main crowds. Take the cart part of the way, walk the youngest to tiers two and three, and let an older child and one adult go higher while the others swim. Remember food stays below tier two, so eat before you climb. Leave the park by mid-afternoon to be back in Bangkok in the early evening."
+     },
+     {
+      "who": "Travellers who want to ride the old railway",
+      "plan": "Check the State Railway of Thailand timetable the evening before and plan the morning around the one train that suits you. See the cemetery and Railway Centre while waiting, then board at River Kwai Bridge station and ride across the bridge and along the cliff to Tham Krasae or Wang Pho. The car drives ahead and meets you at the station, not the viaduct. With time left, continue to Hellfire Pass or Sai Yok Noi, and allow a buffer for late trains."
+     },
+     {
+      "who": "Older parents with limited walking",
+      "plan": "Choose Hellfire Pass over Erawan, because the buggy to the cutting makes the key part accessible and the exhibition is indoors. In town, use the step-free service entrance at the war cemetery and spend longer in the air-conditioned Railway Centre instead of walking the bridge in the heat. Ask for the buggy at reception on arrival and collect the audio player for the family against one ID. A 7-seat SUV gives easier entry and exit than a low sedan over a day with this much driving."
+     },
+     {
+      "who": "A group of eight friends on a weekend",
+      "plan": "Book one van rather than two cars so the group stays together. On a weekend, Erawan will be crowded, so either arrive there first thing and do the bridge on the way home, or choose Hellfire Pass, which is calmer at weekends than the falls. Be aware the weekend excursion train fills the bridge and Tham Krasae at certain times. Groups under 20 do not need to book Hellfire Pass, but larger ones should."
+     },
+     {
+      "who": "A visitor in the rainy season, September or October",
+      "plan": "Treat Erawan swimming as uncertain and check the park's Facebook page the evening before. Keep Hellfire Pass as plan B, but check the DVA news page for trail work after heavy rain, and do not count on the weekend excursion train. Pack waterproof bags and shoes with grip, because the trestle, the trail and the falls are slippery. The bridge, cemetery and museum work in any weather, so the town part of the day is safe whatever happens."
+     }
+    ],
+    "limits": [
+     "Train times on the Nam Tok line and any change of Bangkok departure station: check the State Railway of Thailand (railway.co.th, D-Ticket) the day before.",
+     "Hellfire Pass opening days, May maintenance dates, trail works and audio guide availability: check the DVA Hellfire Pass FAQ and news pages.",
+     "Whether Erawan's upper tiers or swimming are open after rain: check the park's official Facebook page or call the visitor centre.",
+     "Opening hours of Kanchanaburi War Cemetery, which differ between the CWGC and guidebooks: use the CWGC page.",
+     "Live traffic on the M81 and Bangkok's western exits on the day, which can add an hour on holiday weekends.",
+     "Exact grave counts and death figures: this page gives the ranges published by CWGC, DVA and Wikipedia; the CWGC casualty search is the authority for individual names.",
+     "Whether the funicular at Wat Tham Sua is running: recent visitor reports disagree, and no official page was found."
+    ],
+    "plan": [
+     {
+      "when": "A week or more before",
+      "do": "Choose Erawan or Hellfire Pass and check the date against Hellfire Pass closures, Thai holidays and River Kwai Bridge Week. If you want a private car, contact Somwang On Tour by WhatsApp, LINE or phone; you can ask for a male or female driver, and the driver's name, car and plate are sent in advance."
+     },
+     {
+      "when": "Two or three days before",
+      "do": "Download the Hellfire Pass audio files or the CWGC cemetery plan if you want to find a particular grave. If you plan a rail-and-car day, decide which train you will ride and where the car meets you."
+     },
+     {
+      "when": "The evening before",
+      "do": "Check the SRT timetable and any service notices, the Erawan Facebook page in the wet season, and the DVA news page after heavy rain. Pack swimwear, grip shoes, sun protection and clothes that cover shoulders and knees."
+     },
+     {
+      "when": "On the morning",
+      "do": "Leave Bangkok before 07:00; the driver is on standby 30 minutes before pickup. Do the bridge first, then the cemetery and museum."
+     },
+     {
+      "when": "At the outer stop",
+      "do": "At Erawan, climb first and swim on the way down; at Hellfire Pass, collect the audio player first. Start back to Bangkok by mid-afternoon."
+     }
+    ],
+    "faq": [
+     [
+      "How far is Kanchanaburi from Bangkok?",
+      "About 130 km from central Bangkok, which takes about 2 hours by car with an early start. Published figures range from about 120 km to 135 km depending on where in Bangkok they start."
+     ],
+     [
+      "Does the new M81 motorway make the trip much shorter?",
+      "It shortens the stretch from Bang Yai on Bangkok's outer ring road to Kanchanaburi, which official figures put at about 50 minutes. Time to reach Bang Yai from central Bangkok still applies, so door to door it remains about 2 hours from most central hotels."
+     ],
+     [
+      "Can we see Erawan and Hellfire Pass on the same day?",
+      "Not comfortably. They are on different highways out of town, both stop admitting people by mid-afternoon, and there is no fast link between them. Pick one and do it properly."
+     ],
+     [
+      "Can you walk across the River Kwai bridge?",
+      "Yes, on the plates along the track, stepping onto side platforms when a train comes. Edges are open in places, so keep children close and avoid midday heat."
+     ],
+     [
+      "Which spans of the bridge are original?",
+      "The round-topped curved truss spans are the wartime originals brought from Java. The two angular spans in the middle replaced sections destroyed by bombing in 1945 and were supplied by Japan after the war."
+     ],
+     [
+      "Why does the cemetery say a different number of graves than my guidebook?",
+      "Sources count differently: 6,982 war graves is the figure in the CWGC site resource and Wikipedia, while the CWGC listing gives 6,858 identified casualties. The gap is mostly unidentified graves and how memorialised men are counted."
+     ],
+     [
+      "Is the Thailand-Burma Railway Centre or JEATH museum better?",
+      "For one museum, the Thailand-Burma Railway Centre beside the cemetery gives the clearest overall story and takes about an hour. JEATH is older and simpler, worth it if you have extra time or stay overnight."
+     ],
+     [
+      "How long is the walk at Hellfire Pass?",
+      "The short walk to the memorial in Konyu cutting is about 500 m each way and takes 40 minutes to an hour return. The long trail to Hintok Road is 2.6 km each way, up to 3 hours return, and needs a safety radio from the centre."
+     ],
+     [
+      "Is Hellfire Pass suitable for older travellers?",
+      "Yes, for the key part. A buggy takes visitors with health or mobility limits and one companion to the cutting, and the exhibition is indoors. The long trail is steep and only for fit walkers."
+     ],
+     [
+      "When is Hellfire Pass closed?",
+      "On New Year's Day, the Songkran days in mid-April, 5 December, several days around Christmas and New Year's Eve, and for about three weeks of maintenance in early May. Dates of the May closure change each year, so check the DVA FAQ."
+     ],
+     [
+      "Can you swim at Erawan all year?",
+      "Swimming is normally allowed in the pools along the trail, but the park suspends it when heavy rain makes the current dangerous, as it did from mid-September 2025. Upper tiers also close after rain. Check the park's Facebook page in the wet season."
+     ],
+     [
+      "Can we bring a picnic to Erawan?",
+      "Only to the lower area: food is not allowed beyond the second tier, and drinks bottles are checked and must come back down. Eat near the car park or the first tiers before climbing."
+     ],
+     [
+      "Is it worth riding the Death Railway train?",
+      "Yes, for a short section: crossing the bridge and running along the cliff at Tham Krasae is the memorable part. Trains are few and often late, so ride one leg and have the car meet you at a station."
+     ],
+     [
+      "Where do trains to Kanchanaburi leave from in Bangkok?",
+      "Regular trains leave from Thonburi station, and the weekend excursion railcar has used Hua Lamphong, occasionally Bang Sue. One rail guide reports a move of regular trains to Bang Sue from March 2027, which other sources do not yet confirm, so check the SRT."
+     ],
+     [
+      "Which time of year suits the trip?",
+      "November to January is the coolest and driest period for walking. September and October are the wettest months and carry the highest risk of swimming bans and train cancellations; March to May is very hot by midday."
+     ],
+     [
+      "Should I wear anything special?",
+      "Cover shoulders and knees for the cemeteries and temples, wear shoes with grip for Hellfire Pass and Erawan, and bring swimwear and a dry change if you plan to swim."
+     ],
+     [
+      "Is a bus or train better than a car for this trip?",
+      "For the town sights alone or an overnight stay, yes: buses from the Southern Terminal take about 2 hours and trains about 3. For an outer stop on the same day, a car is more practical, because local buses to Erawan and Hellfire Pass take 1.5 to 2 hours with limited returns."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Hellfire Pass (Australian Department of Veterans' Affairs) — FAQ",
+      "url": "https://hellfirepass.dva.gov.au/faq/",
+      "note": "distance from town, walks, closures, buggy, audio guide, pets, bus and train returns, driver pick-up at Hintok Road"
+     },
+     {
+      "name": "Hellfire Pass (DVA) — Planning your trip",
+      "url": "https://hellfirepass.dva.gov.au/planning-your-trip/",
+      "note": "Highway 323 route, navigation advice, walk lengths and fitness, parking, what to wear"
+     },
+     {
+      "name": "Hellfire Pass (DVA) — Home",
+      "url": "https://hellfirepass.dva.gov.au/",
+      "note": "exhibition format, visitor numbers, 100 km distance figure"
+     },
+     {
+      "name": "Hellfire Pass (DVA) — History",
+      "url": "https://hellfirepass.dva.gov.au/history/",
+      "note": "start date of the cutting, speedo period, centre opening 1998"
+     },
+     {
+      "name": "Hellfire Pass (DVA) — The human cost",
+      "url": "https://hellfirepass.dva.gov.au/the-human-cost/",
+      "note": "POW and romusha numbers"
+     },
+     {
+      "name": "Hellfire Pass (DVA) — Anzac Day",
+      "url": "https://hellfirepass.dva.gov.au/anzac-day/",
+      "note": "dawn service arrangements and registration"
+     },
+     {
+      "name": "Hellfire Pass (DVA) — News",
+      "url": "https://hellfirepass.dva.gov.au/news/",
+      "note": "2026 extreme rainfall, rock scaling, school visits"
+     },
+     {
+      "name": "Commonwealth War Graves Commission — Kanchanaburi War Cemetery",
+      "url": "https://admin.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/2017100/KANCHANABURIWARCEMETERY",
+      "note": "location, history, burials, memorials, designer, accessibility"
+     },
+     {
+      "name": "Commonwealth War Graves Commission — Chungkai War Cemetery site visit resource (PDF)",
+      "url": "https://admin.cwgc.org/media/w0ck25km/cwgc-thailand-chungkai-war-cemetery-site-visit-resource-en-2025.pdf",
+      "note": "Chungkai origin as camp hospital burial ground; 1,739 and 6,982 war graves"
+     },
+     {
+      "name": "Wikipedia — Burma Railway",
+      "url": "https://en.wikipedia.org/wiki/Burma_Railway",
+      "note": "length, dates, workforce, deaths, bridge history, reopening stages"
+     },
+     {
+      "name": "Wikipedia — Hellfire Pass",
+      "url": "https://en.wikipedia.org/wiki/Hellfire_Pass",
+      "note": "cutting dimensions, name, Hintok camps, centre dates"
+     },
+     {
+      "name": "Wikipedia — Kanchanaburi War Cemetery",
+      "url": "https://en.wikipedia.org/wiki/Kanchanaburi_War_Cemetery",
+      "note": "grave numbers by nationality, Don Rak name"
+     },
+     {
+      "name": "Wikipedia — Thailand-Burma Railway Centre",
+      "url": "https://en.wikipedia.org/wiki/Thailand%E2%80%93Burma_Railway_Centre",
+      "note": "founder, building, exhibition order"
+     },
+     {
+      "name": "Wikipedia — JEATH War Museum",
+      "url": "https://en.wikipedia.org/wiki/JEATH_War_Museum",
+      "note": "founding, name, exhibits"
+     },
+     {
+      "name": "Wikipedia — The Bridge on the River Kwai",
+      "url": "https://en.wikipedia.org/wiki/The_Bridge_on_the_River_Kwai",
+      "note": "film location, fiction versus history, river renaming"
+     },
+     {
+      "name": "Wikipedia — Khwae Yai River",
+      "url": "https://en.wikipedia.org/wiki/Khwae_Yai_River",
+      "note": "renaming, confluence at Pak Phraek, wooden bridge position"
+     },
+     {
+      "name": "Wikipedia — Wang Pho Viaduct",
+      "url": "https://en.wikipedia.org/wiki/Wang_Pho_Viaduct",
+      "note": "length, construction, workforce, Krasae cave"
+     },
+     {
+      "name": "Wikipedia — Erawan National Park",
+      "url": "https://en.wikipedia.org/wiki/Erawan_National_Park",
+      "note": "area, founding, districts, trail length, visitors, fish"
+     },
+     {
+      "name": "Wikipedia — Sai Yok National Park",
+      "url": "https://en.wikipedia.org/wiki/Sai_Yok_National_Park",
+      "note": "Sai Yok Noi and Sai Yok Yai falls"
+     },
+     {
+      "name": "Wikipedia — Mueang Sing Historical Park",
+      "url": "https://en.wikipedia.org/wiki/Mueang_Sing_Historical_Park",
+      "note": "Khmer site, size, walls, dating, opening"
+     },
+     {
+      "name": "Wikipedia — Phra Pathommachedi",
+      "url": "https://en.wikipedia.org/wiki/Phra_Pathommachedi",
+      "note": "height and history of the Nakhon Pathom chedi"
+     },
+     {
+      "name": "Wikipedia — Kanchanaburi",
+      "url": "https://en.wikipedia.org/wiki/Kanchanaburi",
+      "note": "distance, rivers, WMO 1991-2020 climate normals"
+     },
+     {
+      "name": "Wikivoyage — Kanchanaburi",
+      "url": "https://en.wikivoyage.org/wiki/Kanchanaburi",
+      "note": "bus and train options, town sights, Erawan bus, Hellfire Pass access, Tiger Temple warning"
+     },
+     {
+      "name": "Seat61 — Bangkok to Kanchanaburi and the River Kwai by train",
+      "url": "https://www.seat61.com/Kwai.htm",
+      "note": "stations, journey times, tickets, excursion train, car-and-train idea, reported 2027 station change"
+     },
+     {
+      "name": "Thai Train Guide — Stations and halts on the Death Railway",
+      "url": "https://thaitrainguide.com/?p=5414",
+      "note": "station list and chainage, reopening dates"
+     },
+     {
+      "name": "Thai Government (thailand.go.th) — Bang Yai-Kanchanaburi Motorway",
+      "url": "https://thailand.go.th/issue-focus-detail/001_08_021",
+      "note": "M81 length, route, interchanges, service areas, travel time"
+     },
+     {
+      "name": "The Nation — Motorway M81 Bang Yai-Kanchanaburi trial opening",
+      "url": "https://www.nationthailand.com/news/general/40057417",
+      "note": "trial opening date and speed limits"
+     },
+     {
+      "name": "The Nation — Erawan National Park temporarily bans waterfall swimming",
+      "url": "https://www.nationthailand.com/news/tourism/40055549",
+      "note": "September 2025 swimming suspension"
+     },
+     {
+      "name": "The Nation — SRT cancels Sai Yok excursion trains after flash floods",
+      "url": "https://www.nationthailand.com/news/40071803",
+      "note": "October 2026 cancellations, Sai Yok Noi closure"
+     },
+     {
+      "name": "The Nation — Five trains switch stations for Bangkok marathon",
+      "url": "https://www.nationthailand.com/news/general/40074005",
+      "note": "Nam Tok excursion train from Bang Sue Junction in November 2026"
+     },
+     {
+      "name": "Thai National Parks — Erawan National Park",
+      "url": "https://static.thainationalparks.com/erawan-national-park",
+      "note": "tiers, trail, rules, last entry, seasons, crowds, caves"
+     },
+     {
+      "name": "Rough Guides — The Bridge over the River Kwai",
+      "url": "https://www.roughguides.com/destinations/asia/thailand/central-plains/kanchanaburi/bridge-river-kwai",
+      "note": "bridge history, visitor advice, festival framing"
+     },
+     {
+      "name": "TAT News — Kanchanaburi's new shades",
+      "url": "https://www.tatnews.org/2018/03/kanchanaburis-new-shades-combine-events-thai-local-experiences-natural-beauty/",
+      "note": "Erawan via Highway 3199, Tham Krasae, Pak Phraek walking street"
+     },
+     {
+      "name": "TAT News — River Kwai Bridge Week 2020",
+      "url": "https://www.tatnews.org/2020/11/river-kwai-bridge-week-2020-promises-to-wow-visitors-to-kanchanaburi/",
+      "note": "festival dates and content, 135 km figure, Mueang Sing"
+     },
+     {
+      "name": "Thai Holiday Guide — Tham Krasae Railway Bridge",
+      "url": "https://www.thaiholidayguide.com/attraction/tham-krasae-railway-bridge/",
+      "note": "distance from town, cave, walking the trestle, safety"
+     }
+    ]
+   }
+  }
+ ]
+}
