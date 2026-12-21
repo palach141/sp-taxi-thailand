@@ -102,6 +102,7 @@ function head({ lang, url, alts, base, title, desc, ld, preload = '', noindex = 
 <meta name="description" content="${esc(desc)}">
 <meta name="robots" content="${noindex ? 'noindex,follow' : 'index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1'}">
 <meta name="author" content="Sompob Promdee (Mr. Som)">
+<meta name="trustpilot-one-time-domain-verification-id" content="1fa19a20-c8d0-4568-a527-bc4c6c5e5042"/>
 <meta name="theme-color" content="#0f2a23">
 ${noindex ? '' : `<link rel="canonical" href="${url}">
 ${alts.map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${u}">`).join('\n')}
