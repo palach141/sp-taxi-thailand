@@ -14,6 +14,13 @@ const EMAIL = 'sompob2108@gmail.com';
 const REVIEW = { tp: 'https://www.trustpilot.com/evaluate/somwangontour.vip', g: '', ta: '' };
 // Trustpilot business unit id, for a TrustBox widget once there are reviews to show
 const TP_UNIT = '6b28c49c89ba15a480002ab0';
+const TP_LOC = { en: 'en-US', ru: 'ru-RU', th: 'th-TH' };
+// Trustpilot TrustBox carousel (official widget; script is loaded lazily by app.js)
+const trustBox = (t, lang) => !TP_PAGE ? '' : `<div class="tpbox">
+      <h3>${t.rvw.tpTitle}</h3>
+      <div class="trustpilot-widget" data-locale="${TP_LOC[lang]}" data-template-id="53aa8912dec7e10d38f59f36" data-businessunit-id="${TP_UNIT}" data-style-height="150px" data-style-width="100%" data-theme="light" data-stars="4,5"><a href="${TP_PAGE}" target="_blank" rel="noopener">Trustpilot</a></div>
+      <p class="tpbox__all"><a href="${TP_PAGE}" target="_blank" rel="noopener">${t.rvw.tpAll} →</a></p>
+    </div>`;
 const TP_PAGE = REVIEW.tp ? 'https://www.trustpilot.com/review/somwangontour.vip' : '';
 const DOMAIN = (existsSync('CNAME') ? readFileSync('CNAME', 'utf8').trim() : '');
 const SITE = DOMAIN ? `https://${DOMAIN}/` : 'https://palach141.github.io/sp-taxi-thailand/';
@@ -404,6 +411,7 @@ ${bookSection(lang)}
     <p class="kicker">${t.revKicker}</p>
     <h2>${t.revTitle}</h2>
     <p>${t.revLead}</p>
+    ${trustBox(t, lang)}
     ${t.reviews.length ? `<ul class="reviews">${t.reviews.map((r) => `<li><blockquote>${r.text}</blockquote><p class="who">${r.name}${r.from ? ` · ${r.from}` : ''}</p></li>`).join('')}</ul>` : ''}
     <ul class="wall">${GUESTS.slice(0, 12).map((g) => `<li><a href="${home}guests/"><img src="${base}img/guests/${g.f}-480.webp" alt="${esc(t.g.alt[g.k])}" loading="lazy" decoding="async" width="480" height="480"></a></li>`).join('')}</ul>
     <div class="cta-row">
@@ -545,6 +553,10 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'revie
     <div class="review__btns">${btns.map(([k, cls]) => `<a class="btn ${cls}" href="${REVIEW[k]}" target="_blank" rel="noopener">${I.star}<span>${t.rvw[k]}</span></a>`).join('')}${btns.length ? '' : `<a class="btn btn--wa" href="${wa(t.rvw.waText)}" target="_blank" rel="noopener">${I.wa}<span>${t.rvw.wa}</span></a>`}</div>
     <p class="note">${t.rvw.honest}</p>
   </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">${trustBox(t, lang)}</div>
 </section>
 
 <section class="sec">

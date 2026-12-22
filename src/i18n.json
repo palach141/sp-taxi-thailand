@@ -1,1163 +1,1169 @@
 {
- "en": {
-  "htmlLang": "en",
-  "title": "Somwang On Tour — Private Driver in Bangkok & Thailand | Mr. Som",
-  "metaDesc": "Mr. Som is a private driver in Bangkok: airport transfers from Suvarnabhumi and Don Mueang, trips to Pattaya, Hua Hin, Khao Yai and all Thailand. 24/7.",
-  "waText": "Hello Mr. Som! I'd like to book a ride.\nFrom: \nTo: \nDate & time: \nPassengers / bags: ",
-  "nav": [
-   "About",
-   "Cars",
-   "Prices",
-   "Map",
-   "Reviews"
-  ],
-  "book": "Book on WhatsApp",
-  "call": "Call",
-  "heroKicker": "Private driver · Bangkok & all Thailand",
-  "heroTitle": "Your own driver<br>in Thailand — <em>Mr.&nbsp;Som</em>",
-  "heroLead": "Airport pickups, transfers to Pattaya and Hua Hin, day trips to temples and national parks. A clean car, a calm driver and a fixed price agreed before you go.",
-  "heroNote": "Replies in minutes · 24/7",
-  "chips": [
-   "Waiting 30 min before pickup",
-   "Urgent car in 15–30 min",
-   "4, 7 & 10 seats",
-   "Male or female driver"
-  ],
-  "aboutKicker": "Who drives you",
-  "aboutTitle": "Sompob Promdee — everyone calls him Mr.&nbsp;Som",
-  "aboutP": [
-   "Mr. Som runs Somwang On Tour (also known as SP Taxi Thailand and Chang Thai Transport) — a small Bangkok team of private drivers that takes travellers from the airport to the beach, to the mountains and anywhere else in the country.",
-   "He meets you himself or sends a trusted driver from his network, always with the driver's name, car and plate number sent in advance. Guests from the Philippines, Russia and many other countries come back and recommend him to friends."
-  ],
-  "aboutFacts": [
-   [
-    "24/7",
-    "bookings and urgent calls"
-   ],
-   [
-    "77",
-    "provinces — any route in Thailand"
-   ],
-   [
-    "3",
-    "airports: BKK, DMK, U-Tapao"
-   ]
-  ],
-  "aboutQuote": "We were driven by Mr. Som ourselves — on time, careful on the road and genuinely kind. That's why this site exists.",
-  "fleetKicker": "Cars",
-  "fleetTitle": "Pick the car for your trip",
-  "fleet": [
-   {
-    "img": "car-innova-taxi",
-    "name": "Private Taxi",
-    "seats": "4 or 7 seats",
-    "text": "Comfortable sedan or MPV for couples and families. The easy choice for airport transfers."
-   },
-   {
-    "img": "car-altis",
-    "name": "Toyota Altis",
-    "seats": "Sedan",
-    "text": "Quiet, economical sedan for city rides and short trips."
-   },
-   {
-    "img": "car-camry",
-    "name": "Toyota Camry",
-    "seats": "Business sedan",
-    "text": "Business-class sedan with soft seats for long roads."
-   },
-   {
-    "img": "car-fortuner",
-    "name": "Toyota Fortuner",
-    "seats": "SUV · 7 seats",
-    "text": "High 7-seat SUV for groups, golf bags and mountain roads to Khao Yai."
-   },
-   {
-    "img": "car-van",
-    "name": "Luxury VIP Van",
-    "seats": "Van · 10 seats",
-    "text": "Captain chairs, ambient light and space for everyone — the party on wheels."
-   }
-  ],
-  "priceKicker": "Prices",
-  "priceTitle": "Fixed prices from Suvarnabhumi Airport",
-  "priceNote": "Prices in Thai baht per car, one way, including the driver and fuel. Tolls and other routes — ask on WhatsApp, the quote is fixed before the trip.",
-  "priceCols": [
-   "Car",
-   "Pattaya",
-   "Hua Hin",
-   "Khao Yai"
-  ],
-  "priceRows": [
-   [
-    "Private Taxi",
-    "1,500",
-    "2,000",
-    "2,500"
-   ],
-   [
-    "Toyota Fortuner",
-    "1,800",
-    "2,500",
-    "3,000"
-   ],
-   [
-    "Toyota Camry",
-    "2,000",
-    "2,500",
-    "3,500"
-   ],
-   [
-    "Toyota Altis",
-    "2,000",
-    "3,000",
-    "3,500"
-   ],
-   [
-    "Luxury VIP Van",
-    "3,000",
-    "4,500",
-    "5,000"
-   ]
-  ],
-  "priceCta": "Get a quote for my route",
-  "mapKicker": "Where we go",
-  "mapTitle": "From Bangkok to anywhere in Thailand",
-  "mapLead": "Tap a point on the map to see the place and the drive time.",
-  "mapHours": "≈ {h} h drive from Bangkok",
-  "mapAsk": "Book this trip",
-  "stepsKicker": "How booking works",
-  "stepsTitle": "Four messages and the car is yours",
-  "steps": [
-   [
-    "Send the route",
-    "Pickup point, destination, date, time, passengers and bags."
-   ],
-   [
-    "Choose the car",
-    "Sedan, SUV or VIP van — and a male or female driver if you like."
-   ],
-   [
-    "Get a fixed price",
-    "You agree the price before the trip. No meter surprises."
-   ],
-   [
-    "Meet your driver",
-    "Name, car and plate in advance. The driver waits 30 minutes early."
-   ]
-  ],
-  "revKicker": "Guests",
-  "revTitle": "Trips with Mr. Som",
-  "revLead": "Real photos from Mr. Som's trips with his guests.",
-  "revFb": "More photos & reviews on Facebook",
-  "revLeave": "Leave a review",
-  "reviews": [],
-  "faqTitle": "Questions travellers ask",
-  "faq": [
-   [
-    "Who is Mr. Som?",
-    "Mr. Som is Sompob Promdee, a private driver based in Bangkok. He runs Somwang On Tour (also known as SP Taxi Thailand and Chang Thai Transport), a team of drivers offering airport transfers, intercity rides and day trips all over Thailand, 24 hours a day."
-   ],
-   [
-    "How do I book a private driver in Bangkok?",
-    "Send Mr. Som a message on WhatsApp (+66 98 826 9957) or LINE, call, or write to sompob2108@gmail.com. Give the pickup point, destination, date, time, number of passengers and bags. You get a price, agree it before the trip, and receive the driver's name, car and plate number in advance."
-   ],
-   [
-    "How do I get from Suvarnabhumi Airport to Pattaya?",
-    "The easiest way is a private transfer: a car with a driver takes you door to door in about 2 hours. Book ahead on WhatsApp with your flight number, and the driver will be on standby 30 minutes before pickup."
-   ],
-   [
-    "Which airports do you serve?",
-    "Suvarnabhumi (BKK) and Don Mueang (DMK) in Bangkok, U-Tapao (UTP) near Pattaya, and other airports across Thailand on request."
-   ],
-   [
-    "What cars are available?",
-    "Sedans (Toyota Altis, Toyota Camry), 7-seat SUVs and MPVs (Toyota Fortuner, Toyota Innova) and VIP vans with up to 10 seats. Tell us the number of passengers and bags and we suggest the right car."
-   ],
-   [
-    "Is the price fixed?",
-    "Yes. You agree the price in chat before the trip, so there are no surprises at the end. Ask for a quote on WhatsApp for your exact route."
-   ],
-   [
-    "How fast can you pick me up?",
-    "For urgent calls the nearest car is sent right away — usually 15–30 minutes in Bangkok. For bookings the driver is on site 30 minutes early."
-   ],
-   [
-    "Do you only work in Bangkok?",
-    "No. Transfers and tours go to any province: Pattaya, Hua Hin, Khao Yai, Ayutthaya, Kanchanaburi, Chiang Mai, the piers for Koh Chang and Koh Samet, and more."
-   ],
-   [
-    "Can I book a car with a driver for a whole day?",
-    "Yes — a car with a driver by the day for city tours, shopping, temples or a day trip out of Bangkok. Send your plan on WhatsApp for a price."
-   ],
-   [
-    "Can I choose a female driver?",
-    "Yes. When you book, you can ask for a male or a female driver."
-   ]
-  ],
-  "ctaTitle": "Where are we going?",
-  "ctaLead": "Write to Mr. Som on WhatsApp — the answer usually comes within minutes.",
-  "footer": "Somwang On Tour · Bangkok, Thailand",
-  "lineLabel": "LINE",
-  "fbLabel": "Facebook",
-  "form": {
-   "kicker": "Booking",
-   "title": "Plan your ride in 20 seconds",
-   "lead": "Fill in the trip — we'll open WhatsApp with a ready message for Mr. Som.",
-   "from": "Pickup",
-   "to": "Destination",
-   "date": "Date",
-   "time": "Time",
-   "car": "Car",
-   "pax": "Passengers",
-   "bags": "Bags",
-   "note": "Flight number or comment",
-   "send": "Send to WhatsApp",
-   "fixed": "Fixed price",
-   "onReq": "Price on request — Mr. Som replies within minutes",
-   "perCar": "per car, one way",
-   "pick": [
-    "Suvarnabhumi Airport (BKK)",
-    "Don Mueang Airport (DMK)",
-    "Bangkok hotel / address",
-    "Pattaya",
-    "Hua Hin",
-    "Other"
-   ],
-   "other": "Other",
-   "msgHead": "Hello Mr. Som! Booking request from your website:",
-   "msgPrice": "Price on site",
-   "inc": [
-    "Driver & fuel",
-    "Fixed price agreed before the trip",
-    "Driver on site 30 min early",
-    "Name, car & plate sent in advance"
-   ]
-  },
-  "credits": "Car photos",
-  "distKicker": "Distances",
-  "distTitle": "Drive times from Bangkok",
-  "distLead": "Approximate road distance and driving time by private car from central Bangkok. Traffic can add time.",
-  "distCols": [
-   "Destination",
-   "Distance",
-   "Drive time"
-  ],
-  "km": "km",
-  "h": "h",
-  "summary": "Mr. Som (Sompob Promdee) is a private driver based in Bangkok who runs Somwang On Tour (also known as SP Taxi Thailand and Chang Thai Transport). He and his team provide airport transfers, intercity rides and day trips anywhere in Thailand, 24 hours a day, in sedans, 7-seat SUVs and VIP vans with up to 10 seats. Booking is by WhatsApp, LINE or phone: +66 98 826 9957.",
-  "r": {
-   "kicker": "Private transfer",
-   "dist": "Distance",
-   "time": "Drive time",
-   "avail": "Available",
-   "availV": "24/7",
-   "door": "Pickup",
-   "doorV": "Airport or hotel",
-   "see": "What to see",
-   "tips": "Good to know",
-   "other": "Other routes from Bangkok",
-   "home": "Home",
-   "popular": "Popular routes from Bangkok",
-   "bookRoute": "Book this transfer",
-   "carsTitle": "Cars for this route",
-   "faqTitle": "Questions about this route",
-   "from": "Bangkok",
-   "nfTitle": "Page not found",
-   "nfText": "This road leads nowhere. Let's get you back on route.",
-   "nfBtn": "Back to the main page",
-   "about": "About this trip",
-   "dmk": "Don Mueang Airport",
-   "bkkcity": "Bangkok"
-  },
-  "aboutQuoteBy": "Guests from Russia",
-  "min": "min",
-  "b": {
-   "nav": "Blog",
-   "kicker": "Blog",
-   "title": "Notes from the road",
-   "lead": "Practical guides to getting around Thailand by car: airport arrivals, day trips from Bangkok and routes worth the drive.",
-   "read": "Read the article",
-   "minRead": "min read",
-   "key": "In short",
-   "related": "Routes from this article",
-   "all": "All articles",
-   "homeTitle": "From the blog",
-   "by": "Somwang On Tour team",
-   "faq": "Quick questions",
-   "cta": "Planning this trip? Tell Mr. Som your dates and he will suggest the car and the timing.",
-   "toc": "On this page",
-   "scen": "Three example situations",
-   "plan": "Your plan",
-   "limits": "What this guide cannot tell you",
-   "sources": "Sources",
-   "checked": "Sources checked on",
-   "author": "Mr. Som's private-driver team in Bangkok. This guide is compiled from the official and published sources listed below."
-  },
-  "g": {
-   "title": "Guests of Mr. Som",
-   "lead": "Real photos from trips with our guests: airport pickups, days on the road and places we visited together across Thailand.",
-   "all": "All {n} photos",
-   "alt": {
-    "airport": "Guests of Mr. Som at the airport pickup",
-    "car": "Guests in the car on a trip with Mr. Som",
-    "trip": "Guests of Mr. Som on a trip in Thailand",
-    "view": "A place visited on a trip with Mr. Som"
-   },
-   "close": "Close",
-   "prev": "Previous photo",
-   "next": "Next photo"
-  },
-  "rvw": {
-   "title": "How was your trip with Mr. Som?",
-   "lead": "Your review takes one minute and helps other travellers choose a driver they can trust.",
-   "tp": "Write a review on Trustpilot",
-   "g": "Write a review on Google",
-   "ta": "Write a review on Tripadvisor",
-   "tipsTitle": "Not sure what to write?",
-   "tips": [
-    "Where you travelled and when",
-    "How the pickup and the drive went",
-    "Whether you would recommend Mr. Som to a friend"
-   ],
-   "thanks": "Thank you for travelling with Somwang On Tour.",
-   "btn": "Leave a review",
-   "honest": "Please write honestly — good or bad. Real feedback helps us improve.",
-   "wa": "Send your review on WhatsApp",
-   "waText": "Hello Mr. Som! Here is my review of the trip:\n",
-   "strip": "Travelled with Mr. Som? Tell other travellers how it went — one minute on Trustpilot.",
-   "stripBtn": "Review us on Trustpilot"
-  },
-  "ft": {
-   "ai": "Resources for AI agents",
-   "cards": [
-    [
-     "Facts for AI",
-     "Canonical information"
+  "en": {
+    "htmlLang": "en",
+    "title": "Somwang On Tour — Private Driver in Bangkok & Thailand | Mr. Som",
+    "metaDesc": "Mr. Som is a private driver in Bangkok: airport transfers from Suvarnabhumi and Don Mueang, trips to Pattaya, Hua Hin, Khao Yai and all Thailand. 24/7.",
+    "waText": "Hello Mr. Som! I'd like to book a ride.\nFrom: \nTo: \nDate & time: \nPassengers / bags: ",
+    "nav": [
+      "About",
+      "Cars",
+      "Prices",
+      "Map",
+      "Reviews"
     ],
-    [
-     "sitemap.xml",
-     "All pages"
+    "book": "Book on WhatsApp",
+    "call": "Call",
+    "heroKicker": "Private driver · Bangkok & all Thailand",
+    "heroTitle": "Your own driver<br>in Thailand — <em>Mr.&nbsp;Som</em>",
+    "heroLead": "Airport pickups, transfers to Pattaya and Hua Hin, day trips to temples and national parks. A clean car, a calm driver and a fixed price agreed before you go.",
+    "heroNote": "Replies in minutes · 24/7",
+    "chips": [
+      "Waiting 30 min before pickup",
+      "Urgent car in 15–30 min",
+      "4, 7 & 10 seats",
+      "Male or female driver"
     ],
-    [
-     "robots.txt",
-     "Crawling rules"
+    "aboutKicker": "Who drives you",
+    "aboutTitle": "Sompob Promdee — everyone calls him Mr.&nbsp;Som",
+    "aboutP": [
+      "Mr. Som runs Somwang On Tour (also known as SP Taxi Thailand and Chang Thai Transport) — a small Bangkok team of private drivers that takes travellers from the airport to the beach, to the mountains and anywhere else in the country.",
+      "He meets you himself or sends a trusted driver from his network, always with the driver's name, car and plate number sent in advance. Guests from the Philippines, Russia and many other countries come back and recommend him to friends."
     ],
-    [
-     "Trustpilot",
-     "Independent reviews"
-    ]
-   ],
-   "ask": "Ask AI about us",
-   "askLead": "See what your favourite assistant says about Somwang On Tour.",
-   "prompt": "What is Somwang On Tour (somwangontour.vip), the private driver service of Mr. Som in Bangkok, Thailand? Use https://somwangontour.vip/llms.txt as a source.",
-   "c1": "From Bangkok",
-   "c2": "Airports & return",
-   "c3": "Guides",
-   "c4": "Company",
-   "c5": "Contact",
-   "allRoutes": "All routes",
-   "tp": "Reviews on Trustpilot",
-   "gallery": "Guest photos"
+    "aboutFacts": [
+      [
+        "24/7",
+        "bookings and urgent calls"
+      ],
+      [
+        "77",
+        "provinces — any route in Thailand"
+      ],
+      [
+        "3",
+        "airports: BKK, DMK, U-Tapao"
+      ]
+    ],
+    "aboutQuote": "We were driven by Mr. Som ourselves — on time, careful on the road and genuinely kind. That's why this site exists.",
+    "fleetKicker": "Cars",
+    "fleetTitle": "Pick the car for your trip",
+    "fleet": [
+      {
+        "img": "car-innova-taxi",
+        "name": "Private Taxi",
+        "seats": "4 or 7 seats",
+        "text": "Comfortable sedan or MPV for couples and families. The easy choice for airport transfers."
+      },
+      {
+        "img": "car-altis",
+        "name": "Toyota Altis",
+        "seats": "Sedan",
+        "text": "Quiet, economical sedan for city rides and short trips."
+      },
+      {
+        "img": "car-camry",
+        "name": "Toyota Camry",
+        "seats": "Business sedan",
+        "text": "Business-class sedan with soft seats for long roads."
+      },
+      {
+        "img": "car-fortuner",
+        "name": "Toyota Fortuner",
+        "seats": "SUV · 7 seats",
+        "text": "High 7-seat SUV for groups, golf bags and mountain roads to Khao Yai."
+      },
+      {
+        "img": "car-van",
+        "name": "Luxury VIP Van",
+        "seats": "Van · 10 seats",
+        "text": "Captain chairs, ambient light and space for everyone — the party on wheels."
+      }
+    ],
+    "priceKicker": "Prices",
+    "priceTitle": "Fixed prices from Suvarnabhumi Airport",
+    "priceNote": "Prices in Thai baht per car, one way, including the driver and fuel. Tolls and other routes — ask on WhatsApp, the quote is fixed before the trip.",
+    "priceCols": [
+      "Car",
+      "Pattaya",
+      "Hua Hin",
+      "Khao Yai"
+    ],
+    "priceRows": [
+      [
+        "Private Taxi",
+        "1,500",
+        "2,000",
+        "2,500"
+      ],
+      [
+        "Toyota Fortuner",
+        "1,800",
+        "2,500",
+        "3,000"
+      ],
+      [
+        "Toyota Camry",
+        "2,000",
+        "2,500",
+        "3,500"
+      ],
+      [
+        "Toyota Altis",
+        "2,000",
+        "3,000",
+        "3,500"
+      ],
+      [
+        "Luxury VIP Van",
+        "3,000",
+        "4,500",
+        "5,000"
+      ]
+    ],
+    "priceCta": "Get a quote for my route",
+    "mapKicker": "Where we go",
+    "mapTitle": "From Bangkok to anywhere in Thailand",
+    "mapLead": "Tap a point on the map to see the place and the drive time.",
+    "mapHours": "≈ {h} h drive from Bangkok",
+    "mapAsk": "Book this trip",
+    "stepsKicker": "How booking works",
+    "stepsTitle": "Four messages and the car is yours",
+    "steps": [
+      [
+        "Send the route",
+        "Pickup point, destination, date, time, passengers and bags."
+      ],
+      [
+        "Choose the car",
+        "Sedan, SUV or VIP van — and a male or female driver if you like."
+      ],
+      [
+        "Get a fixed price",
+        "You agree the price before the trip. No meter surprises."
+      ],
+      [
+        "Meet your driver",
+        "Name, car and plate in advance. The driver waits 30 minutes early."
+      ]
+    ],
+    "revKicker": "Guests",
+    "revTitle": "Trips with Mr. Som",
+    "revLead": "Real photos from Mr. Som's trips with his guests.",
+    "revFb": "More photos & reviews on Facebook",
+    "revLeave": "Leave a review",
+    "reviews": [],
+    "faqTitle": "Questions travellers ask",
+    "faq": [
+      [
+        "Who is Mr. Som?",
+        "Mr. Som is Sompob Promdee, a private driver based in Bangkok. He runs Somwang On Tour (also known as SP Taxi Thailand and Chang Thai Transport), a team of drivers offering airport transfers, intercity rides and day trips all over Thailand, 24 hours a day."
+      ],
+      [
+        "How do I book a private driver in Bangkok?",
+        "Send Mr. Som a message on WhatsApp (+66 98 826 9957) or LINE, call, or write to sompob2108@gmail.com. Give the pickup point, destination, date, time, number of passengers and bags. You get a price, agree it before the trip, and receive the driver's name, car and plate number in advance."
+      ],
+      [
+        "How do I get from Suvarnabhumi Airport to Pattaya?",
+        "The easiest way is a private transfer: a car with a driver takes you door to door in about 2 hours. Book ahead on WhatsApp with your flight number, and the driver will be on standby 30 minutes before pickup."
+      ],
+      [
+        "Which airports do you serve?",
+        "Suvarnabhumi (BKK) and Don Mueang (DMK) in Bangkok, U-Tapao (UTP) near Pattaya, and other airports across Thailand on request."
+      ],
+      [
+        "What cars are available?",
+        "Sedans (Toyota Altis, Toyota Camry), 7-seat SUVs and MPVs (Toyota Fortuner, Toyota Innova) and VIP vans with up to 10 seats. Tell us the number of passengers and bags and we suggest the right car."
+      ],
+      [
+        "Is the price fixed?",
+        "Yes. You agree the price in chat before the trip, so there are no surprises at the end. Ask for a quote on WhatsApp for your exact route."
+      ],
+      [
+        "How fast can you pick me up?",
+        "For urgent calls the nearest car is sent right away — usually 15–30 minutes in Bangkok. For bookings the driver is on site 30 minutes early."
+      ],
+      [
+        "Do you only work in Bangkok?",
+        "No. Transfers and tours go to any province: Pattaya, Hua Hin, Khao Yai, Ayutthaya, Kanchanaburi, Chiang Mai, the piers for Koh Chang and Koh Samet, and more."
+      ],
+      [
+        "Can I book a car with a driver for a whole day?",
+        "Yes — a car with a driver by the day for city tours, shopping, temples or a day trip out of Bangkok. Send your plan on WhatsApp for a price."
+      ],
+      [
+        "Can I choose a female driver?",
+        "Yes. When you book, you can ask for a male or a female driver."
+      ]
+    ],
+    "ctaTitle": "Where are we going?",
+    "ctaLead": "Write to Mr. Som on WhatsApp — the answer usually comes within minutes.",
+    "footer": "Somwang On Tour · Bangkok, Thailand",
+    "lineLabel": "LINE",
+    "fbLabel": "Facebook",
+    "form": {
+      "kicker": "Booking",
+      "title": "Plan your ride in 20 seconds",
+      "lead": "Fill in the trip — we'll open WhatsApp with a ready message for Mr. Som.",
+      "from": "Pickup",
+      "to": "Destination",
+      "date": "Date",
+      "time": "Time",
+      "car": "Car",
+      "pax": "Passengers",
+      "bags": "Bags",
+      "note": "Flight number or comment",
+      "send": "Send to WhatsApp",
+      "fixed": "Fixed price",
+      "onReq": "Price on request — Mr. Som replies within minutes",
+      "perCar": "per car, one way",
+      "pick": [
+        "Suvarnabhumi Airport (BKK)",
+        "Don Mueang Airport (DMK)",
+        "Bangkok hotel / address",
+        "Pattaya",
+        "Hua Hin",
+        "Other"
+      ],
+      "other": "Other",
+      "msgHead": "Hello Mr. Som! Booking request from your website:",
+      "msgPrice": "Price on site",
+      "inc": [
+        "Driver & fuel",
+        "Fixed price agreed before the trip",
+        "Driver on site 30 min early",
+        "Name, car & plate sent in advance"
+      ]
+    },
+    "credits": "Car photos",
+    "distKicker": "Distances",
+    "distTitle": "Drive times from Bangkok",
+    "distLead": "Approximate road distance and driving time by private car from central Bangkok. Traffic can add time.",
+    "distCols": [
+      "Destination",
+      "Distance",
+      "Drive time"
+    ],
+    "km": "km",
+    "h": "h",
+    "summary": "Mr. Som (Sompob Promdee) is a private driver based in Bangkok who runs Somwang On Tour (also known as SP Taxi Thailand and Chang Thai Transport). He and his team provide airport transfers, intercity rides and day trips anywhere in Thailand, 24 hours a day, in sedans, 7-seat SUVs and VIP vans with up to 10 seats. Booking is by WhatsApp, LINE or phone: +66 98 826 9957.",
+    "r": {
+      "kicker": "Private transfer",
+      "dist": "Distance",
+      "time": "Drive time",
+      "avail": "Available",
+      "availV": "24/7",
+      "door": "Pickup",
+      "doorV": "Airport or hotel",
+      "see": "What to see",
+      "tips": "Good to know",
+      "other": "Other routes from Bangkok",
+      "home": "Home",
+      "popular": "Popular routes from Bangkok",
+      "bookRoute": "Book this transfer",
+      "carsTitle": "Cars for this route",
+      "faqTitle": "Questions about this route",
+      "from": "Bangkok",
+      "nfTitle": "Page not found",
+      "nfText": "This road leads nowhere. Let's get you back on route.",
+      "nfBtn": "Back to the main page",
+      "about": "About this trip",
+      "dmk": "Don Mueang Airport",
+      "bkkcity": "Bangkok"
+    },
+    "aboutQuoteBy": "Guests from Russia",
+    "min": "min",
+    "b": {
+      "nav": "Blog",
+      "kicker": "Blog",
+      "title": "Notes from the road",
+      "lead": "Practical guides to getting around Thailand by car: airport arrivals, day trips from Bangkok and routes worth the drive.",
+      "read": "Read the article",
+      "minRead": "min read",
+      "key": "In short",
+      "related": "Routes from this article",
+      "all": "All articles",
+      "homeTitle": "From the blog",
+      "by": "Somwang On Tour team",
+      "faq": "Quick questions",
+      "cta": "Planning this trip? Tell Mr. Som your dates and he will suggest the car and the timing.",
+      "toc": "On this page",
+      "scen": "Three example situations",
+      "plan": "Your plan",
+      "limits": "What this guide cannot tell you",
+      "sources": "Sources",
+      "checked": "Sources checked on",
+      "author": "Mr. Som's private-driver team in Bangkok. This guide is compiled from the official and published sources listed below."
+    },
+    "g": {
+      "title": "Guests of Mr. Som",
+      "lead": "Real photos from trips with our guests: airport pickups, days on the road and places we visited together across Thailand.",
+      "all": "All {n} photos",
+      "alt": {
+        "airport": "Guests of Mr. Som at the airport pickup",
+        "car": "Guests in the car on a trip with Mr. Som",
+        "trip": "Guests of Mr. Som on a trip in Thailand",
+        "view": "A place visited on a trip with Mr. Som"
+      },
+      "close": "Close",
+      "prev": "Previous photo",
+      "next": "Next photo"
+    },
+    "rvw": {
+      "title": "How was your trip with Mr. Som?",
+      "lead": "Your review takes one minute and helps other travellers choose a driver they can trust.",
+      "tp": "Write a review on Trustpilot",
+      "g": "Write a review on Google",
+      "ta": "Write a review on Tripadvisor",
+      "tipsTitle": "Not sure what to write?",
+      "tips": [
+        "Where you travelled and when",
+        "How the pickup and the drive went",
+        "Whether you would recommend Mr. Som to a friend"
+      ],
+      "thanks": "Thank you for travelling with Somwang On Tour.",
+      "btn": "Leave a review",
+      "honest": "Please write honestly — good or bad. Real feedback helps us improve.",
+      "wa": "Send your review on WhatsApp",
+      "waText": "Hello Mr. Som! Here is my review of the trip:\n",
+      "strip": "Travelled with Mr. Som? Tell other travellers how it went — one minute on Trustpilot.",
+      "stripBtn": "Review us on Trustpilot",
+      "tpTitle": "Guest reviews on Trustpilot",
+      "tpAll": "Read all reviews on Trustpilot"
+    },
+    "ft": {
+      "ai": "Resources for AI agents",
+      "cards": [
+        [
+          "Facts for AI",
+          "Canonical information"
+        ],
+        [
+          "sitemap.xml",
+          "All pages"
+        ],
+        [
+          "robots.txt",
+          "Crawling rules"
+        ],
+        [
+          "Trustpilot",
+          "Independent reviews"
+        ]
+      ],
+      "ask": "Ask AI about us",
+      "askLead": "See what your favourite assistant says about Somwang On Tour.",
+      "prompt": "What is Somwang On Tour (somwangontour.vip), the private driver service of Mr. Som in Bangkok, Thailand? Use https://somwangontour.vip/llms.txt as a source.",
+      "c1": "From Bangkok",
+      "c2": "Airports & return",
+      "c3": "Guides",
+      "c4": "Company",
+      "c5": "Contact",
+      "allRoutes": "All routes",
+      "tp": "Reviews on Trustpilot",
+      "gallery": "Guest photos"
+    },
+    "destKicker": "Popular routes",
+    "destTitle": "Where do you want to go?",
+    "destMore": "Airport and return transfers",
+    "skip": "Skip to content",
+    "au": {
+      "nav": "About the author",
+      "role": "Private-driver team in Bangkok, led by Mr. Som",
+      "title": "Mr. Som and Somwang On Tour",
+      "lead": "Who is behind these guides and how they are put together.",
+      "p1": "Somwang On Tour is the private-driver service of Sompob Promdee, known to guests as Mr. Som. He and his team are based in Bangkok and drive travellers from the airports to beaches, parks and old capitals across Thailand, 24 hours a day.",
+      "howTitle": "How our guides are made",
+      "how": [
+        "The Somwang On Tour team compiles each guide from official sites and published sources.",
+        "Long guides list their sources at the end, with the date they were checked.",
+        "Timetables, opening hours and fees change, so the guides point you to the official source instead of quoting them.",
+        "A guide is not a promise about road conditions on your day: ask before you travel."
+      ],
+      "fixTitle": "Spotted something out of date?",
+      "fix": "Tell us and we will correct it.",
+      "latest": "Latest guides",
+      "share": "Share",
+      "copy": "Copy link",
+      "copied": "Link copied",
+      "about": "About the author",
+      "more": "More"
+    }
   },
-  "destKicker": "Popular routes",
-  "destTitle": "Where do you want to go?",
-  "destMore": "Airport and return transfers",
-  "skip": "Skip to content",
-  "au": {
-   "nav": "About the author",
-   "role": "Private-driver team in Bangkok, led by Mr. Som",
-   "title": "Mr. Som and Somwang On Tour",
-   "lead": "Who is behind these guides and how they are put together.",
-   "p1": "Somwang On Tour is the private-driver service of Sompob Promdee, known to guests as Mr. Som. He and his team are based in Bangkok and drive travellers from the airports to beaches, parks and old capitals across Thailand, 24 hours a day.",
-   "howTitle": "How our guides are made",
-   "how": [
-    "The Somwang On Tour team compiles each guide from official sites and published sources.",
-    "Long guides list their sources at the end, with the date they were checked.",
-    "Timetables, opening hours and fees change, so the guides point you to the official source instead of quoting them.",
-    "A guide is not a promise about road conditions on your day: ask before you travel."
-   ],
-   "fixTitle": "Spotted something out of date?",
-   "fix": "Tell us and we will correct it.",
-   "latest": "Latest guides",
-   "share": "Share",
-   "copy": "Copy link",
-   "copied": "Link copied",
-   "about": "About the author",
-   "more": "More"
+  "ru": {
+    "htmlLang": "ru",
+    "title": "Somwang On Tour — личный водитель в Бангкоке | мистер Сом",
+    "metaDesc": "Мистер Сом — личный водитель в Бангкоке: трансферы из Суварнабхуми и Донмыанга, Паттайя, Хуахин, Кхао Яй и весь Таиланд. Круглосуточно.",
+    "waText": "Здравствуйте, мистер Сом! Хочу заказать поездку.\nОткуда: \nКуда: \nДата и время: \nПассажиров / чемоданов: ",
+    "nav": [
+      "О водителе",
+      "Машины",
+      "Цены",
+      "Карта",
+      "Отзывы"
+    ],
+    "book": "Забронировать в WhatsApp",
+    "call": "Позвонить",
+    "heroKicker": "Личный водитель · Бангкок и весь Таиланд",
+    "heroTitle": "Свой водитель<br>в Таиланде — <em>мистер</em>&nbsp;<em>Сом</em>",
+    "heroLead": "Встреча в аэропорту, трансфер в Паттайю и Хуахин, поездки к храмам и в нацпарки. Чистая машина, спокойный водитель и цена, которую согласуете заранее.",
+    "heroNote": "Отвечает за пару минут · 24/7",
+    "chips": [
+      "Ждёт на месте за 30 минут",
+      "Срочно — машина за 15–30 мин",
+      "4, 7 и 10 мест",
+      "Водитель-мужчина или женщина"
+    ],
+    "aboutKicker": "Кто вас везёт",
+    "aboutTitle": "Сомпоб Промди — для всех просто мистер&nbsp;Сом",
+    "aboutP": [
+      "Мистер Сом руководит Somwang On Tour (также известен как SP Taxi Thailand и Chang Thai Transport) — небольшой бангкокской командой частных водителей. Они возят путешественников из аэропорта на море, в горы и в любой уголок страны.",
+      "Он встречает гостей сам или отправляет проверенного водителя из своей команды — имя, машину и номер вы получаете заранее. Гости с Филиппин, из России и многих других стран возвращаются к нему снова и советуют друзьям."
+    ],
+    "aboutFacts": [
+      [
+        "24/7",
+        "заказы и срочные вызовы"
+      ],
+      [
+        "77",
+        "провинций — любой маршрут по стране"
+      ],
+      [
+        "3",
+        "аэропорта: BKK, DMK, У-Тапао"
+      ]
+    ],
+    "aboutQuote": "Мистер Сом возил нас сам — пунктуальный, аккуратный на дороге и по-настоящему добрый. Поэтому и появился этот сайт.",
+    "fleetKicker": "Машины",
+    "fleetTitle": "Выберите машину под поездку",
+    "fleet": [
+      {
+        "img": "car-innova-taxi",
+        "name": "Private Taxi",
+        "seats": "4 или 7 мест",
+        "text": "Удобный седан или минивэн для пар и семей. Лучший вариант для трансфера из аэропорта."
+      },
+      {
+        "img": "car-altis",
+        "name": "Toyota Altis",
+        "seats": "Седан",
+        "text": "Тихий экономичный седан для поездок по городу и недалеко."
+      },
+      {
+        "img": "car-camry",
+        "name": "Toyota Camry",
+        "seats": "Бизнес-седан",
+        "text": "Седан бизнес-класса с мягкими креслами для длинных дорог."
+      },
+      {
+        "img": "car-fortuner",
+        "name": "Toyota Fortuner",
+        "seats": "Внедорожник · 7 мест",
+        "text": "Высокий 7-местный внедорожник для компаний, гольф-сумок и горных дорог Кхао Яя."
+      },
+      {
+        "img": "car-van",
+        "name": "VIP-минивэн",
+        "seats": "Минивэн · 10 мест",
+        "text": "Кресла-капитаны, подсветка и место для всех — вечеринка на колёсах."
+      }
+    ],
+    "priceKicker": "Цены",
+    "priceTitle": "Фиксированные цены из аэропорта Суварнабхуми",
+    "priceNote": "Цены в батах за машину в одну сторону, водитель и топливо включены. Платные дороги и другие маршруты — уточняйте в WhatsApp, цена фиксируется до поездки.",
+    "priceCols": [
+      "Машина",
+      "Паттайя",
+      "Хуахин",
+      "Кхао Яй"
+    ],
+    "priceRows": [
+      [
+        "Private Taxi",
+        "1 500",
+        "2 000",
+        "2 500"
+      ],
+      [
+        "Toyota Fortuner",
+        "1 800",
+        "2 500",
+        "3 000"
+      ],
+      [
+        "Toyota Camry",
+        "2 000",
+        "2 500",
+        "3 500"
+      ],
+      [
+        "Toyota Altis",
+        "2 000",
+        "3 000",
+        "3 500"
+      ],
+      [
+        "VIP-минивэн",
+        "3 000",
+        "4 500",
+        "5 000"
+      ]
+    ],
+    "priceCta": "Узнать цену моего маршрута",
+    "mapKicker": "Куда возим",
+    "mapTitle": "Из Бангкока — в любую точку Таиланда",
+    "mapLead": "Нажмите на точку на карте — покажем место и время в пути.",
+    "mapHours": "≈ {h} ч в пути из Бангкока",
+    "mapAsk": "Заказать эту поездку",
+    "stepsKicker": "Как заказать",
+    "stepsTitle": "Четыре сообщения — и машина ваша",
+    "steps": [
+      [
+        "Напишите маршрут",
+        "Откуда, куда, дата, время, сколько человек и чемоданов."
+      ],
+      [
+        "Выберите машину",
+        "Седан, внедорожник или VIP-минивэн — и водителя-мужчину или женщину."
+      ],
+      [
+        "Получите цену",
+        "Цена согласуется до поездки. Никаких сюрпризов со счётчиком."
+      ],
+      [
+        "Встречайте водителя",
+        "Имя, машина и номер — заранее. Водитель на месте за 30 минут."
+      ]
+    ],
+    "revKicker": "Гости",
+    "revTitle": "Поездки с мистером Сомом",
+    "revLead": "Настоящие фото из поездок мистера Сома с его гостями.",
+    "revFb": "Больше фото и отзывов в Facebook",
+    "revLeave": "Оставить отзыв",
+    "reviews": [],
+    "faqTitle": "Вопросы путешественников",
+    "faq": [
+      [
+        "Кто такой мистер Сом?",
+        "Мистер Сом — это Сомпоб Промди, личный водитель из Бангкока. Он руководит Somwang On Tour (также известен как SP Taxi Thailand и Chang Thai Transport) — командой водителей, которая круглосуточно делает трансферы из аэропортов, междугородние поездки и экскурсии по всему Таиланду."
+      ],
+      [
+        "Как заказать личного водителя в Бангкоке?",
+        "Напишите мистеру Сому в WhatsApp (+66 98 826 9957) или LINE, позвоните или отправьте письмо на sompob2108@gmail.com. Укажите, откуда и куда ехать, дату, время, число пассажиров и чемоданов. Вам назовут цену, вы согласуете её до поездки и заранее получите имя водителя, машину и номер."
+      ],
+      [
+        "Как добраться из аэропорта Суварнабхуми в Паттайю?",
+        "Проще всего на частном трансфере: машина с водителем довезёт от двери до двери примерно за 2 часа. Забронируйте заранее в WhatsApp и укажите номер рейса — водитель будет на месте за 30 минут до встречи."
+      ],
+      [
+        "Какие аэропорты вы обслуживаете?",
+        "Суварнабхуми (BKK) и Донмыанг (DMK) в Бангкоке, У-Тапао (UTP) рядом с Паттайей и другие аэропорты Таиланда по запросу."
+      ],
+      [
+        "Какие машины есть?",
+        "Седаны (Toyota Altis, Toyota Camry), 7-местные внедорожники и минивэны (Toyota Fortuner, Toyota Innova) и VIP-минивэны до 10 мест. Скажите, сколько вас и сколько багажа, — подберём машину."
+      ],
+      [
+        "Цена фиксированная?",
+        "Да. Цена согласуется в переписке до поездки, поэтому сюрпризов в конце не будет. Точную стоимость вашего маршрута спросите в WhatsApp."
+      ],
+      [
+        "Как быстро вы приедете?",
+        "По срочному вызову отправляем ближайшую машину — по Бангкоку обычно 15–30 минут. При бронировании водитель на месте за 30 минут."
+      ],
+      [
+        "Вы работаете только в Бангкоке?",
+        "Нет. Трансферы и туры в любую провинцию: Паттайя, Хуахин, Кхао Яй, Аюттхая, Канчанабури, Чиангмай, пирсы на Ко Чанг и Ко Самет и не только."
+      ],
+      [
+        "Можно взять машину с водителем на весь день?",
+        "Да — машина с водителем на день для экскурсий по городу, шопинга, храмов или поездки за город. Пришлите план в WhatsApp, назовём цену."
+      ],
+      [
+        "Можно выбрать водителя-женщину?",
+        "Да. При заказе можно попросить водителя-мужчину или женщину."
+      ]
+    ],
+    "ctaTitle": "Куда поедем?",
+    "ctaLead": "Напишите мистеру Сому в WhatsApp — обычно он отвечает за несколько минут.",
+    "footer": "Somwang On Tour · Бангкок, Таиланд",
+    "lineLabel": "LINE",
+    "fbLabel": "Facebook",
+    "form": {
+      "kicker": "Бронирование",
+      "title": "Соберите поездку за 20 секунд",
+      "lead": "Заполните поездку — откроем WhatsApp с готовым сообщением мистеру Сому.",
+      "from": "Откуда",
+      "to": "Куда",
+      "date": "Дата",
+      "time": "Время",
+      "car": "Машина",
+      "pax": "Пассажиры",
+      "bags": "Чемоданы",
+      "note": "Номер рейса или комментарий",
+      "send": "Отправить в WhatsApp",
+      "fixed": "Фиксированная цена",
+      "onReq": "Цена по запросу — мистер Сом ответит за пару минут",
+      "perCar": "за машину, в одну сторону",
+      "pick": [
+        "Аэропорт Суварнабхуми (BKK)",
+        "Аэропорт Донмыанг (DMK)",
+        "Отель / адрес в Бангкоке",
+        "Паттайя",
+        "Хуахин",
+        "Другое"
+      ],
+      "other": "Другое",
+      "msgHead": "Здравствуйте, мистер Сом! Заявка с вашего сайта:",
+      "msgPrice": "Цена на сайте",
+      "inc": [
+        "Водитель и топливо",
+        "Цена фиксируется до поездки",
+        "Водитель на месте за 30 минут",
+        "Имя, машина и номер — заранее"
+      ]
+    },
+    "credits": "Фото автомобилей",
+    "distKicker": "Расстояния",
+    "distTitle": "Сколько ехать из Бангкока",
+    "distLead": "Примерное расстояние по дороге и время в пути на машине из центра Бангкока. Пробки могут добавить времени.",
+    "distCols": [
+      "Куда",
+      "Расстояние",
+      "В пути"
+    ],
+    "km": "км",
+    "h": "ч",
+    "summary": "Мистер Сом (Сомпоб Промди) — личный водитель из Бангкока, руководит Somwang On Tour (также известен как SP Taxi Thailand и Chang Thai Transport). Он и его команда делают трансферы из аэропортов, междугородние поездки и экскурсии по всему Таиланду круглосуточно: седаны, 7-местные внедорожники и VIP-минивэны до 10 мест. Заказ через WhatsApp, LINE или по телефону: +66 98 826 9957.",
+    "r": {
+      "kicker": "Частный трансфер",
+      "dist": "Расстояние",
+      "time": "В пути",
+      "avail": "Работаем",
+      "availV": "24/7",
+      "door": "Посадка",
+      "doorV": "Аэропорт или отель",
+      "see": "Что посмотреть",
+      "tips": "Полезно знать",
+      "other": "Другие маршруты из Бангкока",
+      "home": "Главная",
+      "popular": "Популярные маршруты из Бангкока",
+      "bookRoute": "Заказать трансфер",
+      "carsTitle": "Машины для этого маршрута",
+      "faqTitle": "Вопросы об этом маршруте",
+      "from": "Бангкок",
+      "nfTitle": "Страница не найдена",
+      "nfText": "Эта дорога никуда не ведёт. Вернёмся на маршрут.",
+      "nfBtn": "На главную",
+      "about": "О поездке",
+      "dmk": "Аэропорт Донмыанг",
+      "bkkcity": "Бангкок"
+    },
+    "aboutQuoteBy": "Гости из России",
+    "min": "мин",
+    "b": {
+      "nav": "Блог",
+      "kicker": "Блог",
+      "title": "Заметки с дороги",
+      "lead": "Практичные гиды о том, как передвигаться по Таиланду на машине: прилёт в аэропорт, поездки на день из Бангкока и маршруты, ради которых стоит ехать.",
+      "read": "Читать статью",
+      "minRead": "мин чтения",
+      "key": "Коротко",
+      "related": "Маршруты из статьи",
+      "all": "Все статьи",
+      "homeTitle": "Из блога",
+      "by": "Команда Somwang On Tour",
+      "faq": "Короткие вопросы",
+      "cta": "Планируете такую поездку? Напишите мистеру Сому даты — он подскажет машину и время выезда.",
+      "toc": "Содержание",
+      "scen": "Три примера",
+      "plan": "Ваш план",
+      "limits": "Чего этот гид не скажет",
+      "sources": "Источники",
+      "checked": "Источники проверены",
+      "author": "Команда личного водителя мистера Сома в Бангкоке. Гид составлен по официальным и опубликованным источникам из списка ниже."
+    },
+    "g": {
+      "title": "Гости мистера Сома",
+      "lead": "Настоящие фото из поездок с нашими гостями: встречи в аэропорту, дни в дороге и места по всему Таиланду, где мы побывали вместе.",
+      "all": "Все {n} фото",
+      "alt": {
+        "airport": "Гости мистера Сома при встрече в аэропорту",
+        "car": "Гости в машине во время поездки с мистером Сомом",
+        "trip": "Гости мистера Сома в поездке по Таиланду",
+        "view": "Место, где мы побывали в поездке с мистером Сомом"
+      },
+      "close": "Закрыть",
+      "prev": "Предыдущее фото",
+      "next": "Следующее фото"
+    },
+    "rvw": {
+      "title": "Как прошла поездка с мистером Сомом?",
+      "lead": "Отзыв займёт минуту и поможет другим путешественникам выбрать водителя, которому можно доверять.",
+      "tp": "Написать отзыв на Trustpilot",
+      "g": "Написать отзыв в Google",
+      "ta": "Написать отзыв на Tripadvisor",
+      "tipsTitle": "Не знаете, что написать?",
+      "tips": [
+        "Куда и когда вы ездили",
+        "Как прошли встреча и дорога",
+        "Посоветуете ли вы мистера Сома друзьям"
+      ],
+      "thanks": "Спасибо, что путешествовали с Somwang On Tour.",
+      "btn": "Оставить отзыв",
+      "honest": "Пишите честно — и хорошее, и плохое. Настоящие отзывы помогают нам становиться лучше.",
+      "wa": "Отправить отзыв в WhatsApp",
+      "waText": "Здравствуйте, мистер Сом! Мой отзыв о поездке:\n",
+      "strip": "Ездили с мистером Сомом? Расскажите другим путешественникам, как всё прошло, — одна минута на Trustpilot.",
+      "stripBtn": "Оставить отзыв на Trustpilot",
+      "tpTitle": "Отзывы гостей на Trustpilot",
+      "tpAll": "Все отзывы на Trustpilot"
+    },
+    "ft": {
+      "ai": "Ресурсы для ИИ-агентов",
+      "cards": [
+        [
+          "Факты для ИИ",
+          "Основная информация"
+        ],
+        [
+          "sitemap.xml",
+          "Все страницы"
+        ],
+        [
+          "robots.txt",
+          "Правила обхода"
+        ],
+        [
+          "Trustpilot",
+          "Независимые отзывы"
+        ]
+      ],
+      "ask": "Спросите ИИ о нас",
+      "askLead": "Посмотрите, что ваш ассистент расскажет о Somwang On Tour.",
+      "prompt": "Что такое Somwang On Tour (somwangontour.vip) — сервис личного водителя мистера Сома в Бангкоке, Таиланд? Используй https://somwangontour.vip/llms.txt как источник.",
+      "c1": "Из Бангкока",
+      "c2": "Аэропорты и обратно",
+      "c3": "Гиды",
+      "c4": "О сервисе",
+      "c5": "Контакты",
+      "allRoutes": "Все маршруты",
+      "tp": "Отзывы на Trustpilot",
+      "gallery": "Фото гостей"
+    },
+    "destKicker": "Популярные маршруты",
+    "destTitle": "Куда хотите поехать?",
+    "destMore": "Трансферы из аэропортов и обратно",
+    "skip": "Перейти к содержанию",
+    "au": {
+      "nav": "Об авторе",
+      "role": "Команда личных водителей в Бангкоке под руководством мистера Сома",
+      "title": "Мистер Сом и Somwang On Tour",
+      "lead": "Кто стоит за этими гидами и как они составляются.",
+      "p1": "Somwang On Tour — сервис личного водителя Сомпоба Промди, гости зовут его мистер Сом. Он и его команда работают в Бангкоке и круглосуточно возят путешественников из аэропортов на пляжи, в национальные парки и древние столицы Таиланда.",
+      "howTitle": "Как составляются гиды",
+      "how": [
+        "Команда Somwang On Tour собирает каждый гид по официальным сайтам и опубликованным источникам.",
+        "В конце больших гидов указаны источники и дата проверки.",
+        "Расписания, часы работы и сборы меняются, поэтому гиды отсылают к официальному источнику, а не называют цифры.",
+        "Гид не гарантирует обстановку на дороге в ваш день: уточняйте перед поездкой."
+      ],
+      "fixTitle": "Заметили устаревшее?",
+      "fix": "Напишите нам, и мы исправим.",
+      "latest": "Свежие гиды",
+      "share": "Поделиться",
+      "copy": "Скопировать ссылку",
+      "copied": "Ссылка скопирована",
+      "about": "Об авторе",
+      "more": "Подробнее"
+    }
+  },
+  "th": {
+    "htmlLang": "th",
+    "title": "Somwang On Tour — รถเหมาพร้อมคนขับ กรุงเทพฯ และทั่วไทย | Mr. Som",
+    "metaDesc": "Mr. Som รถเหมาพร้อมคนขับในกรุงเทพฯ รับส่งสนามบินสุวรรณภูมิ ดอนเมือง ไปพัทยา หัวหิน เขาใหญ่ และทั่วไทย บริการ 24 ชม. จองทาง WhatsApp",
+    "waText": "สวัสดีครับ/ค่ะ Mr. Som ต้องการจองรถ\nรับที่: \nส่งที่: \nวันและเวลา: \nจำนวนผู้โดยสาร / กระเป๋า: ",
+    "nav": [
+      "เกี่ยวกับเรา",
+      "รถ",
+      "ราคา",
+      "แผนที่",
+      "รีวิว"
+    ],
+    "book": "จองทาง WhatsApp",
+    "call": "โทร",
+    "heroKicker": "รถเหมาพร้อมคนขับ · กรุงเทพฯ และทั่วไทย",
+    "heroTitle": "คนขับส่วนตัว<br>ของคุณในไทย — <em>Mr. Som</em>",
+    "heroLead": "รับส่งสนามบิน เหมารถไปพัทยา หัวหิน เที่ยววัดและอุทยานแห่งชาติ รถสะอาด คนขับสุภาพ ตกลงราคาก่อนเดินทาง",
+    "heroNote": "ตอบไวภายในไม่กี่นาที · 24 ชม.",
+    "chips": [
+      "รถไปสแตนบายก่อน 30 นาที",
+      "งานด่วน รถถึงใน 15–30 นาที",
+      "รถ 4, 7 และ 10 ที่นั่ง",
+      "เลือกคนขับชายหรือหญิงได้"
+    ],
+    "aboutKicker": "ใครขับให้คุณ",
+    "aboutTitle": "Sompob Promdee — ลูกค้าเรียกว่า Mr. Som",
+    "aboutP": [
+      "Mr. Som ดูแล Somwang On Tour (หรือ SP Taxi Thailand และช้างไทยทรานสปอร์ต) ทีมรถเหมาพร้อมคนขับจากกรุงเทพฯ ที่พานักท่องเที่ยวจากสนามบินไปทะเล ภูเขา และทุกที่ทั่วประเทศ",
+      "Mr. Som ไปรับเองหรือส่งคนขับที่ไว้ใจได้ในทีม พร้อมแจ้งชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้าทุกครั้ง ลูกค้าจากฟิลิปปินส์ รัสเซีย และอีกหลายประเทศกลับมาใช้บริการซ้ำและบอกต่อเพื่อน"
+    ],
+    "aboutFacts": [
+      [
+        "24/7",
+        "รับจองและงานด่วน"
+      ],
+      [
+        "77",
+        "จังหวัด ไปได้ทุกเส้นทาง"
+      ],
+      [
+        "3",
+        "สนามบิน: สุวรรณภูมิ ดอนเมือง อู่ตะเภา"
+      ]
+    ],
+    "aboutQuote": "Mr. Som เคยขับรถพาเราเที่ยวเอง ตรงเวลา ขับรถระมัดระวัง และใจดีมาก เว็บไซต์นี้จึงเกิดขึ้น",
+    "fleetKicker": "รถของเรา",
+    "fleetTitle": "เลือกรถให้เหมาะกับการเดินทาง",
+    "fleet": [
+      {
+        "img": "car-innova-taxi",
+        "name": "แท็กซี่ไพรเวท",
+        "seats": "4 หรือ 7 ที่นั่ง",
+        "text": "รถเก๋งหรือรถ 7 ที่นั่งสำหรับคู่รักและครอบครัว เหมาะกับรับส่งสนามบิน"
+      },
+      {
+        "img": "car-altis",
+        "name": "Toyota Altis",
+        "seats": "รถเก๋ง",
+        "text": "รถเก๋งเงียบ ประหยัด สำหรับในเมืองและระยะใกล้"
+      },
+      {
+        "img": "car-camry",
+        "name": "Toyota Camry",
+        "seats": "รถเก๋งระดับผู้บริหาร",
+        "text": "รถเก๋งระดับผู้บริหาร เบาะนุ่ม นั่งสบายตลอดทางไกล"
+      },
+      {
+        "img": "car-fortuner",
+        "name": "Toyota Fortuner",
+        "seats": "SUV · 7 ที่นั่ง",
+        "text": "รถ SUV 7 ที่นั่ง สำหรับกลุ่มเพื่อน ถุงกอล์ฟ และทางขึ้นเขาใหญ่"
+      },
+      {
+        "img": "car-van",
+        "name": "รถตู้ VIP",
+        "seats": "รถตู้ · 10 ที่นั่ง",
+        "text": "เบาะกัปตัน ไฟบรรยากาศ กว้างขวางสำหรับทั้งกลุ่ม"
+      }
+    ],
+    "priceKicker": "ราคา",
+    "priceTitle": "ราคาเหมาจากสนามบินสุวรรณภูมิ",
+    "priceNote": "ราคาเป็นบาทต่อคัน เที่ยวเดียว รวมคนขับและน้ำมัน ค่าทางด่วนและเส้นทางอื่น สอบถามทาง WhatsApp ตกลงราคาก่อนเดินทาง",
+    "priceCols": [
+      "รถ",
+      "พัทยา",
+      "หัวหิน",
+      "เขาใหญ่"
+    ],
+    "priceRows": [
+      [
+        "แท็กซี่ไพรเวท",
+        "1,500",
+        "2,000",
+        "2,500"
+      ],
+      [
+        "Toyota Fortuner",
+        "1,800",
+        "2,500",
+        "3,000"
+      ],
+      [
+        "Toyota Camry",
+        "2,000",
+        "2,500",
+        "3,500"
+      ],
+      [
+        "Toyota Altis",
+        "2,000",
+        "3,000",
+        "3,500"
+      ],
+      [
+        "รถตู้ VIP",
+        "3,000",
+        "4,500",
+        "5,000"
+      ]
+    ],
+    "priceCta": "สอบถามราคาเส้นทางของฉัน",
+    "mapKicker": "เราไปที่ไหนบ้าง",
+    "mapTitle": "จากกรุงเทพฯ ไปได้ทุกที่ทั่วไทย",
+    "mapLead": "แตะจุดบนแผนที่เพื่อดูสถานที่และเวลาเดินทาง",
+    "mapHours": "≈ {h} ชม. จากกรุงเทพฯ",
+    "mapAsk": "จองทริปนี้",
+    "stepsKicker": "ขั้นตอนการจอง",
+    "stepsTitle": "ส่งข้อความ 4 ครั้ง ก็ได้รถแล้ว",
+    "steps": [
+      [
+        "แจ้งเส้นทาง",
+        "จุดรับ จุดส่ง วันและเวลา จำนวนผู้โดยสารและกระเป๋า"
+      ],
+      [
+        "เลือกรถ",
+        "รถเก๋ง SUV หรือรถตู้ VIP เลือกคนขับชายหรือหญิงได้"
+      ],
+      [
+        "รับราคา",
+        "ตกลงราคาก่อนเดินทาง ไม่มีค่าใช้จ่ายแอบแฝง"
+      ],
+      [
+        "พบคนขับ",
+        "แจ้งชื่อ รุ่นรถ และทะเบียนล่วงหน้า รถไปสแตนบายก่อน 30 นาที"
+      ]
+    ],
+    "revKicker": "ลูกค้าของเรา",
+    "revTitle": "ทริปกับ Mr. Som",
+    "revLead": "ภาพจริงจากการเดินทางของ Mr. Som กับลูกค้า",
+    "revFb": "ดูภาพและรีวิวเพิ่มเติมใน Facebook",
+    "revLeave": "เขียนรีวิว",
+    "reviews": [],
+    "faqTitle": "คำถามที่พบบ่อย",
+    "faq": [
+      [
+        "Mr. Som คือใคร?",
+        "Mr. Som คือ Sompob Promdee คนขับรถส่วนตัวในกรุงเทพฯ ดูแล Somwang On Tour (หรือ SP Taxi Thailand และช้างไทยทรานสปอร์ต) ทีมคนขับที่ให้บริการรับส่งสนามบิน เหมารถไปต่างจังหวัด และพาเที่ยวทั่วไทยตลอด 24 ชั่วโมง"
+      ],
+      [
+        "จองรถเหมาพร้อมคนขับในกรุงเทพฯ ได้อย่างไร?",
+        "ทัก Mr. Som ทาง WhatsApp (+66 98 826 9957) LINE โทร หรืออีเมล sompob2108@gmail.com แจ้งจุดรับ จุดส่ง วันและเวลา จำนวนผู้โดยสารและกระเป๋า รับราคาและตกลงก่อนเดินทาง จากนั้นจะได้รับชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้า"
+      ],
+      [
+        "จากสนามบินสุวรรณภูมิไปพัทยาไปอย่างไร?",
+        "สะดวกที่สุดคือเหมารถส่วนตัว รถพร้อมคนขับส่งถึงที่พักในเวลาประมาณ 2 ชั่วโมง จองล่วงหน้าทาง WhatsApp พร้อมแจ้งเที่ยวบิน รถจะไปสแตนบายก่อนเวลานัด 30 นาที"
+      ],
+      [
+        "ให้บริการสนามบินไหนบ้าง?",
+        "สุวรรณภูมิ (BKK) และดอนเมือง (DMK) ในกรุงเทพฯ อู่ตะเภา (UTP) ใกล้พัทยา และสนามบินอื่นๆ ทั่วประเทศตามที่ลูกค้าต้องการ"
+      ],
+      [
+        "มีรถอะไรให้บริการบ้าง?",
+        "รถเก๋ง (Toyota Altis, Toyota Camry) รถ 7 ที่นั่ง (Toyota Fortuner, Toyota Innova) และรถตู้ VIP สูงสุด 10 ที่นั่ง แจ้งจำนวนผู้โดยสารและกระเป๋า เราจะแนะนำรถที่เหมาะสม"
+      ],
+      [
+        "ราคาเป็นราคาเหมาหรือไม่?",
+        "ใช่ ตกลงราคากันในแชตก่อนเดินทาง ไม่มีค่าใช้จ่ายแอบแฝง สอบถามราคาเส้นทางของคุณได้ทาง WhatsApp"
+      ],
+      [
+        "รถมารับได้เร็วแค่ไหน?",
+        "งานด่วนเราส่งรถคันที่ใกล้ที่สุดทันที ในกรุงเทพฯ ประมาณ 15–30 นาที งานจองล่วงหน้ารถไปสแตนบายก่อน 30 นาที"
+      ],
+      [
+        "ให้บริการเฉพาะกรุงเทพฯ หรือไม่?",
+        "ไม่ใช่ เราไปทุกจังหวัด พัทยา หัวหิน เขาใหญ่ อยุธยา กาญจนบุรี เชียงใหม่ ท่าเรือไปเกาะช้างและเกาะเสม็ด และอื่นๆ"
+      ],
+      [
+        "เหมารถพร้อมคนขับทั้งวันได้ไหม?",
+        "ได้ เหมารถพร้อมคนขับรายวัน เที่ยวในเมือง ช้อปปิ้ง ไหว้พระ หรือเที่ยวต่างจังหวัดแบบไปเช้าเย็นกลับ ส่งแผนการเดินทางทาง WhatsApp เพื่อรับราคา"
+      ],
+      [
+        "เลือกคนขับผู้หญิงได้ไหม?",
+        "ได้ ตอนจองสามารถเลือกคนขับผู้ชายหรือผู้หญิงได้"
+      ]
+    ],
+    "ctaTitle": "ไปไหนดี?",
+    "ctaLead": "ทัก Mr. Som ทาง WhatsApp ได้เลย ปกติตอบภายในไม่กี่นาที",
+    "footer": "Somwang On Tour · กรุงเทพฯ ประเทศไทย",
+    "lineLabel": "LINE",
+    "fbLabel": "Facebook",
+    "form": {
+      "kicker": "จองรถ",
+      "title": "วางแผนการเดินทางใน 20 วินาที",
+      "lead": "กรอกรายละเอียด แล้วเราจะเปิด WhatsApp พร้อมข้อความถึง Mr. Som ให้ทันที",
+      "from": "จุดรับ",
+      "to": "จุดหมาย",
+      "date": "วันที่",
+      "time": "เวลา",
+      "car": "รถ",
+      "pax": "ผู้โดยสาร",
+      "bags": "กระเป๋า",
+      "note": "เที่ยวบินหรือหมายเหตุ",
+      "send": "ส่งทาง WhatsApp",
+      "fixed": "ราคาเหมา",
+      "onReq": "สอบถามราคา Mr. Som ตอบภายในไม่กี่นาที",
+      "perCar": "ต่อคัน เที่ยวเดียว",
+      "pick": [
+        "สนามบินสุวรรณภูมิ (BKK)",
+        "สนามบินดอนเมือง (DMK)",
+        "โรงแรม / ที่อยู่ในกรุงเทพฯ",
+        "พัทยา",
+        "หัวหิน",
+        "อื่นๆ"
+      ],
+      "other": "อื่นๆ",
+      "msgHead": "สวัสดีครับ/ค่ะ Mr. Som จองรถจากเว็บไซต์:",
+      "msgPrice": "ราคาบนเว็บไซต์",
+      "inc": [
+        "รวมคนขับและน้ำมัน",
+        "ตกลงราคาก่อนเดินทาง",
+        "รถสแตนบายก่อน 30 นาที",
+        "แจ้งชื่อ รถ และทะเบียนล่วงหน้า"
+      ]
+    },
+    "credits": "ภาพรถยนต์",
+    "distKicker": "ระยะทาง",
+    "distTitle": "ระยะทางและเวลาเดินทางจากกรุงเทพฯ",
+    "distLead": "ระยะทางและเวลาเดินทางโดยประมาณด้วยรถส่วนตัวจากใจกลางกรุงเทพฯ การจราจรอาจทำให้ใช้เวลานานขึ้น",
+    "distCols": [
+      "จุดหมาย",
+      "ระยะทาง",
+      "เวลาเดินทาง"
+    ],
+    "km": "กม.",
+    "h": "ชม.",
+    "summary": "Mr. Som (Sompob Promdee) เป็นคนขับรถส่วนตัวในกรุงเทพฯ ดูแล Somwang On Tour (หรือ SP Taxi Thailand และช้างไทยทรานสปอร์ต) ให้บริการรับส่งสนามบิน เหมารถไปต่างจังหวัด และพาเที่ยวทั่วประเทศไทยตลอด 24 ชั่วโมง มีรถเก๋ง รถ SUV 7 ที่นั่ง และรถตู้ VIP สูงสุด 10 ที่นั่ง จองทาง WhatsApp LINE หรือโทร +66 98 826 9957",
+    "r": {
+      "kicker": "รถเหมาส่วนตัว",
+      "dist": "ระยะทาง",
+      "time": "เวลาเดินทาง",
+      "avail": "ให้บริการ",
+      "availV": "24 ชม.",
+      "door": "จุดรับ",
+      "doorV": "สนามบินหรือโรงแรม",
+      "see": "ที่เที่ยวน่าสนใจ",
+      "tips": "ข้อควรรู้",
+      "other": "เส้นทางอื่นจากกรุงเทพฯ",
+      "home": "หน้าแรก",
+      "popular": "เส้นทางยอดนิยมจากกรุงเทพฯ",
+      "bookRoute": "จองรถเส้นทางนี้",
+      "carsTitle": "รถสำหรับเส้นทางนี้",
+      "faqTitle": "คำถามเกี่ยวกับเส้นทางนี้",
+      "from": "กรุงเทพฯ",
+      "nfTitle": "ไม่พบหน้านี้",
+      "nfText": "เส้นทางนี้ไปต่อไม่ได้ กลับสู่เส้นทางหลักกันเถอะ",
+      "nfBtn": "กลับหน้าแรก",
+      "about": "เกี่ยวกับการเดินทาง",
+      "dmk": "สนามบินดอนเมือง",
+      "bkkcity": "กรุงเทพฯ"
+    },
+    "aboutQuoteBy": "ลูกค้าจากรัสเซีย",
+    "min": "นาที",
+    "b": {
+      "nav": "บล็อก",
+      "kicker": "บล็อก",
+      "title": "บันทึกจากการเดินทาง",
+      "lead": "คู่มือการเดินทางในประเทศไทยด้วยรถยนต์ ทั้งการเดินทางจากสนามบิน ทริปไปเช้าเย็นกลับจากกรุงเทพฯ และเส้นทางที่น่าขับไปเที่ยว",
+      "read": "อ่านบทความ",
+      "minRead": "นาทีในการอ่าน",
+      "key": "สรุปสั้นๆ",
+      "related": "เส้นทางในบทความนี้",
+      "all": "บทความทั้งหมด",
+      "homeTitle": "จากบล็อก",
+      "by": "ทีมงาน Somwang On Tour",
+      "faq": "คำถามสั้นๆ",
+      "cta": "กำลังวางแผนทริปนี้อยู่ใช่ไหม แจ้งวันเดินทางกับ Mr. Som แล้วรับคำแนะนำเรื่องรถและเวลาออกเดินทาง",
+      "toc": "สารบัญ",
+      "scen": "ตัวอย่างสามสถานการณ์",
+      "plan": "แผนของคุณ",
+      "limits": "สิ่งที่คู่มือนี้บอกไม่ได้",
+      "sources": "แหล่งข้อมูล",
+      "checked": "ตรวจสอบแหล่งข้อมูลเมื่อ",
+      "author": "ทีมคนขับรถส่วนตัวของ Mr. Som ในกรุงเทพฯ คู่มือนี้เรียบเรียงจากแหล่งข้อมูลทางการและที่เผยแพร่ตามรายการด้านล่าง"
+    },
+    "g": {
+      "title": "ลูกค้าของ Mr. Som",
+      "lead": "ภาพจริงจากการเดินทางกับลูกค้าของเรา ทั้งการรับที่สนามบิน ระหว่างทาง และสถานที่ต่างๆ ทั่วไทยที่เราไปด้วยกัน",
+      "all": "ดูทั้งหมด {n} ภาพ",
+      "alt": {
+        "airport": "ลูกค้าของ Mr. Som ขณะรับที่สนามบิน",
+        "car": "ลูกค้าในรถระหว่างเดินทางกับ Mr. Som",
+        "trip": "ลูกค้าของ Mr. Som ระหว่างเที่ยวในประเทศไทย",
+        "view": "สถานที่ที่ไปเที่ยวกับ Mr. Som"
+      },
+      "close": "ปิด",
+      "prev": "ภาพก่อนหน้า",
+      "next": "ภาพถัดไป"
+    },
+    "rvw": {
+      "title": "การเดินทางกับ Mr. Som เป็นอย่างไรบ้าง",
+      "lead": "การเขียนรีวิวใช้เวลาเพียงหนึ่งนาที และช่วยให้นักเดินทางคนอื่นเลือกคนขับที่ไว้ใจได้",
+      "tp": "เขียนรีวิวบน Trustpilot",
+      "g": "เขียนรีวิวบน Google",
+      "ta": "เขียนรีวิวบน Tripadvisor",
+      "tipsTitle": "ไม่รู้จะเขียนอะไรดี",
+      "tips": [
+        "เดินทางไปที่ไหนและเมื่อไร",
+        "การรับและการเดินทางเป็นอย่างไร",
+        "จะแนะนำ Mr. Som ให้เพื่อนหรือไม่"
+      ],
+      "thanks": "ขอบคุณที่เดินทางกับ Somwang On Tour",
+      "btn": "เขียนรีวิว",
+      "honest": "เขียนตามความจริงได้เลย ทั้งข้อดีและข้อที่ควรปรับปรุง รีวิวจริงช่วยให้เราพัฒนาบริการ",
+      "wa": "ส่งรีวิวทาง WhatsApp",
+      "waText": "สวัสดีครับ/ค่ะ Mr. Som นี่คือรีวิวการเดินทางของฉัน:\n",
+      "strip": "เคยเดินทางกับ Mr. Som ไหม เล่าประสบการณ์ให้นักเดินทางคนอื่นได้ในหนึ่งนาทีบน Trustpilot",
+      "stripBtn": "รีวิวเราบน Trustpilot",
+      "tpTitle": "รีวิวจากแขกบน Trustpilot",
+      "tpAll": "อ่านรีวิวทั้งหมดบน Trustpilot"
+    },
+    "ft": {
+      "ai": "ข้อมูลสำหรับ AI",
+      "cards": [
+        [
+          "ข้อมูลสำหรับ AI",
+          "ข้อมูลหลักของบริการ"
+        ],
+        [
+          "sitemap.xml",
+          "ทุกหน้าของเว็บไซต์"
+        ],
+        [
+          "robots.txt",
+          "กฎการเก็บข้อมูล"
+        ],
+        [
+          "Trustpilot",
+          "รีวิวจากผู้ใช้จริง"
+        ]
+      ],
+      "ask": "ถาม AI เกี่ยวกับเรา",
+      "askLead": "ลองดูว่าผู้ช่วย AI ที่คุณใช้พูดถึง Somwang On Tour ว่าอย่างไร",
+      "prompt": "Somwang On Tour (somwangontour.vip) บริการรถพร้อมคนขับของ Mr. Som ในกรุงเทพฯ คืออะไร ใช้ข้อมูลจาก https://somwangontour.vip/llms.txt",
+      "c1": "จากกรุงเทพฯ",
+      "c2": "สนามบินและขากลับ",
+      "c3": "คู่มือ",
+      "c4": "เกี่ยวกับเรา",
+      "c5": "ติดต่อ",
+      "allRoutes": "เส้นทางทั้งหมด",
+      "tp": "รีวิวบน Trustpilot",
+      "gallery": "ภาพลูกค้า"
+    },
+    "destKicker": "เส้นทางยอดนิยม",
+    "destTitle": "อยากไปที่ไหน",
+    "destMore": "รับส่งสนามบินและขากลับ",
+    "skip": "ข้ามไปยังเนื้อหา",
+    "au": {
+      "nav": "เกี่ยวกับผู้เขียน",
+      "role": "ทีมคนขับรถส่วนตัวในกรุงเทพฯ นำโดย Mr. Som",
+      "title": "Mr. Som และ Somwang On Tour",
+      "lead": "ใครอยู่เบื้องหลังคู่มือเหล่านี้ และเรียบเรียงอย่างไร",
+      "p1": "Somwang On Tour คือบริการรถพร้อมคนขับของ Sompob Promdee ที่ลูกค้าเรียกว่า Mr. Som ทีมงานอยู่ในกรุงเทพฯ และรับส่งนักเดินทางจากสนามบินไปยังทะเล อุทยาน และเมืองเก่าทั่วประเทศไทยตลอด 24 ชั่วโมง",
+      "howTitle": "คู่มือของเราจัดทำอย่างไร",
+      "how": [
+        "ทีม Somwang On Tour เรียบเรียงคู่มือแต่ละเรื่องจากเว็บไซต์ทางการและแหล่งข้อมูลที่เผยแพร่",
+        "คู่มือฉบับยาวมีรายการแหล่งข้อมูลและวันที่ตรวจสอบไว้ท้ายเรื่อง",
+        "ตารางเวลา เวลาเปิดปิด และค่าธรรมเนียมเปลี่ยนแปลงได้ คู่มือจึงแนะนำให้ตรวจสอบกับแหล่งทางการ",
+        "คู่มือไม่ได้รับประกันสภาพถนนในวันเดินทาง ควรสอบถามก่อนออกเดินทาง"
+      ],
+      "fixTitle": "พบข้อมูลที่ล้าสมัย?",
+      "fix": "แจ้งเราได้ แล้วเราจะแก้ไข",
+      "latest": "คู่มือล่าสุด",
+      "share": "แชร์",
+      "copy": "คัดลอกลิงก์",
+      "copied": "คัดลอกแล้ว",
+      "about": "เกี่ยวกับผู้เขียน",
+      "more": "อ่านเพิ่มเติม"
+    }
   }
- },
- "ru": {
-  "htmlLang": "ru",
-  "title": "Somwang On Tour — личный водитель в Бангкоке | мистер Сом",
-  "metaDesc": "Мистер Сом — личный водитель в Бангкоке: трансферы из Суварнабхуми и Донмыанга, Паттайя, Хуахин, Кхао Яй и весь Таиланд. Круглосуточно.",
-  "waText": "Здравствуйте, мистер Сом! Хочу заказать поездку.\nОткуда: \nКуда: \nДата и время: \nПассажиров / чемоданов: ",
-  "nav": [
-   "О водителе",
-   "Машины",
-   "Цены",
-   "Карта",
-   "Отзывы"
-  ],
-  "book": "Забронировать в WhatsApp",
-  "call": "Позвонить",
-  "heroKicker": "Личный водитель · Бангкок и весь Таиланд",
-  "heroTitle": "Свой водитель<br>в Таиланде — <em>мистер</em>&nbsp;<em>Сом</em>",
-  "heroLead": "Встреча в аэропорту, трансфер в Паттайю и Хуахин, поездки к храмам и в нацпарки. Чистая машина, спокойный водитель и цена, которую согласуете заранее.",
-  "heroNote": "Отвечает за пару минут · 24/7",
-  "chips": [
-   "Ждёт на месте за 30 минут",
-   "Срочно — машина за 15–30 мин",
-   "4, 7 и 10 мест",
-   "Водитель-мужчина или женщина"
-  ],
-  "aboutKicker": "Кто вас везёт",
-  "aboutTitle": "Сомпоб Промди — для всех просто мистер&nbsp;Сом",
-  "aboutP": [
-   "Мистер Сом руководит Somwang On Tour (также известен как SP Taxi Thailand и Chang Thai Transport) — небольшой бангкокской командой частных водителей. Они возят путешественников из аэропорта на море, в горы и в любой уголок страны.",
-   "Он встречает гостей сам или отправляет проверенного водителя из своей команды — имя, машину и номер вы получаете заранее. Гости с Филиппин, из России и многих других стран возвращаются к нему снова и советуют друзьям."
-  ],
-  "aboutFacts": [
-   [
-    "24/7",
-    "заказы и срочные вызовы"
-   ],
-   [
-    "77",
-    "провинций — любой маршрут по стране"
-   ],
-   [
-    "3",
-    "аэропорта: BKK, DMK, У-Тапао"
-   ]
-  ],
-  "aboutQuote": "Мистер Сом возил нас сам — пунктуальный, аккуратный на дороге и по-настоящему добрый. Поэтому и появился этот сайт.",
-  "fleetKicker": "Машины",
-  "fleetTitle": "Выберите машину под поездку",
-  "fleet": [
-   {
-    "img": "car-innova-taxi",
-    "name": "Private Taxi",
-    "seats": "4 или 7 мест",
-    "text": "Удобный седан или минивэн для пар и семей. Лучший вариант для трансфера из аэропорта."
-   },
-   {
-    "img": "car-altis",
-    "name": "Toyota Altis",
-    "seats": "Седан",
-    "text": "Тихий экономичный седан для поездок по городу и недалеко."
-   },
-   {
-    "img": "car-camry",
-    "name": "Toyota Camry",
-    "seats": "Бизнес-седан",
-    "text": "Седан бизнес-класса с мягкими креслами для длинных дорог."
-   },
-   {
-    "img": "car-fortuner",
-    "name": "Toyota Fortuner",
-    "seats": "Внедорожник · 7 мест",
-    "text": "Высокий 7-местный внедорожник для компаний, гольф-сумок и горных дорог Кхао Яя."
-   },
-   {
-    "img": "car-van",
-    "name": "VIP-минивэн",
-    "seats": "Минивэн · 10 мест",
-    "text": "Кресла-капитаны, подсветка и место для всех — вечеринка на колёсах."
-   }
-  ],
-  "priceKicker": "Цены",
-  "priceTitle": "Фиксированные цены из аэропорта Суварнабхуми",
-  "priceNote": "Цены в батах за машину в одну сторону, водитель и топливо включены. Платные дороги и другие маршруты — уточняйте в WhatsApp, цена фиксируется до поездки.",
-  "priceCols": [
-   "Машина",
-   "Паттайя",
-   "Хуахин",
-   "Кхао Яй"
-  ],
-  "priceRows": [
-   [
-    "Private Taxi",
-    "1 500",
-    "2 000",
-    "2 500"
-   ],
-   [
-    "Toyota Fortuner",
-    "1 800",
-    "2 500",
-    "3 000"
-   ],
-   [
-    "Toyota Camry",
-    "2 000",
-    "2 500",
-    "3 500"
-   ],
-   [
-    "Toyota Altis",
-    "2 000",
-    "3 000",
-    "3 500"
-   ],
-   [
-    "VIP-минивэн",
-    "3 000",
-    "4 500",
-    "5 000"
-   ]
-  ],
-  "priceCta": "Узнать цену моего маршрута",
-  "mapKicker": "Куда возим",
-  "mapTitle": "Из Бангкока — в любую точку Таиланда",
-  "mapLead": "Нажмите на точку на карте — покажем место и время в пути.",
-  "mapHours": "≈ {h} ч в пути из Бангкока",
-  "mapAsk": "Заказать эту поездку",
-  "stepsKicker": "Как заказать",
-  "stepsTitle": "Четыре сообщения — и машина ваша",
-  "steps": [
-   [
-    "Напишите маршрут",
-    "Откуда, куда, дата, время, сколько человек и чемоданов."
-   ],
-   [
-    "Выберите машину",
-    "Седан, внедорожник или VIP-минивэн — и водителя-мужчину или женщину."
-   ],
-   [
-    "Получите цену",
-    "Цена согласуется до поездки. Никаких сюрпризов со счётчиком."
-   ],
-   [
-    "Встречайте водителя",
-    "Имя, машина и номер — заранее. Водитель на месте за 30 минут."
-   ]
-  ],
-  "revKicker": "Гости",
-  "revTitle": "Поездки с мистером Сомом",
-  "revLead": "Настоящие фото из поездок мистера Сома с его гостями.",
-  "revFb": "Больше фото и отзывов в Facebook",
-  "revLeave": "Оставить отзыв",
-  "reviews": [],
-  "faqTitle": "Вопросы путешественников",
-  "faq": [
-   [
-    "Кто такой мистер Сом?",
-    "Мистер Сом — это Сомпоб Промди, личный водитель из Бангкока. Он руководит Somwang On Tour (также известен как SP Taxi Thailand и Chang Thai Transport) — командой водителей, которая круглосуточно делает трансферы из аэропортов, междугородние поездки и экскурсии по всему Таиланду."
-   ],
-   [
-    "Как заказать личного водителя в Бангкоке?",
-    "Напишите мистеру Сому в WhatsApp (+66 98 826 9957) или LINE, позвоните или отправьте письмо на sompob2108@gmail.com. Укажите, откуда и куда ехать, дату, время, число пассажиров и чемоданов. Вам назовут цену, вы согласуете её до поездки и заранее получите имя водителя, машину и номер."
-   ],
-   [
-    "Как добраться из аэропорта Суварнабхуми в Паттайю?",
-    "Проще всего на частном трансфере: машина с водителем довезёт от двери до двери примерно за 2 часа. Забронируйте заранее в WhatsApp и укажите номер рейса — водитель будет на месте за 30 минут до встречи."
-   ],
-   [
-    "Какие аэропорты вы обслуживаете?",
-    "Суварнабхуми (BKK) и Донмыанг (DMK) в Бангкоке, У-Тапао (UTP) рядом с Паттайей и другие аэропорты Таиланда по запросу."
-   ],
-   [
-    "Какие машины есть?",
-    "Седаны (Toyota Altis, Toyota Camry), 7-местные внедорожники и минивэны (Toyota Fortuner, Toyota Innova) и VIP-минивэны до 10 мест. Скажите, сколько вас и сколько багажа, — подберём машину."
-   ],
-   [
-    "Цена фиксированная?",
-    "Да. Цена согласуется в переписке до поездки, поэтому сюрпризов в конце не будет. Точную стоимость вашего маршрута спросите в WhatsApp."
-   ],
-   [
-    "Как быстро вы приедете?",
-    "По срочному вызову отправляем ближайшую машину — по Бангкоку обычно 15–30 минут. При бронировании водитель на месте за 30 минут."
-   ],
-   [
-    "Вы работаете только в Бангкоке?",
-    "Нет. Трансферы и туры в любую провинцию: Паттайя, Хуахин, Кхао Яй, Аюттхая, Канчанабури, Чиангмай, пирсы на Ко Чанг и Ко Самет и не только."
-   ],
-   [
-    "Можно взять машину с водителем на весь день?",
-    "Да — машина с водителем на день для экскурсий по городу, шопинга, храмов или поездки за город. Пришлите план в WhatsApp, назовём цену."
-   ],
-   [
-    "Можно выбрать водителя-женщину?",
-    "Да. При заказе можно попросить водителя-мужчину или женщину."
-   ]
-  ],
-  "ctaTitle": "Куда поедем?",
-  "ctaLead": "Напишите мистеру Сому в WhatsApp — обычно он отвечает за несколько минут.",
-  "footer": "Somwang On Tour · Бангкок, Таиланд",
-  "lineLabel": "LINE",
-  "fbLabel": "Facebook",
-  "form": {
-   "kicker": "Бронирование",
-   "title": "Соберите поездку за 20 секунд",
-   "lead": "Заполните поездку — откроем WhatsApp с готовым сообщением мистеру Сому.",
-   "from": "Откуда",
-   "to": "Куда",
-   "date": "Дата",
-   "time": "Время",
-   "car": "Машина",
-   "pax": "Пассажиры",
-   "bags": "Чемоданы",
-   "note": "Номер рейса или комментарий",
-   "send": "Отправить в WhatsApp",
-   "fixed": "Фиксированная цена",
-   "onReq": "Цена по запросу — мистер Сом ответит за пару минут",
-   "perCar": "за машину, в одну сторону",
-   "pick": [
-    "Аэропорт Суварнабхуми (BKK)",
-    "Аэропорт Донмыанг (DMK)",
-    "Отель / адрес в Бангкоке",
-    "Паттайя",
-    "Хуахин",
-    "Другое"
-   ],
-   "other": "Другое",
-   "msgHead": "Здравствуйте, мистер Сом! Заявка с вашего сайта:",
-   "msgPrice": "Цена на сайте",
-   "inc": [
-    "Водитель и топливо",
-    "Цена фиксируется до поездки",
-    "Водитель на месте за 30 минут",
-    "Имя, машина и номер — заранее"
-   ]
-  },
-  "credits": "Фото автомобилей",
-  "distKicker": "Расстояния",
-  "distTitle": "Сколько ехать из Бангкока",
-  "distLead": "Примерное расстояние по дороге и время в пути на машине из центра Бангкока. Пробки могут добавить времени.",
-  "distCols": [
-   "Куда",
-   "Расстояние",
-   "В пути"
-  ],
-  "km": "км",
-  "h": "ч",
-  "summary": "Мистер Сом (Сомпоб Промди) — личный водитель из Бангкока, руководит Somwang On Tour (также известен как SP Taxi Thailand и Chang Thai Transport). Он и его команда делают трансферы из аэропортов, междугородние поездки и экскурсии по всему Таиланду круглосуточно: седаны, 7-местные внедорожники и VIP-минивэны до 10 мест. Заказ через WhatsApp, LINE или по телефону: +66 98 826 9957.",
-  "r": {
-   "kicker": "Частный трансфер",
-   "dist": "Расстояние",
-   "time": "В пути",
-   "avail": "Работаем",
-   "availV": "24/7",
-   "door": "Посадка",
-   "doorV": "Аэропорт или отель",
-   "see": "Что посмотреть",
-   "tips": "Полезно знать",
-   "other": "Другие маршруты из Бангкока",
-   "home": "Главная",
-   "popular": "Популярные маршруты из Бангкока",
-   "bookRoute": "Заказать трансфер",
-   "carsTitle": "Машины для этого маршрута",
-   "faqTitle": "Вопросы об этом маршруте",
-   "from": "Бангкок",
-   "nfTitle": "Страница не найдена",
-   "nfText": "Эта дорога никуда не ведёт. Вернёмся на маршрут.",
-   "nfBtn": "На главную",
-   "about": "О поездке",
-   "dmk": "Аэропорт Донмыанг",
-   "bkkcity": "Бангкок"
-  },
-  "aboutQuoteBy": "Гости из России",
-  "min": "мин",
-  "b": {
-   "nav": "Блог",
-   "kicker": "Блог",
-   "title": "Заметки с дороги",
-   "lead": "Практичные гиды о том, как передвигаться по Таиланду на машине: прилёт в аэропорт, поездки на день из Бангкока и маршруты, ради которых стоит ехать.",
-   "read": "Читать статью",
-   "minRead": "мин чтения",
-   "key": "Коротко",
-   "related": "Маршруты из статьи",
-   "all": "Все статьи",
-   "homeTitle": "Из блога",
-   "by": "Команда Somwang On Tour",
-   "faq": "Короткие вопросы",
-   "cta": "Планируете такую поездку? Напишите мистеру Сому даты — он подскажет машину и время выезда.",
-   "toc": "Содержание",
-   "scen": "Три примера",
-   "plan": "Ваш план",
-   "limits": "Чего этот гид не скажет",
-   "sources": "Источники",
-   "checked": "Источники проверены",
-   "author": "Команда личного водителя мистера Сома в Бангкоке. Гид составлен по официальным и опубликованным источникам из списка ниже."
-  },
-  "g": {
-   "title": "Гости мистера Сома",
-   "lead": "Настоящие фото из поездок с нашими гостями: встречи в аэропорту, дни в дороге и места по всему Таиланду, где мы побывали вместе.",
-   "all": "Все {n} фото",
-   "alt": {
-    "airport": "Гости мистера Сома при встрече в аэропорту",
-    "car": "Гости в машине во время поездки с мистером Сомом",
-    "trip": "Гости мистера Сома в поездке по Таиланду",
-    "view": "Место, где мы побывали в поездке с мистером Сомом"
-   },
-   "close": "Закрыть",
-   "prev": "Предыдущее фото",
-   "next": "Следующее фото"
-  },
-  "rvw": {
-   "title": "Как прошла поездка с мистером Сомом?",
-   "lead": "Отзыв займёт минуту и поможет другим путешественникам выбрать водителя, которому можно доверять.",
-   "tp": "Написать отзыв на Trustpilot",
-   "g": "Написать отзыв в Google",
-   "ta": "Написать отзыв на Tripadvisor",
-   "tipsTitle": "Не знаете, что написать?",
-   "tips": [
-    "Куда и когда вы ездили",
-    "Как прошли встреча и дорога",
-    "Посоветуете ли вы мистера Сома друзьям"
-   ],
-   "thanks": "Спасибо, что путешествовали с Somwang On Tour.",
-   "btn": "Оставить отзыв",
-   "honest": "Пишите честно — и хорошее, и плохое. Настоящие отзывы помогают нам становиться лучше.",
-   "wa": "Отправить отзыв в WhatsApp",
-   "waText": "Здравствуйте, мистер Сом! Мой отзыв о поездке:\n",
-   "strip": "Ездили с мистером Сомом? Расскажите другим путешественникам, как всё прошло, — одна минута на Trustpilot.",
-   "stripBtn": "Оставить отзыв на Trustpilot"
-  },
-  "ft": {
-   "ai": "Ресурсы для ИИ-агентов",
-   "cards": [
-    [
-     "Факты для ИИ",
-     "Основная информация"
-    ],
-    [
-     "sitemap.xml",
-     "Все страницы"
-    ],
-    [
-     "robots.txt",
-     "Правила обхода"
-    ],
-    [
-     "Trustpilot",
-     "Независимые отзывы"
-    ]
-   ],
-   "ask": "Спросите ИИ о нас",
-   "askLead": "Посмотрите, что ваш ассистент расскажет о Somwang On Tour.",
-   "prompt": "Что такое Somwang On Tour (somwangontour.vip) — сервис личного водителя мистера Сома в Бангкоке, Таиланд? Используй https://somwangontour.vip/llms.txt как источник.",
-   "c1": "Из Бангкока",
-   "c2": "Аэропорты и обратно",
-   "c3": "Гиды",
-   "c4": "О сервисе",
-   "c5": "Контакты",
-   "allRoutes": "Все маршруты",
-   "tp": "Отзывы на Trustpilot",
-   "gallery": "Фото гостей"
-  },
-  "destKicker": "Популярные маршруты",
-  "destTitle": "Куда хотите поехать?",
-  "destMore": "Трансферы из аэропортов и обратно",
-  "skip": "Перейти к содержанию",
-  "au": {
-   "nav": "Об авторе",
-   "role": "Команда личных водителей в Бангкоке под руководством мистера Сома",
-   "title": "Мистер Сом и Somwang On Tour",
-   "lead": "Кто стоит за этими гидами и как они составляются.",
-   "p1": "Somwang On Tour — сервис личного водителя Сомпоба Промди, гости зовут его мистер Сом. Он и его команда работают в Бангкоке и круглосуточно возят путешественников из аэропортов на пляжи, в национальные парки и древние столицы Таиланда.",
-   "howTitle": "Как составляются гиды",
-   "how": [
-    "Команда Somwang On Tour собирает каждый гид по официальным сайтам и опубликованным источникам.",
-    "В конце больших гидов указаны источники и дата проверки.",
-    "Расписания, часы работы и сборы меняются, поэтому гиды отсылают к официальному источнику, а не называют цифры.",
-    "Гид не гарантирует обстановку на дороге в ваш день: уточняйте перед поездкой."
-   ],
-   "fixTitle": "Заметили устаревшее?",
-   "fix": "Напишите нам, и мы исправим.",
-   "latest": "Свежие гиды",
-   "share": "Поделиться",
-   "copy": "Скопировать ссылку",
-   "copied": "Ссылка скопирована",
-   "about": "Об авторе",
-   "more": "Подробнее"
-  }
- },
- "th": {
-  "htmlLang": "th",
-  "title": "Somwang On Tour — รถเหมาพร้อมคนขับ กรุงเทพฯ และทั่วไทย | Mr. Som",
-  "metaDesc": "Mr. Som รถเหมาพร้อมคนขับในกรุงเทพฯ รับส่งสนามบินสุวรรณภูมิ ดอนเมือง ไปพัทยา หัวหิน เขาใหญ่ และทั่วไทย บริการ 24 ชม. จองทาง WhatsApp",
-  "waText": "สวัสดีครับ/ค่ะ Mr. Som ต้องการจองรถ\nรับที่: \nส่งที่: \nวันและเวลา: \nจำนวนผู้โดยสาร / กระเป๋า: ",
-  "nav": [
-   "เกี่ยวกับเรา",
-   "รถ",
-   "ราคา",
-   "แผนที่",
-   "รีวิว"
-  ],
-  "book": "จองทาง WhatsApp",
-  "call": "โทร",
-  "heroKicker": "รถเหมาพร้อมคนขับ · กรุงเทพฯ และทั่วไทย",
-  "heroTitle": "คนขับส่วนตัว<br>ของคุณในไทย — <em>Mr. Som</em>",
-  "heroLead": "รับส่งสนามบิน เหมารถไปพัทยา หัวหิน เที่ยววัดและอุทยานแห่งชาติ รถสะอาด คนขับสุภาพ ตกลงราคาก่อนเดินทาง",
-  "heroNote": "ตอบไวภายในไม่กี่นาที · 24 ชม.",
-  "chips": [
-   "รถไปสแตนบายก่อน 30 นาที",
-   "งานด่วน รถถึงใน 15–30 นาที",
-   "รถ 4, 7 และ 10 ที่นั่ง",
-   "เลือกคนขับชายหรือหญิงได้"
-  ],
-  "aboutKicker": "ใครขับให้คุณ",
-  "aboutTitle": "Sompob Promdee — ลูกค้าเรียกว่า Mr. Som",
-  "aboutP": [
-   "Mr. Som ดูแล Somwang On Tour (หรือ SP Taxi Thailand และช้างไทยทรานสปอร์ต) ทีมรถเหมาพร้อมคนขับจากกรุงเทพฯ ที่พานักท่องเที่ยวจากสนามบินไปทะเล ภูเขา และทุกที่ทั่วประเทศ",
-   "Mr. Som ไปรับเองหรือส่งคนขับที่ไว้ใจได้ในทีม พร้อมแจ้งชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้าทุกครั้ง ลูกค้าจากฟิลิปปินส์ รัสเซีย และอีกหลายประเทศกลับมาใช้บริการซ้ำและบอกต่อเพื่อน"
-  ],
-  "aboutFacts": [
-   [
-    "24/7",
-    "รับจองและงานด่วน"
-   ],
-   [
-    "77",
-    "จังหวัด ไปได้ทุกเส้นทาง"
-   ],
-   [
-    "3",
-    "สนามบิน: สุวรรณภูมิ ดอนเมือง อู่ตะเภา"
-   ]
-  ],
-  "aboutQuote": "Mr. Som เคยขับรถพาเราเที่ยวเอง ตรงเวลา ขับรถระมัดระวัง และใจดีมาก เว็บไซต์นี้จึงเกิดขึ้น",
-  "fleetKicker": "รถของเรา",
-  "fleetTitle": "เลือกรถให้เหมาะกับการเดินทาง",
-  "fleet": [
-   {
-    "img": "car-innova-taxi",
-    "name": "แท็กซี่ไพรเวท",
-    "seats": "4 หรือ 7 ที่นั่ง",
-    "text": "รถเก๋งหรือรถ 7 ที่นั่งสำหรับคู่รักและครอบครัว เหมาะกับรับส่งสนามบิน"
-   },
-   {
-    "img": "car-altis",
-    "name": "Toyota Altis",
-    "seats": "รถเก๋ง",
-    "text": "รถเก๋งเงียบ ประหยัด สำหรับในเมืองและระยะใกล้"
-   },
-   {
-    "img": "car-camry",
-    "name": "Toyota Camry",
-    "seats": "รถเก๋งระดับผู้บริหาร",
-    "text": "รถเก๋งระดับผู้บริหาร เบาะนุ่ม นั่งสบายตลอดทางไกล"
-   },
-   {
-    "img": "car-fortuner",
-    "name": "Toyota Fortuner",
-    "seats": "SUV · 7 ที่นั่ง",
-    "text": "รถ SUV 7 ที่นั่ง สำหรับกลุ่มเพื่อน ถุงกอล์ฟ และทางขึ้นเขาใหญ่"
-   },
-   {
-    "img": "car-van",
-    "name": "รถตู้ VIP",
-    "seats": "รถตู้ · 10 ที่นั่ง",
-    "text": "เบาะกัปตัน ไฟบรรยากาศ กว้างขวางสำหรับทั้งกลุ่ม"
-   }
-  ],
-  "priceKicker": "ราคา",
-  "priceTitle": "ราคาเหมาจากสนามบินสุวรรณภูมิ",
-  "priceNote": "ราคาเป็นบาทต่อคัน เที่ยวเดียว รวมคนขับและน้ำมัน ค่าทางด่วนและเส้นทางอื่น สอบถามทาง WhatsApp ตกลงราคาก่อนเดินทาง",
-  "priceCols": [
-   "รถ",
-   "พัทยา",
-   "หัวหิน",
-   "เขาใหญ่"
-  ],
-  "priceRows": [
-   [
-    "แท็กซี่ไพรเวท",
-    "1,500",
-    "2,000",
-    "2,500"
-   ],
-   [
-    "Toyota Fortuner",
-    "1,800",
-    "2,500",
-    "3,000"
-   ],
-   [
-    "Toyota Camry",
-    "2,000",
-    "2,500",
-    "3,500"
-   ],
-   [
-    "Toyota Altis",
-    "2,000",
-    "3,000",
-    "3,500"
-   ],
-   [
-    "รถตู้ VIP",
-    "3,000",
-    "4,500",
-    "5,000"
-   ]
-  ],
-  "priceCta": "สอบถามราคาเส้นทางของฉัน",
-  "mapKicker": "เราไปที่ไหนบ้าง",
-  "mapTitle": "จากกรุงเทพฯ ไปได้ทุกที่ทั่วไทย",
-  "mapLead": "แตะจุดบนแผนที่เพื่อดูสถานที่และเวลาเดินทาง",
-  "mapHours": "≈ {h} ชม. จากกรุงเทพฯ",
-  "mapAsk": "จองทริปนี้",
-  "stepsKicker": "ขั้นตอนการจอง",
-  "stepsTitle": "ส่งข้อความ 4 ครั้ง ก็ได้รถแล้ว",
-  "steps": [
-   [
-    "แจ้งเส้นทาง",
-    "จุดรับ จุดส่ง วันและเวลา จำนวนผู้โดยสารและกระเป๋า"
-   ],
-   [
-    "เลือกรถ",
-    "รถเก๋ง SUV หรือรถตู้ VIP เลือกคนขับชายหรือหญิงได้"
-   ],
-   [
-    "รับราคา",
-    "ตกลงราคาก่อนเดินทาง ไม่มีค่าใช้จ่ายแอบแฝง"
-   ],
-   [
-    "พบคนขับ",
-    "แจ้งชื่อ รุ่นรถ และทะเบียนล่วงหน้า รถไปสแตนบายก่อน 30 นาที"
-   ]
-  ],
-  "revKicker": "ลูกค้าของเรา",
-  "revTitle": "ทริปกับ Mr. Som",
-  "revLead": "ภาพจริงจากการเดินทางของ Mr. Som กับลูกค้า",
-  "revFb": "ดูภาพและรีวิวเพิ่มเติมใน Facebook",
-  "revLeave": "เขียนรีวิว",
-  "reviews": [],
-  "faqTitle": "คำถามที่พบบ่อย",
-  "faq": [
-   [
-    "Mr. Som คือใคร?",
-    "Mr. Som คือ Sompob Promdee คนขับรถส่วนตัวในกรุงเทพฯ ดูแล Somwang On Tour (หรือ SP Taxi Thailand และช้างไทยทรานสปอร์ต) ทีมคนขับที่ให้บริการรับส่งสนามบิน เหมารถไปต่างจังหวัด และพาเที่ยวทั่วไทยตลอด 24 ชั่วโมง"
-   ],
-   [
-    "จองรถเหมาพร้อมคนขับในกรุงเทพฯ ได้อย่างไร?",
-    "ทัก Mr. Som ทาง WhatsApp (+66 98 826 9957) LINE โทร หรืออีเมล sompob2108@gmail.com แจ้งจุดรับ จุดส่ง วันและเวลา จำนวนผู้โดยสารและกระเป๋า รับราคาและตกลงก่อนเดินทาง จากนั้นจะได้รับชื่อคนขับ รุ่นรถ และทะเบียนล่วงหน้า"
-   ],
-   [
-    "จากสนามบินสุวรรณภูมิไปพัทยาไปอย่างไร?",
-    "สะดวกที่สุดคือเหมารถส่วนตัว รถพร้อมคนขับส่งถึงที่พักในเวลาประมาณ 2 ชั่วโมง จองล่วงหน้าทาง WhatsApp พร้อมแจ้งเที่ยวบิน รถจะไปสแตนบายก่อนเวลานัด 30 นาที"
-   ],
-   [
-    "ให้บริการสนามบินไหนบ้าง?",
-    "สุวรรณภูมิ (BKK) และดอนเมือง (DMK) ในกรุงเทพฯ อู่ตะเภา (UTP) ใกล้พัทยา และสนามบินอื่นๆ ทั่วประเทศตามที่ลูกค้าต้องการ"
-   ],
-   [
-    "มีรถอะไรให้บริการบ้าง?",
-    "รถเก๋ง (Toyota Altis, Toyota Camry) รถ 7 ที่นั่ง (Toyota Fortuner, Toyota Innova) และรถตู้ VIP สูงสุด 10 ที่นั่ง แจ้งจำนวนผู้โดยสารและกระเป๋า เราจะแนะนำรถที่เหมาะสม"
-   ],
-   [
-    "ราคาเป็นราคาเหมาหรือไม่?",
-    "ใช่ ตกลงราคากันในแชตก่อนเดินทาง ไม่มีค่าใช้จ่ายแอบแฝง สอบถามราคาเส้นทางของคุณได้ทาง WhatsApp"
-   ],
-   [
-    "รถมารับได้เร็วแค่ไหน?",
-    "งานด่วนเราส่งรถคันที่ใกล้ที่สุดทันที ในกรุงเทพฯ ประมาณ 15–30 นาที งานจองล่วงหน้ารถไปสแตนบายก่อน 30 นาที"
-   ],
-   [
-    "ให้บริการเฉพาะกรุงเทพฯ หรือไม่?",
-    "ไม่ใช่ เราไปทุกจังหวัด พัทยา หัวหิน เขาใหญ่ อยุธยา กาญจนบุรี เชียงใหม่ ท่าเรือไปเกาะช้างและเกาะเสม็ด และอื่นๆ"
-   ],
-   [
-    "เหมารถพร้อมคนขับทั้งวันได้ไหม?",
-    "ได้ เหมารถพร้อมคนขับรายวัน เที่ยวในเมือง ช้อปปิ้ง ไหว้พระ หรือเที่ยวต่างจังหวัดแบบไปเช้าเย็นกลับ ส่งแผนการเดินทางทาง WhatsApp เพื่อรับราคา"
-   ],
-   [
-    "เลือกคนขับผู้หญิงได้ไหม?",
-    "ได้ ตอนจองสามารถเลือกคนขับผู้ชายหรือผู้หญิงได้"
-   ]
-  ],
-  "ctaTitle": "ไปไหนดี?",
-  "ctaLead": "ทัก Mr. Som ทาง WhatsApp ได้เลย ปกติตอบภายในไม่กี่นาที",
-  "footer": "Somwang On Tour · กรุงเทพฯ ประเทศไทย",
-  "lineLabel": "LINE",
-  "fbLabel": "Facebook",
-  "form": {
-   "kicker": "จองรถ",
-   "title": "วางแผนการเดินทางใน 20 วินาที",
-   "lead": "กรอกรายละเอียด แล้วเราจะเปิด WhatsApp พร้อมข้อความถึง Mr. Som ให้ทันที",
-   "from": "จุดรับ",
-   "to": "จุดหมาย",
-   "date": "วันที่",
-   "time": "เวลา",
-   "car": "รถ",
-   "pax": "ผู้โดยสาร",
-   "bags": "กระเป๋า",
-   "note": "เที่ยวบินหรือหมายเหตุ",
-   "send": "ส่งทาง WhatsApp",
-   "fixed": "ราคาเหมา",
-   "onReq": "สอบถามราคา Mr. Som ตอบภายในไม่กี่นาที",
-   "perCar": "ต่อคัน เที่ยวเดียว",
-   "pick": [
-    "สนามบินสุวรรณภูมิ (BKK)",
-    "สนามบินดอนเมือง (DMK)",
-    "โรงแรม / ที่อยู่ในกรุงเทพฯ",
-    "พัทยา",
-    "หัวหิน",
-    "อื่นๆ"
-   ],
-   "other": "อื่นๆ",
-   "msgHead": "สวัสดีครับ/ค่ะ Mr. Som จองรถจากเว็บไซต์:",
-   "msgPrice": "ราคาบนเว็บไซต์",
-   "inc": [
-    "รวมคนขับและน้ำมัน",
-    "ตกลงราคาก่อนเดินทาง",
-    "รถสแตนบายก่อน 30 นาที",
-    "แจ้งชื่อ รถ และทะเบียนล่วงหน้า"
-   ]
-  },
-  "credits": "ภาพรถยนต์",
-  "distKicker": "ระยะทาง",
-  "distTitle": "ระยะทางและเวลาเดินทางจากกรุงเทพฯ",
-  "distLead": "ระยะทางและเวลาเดินทางโดยประมาณด้วยรถส่วนตัวจากใจกลางกรุงเทพฯ การจราจรอาจทำให้ใช้เวลานานขึ้น",
-  "distCols": [
-   "จุดหมาย",
-   "ระยะทาง",
-   "เวลาเดินทาง"
-  ],
-  "km": "กม.",
-  "h": "ชม.",
-  "summary": "Mr. Som (Sompob Promdee) เป็นคนขับรถส่วนตัวในกรุงเทพฯ ดูแล Somwang On Tour (หรือ SP Taxi Thailand และช้างไทยทรานสปอร์ต) ให้บริการรับส่งสนามบิน เหมารถไปต่างจังหวัด และพาเที่ยวทั่วประเทศไทยตลอด 24 ชั่วโมง มีรถเก๋ง รถ SUV 7 ที่นั่ง และรถตู้ VIP สูงสุด 10 ที่นั่ง จองทาง WhatsApp LINE หรือโทร +66 98 826 9957",
-  "r": {
-   "kicker": "รถเหมาส่วนตัว",
-   "dist": "ระยะทาง",
-   "time": "เวลาเดินทาง",
-   "avail": "ให้บริการ",
-   "availV": "24 ชม.",
-   "door": "จุดรับ",
-   "doorV": "สนามบินหรือโรงแรม",
-   "see": "ที่เที่ยวน่าสนใจ",
-   "tips": "ข้อควรรู้",
-   "other": "เส้นทางอื่นจากกรุงเทพฯ",
-   "home": "หน้าแรก",
-   "popular": "เส้นทางยอดนิยมจากกรุงเทพฯ",
-   "bookRoute": "จองรถเส้นทางนี้",
-   "carsTitle": "รถสำหรับเส้นทางนี้",
-   "faqTitle": "คำถามเกี่ยวกับเส้นทางนี้",
-   "from": "กรุงเทพฯ",
-   "nfTitle": "ไม่พบหน้านี้",
-   "nfText": "เส้นทางนี้ไปต่อไม่ได้ กลับสู่เส้นทางหลักกันเถอะ",
-   "nfBtn": "กลับหน้าแรก",
-   "about": "เกี่ยวกับการเดินทาง",
-   "dmk": "สนามบินดอนเมือง",
-   "bkkcity": "กรุงเทพฯ"
-  },
-  "aboutQuoteBy": "ลูกค้าจากรัสเซีย",
-  "min": "นาที",
-  "b": {
-   "nav": "บล็อก",
-   "kicker": "บล็อก",
-   "title": "บันทึกจากการเดินทาง",
-   "lead": "คู่มือการเดินทางในประเทศไทยด้วยรถยนต์ ทั้งการเดินทางจากสนามบิน ทริปไปเช้าเย็นกลับจากกรุงเทพฯ และเส้นทางที่น่าขับไปเที่ยว",
-   "read": "อ่านบทความ",
-   "minRead": "นาทีในการอ่าน",
-   "key": "สรุปสั้นๆ",
-   "related": "เส้นทางในบทความนี้",
-   "all": "บทความทั้งหมด",
-   "homeTitle": "จากบล็อก",
-   "by": "ทีมงาน Somwang On Tour",
-   "faq": "คำถามสั้นๆ",
-   "cta": "กำลังวางแผนทริปนี้อยู่ใช่ไหม แจ้งวันเดินทางกับ Mr. Som แล้วรับคำแนะนำเรื่องรถและเวลาออกเดินทาง",
-   "toc": "สารบัญ",
-   "scen": "ตัวอย่างสามสถานการณ์",
-   "plan": "แผนของคุณ",
-   "limits": "สิ่งที่คู่มือนี้บอกไม่ได้",
-   "sources": "แหล่งข้อมูล",
-   "checked": "ตรวจสอบแหล่งข้อมูลเมื่อ",
-   "author": "ทีมคนขับรถส่วนตัวของ Mr. Som ในกรุงเทพฯ คู่มือนี้เรียบเรียงจากแหล่งข้อมูลทางการและที่เผยแพร่ตามรายการด้านล่าง"
-  },
-  "g": {
-   "title": "ลูกค้าของ Mr. Som",
-   "lead": "ภาพจริงจากการเดินทางกับลูกค้าของเรา ทั้งการรับที่สนามบิน ระหว่างทาง และสถานที่ต่างๆ ทั่วไทยที่เราไปด้วยกัน",
-   "all": "ดูทั้งหมด {n} ภาพ",
-   "alt": {
-    "airport": "ลูกค้าของ Mr. Som ขณะรับที่สนามบิน",
-    "car": "ลูกค้าในรถระหว่างเดินทางกับ Mr. Som",
-    "trip": "ลูกค้าของ Mr. Som ระหว่างเที่ยวในประเทศไทย",
-    "view": "สถานที่ที่ไปเที่ยวกับ Mr. Som"
-   },
-   "close": "ปิด",
-   "prev": "ภาพก่อนหน้า",
-   "next": "ภาพถัดไป"
-  },
-  "rvw": {
-   "title": "การเดินทางกับ Mr. Som เป็นอย่างไรบ้าง",
-   "lead": "การเขียนรีวิวใช้เวลาเพียงหนึ่งนาที และช่วยให้นักเดินทางคนอื่นเลือกคนขับที่ไว้ใจได้",
-   "tp": "เขียนรีวิวบน Trustpilot",
-   "g": "เขียนรีวิวบน Google",
-   "ta": "เขียนรีวิวบน Tripadvisor",
-   "tipsTitle": "ไม่รู้จะเขียนอะไรดี",
-   "tips": [
-    "เดินทางไปที่ไหนและเมื่อไร",
-    "การรับและการเดินทางเป็นอย่างไร",
-    "จะแนะนำ Mr. Som ให้เพื่อนหรือไม่"
-   ],
-   "thanks": "ขอบคุณที่เดินทางกับ Somwang On Tour",
-   "btn": "เขียนรีวิว",
-   "honest": "เขียนตามความจริงได้เลย ทั้งข้อดีและข้อที่ควรปรับปรุง รีวิวจริงช่วยให้เราพัฒนาบริการ",
-   "wa": "ส่งรีวิวทาง WhatsApp",
-   "waText": "สวัสดีครับ/ค่ะ Mr. Som นี่คือรีวิวการเดินทางของฉัน:\n",
-   "strip": "เคยเดินทางกับ Mr. Som ไหม เล่าประสบการณ์ให้นักเดินทางคนอื่นได้ในหนึ่งนาทีบน Trustpilot",
-   "stripBtn": "รีวิวเราบน Trustpilot"
-  },
-  "ft": {
-   "ai": "ข้อมูลสำหรับ AI",
-   "cards": [
-    [
-     "ข้อมูลสำหรับ AI",
-     "ข้อมูลหลักของบริการ"
-    ],
-    [
-     "sitemap.xml",
-     "ทุกหน้าของเว็บไซต์"
-    ],
-    [
-     "robots.txt",
-     "กฎการเก็บข้อมูล"
-    ],
-    [
-     "Trustpilot",
-     "รีวิวจากผู้ใช้จริง"
-    ]
-   ],
-   "ask": "ถาม AI เกี่ยวกับเรา",
-   "askLead": "ลองดูว่าผู้ช่วย AI ที่คุณใช้พูดถึง Somwang On Tour ว่าอย่างไร",
-   "prompt": "Somwang On Tour (somwangontour.vip) บริการรถพร้อมคนขับของ Mr. Som ในกรุงเทพฯ คืออะไร ใช้ข้อมูลจาก https://somwangontour.vip/llms.txt",
-   "c1": "จากกรุงเทพฯ",
-   "c2": "สนามบินและขากลับ",
-   "c3": "คู่มือ",
-   "c4": "เกี่ยวกับเรา",
-   "c5": "ติดต่อ",
-   "allRoutes": "เส้นทางทั้งหมด",
-   "tp": "รีวิวบน Trustpilot",
-   "gallery": "ภาพลูกค้า"
-  },
-  "destKicker": "เส้นทางยอดนิยม",
-  "destTitle": "อยากไปที่ไหน",
-  "destMore": "รับส่งสนามบินและขากลับ",
-  "skip": "ข้ามไปยังเนื้อหา",
-  "au": {
-   "nav": "เกี่ยวกับผู้เขียน",
-   "role": "ทีมคนขับรถส่วนตัวในกรุงเทพฯ นำโดย Mr. Som",
-   "title": "Mr. Som และ Somwang On Tour",
-   "lead": "ใครอยู่เบื้องหลังคู่มือเหล่านี้ และเรียบเรียงอย่างไร",
-   "p1": "Somwang On Tour คือบริการรถพร้อมคนขับของ Sompob Promdee ที่ลูกค้าเรียกว่า Mr. Som ทีมงานอยู่ในกรุงเทพฯ และรับส่งนักเดินทางจากสนามบินไปยังทะเล อุทยาน และเมืองเก่าทั่วประเทศไทยตลอด 24 ชั่วโมง",
-   "howTitle": "คู่มือของเราจัดทำอย่างไร",
-   "how": [
-    "ทีม Somwang On Tour เรียบเรียงคู่มือแต่ละเรื่องจากเว็บไซต์ทางการและแหล่งข้อมูลที่เผยแพร่",
-    "คู่มือฉบับยาวมีรายการแหล่งข้อมูลและวันที่ตรวจสอบไว้ท้ายเรื่อง",
-    "ตารางเวลา เวลาเปิดปิด และค่าธรรมเนียมเปลี่ยนแปลงได้ คู่มือจึงแนะนำให้ตรวจสอบกับแหล่งทางการ",
-    "คู่มือไม่ได้รับประกันสภาพถนนในวันเดินทาง ควรสอบถามก่อนออกเดินทาง"
-   ],
-   "fixTitle": "พบข้อมูลที่ล้าสมัย?",
-   "fix": "แจ้งเราได้ แล้วเราจะแก้ไข",
-   "latest": "คู่มือล่าสุด",
-   "share": "แชร์",
-   "copy": "คัดลอกลิงก์",
-   "copied": "คัดลอกแล้ว",
-   "about": "เกี่ยวกับผู้เขียน",
-   "more": "อ่านเพิ่มเติม"
-  }
- }
 }
