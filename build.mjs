@@ -14,14 +14,21 @@ const EMAIL = 'sompob2108@gmail.com';
 const REVIEW = { tp: 'https://www.trustpilot.com/evaluate/somwangontour.vip', g: '', ta: '' };
 // Trustpilot business unit id, for a TrustBox widget once there are reviews to show
 const TP_UNIT = '6b28c49c89ba15a480002ab0';
-const TP_LOC = { en: 'en-US', ru: 'ru-RU', th: 'th-TH' };
-// Trustpilot TrustBox carousel (official widget; script is loaded lazily by app.js)
-const trustBox = (t, lang) => !TP_PAGE ? '' : `<div class="tpbox">
-      <h3>${t.rvw.tpTitle}</h3>
-      <div class="trustpilot-widget" data-locale="${TP_LOC[lang]}" data-template-id="53aa8912dec7e10d38f59f36" data-businessunit-id="${TP_UNIT}" data-style-height="150px" data-style-width="100%" data-theme="light" data-stars="4,5"><a href="${TP_PAGE}" target="_blank" rel="noopener">Trustpilot</a></div>
-      <p class="tpbox__all"><a href="${TP_PAGE}" target="_blank" rel="noopener">${t.rvw.tpAll} →</a></p>
-    </div>`;
 const TP_PAGE = REVIEW.tp ? 'https://www.trustpilot.com/review/somwangontour.vip' : '';
+// Real guest reviews copied unaltered from the public Trustpilot page (data/trustpilot.json), each linked to its source
+const TPR = JSON.parse(readFileSync('data/trustpilot.json', 'utf8'));
+const TP_LOC = { en: 'en-US', ru: 'ru-RU', th: 'th-TH-u-ca-gregory' };
+const trustBox = (t, lang) => !TPR.reviews.length ? '' : `<div class="tpbox">
+      <h3>${t.rvw.tpTitle}</h3>
+      <ul class="tpr">${TPR.reviews.map((r) => `<li>
+        <p class="tpr__stars" role="img" aria-label="${r.stars} / 5">${'★'.repeat(r.stars)}</p>
+        ${r.title ? `<h4>${esc(r.title)}</h4>` : ''}
+        <blockquote>${esc(r.text)}</blockquote>
+        <p class="tpr__who"><b>${esc(r.name)}</b> · ${r.cc}</p>
+        <p class="tpr__meta">${t.rvw.tpExp}: ${new Date(r.exp).toLocaleDateString(TP_LOC[lang], { month: 'long', year: 'numeric', timeZone: 'UTC' })} · <a href="https://www.trustpilot.com/reviews/${r.id}" target="_blank" rel="noopener">${t.rvw.tpRead}</a></p>
+      </li>`).join('')}</ul>
+      <p class="tpbox__all">${t.rvw.tpNote} <a href="${TP_PAGE}" target="_blank" rel="noopener">${t.rvw.tpAll} →</a></p>
+    </div>`;
 const DOMAIN = (existsSync('CNAME') ? readFileSync('CNAME', 'utf8').trim() : '');
 const SITE = DOMAIN ? `https://${DOMAIN}/` : 'https://palach141.github.io/sp-taxi-thailand/';
 const LANGS = [['en', ''], ['ru', 'ru/'], ['th', 'th/']];

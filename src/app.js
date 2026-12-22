@@ -66,20 +66,6 @@ if(toc){
   addEventListener('scroll',on,{passive:true});on();
   up.addEventListener('click',function(){toc.open=true});
 }
-// Trustpilot reviews widget: official script, loaded only when the box is near the viewport
-var tpw=d.querySelector('.trustpilot-widget');
-if(tpw){
-  var tpLoad=function(){
-    if(d.getElementById('tp-boot'))return;
-    var s=d.createElement('script');s.id='tp-boot';s.async=true;
-    s.src='https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js';
-    d.head.appendChild(s);
-  };
-  if('IntersectionObserver' in window){
-    var tpo=new IntersectionObserver(function(es){if(es[0].isIntersecting){tpo.disconnect();tpLoad()}},{rootMargin:'500px 0px'});
-    tpo.observe(tpw);
-  }else tpLoad();
-}
 // share bars
 d.querySelectorAll('.share').forEach(function(bar){
   var url=bar.dataset.url,copy=bar.querySelector('.share__copy'),nat=bar.querySelector('.share__native'),label=copy.textContent;

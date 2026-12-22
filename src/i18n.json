@@ -327,7 +327,10 @@
       "strip": "Travelled with Mr. Som? Tell other travellers how it went — one minute on Trustpilot.",
       "stripBtn": "Review us on Trustpilot",
       "tpTitle": "Guest reviews on Trustpilot",
-      "tpAll": "Read all reviews on Trustpilot"
+      "tpAll": "Read all reviews on Trustpilot",
+      "tpNote": "Shown as written, in English.",
+      "tpExp": "Date of experience",
+      "tpRead": "Read on Trustpilot"
     },
     "ft": {
       "ai": "Resources for AI agents",
@@ -716,7 +719,10 @@
       "strip": "Ездили с мистером Сомом? Расскажите другим путешественникам, как всё прошло, — одна минута на Trustpilot.",
       "stripBtn": "Оставить отзыв на Trustpilot",
       "tpTitle": "Отзывы гостей на Trustpilot",
-      "tpAll": "Все отзывы на Trustpilot"
+      "tpAll": "Все отзывы на Trustpilot",
+      "tpNote": "Отзывы показаны как написаны, на английском.",
+      "tpExp": "Дата поездки",
+      "tpRead": "Читать на Trustpilot"
     },
     "ft": {
       "ai": "Ресурсы для ИИ-агентов",
@@ -1105,7 +1111,10 @@
       "strip": "เคยเดินทางกับ Mr. Som ไหม เล่าประสบการณ์ให้นักเดินทางคนอื่นได้ในหนึ่งนาทีบน Trustpilot",
       "stripBtn": "รีวิวเราบน Trustpilot",
       "tpTitle": "รีวิวจากแขกบน Trustpilot",
-      "tpAll": "อ่านรีวิวทั้งหมดบน Trustpilot"
+      "tpAll": "อ่านรีวิวทั้งหมดบน Trustpilot",
+      "tpNote": "แสดงตามต้นฉบับเป็นภาษาอังกฤษ",
+      "tpExp": "วันที่เดินทาง",
+      "tpRead": "อ่านบน Trustpilot"
     },
     "ft": {
       "ai": "ข้อมูลสำหรับ AI",

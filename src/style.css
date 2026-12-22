@@ -542,8 +542,14 @@ details p{margin:0 0 18px}
 @media (min-width:900px){.totop{bottom:24px;right:24px}}
 
 .tpbox{margin:28px 0 8px}
-.tpbox h3{font:700 1.15rem var(--serif);margin:0 0 12px}
-.tpbox .trustpilot-widget{min-height:150px}
-.tpbox .trustpilot-widget>a{font-size:.9rem;color:var(--ink)}
-.tpbox__all{margin:10px 0 0;font-size:.92rem}
-.tpbox__all a{font-weight:600}
+.tpbox h3{font:700 1.15rem var(--serif);margin:0 0 14px}
+.tpr{list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.tpr li{background:#fff;border:1px solid #e3d8c0;border-radius:16px;padding:20px 20px 16px;display:flex;flex-direction:column;gap:8px}
+.tpr__stars{margin:0;color:#00b67a;font-size:1.15rem;letter-spacing:2px}
+.tpr h4{margin:0;font-size:1.02rem}
+.tpr blockquote{margin:0;color:var(--ink);line-height:1.55;flex:1}
+.tpr__who{margin:6px 0 0;font-size:.92rem}
+.tpr__meta{margin:0;font-size:.82rem;color:var(--mut)}
+.tpr__meta a{color:inherit;text-decoration:underline}
+.tpbox__all{margin:14px 0 0;font-size:.9rem;color:var(--mut)}
+.tpbox__all a{font-weight:600;color:var(--ink)}

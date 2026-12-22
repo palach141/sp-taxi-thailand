@@ -1,0 +1,33 @@
+{
+  "source": "https://www.trustpilot.com/review/somwangontour.vip",
+  "checked": "2026-12-22",
+  "reviews": [
+    {
+      "id": "6b293985374e949e48cc002a",
+      "name": "Benedict Lim",
+      "cc": "SG",
+      "stars": 5,
+      "exp": "2026-11-29",
+      "title": "Safe and reliable driver",
+      "text": "We have engaged Mr Som 3 times, which is every time when we went to Khao Yai. His driving is very safe and he is familiar with the roads. If you do not have an itinerary, he can help you plan one. He is always on time and reliable. Highly recommended!"
+    },
+    {
+      "id": "6b2935dd36bdec54e1d3a78f",
+      "name": "Jezza Solano",
+      "cc": "PH",
+      "stars": 5,
+      "exp": "2026-05-26",
+      "title": "",
+      "text": "He is an excellent driver and a very kind person. He will happily take you around Thailand and show you wonderful places. He is honest, trustworthy, and does not overcharge. He is also very friendly and communicates well, making our trip around Thailand even more enjoyable. Highly recommended!"
+    },
+    {
+      "id": "6b2933f665d2ceed4b5cba9c",
+      "name": "Alvin",
+      "cc": "SG",
+      "stars": 5,
+      "exp": "2026-12-11",
+      "title": "Helpful and friendly driver",
+      "text": "Sompob took good care of my family for 5 days at Khao Yai. He was cheerful and helpful with his recommendations. Have a stressfree holiday and hire him as your driver."
+    }
+  ]
+}
