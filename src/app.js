@@ -66,6 +66,17 @@ if(toc){
   addEventListener('scroll',on,{passive:true});on();
   up.addEventListener('click',function(){toc.open=true});
 }
+// blog category chips
+var chips=d.querySelectorAll('.chip');
+if(chips.length){
+  var items=d.querySelectorAll('#postlist li'),cnt=byId('postcount');
+  chips.forEach(function(ch){ch.addEventListener('click',function(){
+    var cat=ch.getAttribute('data-cat'),n=0;
+    chips.forEach(function(x){var on=x===ch;x.classList.toggle('is-on',on);x.setAttribute('aria-pressed',on)});
+    items.forEach(function(li){var show=cat==='all'||li.getAttribute('data-cat')===cat;li.hidden=!show;if(show)n++});
+    if(cnt)cnt.textContent=cnt.getAttribute('data-tpl').replace('{n}',n);
+  })});
+}
 // share bars
 d.querySelectorAll('.share').forEach(function(bar){
   var url=bar.dataset.url,copy=bar.querySelector('.share__copy'),nat=bar.querySelector('.share__native'),label=copy.textContent;

@@ -291,7 +291,18 @@
       "limits": "What this guide cannot tell you",
       "sources": "Sources",
       "checked": "Sources checked on",
-      "author": "Mr. Som's private-driver team in Bangkok. This guide is compiled from the official and published sources listed below."
+      "author": "Mr. Som's private-driver team in Bangkok. This guide is compiled from the official and published sources listed below.",
+      "catAll": "All",
+      "count": "{n} articles",
+      "next": "Read next",
+      "bannerT": "Book your trip",
+      "bannerP": "Send your dates, route and group size on WhatsApp. Mr. Som confirms the car and the timing.",
+      "cats": {
+        "airports": "Airports & arrival",
+        "roads": "Roads & transport",
+        "places": "Destinations",
+        "plan": "Trip planning"
+      }
     },
     "g": {
       "title": "Guests of Mr. Som",
@@ -683,7 +694,18 @@
       "limits": "Чего этот гид не скажет",
       "sources": "Источники",
       "checked": "Источники проверены",
-      "author": "Команда личного водителя мистера Сома в Бангкоке. Гид составлен по официальным и опубликованным источникам из списка ниже."
+      "author": "Команда личного водителя мистера Сома в Бангкоке. Гид составлен по официальным и опубликованным источникам из списка ниже.",
+      "catAll": "Все",
+      "count": "Статей: {n}",
+      "next": "Читайте дальше",
+      "bannerT": "Забронировать поездку",
+      "bannerP": "Напишите в WhatsApp даты, маршрут и число людей. Мистер Сом подтвердит машину и время выезда.",
+      "cats": {
+        "airports": "Аэропорты и прилёт",
+        "roads": "Дороги и транспорт",
+        "places": "Направления",
+        "plan": "Планирование поездки"
+      }
     },
     "g": {
       "title": "Гости мистера Сома",
@@ -1075,7 +1097,18 @@
       "limits": "สิ่งที่คู่มือนี้บอกไม่ได้",
       "sources": "แหล่งข้อมูล",
       "checked": "ตรวจสอบแหล่งข้อมูลเมื่อ",
-      "author": "ทีมคนขับรถส่วนตัวของ Mr. Som ในกรุงเทพฯ คู่มือนี้เรียบเรียงจากแหล่งข้อมูลทางการและที่เผยแพร่ตามรายการด้านล่าง"
+      "author": "ทีมคนขับรถส่วนตัวของ Mr. Som ในกรุงเทพฯ คู่มือนี้เรียบเรียงจากแหล่งข้อมูลทางการและที่เผยแพร่ตามรายการด้านล่าง",
+      "catAll": "ทั้งหมด",
+      "count": "{n} บทความ",
+      "next": "อ่านต่อ",
+      "bannerT": "จองทริปของคุณ",
+      "bannerP": "ส่งวันเดินทาง เส้นทาง และจำนวนคนทาง WhatsApp แล้ว Mr. Som จะยืนยันรถและเวลาออกเดินทาง",
+      "cats": {
+        "airports": "สนามบินและการเดินทางมาถึง",
+        "roads": "ถนนและการเดินทาง",
+        "places": "จุดหมายปลายทาง",
+        "plan": "วางแผนทริป"
+      }
     },
     "g": {
       "title": "ลูกค้าของ Mr. Som",
