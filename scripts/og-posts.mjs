@@ -10,7 +10,7 @@ const ROOT = resolve('.');
 const work = mkdtempSync(join(tmpdir(), 'og-'));
 const manifest = join(work, 'manifest.json');
 execFileSync('node', ['build.mjs'], { env: { ...process.env, OG_MANIFEST: manifest }, stdio: 'ignore' });
-const items = JSON.parse(readFileSync(manifest, 'utf8')).filter((i) => i.kind === 'post' && !existsSync(i.out));
+const items = JSON.parse(readFileSync(manifest, 'utf8')).filter((i) => (i.kind === 'post' || i.kind === 'route') && !existsSync(i.out)).map((i) => (i.kind === 'route' ? { ...i, title: `${i.from} → ${i.to}` } : i));
 
 const font = (name, range) => `@font-face{font-family:PF;font-weight:400 900;src:url(file://${ROOT}/fonts/${name}.woff2);unicode-range:${range}}`;
 items.forEach((it, n) => {

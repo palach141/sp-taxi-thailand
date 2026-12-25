@@ -267,7 +267,13 @@
       "nfBtn": "Back to the main page",
       "about": "About this trip",
       "dmk": "Don Mueang Airport",
-      "bkkcity": "Bangkok"
+      "bkkcity": "Bangkok",
+      "sukhumvit": "Sukhumvit",
+      "silom": "Silom & Sathorn",
+      "siam": "Siam & Pratunam",
+      "khaosan": "Khao San & Old City",
+      "riverside": "Chao Phraya riverside",
+      "utapao": "U-Tapao Airport"
     },
     "aboutQuoteBy": "Guests from Russia",
     "min": "min",
@@ -670,7 +676,13 @@
       "nfBtn": "На главную",
       "about": "О поездке",
       "dmk": "Аэропорт Донмыанг",
-      "bkkcity": "Бангкок"
+      "bkkcity": "Бангкок",
+      "sukhumvit": "Сукхумвит",
+      "silom": "Силом и Сатхон",
+      "siam": "Сиам и Пратунам",
+      "khaosan": "Каосан и старый город",
+      "riverside": "набережная Чаупхрая",
+      "utapao": "аэропорт У-Тапао"
     },
     "aboutQuoteBy": "Гости из России",
     "min": "мин",
@@ -1073,7 +1085,13 @@
       "nfBtn": "กลับหน้าแรก",
       "about": "เกี่ยวกับการเดินทาง",
       "dmk": "สนามบินดอนเมือง",
-      "bkkcity": "กรุงเทพฯ"
+      "bkkcity": "กรุงเทพฯ",
+      "sukhumvit": "สุขุมวิท",
+      "silom": "สีลมและสาทร",
+      "siam": "สยามและประตูน้ำ",
+      "khaosan": "ข้าวสารและเมืองเก่า",
+      "riverside": "ริมแม่น้ำเจ้าพระยา",
+      "utapao": "สนามบินอู่ตะเภา"
     },
     "aboutQuoteBy": "ลูกค้าจากรัสเซีย",
     "min": "นาที",

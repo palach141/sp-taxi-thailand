@@ -49,8 +49,19 @@ const EXTRA_META = {
   'don-mueang-airport-to-pattaya': { from: 'dmk', to: 'pattaya', km: 160, hours: 2.5, photo: 'pattaya', formFrom: 1, formTo: 'pattaya' },
   'pattaya-to-suvarnabhumi-airport': { from: 'pattaya', to: 'suvarnabhumi', km: 120, hours: 1.5, photo: 'pattaya', formFrom: 3, formTo: 'air' },
   'hua-hin-to-bangkok': { from: 'huahin', to: 'bkkcity', km: 200, hours: 3, photo: 'huahin', formFrom: 4, formTo: 'bkk' },
+  'suvarnabhumi-airport-to-sukhumvit': { from: 'suvarnabhumi', to: 'sukhumvit', km: 35, hours: 1, photo: 'bangkok', formFrom: 0, formTo: 'bkk' },
+  'suvarnabhumi-airport-to-silom-sathorn': { from: 'suvarnabhumi', to: 'silom', km: 40, hours: 1, photo: 'night', formFrom: 0, formTo: 'bkk' },
+  'suvarnabhumi-airport-to-siam-pratunam': { from: 'suvarnabhumi', to: 'siam', km: 35, hours: 1, photo: 'bangkok', formFrom: 0, formTo: 'bkk' },
+  'suvarnabhumi-airport-to-khao-san-old-city': { from: 'suvarnabhumi', to: 'khaosan', km: 40, hours: 1, photo: 'palace', formFrom: 0, formTo: 'bkk' },
+  'suvarnabhumi-airport-to-chao-phraya-riverside': { from: 'suvarnabhumi', to: 'riverside', km: 40, hours: 1, photo: 'night', formFrom: 0, formTo: 'bkk' },
+  'don-mueang-airport-to-bangkok': { from: 'dmk', to: 'bkkcity', km: 30, hours: 1, photo: 'bangkok', formFrom: 1, formTo: 'bkk' },
+  'bangkok-to-suvarnabhumi-airport': { from: 'bkkcity', to: 'suvarnabhumi', km: 30, hours: 0.75, photo: 'airport', formFrom: 2, formTo: 'air' },
+  'u-tapao-airport-to-pattaya': { from: 'utapao', to: 'pattaya', km: 45, hours: 0.75, photo: 'pattaya', formFrom: 5, formTo: 'pattaya' },
+  'u-tapao-airport-to-bangkok': { from: 'utapao', to: 'bkkcity', km: 190, hours: 2.5, photo: 'bangkok', formFrom: 5, formTo: 'bkk' },
+  'suvarnabhumi-airport-to-ayutthaya': { from: 'suvarnabhumi', to: 'ayutthaya', km: 90, hours: 1.5, photo: 'ayutthaya', formFrom: 0, formTo: 'ayutthaya' },
+  'pattaya-to-don-mueang-airport': { from: 'pattaya', to: 'dmk', km: 160, hours: 2.5, photo: 'pattaya', formFrom: 3, formTo: 'air' },
 };
-const EXTRA = (existsSync('data/routes-extra.json') ? JSON.parse(readFileSync('data/routes-extra.json', 'utf8')).routes : []).filter((r) => EXTRA_META[r.slug]);
+const EXTRA = ['data/routes-extra.json', 'data/routes-extra-2.json'].flatMap((f) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).routes : [])).filter((r) => EXTRA_META[r.slug]);
 const ALLR = [...ROUTES, ...EXTRA];
 // blog: facts here, texts in data/blog-*.json
 const BLOG_META = {
@@ -262,7 +273,8 @@ const bookSection = (lang, sel, fromSel) => { const t = T[lang]; return `<sectio
 
 const fleetList = (t, base) => `<ul class="fleet">${t.fleet.map((f) => `<li class="car"><img src="${base}img/${f.img}.webp" alt="${esc(f.name)}" loading="lazy" decoding="async" width="720" height="405"><div class="car__body"><h3>${f.name}</h3><p class="car__seats">${f.seats}</p><p>${f.text}</p></div></li>`).join('')}</ul>`;
 
-const routeLinks = (lang, home, skip) => { const t = T[lang]; return ALLR.length ? `<ul class="rlinks">${ALLR.filter((r) => r.slug !== skip).map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/"><b>${x.from} → ${x.to}</b><span>≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)}</span>${I.arrow}</a></li>`; }).join('')}</ul>` : ''; };
+const routeLinks = (lang, home, skip) => { const t = T[lang]; const me = EXTRA_META[skip]; const near = (r) => { const m = EXTRA_META[r.slug]; return me && m && (m.from === me.from || m.to === me.to || m.from === me.to || m.to === me.from) ? 0 : 1; };
+  return ALLR.length ? `<ul class="rlinks">${ALLR.filter((r) => r.slug !== skip).map((r, i) => [r, near(r), i]).sort((a, b) => a[1] - b[1] || a[2] - b[2]).slice(0, 12).map(([r]) => r).map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/"><b>${x.from} → ${x.to}</b><span>≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)}</span>${I.arrow}</a></li>`; }).join('')}</ul>` : ''; };
 
 function tail({ lang, base, home, book, payload, strip = true }) {
   const t = T[lang];
@@ -298,7 +310,7 @@ ${strip && REVIEW.tp ? `<aside class="tpstrip">
     </div>
     <nav class="fcols" aria-label="Footer">
       <div><h2 class="flabel">${t.ft.c1}</h2><ul>${ROUTES.map((r) => `<li><a href="${home}${r.slug}/">${rmeta(r, lang).to}</a></li>`).join('')}<li><a class="fmore" href="${home}#distances">${t.ft.allRoutes} →</a></li></ul></div>
-      <div><h2 class="flabel">${t.ft.c2}</h2><ul>${EXTRA.map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/">${x.from} → ${x.to}</a></li>`; }).join('')}</ul></div>
+      <div><h2 class="flabel">${t.ft.c2}</h2><ul>${EXTRA.slice(0, 10).map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/">${x.from} → ${x.to}</a></li>`; }).join('')}</ul></div>
       <div class="fcols__wide"><h2 class="flabel">${t.ft.c3}</h2><ul>${postsIn(lang).slice(0, 7).map((p) => `<li><a href="${home}blog/${p.slug}/">${p[lang].metaTitle}</a></li>`).join('')}<li><a class="fmore" href="${home}blog/">${t.b.all} →</a></li></ul></div>
       <div><h2 class="flabel">${t.ft.c4}</h2><ul>
         <li><a href="${home}#about">${t.nav[0]}</a></li>
