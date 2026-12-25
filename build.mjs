@@ -146,8 +146,20 @@ const AUTOLINK = [
   [/\b(Suvarnabhumi Airport|Suvarnabhumi arrival)\b/, 'suvarnabhumi-airport-arrival-guide'],
   [/\b(with (?:young )?children|travelling with kids|family trips?)\b/i, 'travelling-thailand-with-kids-by-car'],
 ];
+const WB = (src) => new RegExp(`(?<![\\p{L}])(?:${src})(?![\\p{L}])`, 'iu');
+const AUTOLINK_RU = [
+  [WB('цифров\\p{L}* карт\\p{L}* прибытия|карт\\p{L}* прибытия|TDAC'), 'thailand-entry-requirements-and-arrival-card'],
+  [WB('поездк\\p{L}* из Бангкока'), 'day-trips-from-bangkok-compared'],
+  [WB('Аюттхай\\p{L}*'), 'ayutthaya-historical-park-temple-guide'],
+  [WB('Хуахин\\p{L}*|Ча-ам\\p{L}*'), 'hua-hin-and-cha-am-sights-guide'],
+  [WB('Паттай\\p{L}*'), 'pattaya-sights-by-car'],
+  [WB('Суварнабхуми'), 'suvarnabhumi-airport-arrival-guide'],
+];
 const POSTS_RAW = ['data/blog-a.json', 'data/blog-b.json', 'data/en-long-1.json', 'data/en-long-2.json', 'data/en-long-3.json'].flatMap((f) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).posts : []));
 const XL = existsSync('data/xl') ? readdirSync('data/xl').filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(readFileSync('data/xl/' + f, 'utf8')).posts) : [];
+// Russian editions of the main long guides: data/xl-ru/<slug>.json = { slug, ru: {...} } is merged onto the English post
+const XL_RU = existsSync('data/xl-ru') ? readdirSync('data/xl-ru').filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync('data/xl-ru/' + f, 'utf8'))) : [];
+for (const x of XL_RU) { const p = XL.find((q) => q.slug === x.slug); if (p) p.ru = x.ru; }
 const POSTS = Object.keys(BLOG_META).map((slug) => XL.find((p) => p.slug === slug) || POSTS_RAW.find((p) => p.slug === slug)).filter(Boolean)
   .sort((a, b) => BLOG_META[b.slug].date.localeCompare(BLOG_META[a.slug].date));
 const postsIn = (lang) => POSTS.filter((p) => p[lang]); // long guides are English-only
@@ -787,12 +799,12 @@ const bookBanner = (t, book) => `<aside class="bbanner" aria-label="${t.b.banner
       <div><h2>${t.b.bannerT}</h2><p>${t.b.bannerP}</p></div>
       ${ctaRow(t, book, true)}
     </aside>`;
-function linkSections(sections, slug, home) {
+function linkSections(sections, slug, home, lang) {
   const used = new Set();
   const doP = (txt) => {
     if (used.size >= 5 || /<a[\s>]/.test(txt)) return txt;
-    for (const [re, to] of AUTOLINK) {
-      if (to === slug || used.has(to) || !POSTS.some((q) => q.slug === to)) continue;
+    for (const [re, to] of (lang === 'ru' ? AUTOLINK_RU : lang === 'en' ? AUTOLINK : [])) {
+      if (to === slug || used.has(to) || !POSTS.some((q) => q.slug === to && q[lang])) continue;
       const m = txt.match(re);
       if (m) { used.add(to); return txt.replace(re, (x) => `<a href="${home}blog/${to}/">${x}</a>`); }
     }
@@ -807,8 +819,8 @@ function blogPost(lang, path, post) {
   const alts = LANGS.filter(([l]) => post[l]).map(([l, lp]) => [l, SITE + lp + 'blog/' + post.slug + '/']);
   const ogFile = `img/og/blog-${post.slug}-${lang}.jpg`;
   const related = m.related.map((s) => ALLR.find((r) => r.slug === s)).filter(Boolean);
-  const nextPosts = (NEXT[post.slug] || []).map((s) => POSTS.find((q) => q.slug === s)).filter((q) => q && q[lang]);
-  const secs = linkSections(c.sections, post.slug, home), mid = Math.floor(secs.length / 2);
+  const nextPosts = lang === 'en' ? (NEXT[post.slug] || []).map((s) => POSTS.find((q) => q.slug === s)).filter((q) => q && q[lang]) : POSTS.filter((q) => q[lang] && q.slug !== post.slug).slice(0, 4);
+  const secs = linkSections(c.sections, post.slug, home, lang), mid = Math.floor(secs.length / 2);
   const ld = { '@context': 'https://schema.org', '@graph': [bizNode(t),
     { '@type': 'BlogPosting', '@id': url + '#post', headline: c.title, description: c.meta, inLanguage: lang, datePublished: m.date, dateModified: m.date,
       image: `${SITE}img/route-${ph}-1400.webp`, author: { '@type': 'Organization', name: 'Somwang On Tour', url: SITE + path + 'about/' }, publisher: { '@id': BIZ }, mainEntityOfPage: url, articleSection: t.b.cats[catOf(post.slug)], ...(NEXT[post.slug] ? { relatedLink: NEXT[post.slug].map((s) => `${SITE}${path}blog/${s}/`) } : {}), ...(c.sources ? { citation: c.sources.map((x) => x.url) } : {}) },
