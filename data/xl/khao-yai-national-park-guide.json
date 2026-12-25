@@ -1,0 +1,1489 @@
+{
+ "posts": [
+  {
+   "slug": "khao-yai-national-park-guide",
+   "en": {
+    "title": "Khao Yai National Park: trails, waterfalls, wildlife and how a visit works",
+    "metaTitle": "Khao Yai National Park: trails, waterfalls, wildlife",
+    "meta": "Khao Yai is about 200 km, 2.5 hours from Bangkok. Gates, ranger rules on trails, waterfalls, elephants, night safari, closures, one- and two-day plans.",
+    "lead": "Khao Yai National Park lies roughly 200 km and 2.5 hours by road north-east of Bangkok, covers about 2,170 square kilometres across four provinces and has two gates joined by about 50 km of Thanarat Road. The park site lists seven numbered trails, four of which (3, 4, 5 and 6) officially need a ranger, and the longest, Trail 6 to Haew Suwat, closes for July and August. Elephants, gibbons and hornbills are real, but their numbers differ by source, and the rainy season brings leeches, strong waterfalls and short-notice closures. This guide puts the official park pages next to Wikipedia, Wikivoyage, news reports and research papers, and says where they disagree.",
+    "facts": [
+     [
+      "Distance from Bangkok",
+      "About 200 km, roughly 2.5 hours by car (Pak Chong gate); the park site gives 205 km via Highway 2 and 190 km to the Noen Hom gate"
+     ],
+     [
+      "Size and status",
+      "About 2,168 km2 on the park's own page; Thailand's first national park (1962); World Heritage since 2005"
+     ],
+     [
+      "Gates",
+      "Pak Chong (north, Nakhon Ratchasima) and Noen Hom (south, Prachinburi), joined by about 50 km of Thanarat Road"
+     ],
+     [
+      "Ranger-only trails",
+      "Trails 3, 4, 5 and 6 per the park site; Trails 1, 2 and 7 need no guide; Trail 6 is closed 1 July to 31 August"
+     ],
+     [
+      "Elephant rule on the road",
+      "Stop at least 30 m away, keep the engine running, no horn, no flash, never stop to watch"
+     ]
+    ],
+    "takeaways": [
+     "The park is large, spread over four provinces, and attractions sit tens of kilometres apart, so Khao Yai is planned by road position, not by a list of sights.",
+     "The park's own site says Trails 3, 4, 5 and 6 need a guide, while third-party pages disagree, so the rule to follow is the one at the visitor centre on the day.",
+     "Wild elephants use the roads, and the official instruction is to stop 30 m away, keep the engine running and never stop to watch.",
+     "Rain decides what is open: in 2026 the park shut for two days in late September and still kept three viewpoints and the Khao Khiao road closed in early October.",
+     "Haew Narok, Haew Suwat and the viewpoints are drivable, Trail 1 and the Km 30 viewpoint suit slow walkers, and Haew Narok ends in a steep 50 m staircase.",
+     "One day from Bangkok is possible but uses most of it on the road, so the park's own two-day plan, with a night safari, is the more realistic shape."
+    ],
+    "sections": [
+     {
+      "h": "How large is Khao Yai National Park, and why do sources give four different areas?",
+      "p": [
+       "Khao Yai was proclaimed on 18 September 1962 and is Thailand's first national park. The park's own English pages call it the source of the Nakhon Nayok and Mun rivers and place it in the Sankamphaeng range, on the former Dong Phaya Yen forest. Wikipedia lists it under Nakhon Ratchasima with Pak Chong as the nearest district, which is the visitor's view from the northern gate, but the official provincial split tells a different story.",
+       "The area is quoted in several ways, and the differences matter only if you plan to compare numbers between pages. The park converts its own figure from rai (1,355,468.75 rai, which at 1,600 square metres per rai gives 2,168.75 km2). Its forest page adds up to a larger total. For planning, about 2,170 km2 is the number almost everyone repeats."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "Area it states",
+        "Comment"
+       ],
+       "rows": [
+        [
+         "Wikipedia, Khao Yai National Park",
+         "2,166 km2",
+         "Calls it the third largest national park in Thailand"
+        ],
+        [
+         "Park site, Get to know Khao Yai",
+         "2,168.75 km2 (1,355,468.75 rai)",
+         "Official figure; the page's longitude is printed as W, an obvious typo for E"
+        ],
+        [
+         "Park site, Forests page",
+         "About 2,206 km2",
+         "Sum of its forest classes; the page does not explain the gap"
+        ],
+        [
+         "thainationalparks.com",
+         "About 2,168 km2",
+         "Also says it extends into four provinces"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which provinces does the park actually cover?",
+        "p": [
+         "The park site gives the split by province in rai: Prachinburi 721,260 (53 percent), Nakhon Nayok 364,000 (27 percent), Nakhon Ratchasima 197,000 (15 percent) and Saraburi 70,570 (5 percent). Those four figures add up to 1,352,830 rai, about 2,600 rai short of the stated total, which is a rounding-level gap of roughly 0.2 percent and not worth worrying about.",
+         "The practical meaning is that the famous north gate, the Pak Chong gate, is in the smallest of the three large shares, while the south gate at Noen Hom is in Prachinburi, where most of the land is. This is why a trip from Bangkok can reach the park from two directions and why elephant warnings, closures and road advice sometimes mention Nakhon Nayok or Prachinburi and not Nakhon Ratchasima."
+        ]
+       },
+       {
+        "h": "What do Wikipedia and the heritage listing add about status and visitor pressure?",
+        "p": [
+         "Wikipedia records ASEAN Heritage Park status from 1984 and inscription on 14 July 2005 as part of the Dong Phayayen-Khao Yai Forest Complex. That complex covers 615,500 hectares in five protected areas (Khao Yai, Thap Lan, Pang Sida and Ta Phraya national parks plus Dong Yai Wildlife Sanctuary) and runs about 230 km from east to west. The same page counts 112 mammal species and 392 bird species for the whole complex, and notes that the World Heritage Committee warned about illegal rosewood logging and road expansion in the 2010s. The UNESCO page itself refused automated access when it was opened for this guide, so those complex-wide figures are Wikipedia's.",
+         "Visitor numbers explain why weekends feel busy. Wikipedia gives 671,569 visitors for 2008, more than 1.2 million in the 2016 fiscal year and 1,551,449 for 2019, and says 156,574 people came in the New Year week of 2015-16, leaving over 23 tonnes of waste. From 2020 the park began posting litter back to visitors who left it behind. A park with that volume of visitors posts strict rules, covered below."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How high does Khao Yai rise, and what changes with altitude?",
+      "p": [
+       "Altitude is where the sources are least consistent, partly because three named peaks and three viewpoints all sit in the same massif. The park's own pages avoid a single park-wide altitude, saying only that the tall mountains stay cool and gather mist, and the geology page lists no elevation at all. Pieced together from other pages, the picture is a plateau around 500 to 800 m, a ridge reaching about 1,300 m, and low foothills near the vineyards.",
+       "The table below sets each stated figure against the source that gave it. Where the park site and a third-party guide differ, both are shown, because a viewpoint's quoted height decides whether it is described as cool or not."
+      ],
+      "table": {
+       "head": [
+        "Place or zone",
+        "Figure",
+        "Source",
+        "Note"
+       ],
+       "rows": [
+        [
+         "Khao Rom (highest peak)",
+         "1,351 m",
+         "Wikipedia; thainationalparks.com",
+         "Wikipedia says the second peak, Khao Laem, takes at least 7 hours to climb and needs a rope near the top"
+        ],
+        [
+         "Yod Khao Khieo",
+         "1,292 m",
+         "thainationalparks.com",
+         "Said to be the highest point in Nakhon Nayok province; drivable to the top"
+        ],
+        [
+         "Khao Khiaw viewpoint (Pha Trom Jai)",
+         "1,290 m",
+         "Park site, Places to go",
+         "The park calls it the highest viewpoint in central Thailand; probably the same massif as the previous row, a 2 m difference"
+        ],
+        [
+         "Pha Diaw Dai cliff viewpoint",
+         "About 900 m",
+         "Park site, Places to go",
+         "Stone platform sticking out about 15 m from the cliff"
+        ],
+        [
+         "Pha Diaw Dai cliff viewpoint",
+         "1,142 m",
+         "thainationalparks.com",
+         "Differs from the park by about 240 m"
+        ],
+        [
+         "Main plateau",
+         "500 to 800 m",
+         "Brockelman, Siam Society essay",
+         "About half the park lies at this height"
+        ],
+        [
+         "GranMonte vineyard, outside the park",
+         "350 m",
+         "WIPO article on Khao Yai Wine",
+         "Foot of the range, Asoke Valley"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which forest types sit at which height, and how much of the park is each?",
+        "p": [
+         "The park's Forests page gives a five-way breakdown with elevation bands and shares. Dry evergreen forest dominates by a wide margin, so most of what a visitor passes through is that tall, mixed-canopy forest with palms, ginger relatives and pandan on the ground. The summit zone is a different forest altogether, a lower montane rain forest with softwoods such as Podocarpus and a plant, Moli Siam (Reevesia pubescens var. siamensis), that the page says grows only in that habitat.",
+         "Grassland is small in area but important to visitors, because it holds the salt licks, ponds and towers where deer and elephants are seen in the open. The park's page says it is a leftover of earlier shifting cultivation and that many grassland patches have been turning to scrub over the 50 years since the park opened. The park's Places page also explains why the grass near the Nong Phak Chi tower can look burned: rangers burn it on purpose to prevent larger fires."
+        ],
+        "table": {
+         "head": [
+          "Forest or land type",
+          "Elevation stated",
+          "Share of park",
+          "What stands out"
+         ],
+         "rows": [
+          [
+           "Dry evergreen forest",
+           "200 to 600 m",
+           "About 61 to 62 percent (the page prints both 61 and 61.7)",
+           "Largest type; Hopea, Dipterocarpus, Shorea and pink cedar trees"
+          ],
+          [
+           "Mixed deciduous forest",
+           "400 to 600 m",
+           "21 percent",
+           "Bamboo and grasses underneath; trees shed leaves in the dry season and wildfires are common"
+          ],
+          [
+           "Lower montane rain forest",
+           "1,000 m and above, Khao Khiew area",
+           "8.1 percent",
+           "Coolest forest; Podocarpus and Moli Siam"
+          ],
+          [
+           "Tropical rain forest",
+           "400 to 1,000 m",
+           "4.3 percent",
+           "Trees 30 to 50 m tall, rattans, ferns and moss on trunks"
+          ],
+          [
+           "Grassland",
+           "Not stated",
+           "3.7 percent",
+           "Cogon grass; where salt licks and towers sit"
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "h": "What is the weather in Khao Yai month by month, and where do the seasons differ?",
+      "p": [
+       "The park's Climate page publishes monthly averages that are more useful than a general Thailand season table. Annual average temperature is 21 degrees C there, against 23 in Wikipedia's summary, and the monthly highest never goes above 27 degrees C. The same page says temperatures can fall below 10 degrees C in December and January, yet its own table shows monthly lows of 14 degrees C for those months, so nights on the high ground can be colder than the table suggests.",
+       "The rainfall column is labelled daily but runs to 426 mm for September, which is only plausible as a monthly total, so read it as millimetres per month. That reading is this guide's inference, not the park's statement."
+      ],
+      "table": {
+       "head": [
+        "Month",
+        "Average C",
+        "Lowest C",
+        "Highest C",
+        "Rain, mm (read as monthly)"
+       ],
+       "rows": [
+        [
+         "January",
+         "19",
+         "14",
+         "24",
+         "24"
+        ],
+        [
+         "February",
+         "21",
+         "15",
+         "26",
+         "84"
+        ],
+        [
+         "March",
+         "20",
+         "16",
+         "23",
+         "66"
+        ],
+        [
+         "April",
+         "23",
+         "18",
+         "27",
+         "142"
+        ],
+        [
+         "May",
+         "23",
+         "20",
+         "27",
+         "284"
+        ],
+        [
+         "June",
+         "23",
+         "20",
+         "26",
+         "267"
+        ],
+        [
+         "July",
+         "22",
+         "19",
+         "25",
+         "355"
+        ],
+        [
+         "August",
+         "22",
+         "19",
+         "25",
+         "322"
+        ],
+        [
+         "September",
+         "22",
+         "19",
+         "25",
+         "426"
+        ],
+        [
+         "October",
+         "20",
+         "17",
+         "23",
+         "283"
+        ],
+        [
+         "November",
+         "19",
+         "14",
+         "25",
+         "71"
+        ],
+        [
+         "December",
+         "18",
+         "14",
+         "23",
+         "13"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Where do the three main sources draw the season lines?",
+        "p": [
+         "The park places the cool season in October to February, the hot season in March to May and the rainy season in June to September. Wikipedia and thainationalparks.com both use May to October for rain, and thainationalparks.com adds that September is the wettest month, which matches the park's own rainfall column. The rain data therefore supports the longer May-to-October wet window, even though the park's season labels end the rain a month earlier.",
+         "In practice the rain data supports three bands: clear, cool, dry weeks from about November to February, a hot spell in March and April when waterfalls thin out, and May to October with rain, leeches and closures."
+        ],
+        "table": {
+         "head": [
+          "Source",
+          "Hot",
+          "Rainy",
+          "Cool",
+          "Night temperature mentioned"
+         ],
+         "rows": [
+          [
+           "Park site, Climate",
+           "March to May",
+           "June to September",
+           "October to February",
+           "Below 10 C in December and January in the text; 14 C lowest in its table"
+          ],
+          [
+           "Wikipedia",
+           "March to April, 20 to 30 C by day",
+           "May to October, about 27 C by day",
+           "November to February, about 22 C by day",
+           "About 13 C rainy, 10 C cool, 17 C hot"
+          ],
+          [
+           "thainationalparks.com",
+           "Rest of the year is called dry",
+           "May to October, wettest in September",
+           "November to February, day averages near 22 C",
+           "9 to 10 C"
+          ]
+         ]
+        }
+       },
+       {
+        "h": "What does each season change for waterfalls, birds and hiking?",
+        "p": [
+         "Water flow is the clearest seasonal effect. The park's Places page says Haew Narok is at its most impressive at the end of the rainy season and that the current at Haew Suwat is very strong and dangerous in the wet months, while the cave behind Haew Suwat becomes visible in the dry season and orchids bloom near Pha Kluai Mai then. Wikivoyage adds that some falls nearly dry up in the hot season and favours June to August for flow.",
+         "On birds the sources conflict: Rough Guides says migrants are present from November to March, while thainationalparks.com puts the large spring migration in March and April. The park's own bird-watching page names no migration dates and only recommends a raincoat in the wet months and a coat or sweater in cold mountain weather. Sambar mating season runs November to January per the park's mammals page, which is why stags are more visible in the cool weeks. Camping is recommended by the park in the cool months from November to March.",
+         "Check before you travel: closures that follow from rain are posted on the park's Facebook page and on khaoyainationalpark.com, which was last read for this guide on 25 December 2026."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Where are the two gates, and how does Thanarat Road connect them?",
+      "p": [
+       "The park site lists two gates and says both sell entry tickets. The northern one is the Pak Chong gate, at the Chao Por Khao Yai Shrine visitor centre in Nakhon Ratchasima, and the southern one is Noen Hom, whose visitor centre is in Mueang Prachinburi. Thanarat Road (Highway 2090) crosses the park for about 50 km between them, and the page says you can enter at one gate and leave through the other. Wikivoyage describes a single road of about 60 km with a 60 km/h speed limit and speed bumps, and thainationalparks.com says walking into the park from the checkpoint is not allowed.",
+       "A reader trying to place things along the road should know that the park measures from milestone markers, and that its different pages use the words visitor centre for different buildings. The park's Facilities page says there are three visitor centres, but does not say where they are. The Places page puts the Chao Por Khao Yai Shrine at the 23 km marker, about 200 m from what it calls the Pak Chong Entrance Gate visitor centre, while Wikivoyage says buses stop at a ticket office about 10 km from the main information centre and thainationalparks.com puts the main visitor centre about 14 km inside the checkpoint."
+      ],
+      "table": {
+       "head": [
+        "Point on the road",
+        "Where the sources put it",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Chao Por Khao Yai Shrine and Pak Chong gate visitor centre",
+         "Km 23 marker on Thanarat Road",
+         "Park site, Places to go"
+        ],
+        [
+         "Km 30 viewpoint",
+         "6.6 km from the shrine, first viewpoint from the Pak Chong side",
+         "Park site, Places to go"
+        ],
+        [
+         "Nong Phak Chi tower parking",
+         "Km 35 milestone, then about 1 km across grass",
+         "Park site, Places to go"
+        ],
+        [
+         "Main visitor centre",
+         "About 14 km past the checkpoint (thainationalparks.com); by simple addition that is near Km 37, which is this guide's inference and not a stated marker",
+         "thainationalparks.com"
+        ],
+        [
+         "Haew Suwat waterfall",
+         "About 10 km from the visitor centre (13 km in thainationalparks.com)",
+         "Park site; thainationalparks.com"
+        ],
+        [
+         "Haew Narok waterfall",
+         "22 km from the visitor centre, at the 22 km milepost on Highway 3077",
+         "Park site, Places to go"
+        ],
+        [
+         "Noen Hom gate",
+         "South end, on Highway 3077 from Prachinburi",
+         "Park site, Getting here"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What do the visitor centre and park services provide, and how does the e-ticket work?",
+      "p": [
+       "The visitor centre is the park's working hub. Per the park's pages it handles tourist information during daytime staffed hours, trail registration and permission, guide requests, night-safari bookings and lodge key collection, and thainationalparks.com places a restaurant, a cafe and food stalls opposite it. The park site gives a separate 24-hour emergency line at headquarters (086-092-6527) and one at the visitor centre (086-092-6529). Its Facilities page also lists a rescue centre near the Sai Sorn Reservoir, six restaurants and four drink kiosks across the park, toilets only at visitor centres and attractions, and two conference rooms.",
+       "Tickets for individual visitors are sold through the QueQ app, which the park site says is on the App Store and Google Play. The steps are: buy and pay in the app, receive an e-mail confirmation and a QR code, and show the code to staff at the gate. Tour and business operators register separately at e-ticket.dnp.go.th. The page does not state validity, cancellation or whether a vehicle has to be registered, so those questions go to the visitor centre. Wikivoyage says a same-day return does not need a second ticket, but the QueQ page is silent on that. Fuel is the main gap: Wikivoyage reported in March 2022 that there are no petrol stations inside the park, and the park's Facilities page lists none, so arrive with a full tank. Thainationalparks.com adds that mobile signal is good near the visitor centre and campsites but patchy along stretches of the main road."
+      ],
+      "subsections": [
+       {
+        "h": "Which twelve rules does the park post for every visitor?",
+        "p": [
+         "The Visitor Safety and Regulations page shows twelve rules as icons: take your litter home, no bonfires, no polystyrene or toxic waste, keep noise low, do not feed or touch wild animals, do not take plants, animals or forest products, do not write on surfaces, no pets, no smoking except in designated areas, do not collect wood or twigs, no drones without permission, and no alcohol in the park. The 2024 checkpoint campaign summarised the same message as four things not to do (drive fast, make noise, litter, feed animals) and one thing to do. A 2023 Thailand.go.th guide drawn from the national parks department repeats the theme: stay on park routes, no pets, no campfires outside designated areas."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do Haew Suwat, Haew Narok, Pha Kluai Mai and Kong Kaew compare as waterfalls?",
+      "p": [
+       "Four waterfalls matter for a first visit, and the three sources that give heights and distances disagree on most numbers. Haew Narok is the tallest, with a total drop of 150 m over three tiers in the park's own count, but thainationalparks.com says the tallest single drop is 80 m and the park's geology page says the cliff is 100 m. Haew Suwat is described as 20 to 25 m high in all three, and it is the one many travellers recognise, because thainationalparks.com notes it as the site of the jump scene in The Beach.",
+       "The distance column is where planning errors start. The park measures from its visitor centre, Wikivoyage measures from the south gate for Haew Narok and from the visitor centre for Haew Suwat, and thainationalparks.com puts Haew Suwat 13 km from the visitor centre against the park's 10 km. Treat all of these as approximate and use the milestone numbers on the road to decide where you are."
+      ],
+      "table": {
+       "head": [
+        "Waterfall",
+        "Park site",
+        "Wikivoyage",
+        "thainationalparks.com"
+       ],
+       "rows": [
+        [
+         "Haew Narok",
+         "22 km from visitor centre, 150 m in three tiers, 1 km walk, steep narrow staircase down about 50 m",
+         "About 10 km from the south gate, roughly 150 m, three-tiered",
+         "About 10 km north of the southern gate, 80 m tallest drop, 150 m total, 600 m trail"
+        ],
+        [
+         "Haew Suwat",
+         "About 10 km from visitor centre, 25 m, about 100 m walk from the car park",
+         "About 8 km east of the visitor centre, about 20 m",
+         "About 13 km from visitor centre, about 20 m, short walk"
+        ],
+        [
+         "Pha Kluai Mai",
+         "About 7 km from visitor centre, about 10 m, trailhead about 1 km from the campground",
+         "Not listed",
+         "Small; on Trail 2"
+        ],
+        [
+         "Kong Kaew",
+         "About 100 m from the visitor centre, rope bridge, walk only",
+         "Not listed",
+         "Trail 1 destination, about 1.2 km"
+        ],
+        [
+         "Swimming",
+         "Forbidden at the first three; entering the water at Kong Kaew not permitted",
+         "Do not swim, there may be crocodiles",
+         "The Siamese crocodile is presumed dead; swimming rule follows the park"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What is Haew Narok like, and why is it also called the elephant graveyard?",
+        "p": [
+         "The walk from the car park is about 1 km over the Huay Samor Poon stream and ends in a narrow, steep staircase of about 50 m, according to the park, which also lists toilets (including accessible ones), a cafe, a restaurant and a convenience store at the car park. The park says the falls are at their most striking at the end of the rainy season, that swimming is forbidden, and that the top tier is dangerous.",
+         "The nickname comes from elephant deaths. The park site records 8 in August 1992 and 11 in October 2019, thainationalparks.com repeats those two events, and The Nation reported in July 2022 that two more elephants fell on 26 July, bringing the count to at least 27 found dead at the falls since the first recorded death in 1986. The park declared the falls off-limits on 28 July of that year, and the article says they are normally closed for two months from 1 August to let the area recover. Because dates and counts shift from source to source, plan around the closure posted at the time, not last year's."
+        ]
+       },
+       {
+        "h": "What do you see at Haew Suwat, and how does the walk differ from the car park?",
+        "p": [
+         "The park lists a car park about 100 m from the falls, toilets, a cafe, a restaurant and a convenience store, which makes this the easiest waterfall for most visitors. It also offers a second approach: Trail 2 runs 3 km from the Pha Kluai Mai campground to the falls, and the park says no guide is required on it. The cave behind the falls shows in the dry season, but in the rainy season the park warns the current is very strong and dangerous."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which viewpoints and towers are on the road, and what is closed after rain?",
+      "p": [
+       "Viewpoints are the part of Khao Yai most affected by the rainy season, because the highest ones sit on the Khao Khiao road, which crosses slopes that slip when water runs for days. Two items show this in 2026: on 21 May the park chief announced that Pha Diao Dai would close every year from 1 June to 30 September for forest recovery and because the path can be slippery, and after the late-September rains The Nation reported on 6 October that Pha Trom Jai, Pha Diaw Dai and Kaeng Hin Phoeng stayed closed and that the Khao Khiao road remained closed along its whole length because sections had subsided.",
+       "Check before you travel: the park site's Places to go page, the park's Facebook page and the hotline above are where to confirm what has reopened. This section reflects the park's pages and press reports read on 25 December 2026, and the road may have reopened since."
+      ],
+      "table": {
+       "head": [
+        "Place",
+        "Where and how",
+        "What the park says",
+        "Flag"
+       ],
+       "rows": [
+        [
+         "Km 30 viewpoint",
+         "Thanarat Road, 6.6 km from the shrine; car park at the viewpoint; wheelchair accessible",
+         "Looks north; morning mist; evening bat flights from Luk Chang mountain; World Heritage stone sign; toilets and a cafe",
+         "None listed"
+        ],
+        [
+         "Pha Diaw Dai",
+         "9 km milepost on the summit road; about 450 m of wooden path; parking only",
+         "Stone platform about 15 m out from the cliff, sunrise viewpoint, birdwatching",
+         "Closed 1 June to 30 September each year; still closed on 6 October 2026"
+        ],
+        [
+         "Khao Khiaw viewpoint (Pha Trom Jai)",
+         "10 km milepost, by the entrance to the air force radar station; about 600 m from the Pha Diaw Dai trail; wheelchair accessible",
+         "1,290 m; views of the park office, lodgings and Muak Lek town; cool-season bird migration",
+         "Closed on 6 October 2026; road closed in full"
+        ],
+        [
+         "Nong Phak Chi tower",
+         "About 3 km from the visitor centre; park at Km 35 and walk about 1 km over grass; tower about 20 m",
+         "Salt licks and a hide; sambar, barking deer and wild boar common; elephants, gaur and dhole less often",
+         "Burned grass is deliberate"
+        ],
+        [
+         "Sai Sorn Reservoir",
+         "Beside the road between the park office and Pha Kluai Mai",
+         "Sunrise and sunset; walk the road around it; wheelchair users can enter; cars and motorcycles not permitted in the area",
+         "None listed"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which of the seven numbered trails need a ranger, and which can be walked without one?",
+      "p": [
+       "The park's hiking page lists seven trails with a guide status for each. Trails 1, 2 and 7 say a guide is not necessary, Trails 3, 4 and 5 say a guide is mandated and Trail 6 says mandatory. The page also tells visitors to contact the visitor centre to register and request permission for the chosen trail, and says it is not possible to trek alone on some of them. One contradiction sits on the same page: a paragraph says newcomers can walk these trails by themselves, while the trail-by-trail listings mandate guides for four of the seven.",
+       "Start windows are set too: Trails 1 to 5 and 7 may be started between morning and early afternoon, while Trail 6 must begin by mid-morning at the latest. The page asks visitors to check route availability and weather on the day, to study the route and the forest code of conduct, and to bring a packed lunch for Trail 6. Trail markers show the trail number and the distance in metres. Maps are published as Google My Maps links, and Wikivoyage notes that OpenStreetMap also carries the numbered trails."
+      ],
+      "table": {
+       "head": [
+        "Trail",
+        "Route",
+        "Length and time (park site)",
+        "Guide (park site)",
+        "Other notes"
+       ],
+       "rows": [
+        [
+         "1",
+         "Visitor centre to Kong Kaew waterfall, circular",
+         "1.2 km, 45 minutes to 1 hour",
+         "Not necessary",
+         "Starts at the hanging bridge behind the visitor centre; open all year; called suitable for all ages"
+        ],
+        [
+         "2",
+         "Pha Kluai Mai campground to Haew Suwat",
+         "3 km one way, about 2 hours",
+         "Not necessary",
+         "Also called the 160th Anniversary Thai-German Friendship Trail; open all year"
+        ],
+        [
+         "3",
+         "Km 33 to Nong Phak Chi",
+         "4.2 km one way, 2.5 to 3 hours",
+         "Mandated",
+         "Ends at Km 35, about 1 km from the tower; Thai-Switzerland Friendship Trail"
+        ],
+        [
+         "4",
+         "Dong Tiw to Sai Sorn Reservoir",
+         "2.7 km one way, 1.5 to 2 hours",
+         "Mandated",
+         "Starts beside Thanarat Road about 200 m from the visitor centre"
+        ],
+        [
+         "5",
+         "Dong Tiw to Nong Phak Chi",
+         "5.5 km one way, about 3 hours",
+         "Mandated",
+         "The Lam Ta Khlong stream may not be crossable in the rainy season"
+        ],
+        [
+         "6",
+         "Visitor centre to Haew Suwat",
+         "8 km one way, about 6 hours",
+         "Mandatory",
+         "Start by mid-morning; packed lunch; closed 1 July to 31 August"
+        ],
+        [
+         "7",
+         "Thai-American Friendship Trail, circular",
+         "2 km, about 1.5 hours",
+         "Not necessary",
+         "Around the ridge of the Sai Sorn Reservoir; open all year"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Do other sources agree with the park on trail lengths and guide rules?",
+        "p": [
+         "They do not, and the differences are large enough to change a plan. Wikivoyage says a guide is not strictly required for Trails 1, 2, 3, 4, 5 and 7. thainationalparks.com says only the circular walk behind the visitor centre and Trail 7 can be done without a guide, and describes Trail 3 as 3.3 km circular, Trail 5 as about 5 km (grassland part walkable, forest part not) and Trail 7 as about 2.7 km. Neither is the park's own statement, and Wikivoyage's list looks older than the park's current page.",
+         "One more oddity: the park lists the hanging bridge behind the visitor centre as the start of both Trail 1 and Trail 6, and does not say whether they share ground. The rule to follow is the visitor centre's decision on the day, which is when the park page says you register."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What does the ranger-led Trail 6 to Haew Suwat involve, and what should walkers carry?",
+      "p": [
+       "Trail 6 is the long one: 8 km one way from the hanging bridge behind the visitor centre to Haew Suwat, listed at about 6 hours, with a mandatory guide, a start by mid-morning at the latest, a packed lunch and a closure from 1 July to 31 August. The park calls it challenging with many twists and turns, says an experienced guide is necessary, and publishes a guide handbook for the route as a download. Wikivoyage gives 4 to 7 hours for the same 8 km walk, a wide range for a slow group, and thainationalparks.com also calls it the longest of the seven.",
+       "Because the trail is one way and Haew Suwat is reachable by road, the sensible logistics are to have the vehicle go round to the waterfall. That is this guide's reasoning, not something the park states, so ask at registration whether a handover is possible and how long the drive takes in the current season."
+      ],
+      "subsections": [
+       {
+        "h": "What clothing and kit does the park's trek-preparation page list?",
+        "p": [
+         "The Get Ready page says trekkers should be fit and advises against trekking for people with asthma, insect-bite allergies or high blood pressure. It asks for long sleeves and long trousers in quick-drying fabric, closed shoes that protect heels and ankles with a sole neither too hard nor too soft, and socks against chafing. In the rainy season it asks for plastic leech socks. The equipment list covers a reasonable-size backpack, regular medicines, a torch, a pocket knife, a water canister, a litter bag, a lighter, insect repellent, cord or rope and season-appropriate gear.",
+         "On the trail itself the rules are: never trek alone, keep a steady pace and rest for 5 to 10 minutes about every hour, stay on the trail and walk in single file with the person ahead in sight, watch where you step, take only photographs, keep quiet and distant from animals, and step aside at rests so others can pass. Emergencies go to the 24-hour numbers given earlier."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How many wild elephants live in Khao Yai, and where does the number come from?",
+      "p": [
+       "The answer ranges from 140 to about 300 depending on the page. The park's mammals page estimates 140 to 200 and describes herds led by a matriarch with bulls leaving at maturity. A Kasetsart University team quoted by Bangkok Tribune in January 2021 mentioned about 250 for Khao Yai, Rough Guides says roughly 200 to 250, and The Thaiger in 2018 gave about 300. None of these is a census count, and the one peer-reviewed density study found in the research for this guide does not state a total.",
+       "That study, published in 2019 in the Eurasian Journal of Ecology, laid 116 transects of 2 km each, counted 1,209 dung piles and estimated 0.15 elephants per square kilometre. It found that salt licks were the main environmental factor tied to elephant presence and that the most suitable habitat lay near the park boundary, with 258.64 km2 suitable in the dry season and 517.45 km2 in the wet season. The authors recommend creating salt licks away from human activity, which is a reminder that the roadside is where people and animals overlap."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "Figure",
+        "Type of evidence"
+       ],
+       "rows": [
+        [
+         "Park site, mammals page",
+         "140 to 200",
+         "Park estimate, no method given"
+        ],
+        [
+         "Bangkok Tribune, 21 January 2021",
+         "About 250 (earlier team studies)",
+         "News report citing a Kasetsart University team"
+        ],
+        [
+         "Rough Guides",
+         "About 200 to 250",
+         "Travel guide"
+        ],
+        [
+         "The Thaiger, 5 December 2018",
+         "About 300",
+         "News report"
+        ],
+        [
+         "Eurasian Journal of Ecology, 2019",
+         "0.15 per km2, no total stated",
+         "Line-transect dung count and ranger sightings"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Where are elephants most likely to be seen, and what has the park changed because of them?",
+        "p": [
+         "The 2021 satellite-collar study led by Assoc. Prof. Ronglarp Sukmasuang found some elephants, including a male called Plai Due, using areas around the popular campgrounds, especially in winter. After one person was killed at Pha Kluay Mai, the department closed the Pha Kluay Mai and Lam Ta Kong campgrounds until stricter measures were in place. The park site's current campsite pages now list Lam Ta Khong and Khao Rom only, which is covered in the lodging section."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What do you do when elephants are standing on the road, in daylight and at night?",
+      "p": [
+       "The park publishes one set of instructions, and The Nation (2019), The Thaiger (2018) and the Thailand.go.th page (2023) repeat it. Stop at least 30 m away and reverse carefully if the animal approaches, and wait until it has left the road before passing. Do not use the horn, make noise or try to drive it off, and do not use flash. Keep the engine running so you can leave. At night keep headlights on and do not use indicators or hazard lights. If surrounded, stay calm, dip the headlights, move toward the side with fewer elephants and drive very slowly and quietly, never switching off the engine or lights.",
+       "Rangers quoted by The Thaiger in 2018 said visitors entering at Noen Hom are likely to meet wild elephants in the morning and evening, with encounters likely from the 4 km marker to Haew Narok. Two further instructions run against instinct. Do not stop to watch, because you may block following vehicles, and do not park for close-up photographs. When cars queue, drivers should cooperate: if the car ahead shows reversing lights, the one behind should reverse with care. The park adds that a lone elephant does not mean others are absent, since herds gather quickly, and that if the engine is off an elephant may approach to investigate and even a light touch can badly damage a car."
+      ],
+      "table": {
+       "head": [
+        "Topic",
+        "Park site",
+        "Other reports"
+       ],
+       "rows": [
+        [
+         "Distance",
+         "At least 30 m",
+         "Nation 2019, Thaiger 2018 and Thailand.go.th agree on 30 m"
+        ],
+        [
+         "Engine",
+         "Keep it running",
+         "Same in all four sources"
+        ],
+        [
+         "Lights at night",
+         "Headlights on, no indicators",
+         "Nation: no hazard flashers; Thailand.go.th: low lights, no flashing"
+        ],
+        [
+         "Leaving the car",
+         "Not described on this point",
+         "Thaiger: do not get out; Nation: stay inside the car"
+        ],
+        [
+         "Noise and flash",
+         "No horn, no flash",
+         "Same in all"
+        ],
+        [
+         "Stopping",
+         "Do not stop to watch or park for photos",
+         "Thailand.go.th: do not park to watch or walk into the forest to photograph"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do you read an elephant's mood from the car?",
+        "p": [
+         "The park's description is concrete. A relaxed elephant flaps its ears, sways its tail, swings its trunk or grabs branches to eat without paying much attention to people. Even a good-tempered one may charge two or three times at someone annoying it at close range, then stop if it cannot catch up. A bad mood shows as ears sticking out, the tail stopping and the trunk going still while the animal stares. The park singles out a cow with a calf as the case where an elephant may attack something disturbing it even from far away."
+        ]
+       },
+       {
+        "h": "What history explains the strictness?",
+        "p": [
+         "Coconuts reported on 26 February 2015 that the park moved its tourist closing time from 9 pm to 6 pm after several attacks on cars in the months before, citing a bull that mounted a Toyota Vios, an elephant that destroyed a park restaurant and a bull that charged a pickup whose driver was honking. Experts quoted gave mating-season aggression, forest food shortages and tourism disturbance as causes. The 2019 Nation report named an elephant, Deu, about 35 years old, as known for teasing small cars. Those events are the stated background for the shorter closing time; the no-horn rule and the ranger-only night safari fit the same concern, though the sources do not link them directly.",
+         "Closing time has changed before, so confirm it on the park site and do not plan to be on the road after the gates close."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which gibbons, hornbills, deer, civets and snakes live in the park, and how reliable are the counts?",
+      "p": [
+       "The park lists two gibbon species, lar (white-handed) and pileated, and gibbon pages describe family groups of two parents and offspring that sing at sunrise and sleep in trees. Brockelman's 2013 essay calls Khao Yai arguably the longest-running and most productive site for studying wild gibbons, says the pileated gibbon was first found in contact with the lar gibbon there, and notes that the two species interbreed rarely in the small contact zone, which supports treating them as separate species. A visitor is far more likely to hear a gibbon than see one: Wikivoyage says they call in the morning, and the park says they stay in the high canopy.",
+       "The bird numbers vary with the page: more than 280 species (park birds page; 282 on its bird-watching page), 320 (Wikivoyage), over 300 (Rough Guides) and about 440 (thainationalparks.com), against 392 for the whole World Heritage complex per Wikipedia. The park names four hornbill species: Oriental pied, great, wreathed and Austen's brown, calling the last its rarest."
+      ],
+      "table": {
+       "head": [
+        "Hornbill species",
+        "Density, June to December 2022 (individuals per km2)",
+        "95 percent range",
+        "Note from the paper"
+       ],
+       "rows": [
+        [
+         "Oriental pied",
+         "10.48",
+         "5.62 to 19.52",
+         "Earlier plot work at Mo Singto found 57 per km2, and a park-wide 2004 to 2008 figure was 21"
+        ],
+        [
+         "Great",
+         "2.41",
+         "1.16 to 4.98",
+         "Listed as Vulnerable globally and Near Threatened in Thailand"
+        ],
+        [
+         "Wreathed",
+         "2.60",
+         "1.33 to 5.12",
+         "Highest number of individuals counted (253); flocks up to 30 in a fruiting tree"
+        ],
+        [
+         "Austen's brown",
+         "Not detected",
+         "Not available",
+         "The park calls it the rarest of the four"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What did the 2024 hornbill survey actually measure?",
+        "p": [
+         "A Kasetsart University team surveyed a 144 km2 core block around the park headquarters (12 km by 12 km, elevations 515 to 880 m) on 10 transects of about 1.5 km along trails, roads and patrol routes, between 6 am and 11 am, from June to December 2022. The authors say the lower densities than earlier studies may reflect habitat change (open woodland maturing into evergreen forest) and different methods. This is a non-breeding-season baseline, so the numbers should not be read as year-round totals."
+        ]
+       },
+       {
+        "h": "What do the sources say about deer, civets, macaques and other mammals?",
+        "p": [
+         "The park lists sambar deer (stags fight over hinds from November to January, foraging from evening to early morning), barking deer (dusk and dawn, barking like a dog when startled), Malayan porcupine (nocturnal, up to 27 kg), northern pig-tailed macaque, black giant squirrel, smooth-coated otter, leopard cat, northern slow loris, binturong, serow, Asian black bear, gaur and dhole. Large Indian civet and Asian palm civet are on the night-safari list. Wikivoyage warns to expect macaques on the road, and thainationalparks.com says macaques tear closed tents and take anything resembling food, so leave tent doors and bags open.",
+         "Tigers need care. Wikipedia reports 18 tigers photographed in the wider complex in 2016 and 2017 after cameras last recorded them in Khao Yai in 2002, thainationalparks.com says there is no recent sign inside the park and that tigers live in Thap Lan and Pang Sida nearby, and Rough Guides calls sightings extremely rare. A visitor should not plan on seeing one."
+        ]
+       },
+       {
+        "h": "How seriously should visitors take the snake list?",
+        "p": [
+         "The park's reptile page names three snakes: the reticulated python (non-venomous but described as potentially aggressive), the king cobra (neurotoxic venom, and the page says it bites and holds on) and Vogel's green pitviper (mildly venomous, haemotoxic). thainationalparks.com adds that all three Thai python species and three pit vipers are present and counts over 85 reptile species. Wikivoyage's rule is simple: treat any snake as dangerous. The camping page adds scorpions and centipedes and advises checking sleeping bags and shoes."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How does the evening bat flight at Khao Luk Chang fit into a Khao Yai day?",
+      "p": [
+       "The bat cave is outside the park boundary, which explains why the park site mentions it only through the Km 30 viewpoint description (evening bat flights from Luk Chang mountain). Sources locate the cave differently. Wikivoyage says to drive about 3 km north of the gate, take a small track on the left just past a temple, turn right a few hundred metres on and climb the hill at the end. thainationalparks.com says 4.5 km from the north gate and recommends a vehicle with higher clearance. Rough Guides describes the cave beside Wat Tham Silathong just outside the north gate.",
+       "This is an evening wildlife sight, and no clock time is given here: one source offers a time for one season, but flights depend on season and weather, so the dependable pattern is simply dusk, with bats leaving the cave in large numbers. Wikivoyage estimates the colony at nearly 1 million in one place and 2 million in another, so treat the size as uncertain. Research on the same species elsewhere (a 2025 GPS-tracking study from a Lopburi cave, not Khao Yai) found bats hunting rice planthoppers up to about 1,600 m above ground, which is part of why Wikivoyage asks visitors to stay out of the cave and hold back the flash."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "Location of the cave",
+        "Practical note"
+       ],
+       "rows": [
+        [
+         "Wikivoyage",
+         "About 3 km north of the gate, small track on the left past a temple",
+         "Do not enter the cave; wait a few minutes after the bats emerge before using flash"
+        ],
+        [
+         "thainationalparks.com",
+         "4.5 km from the north gate",
+         "Wrinkle-lipped bats fly out at sunset; higher-clearance vehicle recommended"
+        ],
+        [
+         "Rough Guides",
+         "Beside Wat Tham Silathong, just outside the north gate",
+         "Huge numbers at sunset"
+        ],
+        [
+         "Park site (Km 30 viewpoint)",
+         "Viewed from Km 30, looking toward Luk Chang mountain",
+         "Evening bat flights are listed as a feature of the viewpoint"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How does the ranger-run night safari work, and what are its rules?",
+      "p": [
+       "The park's night-safari page says rangers run it with a guide in a high-bed pick-up truck, with up to 8 people per vehicle on a route set by the park of about 10 km that takes roughly one hour. There are two slots in the early evening, booked at the visitor centre service desk on the same day before an early-evening cut-off, with payment and a receipt there. Passengers wait at the visitor centre or arrange pickup from a campground or lodge, and should be ready 15 minutes before the slot. The Night Safari office is reachable on the numbers above.",
+       "The rules are firm. Visitors may not drive their own cars to watch animals at night, and going out to see animals at night without rangers is prohibited. Keep silent, follow ranger instructions, do not feed animals, do not use flash and use only the guide's torch, not your own. Dress warmly because the forest is colder at night. The page lists sambar deer, Malayan porcupine, large Indian civet, Asian palm civet, wild elephant, owls and nightjars, and notes that the animals are mostly nocturnal. The page does not state age limits or a rainy-season closure, so ask when booking."
+      ]
+     },
+     {
+      "h": "What are the park lodges and campsites, and what do the booking rules say?",
+      "p": [
+       "The park site's Lodge and Camp page lists lodges in four zones, each booked as a whole building, plus two campsites. Lodges can be reserved up to 60 days ahead for at most three consecutive days, keys and the rules of conduct are collected at the visitor centre, and keys go back by late morning. In the lodges there is no cooking, no music, no gambling or drugs, no feeding animals and no tents pitched around the buildings. The page names an online reservation system and a bank payment route, and also says in-person booking at the visitor centre is possible when units remain, while another line says lodges can only be booked online in advance, so ask which applies. thainationalparks.com adds that the online system was down during the 2026 season, so bookings may need to go by phone with limited English; that is unconfirmed for today.",
+       "Camping is covered on a separate page. Lam Ta Khong has a stated capacity of 580 and Khao Rom 1,000, used only in long holidays. Reservation can be made up to 60 days ahead for up to three nights, with November to March recommended. The campground has restrooms, showers, parking, electricity, a store, a restaurant and coffee shop and spaces for motorhomes and car roof tents, and tents, sleeping bags, mats and canvas sheets are rented through the same online channel, whereas thainationalparks.com says rental gear cannot be booked in advance."
+      ],
+      "table": {
+       "head": [
+        "Zone",
+        "Units listed",
+        "Sleeping capacity per unit",
+        "Facilities named by the park"
+       ],
+       "rows": [
+        [
+         "Zone 1, Kong Kaew",
+         "Khao Yai 101, 102, 105 (two units), 107 Chaiyapreuk, 109 Panasan",
+         "8 persons (101, 102, 105); 28 (107); 20 (109)",
+         "Single beds, fans, hot showers, towels, thermal pot"
+        ],
+        [
+         "Zone 2, Tiew Tat on the Hill",
+         "203 Ornrapim 3, 205 Tiewtat 2",
+         "8 and 6 persons",
+         "Same as Zone 1"
+        ],
+        [
+         "Zone 3, Suratsawadee camp and youth campsite",
+         "Row houses 931 to 933, six units",
+         "36 persons each, shared rooms",
+         "Bunk beds, fans, shared bathrooms"
+        ],
+        [
+         "Zone 4, Thanarat",
+         "401 to 404, 405, 407/1 to 407/9",
+         "2 to 6 persons per unit",
+         "Single beds; units 401 to 405/2 also have TV, refrigerator, hot shower, dining table"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which campsite is open, and why do sources name different ones?",
+        "p": [
+         "The park's current camping and lodging pages list Lam Ta Khong and Khao Rom. thainationalparks.com lists Lam Ta Khong (about 6 km from the visitor centre) and Pha Kluai Mai (3 km further east) with a restaurant, and the park's trail table still calls Pha Kluai Mai a campground at the start of Trail 2. Bangkok Tribune reported in January 2021 that both Pha Kluay Mai and Lam Ta Kong were closed after an elephant killed one person at Pha Kluay Mai. So Pha Kluai Mai may no longer be an overnight option, though the sources do not say when or if it reopened."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What does the rainy season change in Khao Yai: leeches, closures and who decides?",
+      "p": [
+       "In the wet months three separate things happen. Leeches appear on trails: Rough Guides says to expect them during or just after the rainy season, and the park asks for plastic leech socks in that season while Wikivoyage notes that paved Trail 1 has none. Water rises: the park warns that Haew Suwat's current is very strong and dangerous, and Trail 5's stream crossing may be impossible. And closures follow rain, some scheduled and some declared the same day.",
+       "The 2026 record shows the pattern. Press reports gave: Krok E-Dok waterfall in the Saraburi part closed on 31 August and 1 September; the whole park closed on 26 and 27 September, with both the Chao Por Khao Yai Shrine and Noen Hom checkpoints shut for flash floods and fear of landslides, rockfalls and falling trees; and on 6 October most attractions and camping reopened while three sites and the Khao Khiao road stayed closed. Updates are posted on the park's Facebook page, and the headquarters hotline is the confirmation. Check before you travel: the official page is khaoyainationalpark.com and the Facebook page linked from it, read for this guide on 25 December 2026. Closures appear in the sources for the 2022, 2025 and 2026 rainy seasons, so a booking made weeks ahead may need to move."
+      ],
+      "table": {
+       "head": [
+        "Item",
+        "Rule or event",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Trail 6",
+         "Closed 1 July to 31 August",
+         "Park site, hiking page"
+        ],
+        [
+         "Pha Diao Dai",
+         "Closed every year 1 June to 30 September",
+         "Thairath, 21 May 2026; park alert for 2025"
+        ],
+        [
+         "Haew Narok",
+         "Normally closed for two months from 1 August; in 2022 closed from 28 July to 30 September",
+         "The Nation, 30 July 2022"
+        ],
+        [
+         "Krok E-Dok waterfall",
+         "Closed 31 August to 1 September 2026 after flash floods",
+         "The Nation, 31 August 2026"
+        ],
+        [
+         "Whole park",
+         "Closed 26 and 27 September 2026",
+         "The Nation, 26 September 2026"
+        ],
+        [
+         "Three viewpoints and Khao Khiao road",
+         "Still closed on 6 October 2026; rest reopened",
+         "The Nation, 6 October 2026"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Can grandparents, small children and wheelchair users manage Khao Yai?",
+      "p": [
+       "Yes for most of the roadside sights, and no for the long trails. The park's Trip Idea page has filters for children, elderly people who can walk short distances and wheelchair users, but assigns neither of its two itineraries to any of them, so the matching has to be done from the Places page. That page marks three stops as wheelchair accessible (the Km 30 viewpoint, the Khao Khiaw viewpoint and the Sai Sorn Reservoir) and lists accessible toilets at Haew Narok.",
+       "Effort is concentrated at the waterfalls. Haew Suwat is about 100 m from its car park and has a cafe and toilets, while Haew Narok needs a 1 km walk and a steep staircase of about 50 m (thainationalparks.com calls the walk 600 m), which is the main barrier for anyone with knee or balance problems. The park says Trail 1 is suitable for all ages, and Wikivoyage describes it as paved."
+      ],
+      "table": {
+       "head": [
+        "Stop",
+        "Effort as described",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Km 30 viewpoint",
+         "Car park at the lookout, wheelchair accessible, toilets and cafe",
+         "Park site"
+        ],
+        [
+         "Khao Khiaw viewpoint",
+         "Car park at the lookout, wheelchair accessible, toilets, cafe and restaurant; closed on 6 October 2026",
+         "Park site; The Nation"
+        ],
+        [
+         "Sai Sorn Reservoir",
+         "Parking, walk the road around it, wheelchair users can enter",
+         "Park site"
+        ],
+        [
+         "Trail 1 and Kong Kaew",
+         "1.2 km, 45 to 60 minutes; paved per Wikivoyage; suitable for all ages",
+         "Park site; Wikivoyage"
+        ],
+        [
+         "Haew Suwat",
+         "About 100 m from the car park",
+         "Park site"
+        ],
+        [
+         "Haew Narok",
+         "1 km walk and a steep, narrow staircase of about 50 m",
+         "Park site"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What are the driving rules inside the park, from speed limits to closing time?",
+      "p": [
+       "The Nation reported on 9 September 2024 that checkpoints on Thanarat Road, set up the previous day, measure speed against a 60 km/h limit and exhaust noise against a 95-decibel limit, for both cars and motorcycles entering and leaving. The campaign followed an air-quality concern (PM2.5), and officials found some riders stuffing steel wool into exhausts to cut noise and removing it after leaving, which endangers elephants that eat it. Wikivoyage independently gives the same 60 km/h limit and says to expect speed bumps and macaques on the road.",
+       "Beyond that, the sources set a pattern more than a list of rules. Do not walk in from the checkpoint, park only in designated places, keep noise low, do not feed animals, and treat elephant encounters as above. thainationalparks.com says vehicles already inside may leave after closing, but that does not allow entry after closing. Cars and motorcycles may not enter the area around Sai Sorn Reservoir, per the park. The park states that you can enter at one gate and leave through the other along about 50 km of Thanarat Road, and thainationalparks.com puts a loop of two waterfalls, two viewpoints and the visitor centre at about 3 hours of driving before stops."
+      ]
+     },
+     {
+      "h": "What lies outside the park around Pak Chong, and which places can be checked?",
+      "p": [
+       "Pak Chong is the westernmost district of Nakhon Ratchasima, about 1,825 km2 and the largest in the province. Wikipedia says Khao Yai forms its southern border, the Northeastern Railway reached the village in 1898, Mittraphap Road opened the area in 1955, and the economy runs on maize, cassava, cattle and dairy. The southern resort zone near the park is spread out, with golf clubs, cafes, galleries and shopping centres, many with European-style buildings aimed at visitors from Bangkok. Wikipedia's Khao Yai area page also calls it one of Thailand's two wine regions, alongside Hua Hin.",
+       "The town itself is a base. Wikivoyage describes a street behind the railway station with old wooden houses and cafes, a tambon market with a night market on Mittraphap Road, and the Lam Takhong reservoir about half an hour north-east. It also lists cafes and restaurants, but those entries need a fresh check."
+      ],
+      "table": {
+       "head": [
+        "Place",
+        "What the source says",
+        "Source and caution"
+       ],
+       "rows": [
+        [
+         "PB Valley Khao Yai Winery",
+         "Founded 1989 by Dr. Piya Bhirombhakdi, first harvest 1998, plantation about 320 ha, open-air bus tours of about 75 minutes, restaurant on site",
+         "Michelin Guide Thailand, May 2019; confirm tours"
+        ],
+        [
+         "GranMonte, Asoke Valley",
+         "Started on 12 ha at 350 m; Khao Yai Wine geographical indication granted 2018; hand harvest at night from late January to early March; restaurant and small guesthouse",
+         "WIPO and Michelin; confirm visiting arrangements"
+        ],
+        [
+         "Farm Chokchai",
+         "Agritourism with guided tours of the dairy; supplies raw milk to Thai cheesemakers",
+         "Michelin; the tour count in the article may have changed"
+        ],
+        [
+         "Primo Piazza",
+         "Tuscan-style village with farm animals (sheep, donkeys, alpacas) and a tower; opened as a restaurant and vineyard in 2007",
+         "The Nation, 2014; the article is old"
+        ],
+        [
+         "Palio Khao Yai",
+         "Tuscan-themed shopping village on Thanarat Road in Mu Si, with a clock tower; reviewers say many shops are empty",
+         "Airial listing; status unclear; reviewers treat it as a short photo stop"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do you get from Bangkok to Khao Yai by road, train and bus, and where does a driver fit?",
+      "p": [
+       "The Bangkok to Khao Yai route data used on this site gives about 200 km and around 2.5 hours by car from central Bangkok, and the map data repeats 200 km and 2.5 hours. The park's own Getting here page is more specific: 205 km to the Pak Chong gate by Phahonyothin Road to Saraburi and then Highway 2 (Mittraphap Road), or by Motorway 6 from Bang Pa-in and out at Pak Chong, and 190 km to the Noen Hom gate via Highway 1, Highway 33 at Hin Kong, Nakhon Nayok and Highway 3077. thainationalparks.com gives about 180 km to the main checkpoint and 2.5 hours in good traffic.",
+       "Motorway 6 changes quickly. Wikipedia lists its length as 196 km and says the Pak Chong to Nakhon Ratchasima section opened for trial use in June 2024. Pattaya Mail reported on 3 December 2026 that the full length was scheduled to open for trial use on 25 December 2026, with regular operation planned for April 2027. This guide could not confirm that it actually opened, so check the Department of Highways before relying on it."
+      ],
+      "table": {
+       "head": [
+        "Way to go",
+        "Figures from sources",
+        "What it means"
+       ],
+       "rows": [
+        [
+         "Car, route data used on this site",
+         "About 200 km, around 2.5 hours",
+         "Door to door to a hotel near the park"
+        ],
+        [
+         "Park site, Route 1 via Highway 2",
+         "205 km to the Pak Chong gate",
+         "Mittraphap Road passes Saraburi and Muak Lek; the shrine visitor centre is near Km 23 of Thanarat Road"
+        ],
+        [
+         "Park site, Route 3 to Noen Hom",
+         "190 km",
+         "Southern gate, nearer Haew Narok"
+        ],
+        [
+         "Train",
+         "Pak Chong station is 179.93 km from Bangkok by rail; Wikivoyage says 3 to 3.5 hours; the park says roughly 3 to 4.5 hours",
+         "Then a songthaew or bus to the gate; no public transport runs inside the park"
+        ],
+        [
+         "Bus or minivan",
+         "Bangkok to Pak Chong, then the Pak Chong to Khao Yai service to the shrine gate",
+         "thainationalparks.com estimates 5 to 6 hours for the full public-transport journey"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "When is public transport the sensible choice, and when is it not?",
+        "p": [
+         "For one person staying a night or two in Pak Chong and joining a ranger-led day, the train or a bus is a perfectly good way to arrive; Pak Chong is a class 1 station on the Northeastern Line and Wikipedia calls it the nearest and most accessible station for the park. The weakness is what happens next: attractions inside the park are far apart, buses stop at the gate, and thainationalparks.com says hitchhiking is the usual workaround. A group with luggage, older relatives or a plan that includes several waterfalls and a viewpoint is better in one vehicle.",
+         "For that kind of visit, Mr. Som's team in Bangkok can drive you from Suvarnabhumi, Don Mueang or a hotel to a hotel near the park, with the price fixed and agreed in chat beforehand."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Is Khao Yai realistic as a day trip from Bangkok, and what does a two-day plan look like?",
+      "p": [
+       "The arithmetic decides it. At about 2.5 hours each way the road uses roughly 5 hours of a day before any stop, and thainationalparks.com puts a loop of two waterfalls, two viewpoints and the visitor centre at about 3 hours of driving without stops. A one-day plan therefore holds two or three stops, normally the Km 30 viewpoint, Trail 1 or the Nong Phak Chi tower, and Haew Suwat, and leaves the night safari out because it ends after dark and the return drive follows. That reading is this guide's, built from the park's figures.",
+       "The park's own two-day plan uses a night safari and an overnight stay, and it is the better use of the park for anyone who wants wildlife. The park says its itineraries are mainly meant for visitors with private cars, though hitching lifts is possible."
+      ],
+      "table": {
+       "head": [
+        "Plan",
+        "Park's own sequence",
+        "Comment"
+       ],
+       "rows": [
+        [
+         "One day, Noen Hom gate",
+         "Haew Narok and Pha Diaw Dai; lunch; afternoon Trail 1 or 7, Haew Suwat or Nong Phak Chi tower; sunset at Sai Sorn Reservoir; night safari",
+         "Written as a full day inside the park, without the Bangkok drive"
+        ],
+        [
+         "One day, shrine gate",
+         "Km 30 viewpoint and Nong Phak Chi tower; lunch; afternoon Trail 1 or 7, Haew Suwat or Pha Diaw Dai; night safari",
+         "Same caution; Pha Diaw Dai is closed June to September"
+        ],
+        [
+         "Two days, Noen Hom",
+         "Day 1: Haew Narok, Pha Diaw Dai, Pha Trom Jai, lunch, Trail 1 or 7, night safari, overnight. Day 2: Sai Sorn Reservoir, breakfast, Haew Suwat, Km 30 viewpoint",
+         "Return the next day"
+        ],
+        [
+         "Two days, shrine gate",
+         "Day 1: Km 30, Nong Phak Chi, lunch, Trail 1 or 7, night safari, overnight. Day 2: Sai Sorn, breakfast, Haew Narok, Pha Diaw Dai, Pha Trom Jai",
+         "Day 2 ends on the Noen Hom side, where a driver can meet you"
+        ]
+       ]
+      }
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "Grandparents with two school-age grandchildren, one day from a Bangkok hotel",
+      "plan": "Enter at the Pak Chong gate, stop at the Km 30 viewpoint (wheelchair accessible, toilets and a cafe), then walk Trail 1 from the visitor centre, which the park lists at 1.2 km and under an hour, and finish at Haew Suwat, where the car park is about 100 m from the falls. Leave Haew Narok out, because its approach ends in a steep staircase of about 50 m. Skip the night safari, since the drive back is about 2.5 hours and the park closes to visitors in the early evening. Keep everyone in the car if elephants stand on the road, with the engine running and no horn."
+     },
+     {
+      "who": "A couple who mainly want wildlife, two days with one night inside the park",
+      "plan": "Book a lodge or camp with the park well ahead, because lodges can be reserved up to 60 days in advance. On day one go through the shrine gate to the Km 30 viewpoint and the Nong Phak Chi tower, take lunch near the visitor centre and book the ranger-run night safari at the service desk that day. Gibbons call early in the morning, so day two starts with listening near the lodge before Sai Sorn Reservoir and Haew Suwat. Accept that elephants, gibbons and hornbills are likely but never guaranteed."
+     },
+     {
+      "who": "Hikers who want the 8 km Trail 6 to Haew Suwat",
+      "plan": "Plan the walk outside July and August, when the park closes it, and arrive early, because the walk must begin by mid-morning and rangers are arranged at the visitor centre. Bring a packed lunch, closed shoes and quick-drying long clothes, and in the wet season leech socks. Decide in advance who collects the group at Haew Suwat, since the trail is one way. If the weather or timing fails, Trail 2 from Pha Kluai Mai covers the same waterfall in 3 km and about 2 hours with no guide required."
+     },
+     {
+      "who": "A family travelling in September, the wettest month",
+      "plan": "Read the park's Facebook page and call the headquarters line the day before, because in 2026 the whole park shut on 26 and 27 September and on 6 October three viewpoints and the Khao Khiao road were still closed. Trail 6 is closed in July and August, Pha Diao Dai from June to September, and Haew Narok is normally closed for two months from 1 August. Bring plastic leech socks, expect strong water at Haew Suwat and keep a fall-back day in Pak Chong with a farm or vineyard."
+     },
+     {
+      "who": "A wheelchair user travelling with one companion",
+      "plan": "Use the three stops the park marks as wheelchair accessible: the Km 30 viewpoint, the Khao Khiaw viewpoint (check that the Khao Khiao road is open) and the Sai Sorn Reservoir. The Haew Narok car park has accessible toilets, but the falls themselves need a 1 km walk and a steep staircase. Ask the visitor centre which lodge units suit limited mobility, since the park's lodge page lists beds and bathrooms but says nothing about step access."
+     },
+     {
+      "who": "Friends who want a park day and a wine day",
+      "plan": "Spend the first day inside the park on the sequence in the park's two-day plan and the second day around Pak Chong. GranMonte, PB Valley and Farm Chokchai are described by Michelin and WIPO as visitable, but opening days and tour arrangements change, so confirm them directly. Vineyard activity varies: GranMonte prunes in April and October and harvests by hand at night from late January to early March, so a visit in those months looks different."
+     }
+    ],
+    "limits": [
+     "Closures, trail rules and road status change; the park site khaoyainationalpark.com, its Facebook page and the headquarters line are the sources to check, and the information here was read on 25 December 2026.",
+     "The park's own trail page contradicts itself on whether guides are needed, and third-party pages disagree, so the registration desk at the visitor centre has the final say on the day.",
+     "Wildlife numbers (elephants, hornbills, bats) are estimates from different years and methods, and no page can promise a sighting.",
+     "Distances and heights differ between the park, Wikipedia, Wikivoyage and thainationalparks.com; use the milestone markers on the road, and treat every figure here as approximate.",
+     "The UNESCO page, the national parks department page and the TAT product page returned errors or empty content when opened, and Thai PBS coverage could not be found, so heritage details come via Wikipedia and the park's own pages.",
+     "Hours, tours and conditions at vineyards, farms and Italian-style villages near Pak Chong are not verified here; confirm them with the operator and check the date of any review you rely on."
+    ],
+    "plan": [
+     {
+      "when": "Weeks before",
+      "do": "Choose one day or two, the gate to enter, and whether to sleep inside the park. Lodge and camp bookings open up to 60 days ahead for stays of up to three consecutive days. Check that Trail 6 is outside its 1 July to 31 August closure if you want it."
+     },
+     {
+      "when": "Two or three days before",
+      "do": "Read the park's Facebook page, look at the weather, buy the entry ticket in the QueQ app, and confirm trail permission and the night safari by phone if you can. Decide who is in the vehicle at the gate and who drives."
+     },
+     {
+      "when": "Morning of the trip",
+      "do": "Fill the fuel tank in Pak Chong or before, since no petrol is reported inside the park. Allow about 2.5 hours from Bangkok for the road, plus the gate queue on weekends and holidays."
+     },
+     {
+      "when": "At the gate and visitor centre",
+      "do": "Register for any trail, ask which trails are open and whether a ranger is required, book the night safari the same day and collect lodge keys. Keep speed at or below 60 km/h on Thanarat Road."
+     },
+     {
+      "when": "Late afternoon and evening",
+      "do": "Watch for elephants at the road edges, follow the 30 m rule, and leave the park before closing time unless sleeping inside. Do the night safari with rangers only, and take warm clothing."
+     }
+    ],
+    "faq": [
+     [
+      "How far is Khao Yai National Park from Bangkok?",
+      "About 200 km and roughly 2.5 hours by car from central Bangkok, according to this site's route data. The park's own page gives 205 km to the Pak Chong gate and 190 km to the Noen Hom gate, and thainationalparks.com says about 180 km to the main checkpoint."
+     ],
+     [
+      "Do I need a ranger to walk in Khao Yai?",
+      "The park's hiking page says Trails 3, 4, 5 and 6 need a guide, while Trails 1, 2 and 7 do not. Wikivoyage and thainationalparks.com give different lists, so register at the visitor centre and follow what staff say that day."
+     ],
+     [
+      "Can I swim at the waterfalls?",
+      "No. The park says swimming is forbidden at Haew Narok, Haew Suwat and Pha Kluai Mai, and entering the water at Kong Kaew is not permitted. The current at Haew Suwat is very strong in the rainy season."
+     ],
+     [
+      "What should I do if an elephant is on the road?",
+      "Stop at least 30 m away, keep the engine running, do not use the horn or flash, do not stop to watch or park for photos, and wait until it has left. At night keep headlights on and do not use indicators. If you are surrounded, dip the lights and move slowly toward the side with fewer elephants."
+     ],
+     [
+      "Can I drive my own car at night to look for animals?",
+      "No. The park's night-safari page says visitors may not drive their own cars to watch animals at night, and unguided night viewing is prohibited. The ranger-run truck takes up to 8 people on a route of about 10 km."
+     ],
+     [
+      "Which waterfall is easiest for older relatives?",
+      "Haew Suwat, because the park puts the car park about 100 m from the falls. Haew Narok involves a 1 km walk and a steep staircase of about 50 m, so it is harder."
+     ],
+     [
+      "Is Khao Yai a good day trip from Bangkok?",
+      "It is possible, but the road takes about 5 hours of the day, so expect two or three stops and no night safari. The park's own itineraries are for one full day inside the park or two days with a night stay."
+     ],
+     [
+      "When is the cool season, and is it the most popular?",
+      "The park puts October to February in the cool season and recommends camping in November to March. Weekends and holidays are crowded, as Wikipedia's New Year week figure of 156,574 visitors in 2015-16 shows."
+     ],
+     [
+      "What closes in the rainy season?",
+      "Trail 6 closes 1 July to 31 August, Pha Diao Dai closes 1 June to 30 September every year, and Haew Narok is normally shut for about two months from 1 August. In 2026 the whole park closed for two days in late September."
+     ],
+     [
+      "Are there leeches?",
+      "Yes in and after the rainy season, according to Rough Guides, and the park asks for plastic leech socks. Wikivoyage says Trail 1 is paved and has none."
+     ],
+     [
+      "How many elephants live in Khao Yai?",
+      "Estimates run from 140 to 200 on the park site to about 250 or 300 in press reports. A 2019 dung-count study estimated 0.15 elephants per square kilometre but gave no total."
+     ],
+     [
+      "Can I stay overnight inside the park?",
+      "Yes, in park lodges (reserved up to 60 days ahead, whole building, up to three consecutive days) or at the Lam Ta Khong campsite. The park lists Lam Ta Khong and Khao Rom, but older sources name Pha Kluai Mai, which was closed in 2021."
+     ],
+     [
+      "Can a private driver cross from one gate to the other?",
+      "The park says you can enter at one gate and leave through the other along about 50 km of Thanarat Road. Mr. Som's driver service in Bangkok can plan a pickup at either end; the price is agreed in chat before the trip."
+     ],
+     [
+      "Is the bat flight inside the park?",
+      "No. The Khao Luk Chang cave is outside the boundary, about 3 to 4.5 km north of the gate depending on the source. The sources describe an evening flight with a very large colony, and ask visitors not to enter the cave."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Wikipedia - Khao Yai National Park",
+      "url": "https://en.wikipedia.org/wiki/Khao_Yai_National_Park",
+      "note": "Area, Khao Rom height, seasons, history, 2005 inscription, visitor numbers, tiger cameras"
+     },
+     {
+      "name": "Wikivoyage - Khao Yai National Park",
+      "url": "https://en.wikivoyage.org/wiki/Khao_Yai_National_Park",
+      "note": "Road length, speed limit, waterfalls, trails, bat cave directions, night spotlighting, camping and private lodging"
+     },
+     {
+      "name": "Khao Yai National Park - Trekking nature trails",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/thing-to-do/hiking",
+      "note": "Seven trails, guide status, start windows, Trail 6 closure"
+     },
+     {
+      "name": "Khao Yai National Park - home page",
+      "url": "https://khaoyainationalpark.com/en",
+      "note": "Gates, contact numbers, site structure"
+     },
+     {
+      "name": "Thai National Parks - Khao Yai National Park",
+      "url": "https://www.thainationalparks.com/khao-yai-national-park",
+      "note": "Altitude, camps, trails, viewpoints, wildlife, closures, safety"
+     },
+     {
+      "name": "Khao Yai National Park - Visitor Safety and Regulations",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/visitor-safety-and-regulations",
+      "note": "Twelve park rules and elephant-encounter instructions"
+     },
+     {
+      "name": "Khao Yai National Park - Night Safari",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/thing-to-do/night-safari",
+      "note": "Ranger-run truck, route, booking, rules"
+     },
+     {
+      "name": "Khao Yai National Park - Lodge and Camp",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/staying",
+      "note": "Lodge zones, capacities, booking conditions"
+     },
+     {
+      "name": "Khao Yai National Park - Camping",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/thing-to-do/camping",
+      "note": "Campsites, facilities, safety notes"
+     },
+     {
+      "name": "Khao Yai National Park - Climate",
+      "url": "https://khaoyainationalpark.com/en/about/climate",
+      "note": "Monthly temperature and rainfall"
+     },
+     {
+      "name": "Khao Yai National Park - Forests",
+      "url": "https://khaoyainationalpark.com/en/about/forests",
+      "note": "Forest types, elevations and shares"
+     },
+     {
+      "name": "Khao Yai National Park - Geological creation",
+      "url": "https://khaoyainationalpark.com/en/about/geology",
+      "note": "Rock types at waterfalls and viewpoints"
+     },
+     {
+      "name": "Khao Yai National Park - Get to know Khao Yai",
+      "url": "https://khaoyainationalpark.com/en/about/get-to-know",
+      "note": "Area, provincial shares, history"
+     },
+     {
+      "name": "Khao Yai National Park - Places to go",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/place-to-go",
+      "note": "Waterfalls, viewpoints, tower, distances and accessibility"
+     },
+     {
+      "name": "Khao Yai National Park - Getting here",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/getting-here",
+      "note": "Gates, three car routes, bus and train"
+     },
+     {
+      "name": "Khao Yai National Park - Facilities",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/facilities",
+      "note": "Visitor centres, restaurants, rescue centre"
+     },
+     {
+      "name": "Khao Yai National Park - Get ready for short treks",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/thing-to-do/hiking/get-ready",
+      "note": "Clothing, equipment and trail conduct"
+     },
+     {
+      "name": "Khao Yai National Park - Mammals",
+      "url": "https://khaoyainationalpark.com/en/discover/fauna/mammals",
+      "note": "Elephant estimate, gibbons, deer and other mammals"
+     },
+     {
+      "name": "Khao Yai National Park - Birds",
+      "url": "https://khaoyainationalpark.com/en/discover/fauna/birds",
+      "note": "Species count and four hornbills"
+     },
+     {
+      "name": "Khao Yai National Park - Reptiles and amphibians",
+      "url": "https://khaoyainationalpark.com/en/discover/fauna/reptile-amphibians",
+      "note": "Reticulated python, king cobra, pitviper"
+     },
+     {
+      "name": "Khao Yai National Park - Bird watching",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/thing-to-do/bird-watching",
+      "note": "Places for birds and the birdwatcher code"
+     },
+     {
+      "name": "Khao Yai National Park - E-Ticket",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/getting-here/E-Ticket",
+      "note": "QueQ app steps"
+     },
+     {
+      "name": "Khao Yai National Park - Trip idea",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/trip-idea",
+      "note": "One-day and two-day itineraries"
+     },
+     {
+      "name": "Khao Yai National Park - Photography and video",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/thing-to-do/photo-shooting",
+      "note": "Commercial shooting notice"
+     },
+     {
+      "name": "Thailand.go.th - Thai National Park Travel Guide",
+      "url": "https://thailand.go.th/event-detail/009_139",
+      "note": "Government-published elephant-encounter rules and general park rules"
+     },
+     {
+      "name": "Wikipedia - Dong Phayayen-Khao Yai Forest Complex",
+      "url": "https://en.wikipedia.org/wiki/Dong_Phayayen%E2%80%93Khao_Yai_Forest_Complex",
+      "note": "Heritage area, components, species counts"
+     },
+     {
+      "name": "Eurasian Journal of Ecology - elephant density in Khao Yai (2019)",
+      "url": "https://journals.ku.edu/EuroJEcol/article/view/13387",
+      "note": "Dung-count density, age structure, salt licks"
+     },
+     {
+      "name": "The Nation - Khao Yai warns tourists not to spook wild elephants (30 October 2019)",
+      "url": "https://www.nationthailand.com/news/30377871",
+      "note": "Road rules for elephant encounters"
+     },
+     {
+      "name": "The Thaiger - Living with elephants in Khao Yai (5 December 2018)",
+      "url": "https://thethaiger.com/news/national/living-with-elephants-avoiding-problems-in-khao-yai-national-park",
+      "note": "Road advice, Noen Hom encounter zone"
+     },
+     {
+      "name": "The Nation - Khao Yai National Park to enforce strict measures (9 September 2024)",
+      "url": "https://nationthailand.com/news/general/40041306",
+      "note": "60 km/h and 95 dB checkpoints"
+     },
+     {
+      "name": "The Nation - Strolling wild elephants bring traffic to a stop (6 December 2022)",
+      "url": "https://www.nationthailand.com/thailand/general/40022797",
+      "note": "Herd crossing on a holiday weekend"
+     },
+     {
+      "name": "Bangkok Tribune - Wild elephants use areas overlapping with camping grounds (21 January 2021)",
+      "url": "https://bkktribune.com/wild-elephants-use-areas-overlapping-with-popular-camping-grounds-in-khao-yai-the-new-study-finds/",
+      "note": "Collar study, campground closures, elephant numbers"
+     },
+     {
+      "name": "Coconuts Bangkok - Elephant attacks lead to change of opening hours (26 February 2015)",
+      "url": "https://coconuts.co/bangkok/news/elephant-attacks-lead-change-opening-hours-khao-yai",
+      "note": "Closing time moved earlier in 2015"
+     },
+     {
+      "name": "The Nation - Khao Yai closes for two days (26 September 2026)",
+      "url": "https://www.nationthailand.com/news/general/40071502",
+      "note": "Two-day closure, checkpoints"
+     },
+     {
+      "name": "The Nation - Khao Yai reopens, three sites stay closed (6 October 2026)",
+      "url": "https://www.nationthailand.com/news/tourism/40071914",
+      "note": "Reopening and closed viewpoints and road"
+     },
+     {
+      "name": "The Nation - Heavy rain closes waterfalls at two parks in Saraburi (31 August 2026)",
+      "url": "https://www.nationthailand.com/news/tourism/40070475",
+      "note": "Krok E-Dok closure"
+     },
+     {
+      "name": "Thairath English - Pha Diao Dai closure announcement (21 May 2026)",
+      "url": "https://en.thairath.co.th/news/local/2934412",
+      "note": "Annual 1 June to 30 September closure"
+     },
+     {
+      "name": "The Nation - Khao Yai waterfall closed after deaths of 2 more elephants (30 July 2022)",
+      "url": "https://www.nationthailand.com/in-focus/40018335",
+      "note": "Haew Narok deaths and seasonal closure"
+     },
+     {
+      "name": "Wikipedia - Pak Chong District",
+      "url": "https://en.wikipedia.org/wiki/Pak_Chong_District",
+      "note": "District facts, economy, roads, resort zone"
+     },
+     {
+      "name": "Wikivoyage - Pak Chong",
+      "url": "https://en.wikivoyage.org/wiki/Pak_Chong",
+      "note": "Town layout, getting there, eating"
+     },
+     {
+      "name": "Wikipedia - Pak Chong railway station",
+      "url": "https://en.wikipedia.org/wiki/Pak_Chong_railway_station",
+      "note": "179.93 km from Bangkok, class 1 station"
+     },
+     {
+      "name": "Wikipedia - Motorway 6 (Thailand)",
+      "url": "https://en.wikipedia.org/wiki/Motorway_6_(Thailand)",
+      "note": "196 km route and Pak Chong junction"
+     },
+     {
+      "name": "Pattaya Mail - 196km M6 motorway opens on December 25 (3 December 2026)",
+      "url": "https://www.pattayamail.com/news/196km-m6-motorway-linking-ayutthaya-and-nakhon-ratchasima-opens-free-on-december-25-573800",
+      "note": "Planned trial opening and April 2027 regular operation"
+     },
+     {
+      "name": "MICHELIN Guide Thailand - A tale of wine and cheese in Thailand",
+      "url": "https://guide.michelin.com/th/en/article/features/a-tale-of-wine-and-cheese-in-thailand",
+      "note": "PB Valley, GranMonte, Farm Chokchai"
+     },
+     {
+      "name": "WIPO - Khao Yai Wine, Thailand's award-winning new latitude wine",
+      "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/khao-yai-wine-thailand-s-award-winning-new-latitude-wine",
+      "note": "GranMonte, geographical indication, climate"
+     },
+     {
+      "name": "The Nation - An Italian village in Khao Yai (21 February 2014)",
+      "url": "https://www.nationthailand.com/life/30227476",
+      "note": "Primo Piazza description"
+     },
+     {
+      "name": "Airial - Palio Khao Yai",
+      "url": "https://airial.travel/attractions/thailand/tambon-mu-si/palio-khao-yai-thailand-NSjfZArA",
+      "note": "Palio listing and review summary"
+     },
+     {
+      "name": "Wikipedia - Khao Yai area",
+      "url": "https://en.wikipedia.org/wiki/Khao_Yai_area",
+      "note": "Resort district, wine region"
+     },
+     {
+      "name": "IUCN Hornbill Specialist Group - Non-breeding season population density of hornbills in the core area of Khao Yai (2024)",
+      "url": "https://iucnhornbills.org/wp-content/uploads/2024/09/Monchaithanaphat-et-al_HNHC-Vol-5.pdf",
+      "note": "Hornbill density figures and survey method"
+     },
+     {
+      "name": "Siam Society - Brockelman, Gibbon studies in Khao Yai National Park (2013)",
+      "url": "https://thesiamsociety.org/wp-content/uploads/2020/04/NHBSS_059_2g_Brockleman_GibbonStudies.pdf",
+      "note": "Gibbon research history, plateau altitude, contact zone"
+     },
+     {
+      "name": "Rough Guides - Khao Yai National Park, leeches and practicalities",
+      "url": "https://www.roughguides.com/destinations/asia/thailand/northeast-isaan/khao-yai-national-park/leeches",
+      "note": "Leeches, migrant birds, bats, elephant numbers"
+     },
+     {
+      "name": "ScienceDaily - Bats hunt rice pests at great heights (Oecologia study, 2025)",
+      "url": "https://sciencedaily.com/releases/2025/02/250210132837.htm",
+      "note": "GPS tracking of wrinkle-lipped bats (Lopburi, not Khao Yai)"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1282 @@
+{
+ "posts": [
+  {
+   "slug": "getting-around-thailand-transport-compared",
+   "en": {
+    "title": "Getting around Thailand: trains, buses, vans, taxis, ride apps, boats and private cars compared",
+    "metaTitle": "Getting Around Thailand: Transport Modes Compared",
+    "meta": "Thailand transport compared on time, luggage, comfort, access and safety: BTS, taxis, Grab, trains, buses, vans, boats, rental cars and private drivers.",
+    "lead": "No single mode wins everywhere in Thailand: rail and boats beat roads inside Bangkok at busy hours, trains and buses suit single travellers on set routes, and a car (hired with a driver, or a licensed taxi) suits groups, luggage and multi-stop days. For the four classic Bangkok day trips, the road distances used on this site are about 80 km to Ayutthaya (1.5 hours), 130 km to Kanchanaburi (2 hours), 150 km to Pattaya (2 hours) and 200 km to Hua Hin (3 hours), and each has a rail or bus alternative with its own trade-offs described below. This page compares modes on time, flexibility, luggage, comfort, accessibility, booking method, reliability, safety, night use and group size, with sources side by side where they disagree. Rules and schedules were checked on 25 December 2026 and several are marked as things to verify before you travel.",
+    "facts": [
+     [
+      "Checked on",
+      "25 December 2026, from official and reference pages listed at the end"
+     ],
+     [
+      "Day-trip road figures (this site)",
+      "Ayutthaya ~80 km / 1.5 h, Kanchanaburi ~130 km / 2 h, Pattaya ~150 km / 2 h, Hua Hin ~200 km / 3 h"
+     ],
+     [
+      "Bangkok rail",
+      "BTS Skytrain, MRT metro and Airport Rail Link (City Line only)"
+     ],
+     [
+      "Help lines named by official pages",
+      "Tourist Police 1155, DLT Passenger Protection 1584, State Railway call centre 1690"
+     ],
+     [
+      "Train booking channels",
+      "D-Ticket system, station counters, call centre; advance windows have changed several times"
+     ]
+    ],
+    "takeaways": [
+     "Inside Bangkok, rail and river boats avoid road congestion, but they stop at fixed points and are awkward with large bags.",
+     "A metered taxi or a licensed app car gives door-to-door service in town; a taxi that refuses the meter is a reason to take the next one.",
+     "Intercity trains are slower than road transport on most routes but give a predictable, seated journey and a reserved sleeper option for long distances.",
+     "Minivans are quick on paper, but they wait until full, hold limited luggage and have a record that led regulators to add GPS and inspections.",
+     "Driving yourself requires a licence that is valid in Thailand, and the rules for foreign licences are being redrafted, so check the Department of Land Transport before you book a rental.",
+     "Night arrivals, rain days and mobility needs change the ranking of modes more than any other factor, so decide those first."
+    ],
+    "sections": [
+     {
+      "h": "Which Thai transport mode fits which job, at a glance?",
+      "p": [
+       "Thailand offers a wider spread of transport than most visitors use. Government pages describe land, water and air routes, with modern roads in every province, buses for short and long distances, taxis in Bangkok and larger provinces, tuk-tuks only in Bangkok and some provinces, motorcycle taxis for short side-street hops and rental counters almost everywhere. The practical question is not which mode exists but which one fits a particular job: crossing Bangkok, reaching the airport, doing a day trip, moving between regions or reaching an island.",
+       "The table below is a first filter. It names what each mode does well and where it struggles, and the sections after it give the detail and the sources. A Wikivoyage Thailand page makes a point worth keeping in mind throughout: the road safety record is a weak spot of the country, and overnight road travel is something that guide advises avoiding, so reliability and safety are criteria in their own right and not afterthoughts."
+      ],
+      "table": {
+       "head": [
+        "Mode",
+        "Fits well",
+        "Struggles with"
+       ],
+       "rows": [
+        [
+         "BTS, MRT, Airport Rail Link",
+         "Crossing Bangkok at busy hours; reaching central stations and the Suvarnabhumi rail station",
+         "Large bags, late night, destinations away from stations"
+        ],
+        [
+         "Chao Phraya boats and canal boats",
+         "Old-town riverside sights, avoiding road traffic along the river",
+         "Evening and weekend service gaps, steps and gaps at piers, direct door-to-door needs"
+        ],
+        [
+         "Metered taxi",
+         "Door-to-door within a city, groups of up to four, luggage",
+         "Refusals, unmetered quotes near tourist spots, rush-hour jams"
+        ],
+        [
+         "Ride-hailing car",
+         "Fixed destination entered in advance, booking ahead, language gaps",
+         "Legal status of some apps in flux, pickup point confusion in large complexes"
+        ],
+        [
+         "Tuk-tuk, motorcycle taxi",
+         "Short hops, narrow streets, heavy traffic",
+         "Negotiation each time, open-air exposure, accident risk on motorbikes"
+        ],
+        [
+         "Intercity train",
+         "Seated, predictable runs; overnight sleeper on long routes",
+         "Short-notice travel in peak seasons, door-to-door gaps at each end"
+        ],
+        [
+         "Intercity bus",
+         "Frequent government services from Bangkok terminals",
+         "Reaching a terminal first, unlicensed look-alike operators"
+        ],
+        [
+         "Minivan",
+         "Short regional runs when a bus does not suit",
+         "Waiting until full, limited luggage space, safety concerns"
+        ],
+        [
+         "Domestic flight",
+         "Long distances such as Bangkok to the north or south",
+         "Time at airports for short routes, baggage rules by airline"
+        ],
+        [
+         "Ferry or boat",
+         "Islands and river crossings",
+         "Weather, overloaded boats, wet luggage"
+        ],
+        [
+         "Rental car",
+         "Self-directed trips for licensed drivers who know left-hand traffic",
+         "Permit rules, insurance, congestion, fatigue"
+        ],
+        [
+         "Private car with driver",
+         "Groups, luggage, pushchairs, multi-stop days, early or late departures",
+         "Central Bangkok at rush hour, solo travellers who prefer rail"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do the ten criteria rank each mode when you compare them side by side?",
+      "p": [
+       "Comparing modes honestly means scoring them on the same criteria. The grid below uses qualitative words, not numbers, because the official pages opened for this guide describe services but do not publish comparable measurements. Read it as a map of trade-offs, not a league table, and treat a single weak cell as a prompt to check the section that explains it."
+      ],
+      "table": {
+       "head": [
+        "Criterion",
+        "Rail and boat in Bangkok",
+        "Taxi or app car",
+        "Train between cities",
+        "Bus or minivan",
+        "Car with driver"
+       ],
+       "rows": [
+        [
+         "Time",
+         "Steady on fixed lines, ignores road jams",
+         "Varies with traffic",
+         "Slower than road on many routes; predictable",
+         "Close to car times when roads flow; terminal access adds time",
+         "Door-to-door, subject to road traffic"
+        ],
+        [
+         "Flexibility",
+         "Fixed stops and service periods",
+         "High within the city",
+         "Fixed departures",
+         "Fixed departures; vans leave when full",
+         "Highest: stops and timing set in advance"
+        ],
+        [
+         "Luggage",
+         "Awkward with large bags; no racks on the airport line",
+         "Boot space varies by car type",
+         "Kept with you; cloakroom or lockers at some stations",
+         "Ordinary buses allow it; vans offer little space",
+         "Boot sized to the vehicle type"
+        ],
+        [
+         "Comfort",
+         "Crowded at peaks",
+         "Private, air-conditioned",
+         "Reclining seats or sleeper berths on longer trains",
+         "Varies widely by operator",
+         "Private, set by vehicle class"
+        ],
+        [
+         "Accessibility",
+         "MRT broadly step-free; BTS and boats mixed",
+         "Depends on vehicle and driver",
+         "Not described on pages opened",
+         "City buses not accessible",
+         "Depends on vehicle; ask in advance"
+        ],
+        [
+         "Booking method",
+         "Tap-in, no reservation",
+         "Hail or app",
+         "D-Ticket, counters, call centre",
+         "Station counter or operator",
+         "Message or phone in advance"
+        ],
+        [
+         "Reliability",
+         "Fixed service patterns",
+         "Refusals and traffic",
+         "Delays described in guides",
+         "Traffic-dependent",
+         "Depends on operator"
+        ],
+        [
+         "Safety",
+         "Low exposure to road risk",
+         "Licensed vehicles with insurance",
+         "Described as safer than road by one guide",
+         "Van record prompted regulation",
+         "Depends on driver and car"
+        ],
+        [
+         "Night use",
+         "Service ends at night",
+         "Available at airports 24 hours",
+         "Sleeper trains run overnight",
+         "Overnight bus warnings in guides",
+         "Pre-booked arrivals work at any hour"
+        ],
+        [
+         "Group size",
+         "Poor above a few people with bags",
+         "Up to four per car; larger vehicle types exist",
+         "Good for any group that fits one coach",
+         "Vans seat around ten",
+         "Vehicle classes up to ten seats"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What do the BTS, MRT and Airport Rail Link each cover, and where do they connect?",
+      "p": [
+       "Bangkok's rail network is run by different operators, and that matters because each system has its own ticketing and station layout. According to Wikipedia, the BTS Skytrain (Sukhumvit and Silom lines plus the Gold Line) is run by BTS Group, the MRT Blue and Purple lines by Bangkok Expressway and Metro, the Airport Rail Link by Asia Era One since October 2021, and the Yellow and Pink monorails by separate companies. The BTS website groups the Gold, Yellow and Pink Lines and BRT Sathorn on its front page, which is a reminder that brand and operator do not always match, so read station signs rather than assuming one pass covers every line.",
+       "Wikivoyage lists the interchange points a traveller needs. Siam is where the two BTS lines meet. The BTS and MRT connect at Bang Wa, Sala Daeng (Si Lom on the MRT side), Asok (Sukhumvit on the MRT side) and Mo Chit (Chatuchak Park on the MRT side). Saphan Taksin on the Silom line connects to Chao Phraya river boats at Sathorn pier. For attractions, the same guide names MRT Sanam Chai for Wat Pho and the Grand Palace area, Wat Mangkon for Yaowarat, Si Lom and Lumphini for Lumphini Park, and Kamphaeng Phet for Chatuchak Weekend Market."
+      ],
+      "subsections": [
+       {
+        "h": "Airport Rail Link: what the City Line is and what happened to the Express",
+        "p": [
+         "The Airport Rail Link is an elevated commuter line of about 28 kilometres between Suvarnabhumi Airport and Phaya Thai, with the airport station underground below the terminal. Wikipedia reports that only the City Line, stopping at all eight stations, is operating, and the Express has been suspended since September 2014. Phaya Thai to the airport takes about 27 minutes on the City Line, against about 18 minutes for the former Express. Connections are Phaya Thai for the BTS, Makkasan for the MRT Blue Line and Hua Mak for the MRT Yellow Line.",
+         "Two warnings come from the sources opened. Wikivoyage says the line has no luggage racks and can be crowded at rush hour, with seats easier to find when boarding at an end station, though lifts and escalators exist. The airport's own page places the station on level B1 and describes a service that starts in the early morning and ends around midnight, so it is not a way to reach the city after a very late landing. Wikipedia also notes that operation is scheduled to move to a State Railway subsidiary on 1 February 2027, so the operator name on signs and apps may change; check the airport page before you travel."
+        ]
+       },
+       {
+        "h": "How to tap in: cards, passes and what the sources disagree on",
+        "p": [
+         "Wikivoyage says both BTS and MRT accept contactless Mastercard or Visa taps as well as the Rabbit card, and that Apple Pay and Google Pay were not accepted. That is a single guide and a detail that changes, so treat it as something to test at the first gate rather than a rule. The BTS front page opened for this guide lists route, area map and timetable pages but not ticket types, so the official source for current payment methods is the operator's own ticketing page, to be checked on the day.",
+         "Changing between BTS and MRT means passing through separate gates, so allow extra minutes at each interchange."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do Chao Phraya Express boats and canal boats work, and which flag should you look for?",
+      "p": [
+       "The Chao Phraya Express Boat has run since 1971, according to Wikipedia, which gives about 40,000 passengers a day, roughly 65 vessels and 38 piers, with Sathorn pier as the hub. The same article lists service types by flag colour: orange from Nonthaburi to Wat Rajsingkorn, yellow from Nonthaburi to Sathorn, green-yellow from Pakkret, red as an air-conditioned catamaran and blue as the tourist boat from Phra Arthit to Asiatique. Another Wikipedia article on Bangkok transport counts about 34 river stops, so the number of piers you see quoted depends on the source and on whether closed or seasonal piers are counted.",
+       "Wikivoyage's advice is more practical. The orange flag line covers the main tourist stretch, the no-flag line is slow and runs only at rush hours, the yellow flag line skips Khao San Road, the Grand Palace and Wat Pho, the green flag line skips many piers, and the blue tourist boat adds English commentary but runs only until the afternoon. Key piers are Sathorn (linked to the BTS at Saphan Taksin), Tha Chang for the Grand Palace and Phra Arthit for Khao San Road. That guide also says Tha Tien, the Wat Pho pier, was closed for upgrades as of 2022, so travellers got off at Wat Arun and used a cross-river ferry; pier status can change, so check it on the day."
+      ],
+      "table": {
+       "head": [
+        "Item",
+        "What Wikipedia says",
+        "What Wikivoyage says",
+        "Plan for"
+       ],
+       "rows": [
+        [
+         "Number of piers",
+         "38 piers (also about 34 stops in another article)",
+         "Does not give a total",
+         "Use the pier name, not a count"
+        ],
+        [
+         "Tourist boat",
+         "Blue flag, Phra Arthit to Asiatique",
+         "Blue flag, English commentary, ends in the afternoon",
+         "Treat as a daytime sightseeing service"
+        ],
+        [
+         "Service pattern",
+         "Weekday service into the evening, shorter on weekends and holidays",
+         "No-flag boats only at rush hours; yellow skips old-town piers",
+         "Check the operator's current schedule"
+        ],
+        [
+         "Safety on board",
+         "Life jackets under each seat; lifebuoys placed around the boat",
+         "Staff on the tourist boat may claim the regular boat is far away; this can be untrue",
+         "Board at public piers; no ticket is needed before boarding the regular boat"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Saen Saep canal boats and cross-river ferries: when they are useful",
+        "p": [
+         "The Saen Saep Express Boat runs along the Saen Saep Canal with about 27 stops, according to Wikipedia, and Wikivoyage describes it as mostly a commuter service that avoids road traffic and shows the backs of neighbourhoods. It suits a point-to-point trip on the canal axis, not an introduction to the old city. Cross-river ferries are short hops used for Wat Arun and Thonburi-side piers.",
+         "Boats are limited by pier design and weather. Neither source describes step-free boarding, so travellers with limited mobility, large luggage or pushchairs should expect to carry or lift items on and off. In heavy rain, a roofed river boat may run while the road to the pier is flooded; the rain section later in this guide covers that."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "When do Bangkok city buses and motorcycle taxis make sense?",
+      "p": [
+       "The Bangkok Mass Transit Authority holds the city bus monopoly, with private operators such as Thai Smile Bus holding concessions, and minibuses, songthaews and vans also work about 470 routes, according to Wikipedia. Wikivoyage is blunt about the visitor experience: routes are usually signed only in Thai, stops list bus numbers, buses stop only when waved down, and the same number can run different routes depending on bus colour. The Viabus app is described as available in English, with GPS tracking and route search. Regular city buses generally do not accept luggage, although enforcement varies, while airport buses do.",
+       "A bus rapid transit line also runs from Sathon to Ratchaphruek, as Wikipedia notes. For a first-time visitor with a fixed destination, the usual verdict from these guides is that rail, boat or taxi are easier; buses fit someone who has time, a route number and the app.",
+       "Motorcycle taxis are described by Wikivoyage as a quick way through heavy traffic and as a mode with serious accident risk, described as brutally common in crashes. Drivers wear numbered vests and wait at busy points or at the mouths of long sois, and the terms are agreed before the ride. Helmets are required for both driver and passenger; the guide says the driver should provide one but not all do. The Thai government travel page recommends them for short trips only. They are a poor match for luggage, pushchairs, rain or anyone who is unsteady, and a sensible rule is to use them on short, fixed-route sois rather than on main roads."
+      ],
+      "list": [
+       "Good fit: a short soi that has no rail or boat access and a light bag.",
+       "Poor fit: wet roads, large luggage, children, evening travel on fast main roads.",
+       "Check before you go: whether the stand shows numbered vests and whether a helmet is offered."
+      ]
+     },
+     {
+      "h": "What are the metered taxi rules in Thailand, and how do you spot a licensed one?",
+      "p": [
+       "Wikipedia says car taxis in Bangkok have been required to use a meter since 1992, that privately owned cars are green and yellow, and that company fleets use their own colours. A Department of Land Transport advisory on the government portal adds that legal taxis carry yellow licence plates and passenger insurance, that drivers need a valid public-vehicle licence and a criminal-record check, and that private cars offered for hire must be registered as hire cars and show recognisable stickers or symbols at the front and rear. The same advisory gives hotline 1584 and the Passenger Protection Center for complaints, available around the clock. That page does not mention meters, so the meter rule comes from Wikipedia and Wikivoyage.",
+       "Wikivoyage's practical points are consistent and worth listing. Insist on the meter and look for the starting figure on it; if the driver refuses after a polite request or says the destination is closed or unknown, get out. Avoid taxis parked outside hotels and major attractions; a moving taxi on a main road, or a queue at a stand where locals wait, is a better bet. Carry the destination written in Thai because many drivers struggle with maps. Owner-operated yellow-and-green taxis vary in quality and occasionally have rigged meters, while large-company taxis usually meet higher standards. Where a tollway is used, the guide says the toll is paid at the booth and should be watched, not paid in advance or at the end.",
+       "Outside Bangkok, taxis behave differently. Wikivoyage says metered taxis are common in Bangkok and increasingly in Chiang Mai but rare elsewhere, and its Pattaya page says Pattaya taxis do not use meters, so the arrangement is agreed first. The government travel page lists taxis in Bangkok and larger provinces such as Chonburi, Phuket and Surat Thani. Do not assume a meter exists in a resort town."
+      ],
+      "table": {
+       "head": [
+        "Question",
+        "Source and answer",
+        "What to do"
+       ],
+       "rows": [
+        [
+         "Is a meter required?",
+         "Wikipedia: since 1992 in Bangkok; Wikivoyage: insist on it",
+         "Ask for the meter; leave if refused"
+        ],
+        [
+         "How to recognise a legal taxi",
+         "DLT advisory: yellow plates, passenger insurance, licensed driver",
+         "Check the plate and the driver identification before boarding"
+        ],
+        [
+         "Who to complain to",
+         "DLT advisory: hotline 1584, 24 hours",
+         "Note the plate number and time of the trip"
+        ],
+        [
+         "Hotel and attraction taxis",
+         "Wikivoyage: avoid those parked outside",
+         "Walk a short way or use an app"
+        ],
+        [
+         "Resort towns",
+         "Wikivoyage: Pattaya does not use meters",
+         "Agree the arrangement before you get in"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do Grab and other ride-hailing apps work in Thailand, and what is uncertain about their legal status?",
+      "p": [
+       "Grab's Thailand page describes JustGrab (the nearest available car or taxi), GrabCar, GrabTaxi, GrabBike, GrabVan for groups of up to ten, GrabSUV, GrabCar Plus and GrabAssist, in which trained drivers help with boarding and assistive devices. Rides can be scheduled from 90 days down to 75 minutes before pickup, payment can be cash, card or GrabPay selected at booking, drivers see only a name, photo and booking details and not the passenger's phone number, and there are in-trip safety tools such as an emergency button and Share My Ride. Some options are limited to certain cities. For intercity trips Grab says GrabCar can be booked between provinces.",
+       "At Suvarnabhumi the Grab page names Pickup Point A and B at Arrival Exit 4 on the first floor and says GrabCar fits up to four passengers with two checked bags, with GrabSUV for extra luggage. The airport's own guide places Grab at Gate 4 on the outer kerb. Together these tell a traveller to look for the numbered gate and the kerb, not just the app's dot on a map.",
+       "The legal picture moves. The DLT advisory on the government portal names Hello Phuket Service, Bonku, Asia Cab, Robinhood, Grab and AirAsia Superapp as certified apps, and a Nation report says stricter enforcement of app-based ride-hailing began on 1 October 2026 for platforms, drivers and vehicles, with eight providers (Grab, Bolt, inDrive, TADA, MAXIM, LINE MAN, Lalamove and FINGOGO) attending a ministry meeting. Meanwhile a Thaiger report says the Bolt operating licence was due to expire on 11 May 2026 and that the DLT had warned it might not renew it; no source opened for this guide confirms the renewal outcome. Wikivoyage's Ko Chang page says taxis, Grab and Bolt can reach the island but drivers may cancel because of the empty return trip. The sensible reading is that an app is not a guarantee, and a traveller should check which apps the DLT currently lists before relying on one."
+      ],
+      "table": {
+       "head": [
+        "Topic",
+        "Grab page",
+        "Government and news pages",
+        "Plan for"
+       ],
+       "rows": [
+        [
+         "Advance booking",
+         "90 days to 75 minutes before pickup",
+         "Not covered",
+         "Book arrival pickups in advance if the app offers it"
+        ],
+        [
+         "Payment",
+         "Cash, card or GrabPay",
+         "Not covered",
+         "Choose in the app at booking"
+        ],
+        [
+         "Certification",
+         "Not covered",
+         "DLT advisory lists certified apps; enforcement tightened from 1 October 2026",
+         "Check the DLT list before relying on a different app"
+        ],
+        [
+         "Intercity trips",
+         "GrabCar between provinces",
+         "Not covered",
+         "Confirm the driver accepts a long trip"
+        ],
+        [
+         "Assistance",
+         "GrabAssist trained drivers in some cities",
+         "Not covered",
+         "Ask the app before relying on it"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do tuk-tuks, songthaews and shared pickups behave, and how does negotiation work in general terms?",
+      "p": [
+       "Wikipedia describes the Thai tuk-tuk as a more open variant of the Indian auto rickshaw, with about 20,000 registered as taxis in 2017, and notes the MuvMi electric tuk-tuk hailing service launched in Bangkok in 2018, plus regional styles such as the frog-headed tuk tuk hua kob found only in Ayutthaya and Trang. The Thai government travel page calls tuk-tuks a symbol of Thailand available only in Bangkok and some provinces. They are open-sided, noisy and slow in traffic, and Wikivoyage describes them as slow and polluting and suited to short trips; for longer journeys it points to metered taxis as the more comfortable choice.",
+       "The behaviour pattern in the guides is the same everywhere: there is no meter, the terms are negotiated before boarding, and the exact destination should be agreed as well. Hail one on a main road rather than taking one parked at a tourist site, and treat an unsolicited all-day tour offer as a possible sign that the stops are shops where the driver earns a commission. At Ayutthaya station, Wikivoyage says only official tuk-tuk drivers and tourist helpers may pick up passengers and the Tourist Officials board lets you verify them.",
+       "Songthaews are pickup trucks with two benches. Wikivoyage says they work as local buses and as taxis and that a lone passenger may be quoted a taxi rate, so confirm before boarding. In Pattaya the dark-blue shared trucks follow fixed routes and the guide advises not to ask the driver your destination, because that can trigger a private charter; in Hua Hin green songthaews run along Phetkasem Road; in Kanchanaburi they link the bus station, train station and bridge along Saeng Chuto Road; on Ko Samet they are the main transport on the single island road; and on Ko Chang they are the only public transport and stop running overnight."
+      ],
+      "list": [
+       "Agree destination and method before boarding, and ask the driver to confirm it out loud.",
+       "Do not ask a driver for recommendations: the guides warn that drivers may steer you to commission shops.",
+       "Decline unsolicited rides offered in exchange for shop visits.",
+       "In rain, a tuk-tuk gives little protection, and a songthaew on Ko Samet has no roof in the back."
+      ]
+     },
+     {
+      "h": "How do Thai intercity trains work: train types, classes, sleeper cars and Bangkok's two main stations?",
+      "p": [
+       "The State Railway of Thailand runs a metre-gauge intercity network on four main lines (Northern, Northeastern, Eastern and Southern) covering about 4,815 km across 47 provinces as of a 2020 figure, according to Wikipedia. Long-distance services are special express, express and rapid trains, per Seat61, plus slower local services that need no reservation. Wikivoyage's Thailand page says trains are slower and more delay-prone than buses but are described as safer, and suit travellers who are not pressed for time; it also notes that first-class berths on the Bangkok to Chiang Mai run sell out and should be booked well ahead.",
+       "Seat61 gives the class structure. First class means air-conditioned sleeping compartments, usually two berths, with one such car per train. Second-class sleepers are open-plan bays with curtains, converted from seats at night, in air-conditioned and fan versions. Second-class seats are reclining air-conditioned seats on express railcars for daytime travel, and third class is basic, mostly non-air-conditioned seating suited to short runs such as Bangkok to Ayutthaya. Wikipedia describes Krung Thep Aphiwat Central Terminal as Bangkok's main rail hub since 2022, with 24 platforms and an underground link to the MRT Blue Line; Seat61 gives an opening date of 19 January 2023 and says it is the departure point for all long-distance trains. Hua Lamphong, finished in 1916, is no longer the hub, though Seat61 says it still serves some local trains to Ayutthaya, Pattaya and Aranyaprathet, and Thonburi station serves local trains to Kanchanaburi.",
+       "Luggage stays with you on board, and Seat61 says official limits by class are not strictly enforced. The station has left-luggage lockers at Krung Thep Aphiwat and a cloakroom at Ayutthaya. Seat61 also points to the SRT's real-time running page for current train status."
+      ]
+     },
+     {
+      "h": "What do different sources say about how far ahead Thai train tickets can be booked?",
+      "p": [
+       "This is one of the clearest cases of sources disagreeing, and it is a rule that has been changed repeatedly. The booking channels themselves are consistent: the D-Ticket system, station counters and the State Railway call centre on 1690, which a government article describes as available 24 hours. What differs is how many days ahead each channel opens, and whether the window depends on trip length. Because the rule has changed more than once in two years, the safest approach is to open the official D-Ticket site or call 1690 before planning around any figure below.",
+       "The newest item opened, a Time Out article from late September 2026, describes distance-based windows for New Year travel: a trip covering under a quarter of the route can be booked one day ahead, one covering a quarter to just under 60 percent thirty days ahead, and 60 percent or more up to ninety days ahead, with each travel date released on a set day. A Thaiger report says the State Railway announced on 24 April 2026 that the maximum would fall from 180 to 90 days, depending on route distance, because far-ahead bookings were changed or cancelled more often. Older pages describe 180 days or the 90-day and 30-day split. Check the date on any page you read."
+      ],
+      "table": {
+       "head": [
+        "Source and date",
+        "What it says",
+        "Use it for"
+       ],
+       "rows": [
+        [
+         "Thai government article, 6-10 September 2024",
+         "Up to 180 days ahead on all routes, extended from 90; channels D-Ticket, stations, call centre 1690",
+         "History only; superseded"
+        ],
+        [
+         "TAT News, January 2024",
+         "Eight express return services bookable up to 90 days ahead; other trains 30 days",
+         "History only; superseded"
+        ],
+        [
+         "Thaiger, announcement of 24 April 2026",
+         "Maximum shortened from 180 to 90 days; period depends on route distance",
+         "The current direction of travel"
+        ],
+        [
+         "Time Out, late September 2026",
+         "1 day, 30 days or up to 90 days depending on the share of the route covered",
+         "Planning guide for peak-period trips"
+        ],
+        [
+         "Seat61 (undated page)",
+         "Up to 6 months for long routes, 30 days mid-length, 1 day short; phone bookings ahead and tickets collected within 24 hours",
+         "Conflicts with 2026 news; treat as outdated"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How to book in practice, and what the official pages do not tell you",
+        "p": [
+         "Seat61 says station counters may ask for a passport, that third-party agencies also sell tickets on top of the official system, and that overseas cards on the D-Ticket system can be hard to use. None of the official pages opened explain which seat classes are sold online versus only at stations; one government article says the classes available online are not specified. Call 1690 for that, and keep the booking reference on your phone.",
+         "For peak holidays such as New Year, the Time Out piece warns that tickets sell out fast and that one new travel date is released each day, so a group planning a sleeper or a reserved seat should target the release day, not the travel date."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do intercity buses compare with minivans, and what separates a government coach from a look-alike?",
+      "p": [
+       "Wikipedia says long-distance buses from Bangkok leave from Mo Chit 2 for the north and northeast, Ekkamai for the east and the southern terminal for the south. The government-licensed network is run through Transport Co., whose web entrance page opened for this guide offered only a condolence notice and a link into the site, so its detail pages were not read. Wikivoyage's Thailand page calls government buses a good choice for comfort and says private buses sanctioned by the same body run the same routes, while the main risk is unlicensed operators touting near Khao San Road with worse amenities, schedules and safety. It also says non-government VIP buses can turn out to be cramped minivans, with passengers learning the truth only after boarding, and Wikivoyage's Bangkok page reports private 'direct' services that force a change of minibus and stretch a journey from about 10 or 11 hours to 17 or 18.",
+       "For the destinations in this guide, the official-style pages give concrete options. The Suvarnabhumi government page lists government intercity coaches from the airport bus terminal on the first floor at Gate 8 to Pattaya (Jomtien), Hua Hin and Koh Chang, with fixed route numbers, and the airport guide lists further coaches to Chanthaburi, Trat and Mo Chit. Wikivoyage says Pattaya buses from Ekkamai and Mo Chit 2 take around two to two and a half hours, with tickets sold at the terminal, usually not in advance, and Kanchanaburi buses on line 81 from the southern terminal take about two hours.",
+       "Minivans, described by Wikivoyage as typically unmarked grey Toyota vans on shorter routes, are quicker but crowded, wait until full and offer little luggage space. Its advice is to avoid vans that offer hotel pickup, because they collect from several hotels and may transfer you between vans, and to buy at the station instead. A 2017 Nation report, after an Ayutthaya crash that killed five people, said vans must carry GPS, new vehicles must have ABS brakes and fire-proof materials, and inspections occur twice a year; the same coverage called for closer monitoring of private hired vans. This guide did not open current compliance data, so choose operators with licensed fleet markings and a seat belt for every seat."
+      ],
+      "table": {
+       "head": [
+        "Question",
+        "Government coach",
+        "Minivan",
+        "Unlicensed look-alike"
+       ],
+       "rows": [
+        [
+         "Departure point",
+         "Fixed terminal or airport gate",
+         "Station or street-side stand",
+         "Often a street or travel agent"
+        ],
+        [
+         "Luggage",
+         "Hold or racks",
+         "Limited",
+         "Varies; may differ from what was promised"
+        ],
+        [
+         "Departure rule",
+         "Timetable",
+         "Leaves when full",
+         "Unreliable"
+        ],
+        [
+         "Hotel pickup",
+         "Not offered",
+         "Offered by some; may involve a transfer",
+         "Common sales pitch"
+        ],
+        [
+         "What the guides advise",
+         "Preferred option in several guides",
+         "Fast, tight, ask about seat belts",
+         "Avoid"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "When does a domestic flight beat the road or rail, and what sits behind the booking?",
+      "p": [
+       "The Thai government travel page says domestic air routes cover the country, especially popular tourist provinces, though not every city has service, and it advises choosing an airport or route that connects easily to the destination by land. Wikivoyage's Thailand page names carriers such as AirAsia, Bangkok Airways, Nok Air, Thai Airways and Thai VietJet, says AirAsia online booking must be made at least 24 hours ahead, and advises buying directly from the airline. Neither source gives baggage rules, so check the airline's own.",
+       "Bangkok has two airports with different roles. Wikipedia says Don Mueang's Terminal 1 handles international flights and Terminal 2 domestic ones, linked by an enclosed elevated walkway; Don Mueang is the base for Nok Air, Thai AirAsia and Thai Lion Air, with domestic routes including Chiang Mai, Phuket, Hat Yai, Udon Thani, Chiang Rai and Krabi. Suvarnabhumi is the other airport, and its ground transport is covered in the airport table later in this guide.",
+       "A flight fits when the road time is long, such as Bangkok to the north or far south. It fits poorly on short legs: Wikivoyage's Ko Chang page says the roughly one-hour Bangkok Airways flight to Trat saves little time once airport travel and check-in are counted, and it still needs a minibus transfer to the island. Hua Hin has its own airport (HHQ), served by Thai AirAsia from Chiang Mai and Udon Thani, which is useful for travellers coming from those cities and not from Bangkok."
+      ]
+     },
+     {
+      "h": "How do ferries to Koh Chang and Koh Samet work, and what changes with weather?",
+      "p": [
+       "Koh Chang is reached by vehicle ferry from the mainland. Wikivoyage names the Ao Thammachat to Ao Sapparot crossing as the main route and says the Centrepoint pier has been suspended since mid-2024, so any pre-2024 description of Centrepoint is likely outdated. Buses from Ekkamai to Laem Ngop, minibuses from Suvarnabhumi and Khao San, and routes via Trat all exist; taxis, Grab and Bolt can reach the island but drivers may cancel because of the empty return trip. On the island, songthaews are the only public transport and stop running overnight, so a late ferry arrival can leave you without a ride.",
+       "Koh Samet is reached through Ban Phe. Wikivoyage says buses from Ekkamai take about 3.5 hours and stop opposite the ferry piers, buses from Mo Chit do not go to Ban Phe and stop in Rayong, and minivans from Victory Monument go directly to the piers but make several stops in Rayong, so total time ends up about the same. Ferries leave from Ban Phe pier or Nuan Thip pier, about 200 metres apart, in 30 to 45 minutes; the Nuanthip boats usually wait until full, so the posted timetable is more of a hint than a fixed departure. Speedboats go faster and to farther bays, and should be booked in advance for a specific time. The national park ticket can be bought at the park gate, even if boat staff tell you to buy it from them. The island's main road is served by roofless pickup trucks, dusty and bumpy on dirt sections.",
+       "The safety notes come from Wikivoyage: speedboats and ferries link the mainland with islands, but safety measures are basic, so avoid overloaded boats in bad weather and look at where the life jackets are. Pack belongings in plastic bags in the rainy season or on boats. The Ko Chang and Ko Samet guides on this blog cover what to see on each island; this section only covers moving between them."
+      ],
+      "table": {
+       "head": [
+        "Route",
+        "Mainland link",
+        "Crossing facts from sources",
+        "Check before you travel"
+       ],
+       "rows": [
+        [
+         "Bangkok to Koh Chang",
+         "Ekkamai to Laem Ngop buses; minibuses; Trat airport flights",
+         "Ao Thammachat to Ao Sapparot vehicle ferry; Centrepoint suspended since mid-2024",
+         "Which pier is operating; how late the ferry and island songthaews run"
+        ],
+        [
+         "Bangkok to Koh Samet",
+         "Ekkamai bus directly to Ban Phe; minivans from Victory Monument",
+         "30 to 45 minutes from Ban Phe or Nuan Thip pier; boats wait until full",
+         "Which pier your resort uses; weather; booked speedboat times"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What do the rules say about hiring a car and driving yourself in Thailand?",
+      "p": [
+       "Traffic drives on the left and Thai cars are mostly right-hand drive, with major road signs in Thai and English, according to Wikivoyage's Thailand page, which describes self-driving as a questionable choice because the traffic safety record has much room for improvement and Bangkok is often congested. It lists hazards such as drunk driving, speeding, reckless overtaking and tired bus and taxi drivers, and advises avoiding night travel. Rental companies can supply drivers, which removes the self-driving question, and international franchises are recommended for fewer hassles and more reliable insurance. Photograph and document the car's condition at pickup, because the guide describes deposit disputes over alleged earlier damage and false theft claims by someone holding a spare key.",
+       "The licence rules are where sources differ, and they are being redrafted. The Thai embassy in London says visitors must hold an international driving permit, carried with the passport and national licence, and that people staying temporarily can apply for a one-year Thai licence at a land transport office, though a tourist visa does not qualify. A government portal page for tourists says a licence valid for use in Thailand is an international permit issued under the 1949 Geneva convention or a licence from another ASEAN country, and that if your licence is not usable you may apply for a 30-day temporary licence at the provincial office in the entry province, with a medical certificate, a physical fitness test and a one-hour training session. Wikivoyage says foreigners need an international permit unless their licence is from an ASEAN country and in English, and that without one insurance may be invalid after an accident.",
+       "A June 2025 Nation report on DLT draft rules said an international permit would no longer count as proof for a temporary Thai licence, that applicants with a foreign licence would need to pass the written test as well as the driving test, and that the temporary licence would remain valid for two years. The report says the draft was still open for public comment, and this guide did not find whether it was finalised. One further rule applies to tour operators, not individual renters: a government page says foreign-registered vehicles used in tourism need a DLT permit and must be passenger cars with up to nine seats including the driver, motorcycles or light trucks, and not vans or larger vehicles. Contact the DLT (+66 2 271 8888, per the embassy page) or the rental company before assuming your permit is enough."
+      ],
+      "table": {
+       "head": [
+        "Topic",
+        "Embassy page",
+        "Government tourist page",
+        "Nation draft report (June 2025)"
+       ],
+       "rows": [
+        [
+         "Valid licence for a visitor",
+         "International permit required with passport and national licence",
+         "International permit under the 1949 Geneva convention, or an ASEAN-issued licence",
+         "Draft would stop permits counting as proof for a temporary licence"
+        ],
+        [
+         "Temporary Thai licence validity",
+         "One year for temporary residents; tourist visas do not qualify",
+         "30 days at the provincial office in the entry province",
+         "Two years in the draft"
+        ],
+        [
+         "Extra steps",
+         "Health certificate and proof of residence",
+         "Medical certificate, fitness test, one-hour training",
+         "Written test added for foreign licence holders"
+        ],
+        [
+         "Status",
+         "Page undated",
+         "Page opened 25 December 2026",
+         "Draft; finalisation not confirmed"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Where does a private car with a driver fit among the options, and where does it not?",
+      "p": [
+       "A private car with a driver is the one mode that combines door-to-door service with a group's luggage, set stops and a departure time that does not depend on a terminal. It fits when the party is three or more people sharing bags, when the trip has several stops that public transport reaches poorly (the Death Railway bridge, a floating-market area, an island pier), when the arrival is early or late, or when someone in the group has limited mobility or a pushchair. It is the mode with the most control over timing, which is why many travellers choose it for airport transfers and day trips.",
+       "It does not fit everywhere. In central Bangkok at busy hours the BTS, MRT and river boats move faster than any road vehicle, and a single traveller with a light bag does not need a car to reach Ayutthaya, where the train and the station's tuk-tuks serve the main ruins. A train ride on the Nam Tok line is an experience in itself and cannot be replaced by a car. For short hops inside a city, an ordinary metered taxi or an app car is the simpler choice, and a bus or boat makes sense when you have time and a route. Nor does a car reach pedestrian-only or ferry-only areas, such as the interior of an island.",
+       "For travellers who want a pre-arranged ride, Mr. Som's private driver service in Bangkok works 24 hours a day with sedans (Toyota Altis, Camry), 7-seat SUV or MPV cars (Fortuner, Innova) and VIP vans up to 10 seats; the agreed arrangement is confirmed in chat before the trip, the driver is on standby 30 minutes before pickup, and the driver's name, car and plate are sent in advance. Whatever operator you choose, the DLT advisory makes the same point from the regulator's side: private cars offered for hire should be registered as hire cars and display recognisable stickers, with insurance covering passengers and property."
+      ]
+     },
+     {
+      "h": "What does door-to-door effort look like for Ayutthaya, Kanchanaburi, Pattaya and Hua Hin by each mode?",
+      "p": [
+       "Raw travel time is only part of a day trip. Getting to the Bangkok terminal, waiting for a departure, getting from the arrival station to the sights and doing the same in reverse all count. The table compares the road figures used on this site with rail and bus details from Wikivoyage and Seat61. The rail and bus numbers are approximate, come from those guides and differ between them, so use them for comparison, not as promises."
+      ],
+      "table": {
+       "head": [
+        "Day trip",
+        "Car (this site)",
+        "Train",
+        "Bus or minivan",
+        "Last-mile in town"
+       ],
+       "rows": [
+        [
+         "Ayutthaya (about 80 km)",
+         "About 1.5 h",
+         "Wikivoyage: about 1 h 20 to 2 h, commuter service about 1 h 15 from Krung Thep Aphiwat; Seat61: local third class about 1 h 45, express about an hour",
+         "Northern terminal bus about 1.5 h, allow 2; minivan 1 to 1.5 h",
+         "Station is on the east bank; bridge or short ferry to the island; tuk-tuk, bicycle or motorbike taxi"
+        ],
+        [
+         "Kanchanaburi (about 130 km)",
+         "About 2 h",
+         "Two daily trains from Thonburi cross the River Kwai bridge; Nam Tok about 2.5 h further",
+         "Line 81 buses from the southern terminal about 2 h; minivans from Khao San",
+         "Songthaews on Saeng Chuto Road; town is spread out"
+        ],
+        [
+         "Pattaya (about 150 km)",
+         "About 2 h",
+         "Basic third-class weekday train from Hua Lamphong up to about 3.5 h; no useful weekend service",
+         "Ekkamai or Mo Chit 2 coaches 2 to 2.5 h; airport coach 389",
+         "Shared songthaews on fixed routes; motorbike taxis; no meters on taxis"
+        ],
+        [
+         "Hua Hin (about 200 km)",
+         "About 3 h",
+         "Up to ten daily trains, about 4 h; station just west of the centre",
+         "Southern terminal bus about 3.5 h; minivans",
+         "Green songthaews on Phetkasem Road; tuk-tuks, Grab"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Ayutthaya by train versus by car: where each wins",
+        "p": [
+         "By train, the clock starts at a station: Wikivoyage says faster long-distance trains leave from Krung Thep Aphiwat and ordinary third-class trains from Hua Lamphong, and Seat61 says express trains take about an hour with reserved seats. On arrival, the station is on the east bank, so the ruins require a bridge walk or a short ferry. The old city is flat and compact, and Wikivoyage recommends cycling, with the park opening early, so an early start means less crowd and heat.",
+         "By car, a pickup near the hotel takes the guide's stations, terminals and ferry out of the day, and the car can serve outlying sites such as Wat Chaiwatthanaram, which Wikipedia places in the park's buffer zone and not in the core. A mixed plan works for some groups: train out, local tuk-tuk or bicycle on site and a booked car back when tired."
+        ]
+       },
+       {
+        "h": "Kanchanaburi: train experience, bus time or a day car",
+        "p": [
+         "The Death Railway ride is the case where the train is the point. Wikivoyage says two daily trains from Thonburi cross the River Kwai bridge and go on to Nam Tok, the current terminus, taking about 2.5 hours on the morning train, with third class recommended for the ride itself. Seat61 adds that a weekend tourist railcar from Hua Lamphong requires a reservation, which Wikivoyage does not mention; confirm with the State Railway.",
+         "A day by bus gives the bridge and town but little reach beyond them, because the town is too spread out to walk comfortably. Wikivoyage lists hiring a taxi for a day trip as a way to include the bridge, the POW cemetery and Erawan Falls, and notes that Bangkok agencies sell minibus packages with hotel pickup. A car fits groups wanting several stops, while the train fits the traveller who wants the rail experience."
+        ]
+       },
+       {
+        "h": "Pattaya and Hua Hin: why bus and car dominate",
+        "p": [
+         "Pattaya has a train, but Wikivoyage describes it as a basic weekday service taking up to about 3.5 hours with no useful weekend option, and buses from Ekkamai and Mo Chit 2 take about 2 to 2.5 hours and arrive at the North Pattaya Road station. Hua Hin has more trains (up to ten a day, about four hours) and a station close to the town, which makes the train a reasonable choice for a traveller who is not in a hurry. For both resorts, the key difference is last-mile: Pattaya's shared songthaews and unmetered taxis and Hua Hin's green songthaews are easy to use but require some negotiation or confidence.",
+         "For both, a car fits groups with luggage and travellers who want to stop on the way, while a bus or train fits a solo traveller with a light bag."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which airport transfer options exist at Suvarnabhumi, and how do they compare?",
+      "p": [
+       "The airport's own ground-transport page is the primary source for what exists, and it lists locations and phone numbers (the table below paraphrases it and a government page, as opened on 25 December 2026). Hours on that page are service-type information; they change, so check the airport page before you rely on them. The Airport Rail Link does not run through the night, but public taxis, AOT limousine, Grab and several electric taxi counters are listed as 24-hour.",
+       "Choosing among them is mostly about luggage, group size and arrival hour. Rail is quick into the city but has no luggage racks; a public taxi is the straightforward choice for one to four people; a van or limousine suits groups; and a pre-booked car avoids the queue and the hunt for a pickup point. The guide on Suvarnabhumi versus Don Mueang covers the airports' differences, and the late-night arrival guide covers the small hours; this section gives the options in one place."
+      ],
+      "table": {
+       "head": [
+        "Option",
+        "Where (per airport page)",
+        "Hours type",
+        "Fits",
+        "Watch for"
+       ],
+       "rows": [
+        [
+         "Public taxi",
+         "Level 1, between Gates 4 and 7, inner kerb",
+         "24 hours",
+         "1 to 4 people with bags; door-to-door",
+         "Use the official queue; no touts"
+        ],
+        [
+         "Electric VIP taxi counters",
+         "Level 1, Gates 3 to 7, middle kerb",
+         "24 hours",
+         "Same as taxi with a different vehicle type",
+         "Confirm the counter before sitting in"
+        ],
+        [
+         "Grab",
+         "Level 1, Gate 4, outer kerb (Grab names Pickup Point A and B at Exit 4)",
+         "24 hours",
+         "Fixed destination, advance booking",
+         "Match the gate with the app's point"
+        ],
+        [
+         "AOT Limousine",
+         "Level 2 counters, arrivals",
+         "24 hours",
+         "Traveller who wants an airport-run desk",
+         "Confirm vehicle type"
+        ],
+        [
+         "Airport Rail Link",
+         "Level B1",
+         "Early morning to about midnight",
+         "Light luggage, central Bangkok stations",
+         "No luggage racks; interchange at Phaya Thai or Makkasan"
+        ],
+        [
+         "BMTA bus routes 554, 555, 558",
+         "Public Transportation Center",
+         "Varies by route; 554 listed as 24 hours on the government page",
+         "Light luggage and patience",
+         "Hard to use without Thai"
+        ],
+        [
+         "Bus S1 to Khao San",
+         "Level 1, Gate 7, inner kerb",
+         "Daytime only",
+         "Khao San area",
+         "Daytime only"
+        ],
+        [
+         "Intercity coaches",
+         "Public Transportation Center and Level 1 Gate 8",
+         "Timed",
+         "Pattaya, Hua Hin, Koh Chang",
+         "Timed departures; no door-to-door"
+        ],
+        [
+         "Charter vans and LimoBus",
+         "Level 1 near Gate 8",
+         "Daily operating periods listed",
+         "Groups that need a van or coach",
+         "Book in advance"
+        ],
+        [
+         "Self-drive hire",
+         "Level 2, Gate 7",
+         "Not listed",
+         "Licensed drivers",
+         "Permit rules above"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Don Mueang: rail, bus and terminal quirks",
+        "p": [
+         "Wikipedia says Don Mueang is served by the SRT Dark Red Line and intercity trains at Don Mueang station, which connects to Krung Thep Aphiwat, and by BMTA Airport Bus routes A1 to A4 from Terminal 1, Level 1, Gate 6: A1 to Mo Chit BTS and Mo Chit 2 bus terminal, A2 to Victory Monument, A3 to Pratunam, CentralWorld and Lumpini Park and A4 to Democracy Monument, Khao San Road and Sanam Luang. Road access is via the Don Mueang Tollway and Vibhavadi Rangsit Road. The Wikipedia article on the airport does not mention taxis.",
+         "The shuttle between Suvarnabhumi and Don Mueang is limited to passengers with transit tickets, according to the airport pages, so changing airports on separate tickets means taking a taxi, rail or bus, and Wikipedia gives that trip about one to one and a half hours by rail or bus. Allow generous time."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do mobility needs, pushchairs and bulky luggage change the ranking of Thai transport modes?",
+      "p": [
+       "Accessibility information in official sources is thin, so the table below leans on a third-party wheelchair travel guide for the rail detail and flags what the pages do not say. The MRT is reported there as wheelchair accessible at all stations with lifts; BTS access is partial, with a list of Sukhumvit and Silom line stations that have lifts, and Siam, the interchange, is described as fully accessible. The Airport Rail Link is described as accessible at all stations but with caveats: the gap between platform and train at Phaya Thai can trap power wheelchairs, and the BTS to Airport Rail Link transfer at Phaya Thai has no lift from the BTS platform to the mezzanine, so the MRT Phetchaburi to Makkasan link is the accessible transfer. City buses are listed as not accessible. Station facilities change, so confirm with the operator before relying on a lift.",
+       "For other modes, the official pages opened do not describe step-free boarding on State Railway trains, ferries or the Chao Phraya boats. Grab's Thailand page lists GrabAssist, where trained drivers help with boarding and assistive devices, in some cities, and the Thai government travel page mentions chartered aircraft for privacy and flexibility. The wheelchair guide notes that wheelchair-accessible vans can be hired, without detail. If you need a lift-equipped vehicle, a ramp, a folding chair space or help with a pushchair, ask the operator in writing before arrival and ask what the vehicle can actually take."
+      ],
+      "table": {
+       "head": [
+        "Mode",
+        "Luggage and pushchair reality",
+        "Mobility note from sources"
+       ],
+       "rows": [
+        [
+         "BTS and MRT",
+         "Gates and crowds; no luggage racks on the airport line",
+         "MRT reported accessible at all stations; BTS partial per a third-party guide"
+        ],
+        [
+         "Airport Rail Link",
+         "Lifts and escalators exist; no luggage racks",
+         "Phaya Thai gap issue for power chairs; use the Makkasan transfer"
+        ],
+        [
+         "City buses",
+         "Luggage generally not allowed on ordinary buses",
+         "Not accessible"
+        ],
+        [
+         "Taxi or app car",
+         "GrabCar: up to four passengers and two checked bags per Grab; larger types exist",
+         "GrabAssist in some cities; ask the driver or app"
+        ],
+        [
+         "Trains",
+         "Luggage stays with you; lockers at Krung Thep Aphiwat; cloakroom at Ayutthaya",
+         "Not described on pages opened; call 1690"
+        ],
+        [
+         "Minivans",
+         "Limited space for large bags",
+         "Not described"
+        ],
+        [
+         "Boats and ferries",
+         "Steps and gaps at piers; items may need carrying",
+         "Not described"
+        ],
+        [
+         "Private car or van",
+         "Boot or cargo space set by vehicle class",
+         "Ask for a specific vehicle in advance"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What changes when you arrive or travel at night in Thailand?",
+      "p": [
+       "Rail and boats shut down earlier than the roads. The Airport Rail Link ends around midnight, according to the airport's guide, BTS and MRT are not described as 24-hour services (the operators publish current hours), and Wikipedia gives Chao Phraya boats shorter service on weekends and holidays than on weekdays, while Wikivoyage says the tourist boat stops running in the afternoon. At Suvarnabhumi the airport page lists the public taxi rank, AOT limousine and Grab as 24-hour services, and the government page lists BMTA route 554 as operating around the clock. Public taxi queues are on Level 1 between Gates 4 and 7.",
+       "Outside the city, night options shrink. Wikivoyage says Ko Chang songthaews stop running overnight and its Thailand page advises avoiding overnight road travel because of drunk driving, speeding, fatigue and bikes without headlights. The same page warns about overnight bus incidents: travellers have been drugged and robbed on overnight buses, with the advice to avoid non-government buses, keep valuables on you and check belongings before getting off. Sleeper trains avoid road risks, but Wikivoyage's Pattaya page notes the Pattaya train is a basic weekday service, so do not plan a late return by rail without checking the timetable.",
+       "The late-night arrival guide on this blog covers the practical sequence at the airport; the comparison here is that a pre-booked car or a 24-hour airport rank are the options that do not depend on timetables."
+      ]
+     },
+     {
+      "h": "How do rain days and flooding alter which mode to use in Bangkok and on the coast?",
+      "p": [
+       "Wikivoyage says the low season, roughly May to August, coincides with the monsoon, and its Thailand page advises packing belongings in plastic bags for the rainy season or boat travel. A Nation report dated 25 September 2026 gives a concrete picture of what a heavy rain day looks like: the highest 24-hour rainfall was 105.5 mm in Khlong Sam Wa by 10 a.m., water collected on Vibhavadi Rangsit Road near Lak Si railway station, there was heavy congestion on Ram Inthra, Khae Rai and Tiwanon roads, and outbound parallel lanes on Debaratna Road (Bang Na to Trat) were flooded. Smaller vehicles had the most difficulty on the worst roads, and the advice was to check conditions before leaving and to consider elevated expressways at places like Muang Thong Thani and Chaeng Watthana.",
+       "What that implies for mode choice is partly inference. Rail runs above or below the roads, so the line itself is not in the water, though station approaches and the last walk are. Tuk-tuks and motorcycle taxis give little protection and are riskier on wet roads, and Wikivoyage's Ko Chang page says riding a motorbike is dangerous for inexperienced riders especially at night or in rain, while four-wheel drive is mainly useful in the rainy season. The article does not say whether trains ran on that day, so this guide does not claim they did. Ko Samet's open-back songthaews leave you exposed, and boat crossings can be cancelled or rough."
+      ]
+     },
+     {
+      "h": "Which transport scam patterns do guides and official pages describe, and how do you counter each?",
+      "p": [
+       "The patterns below come from Wikivoyage's Bangkok and Thailand pages and the DLT advisory on the government portal, not from any first-hand test. Wikivoyage describes them as reported behaviours of some drivers and sellers, not as typical of all. The DLT advisory pushes the same message from the regulator's side: choose taxi and hire services through legally compliant apps, because licensing, background checks and insurance apply, and lone travel in an unlicensed car lacks those protections.",
+       "The theme across the guides is that someone approaches you, not that you approach them. Unsolicited helpers at attractions who say a temple is closed, drivers who ignore the destination, and unsolicited private-tour offers can all lead to commission stops. Its advice is to decline unsolicited advice and not to ask drivers for recommendations."
+      ],
+      "table": {
+       "head": [
+        "Pattern reported",
+        "Where reported",
+        "Counter"
+       ],
+       "rows": [
+        [
+         "Driver refuses meter or says destination is closed or unknown",
+         "Wikivoyage Bangkok",
+         "Leave the taxi; take the next one or use an app"
+        ],
+        [
+         "Taxis parked at hotels and attractions quote their own terms",
+         "Wikivoyage Bangkok and Thailand",
+         "Walk to a main road or a stand where locals queue"
+        ],
+        [
+         "Tuk-tuk detours to shops or a show",
+         "Wikivoyage Bangkok and Thailand",
+         "Agree the route and destination in advance; refuse extra stops"
+        ],
+        [
+         "Stranger says the attraction is closed",
+         "Wikivoyage Bangkok",
+         "Check the official site or ask a hotel; ignore friendly strangers"
+        ],
+        [
+         "Private VIP bus with hidden minibus change",
+         "Wikivoyage Bangkok and Thailand",
+         "Buy at the main terminal from a government operator"
+        ],
+        [
+         "Hotel-pickup minivan that transfers you between vans",
+         "Wikivoyage Thailand",
+         "Buy at the station"
+        ],
+        [
+         "Overnight bus drugging and theft",
+         "Wikivoyage Thailand",
+         "Avoid non-government buses; keep valuables on your person"
+        ],
+        [
+         "Rental car deposit claim or false theft",
+         "Wikivoyage Thailand",
+         "Photograph the car at pickup; report theft to Tourist Police"
+        ],
+        [
+         "Unlicensed drivers or unregistered vehicles offering rides",
+         "DLT advisory",
+         "Use legally certified apps; check plates and hire-car stickers"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What is a safe-ride checklist for Thai taxis, apps, boats and vans, and whom do you call?",
+      "p": [
+       "The checklist below combines the DLT advisory's points about licensing and hire-car stickers, Grab's safety features and the guides' habits. It is generic and not a guarantee; use judgement, and if something feels wrong, get out where there are people."
+      ],
+      "list": [
+       "Before boarding any car, check the plate and, for hire cars, the front and rear stickers the DLT advisory describes.",
+       "In a taxi, watch the meter start; if refused, leave.",
+       "In an app, compare the driver's name, car and plate with the app before getting in; use Share My Ride if you want someone to follow the route.",
+       "Keep valuables on your person on buses and trains and check belongings before leaving.",
+       "On boats, look at where the life jackets are and avoid overloaded boats in bad weather.",
+       "In vans, ask about seat belts and avoid hotel-pickup vans that transfer you.",
+       "Keep the destination written in Thai and the hotel's phone number.",
+       "Note the plate number and time of any ride that goes wrong."
+      ],
+      "subsections": [
+       {
+        "h": "Numbers and apps the official pages name, with what each is for",
+        "p": [
+         "The Thai government portal says the Tourist Police hotline 1155 runs 24 hours with multilingual help and that the Thailand Tourist Police app, available for iOS, Android and Huawei, has an SOS button, live chat, incident reporting and a nearby police station locator; it lists online interpreters in five languages (English, Chinese, Japanese, Korean and Russian). TAT News says the same hotline operates around the clock with live-camera patrols and the Emergency Response Centre. Press reports differ on the exact list of languages, so treat the language count as unconfirmed. The DLT advisory names 1584 as the Passenger Protection Center hotline for complaints about public transport, around the clock. The State Railway call centre is 1690, which a government article describes as 24 hours. The embassy page gives the DLT head office as +66 2 271 8888, and a government page gives TAT as +66 2250 5500.",
+         "These numbers were read on the pages named and can change, so save them in your phone before you need them."
+        ],
+        "table": {
+         "head": [
+          "Number",
+          "For",
+          "Source"
+         ],
+         "rows": [
+          [
+           "1155",
+           "Tourist Police; emergencies and scams",
+           "Thai government portal; TAT News"
+          ],
+          [
+           "1584",
+           "Passenger complaints about taxis and public transport",
+           "DLT advisory on the government portal"
+          ],
+          [
+           "1690",
+           "State Railway bookings and information",
+           "TAT News; Thai government article"
+          ],
+          [
+           "+66 2 271 8888",
+           "DLT head office, driving licence queries",
+           "Thai embassy in London"
+          ],
+          [
+           "+66 2250 5500",
+           "Tourism Authority of Thailand",
+           "Thai government travel page"
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "A couple with two carry-on bags who like trains and want Ayutthaya in a day",
+      "plan": "Take a seated morning train from Krung Thep Aphiwat or a local train from Hua Lamphong, depending on what the State Railway currently runs, and expect roughly an hour and a quarter to two hours according to the guides. The station is on the east bank, so allow for the bridge walk or the short ferry to the island. Hire bicycles near the station or Soi 2 and start early in the cool hours, using a motorbike taxi or tuk-tuk for outlying ruins, and agree the destination before boarding. Check the return train on the State Railway site the day before, since services are timed. A car is not needed for this plan and adds little for light luggage."
+     },
+     {
+      "who": "A family of five with a pushchair, landing at Suvarnabhumi after a long flight",
+      "plan": "The Airport Rail Link has no luggage racks and the BTS interchange at Phaya Thai is tricky for wheels, so rail suits this group poorly. A standard car usually seats four passengers (Grab's own GrabCar limit is four with two checked bags), so five people with bags need a vehicle type for larger groups, such as a van or an SUV, such as the charter vans listed near Gate 8 at the airport or one booked in advance through an app or an operator. Decide on the vehicle before you land and have the hotel address in Thai ready. Plan the first morning with rail for the sights, after sleep, when the pushchair and bags are at the hotel."
+     },
+     {
+      "who": "A solo traveller who wants the Kanchanaburi Death Railway ride more than the town",
+      "plan": "The train is the experience here, so book a day around it. Local trains leave from Thonburi station, and the guides describe two daily trains across the River Kwai bridge to Nam Tok, with third class recommended for the ride. Seat61 mentions a weekend tourist railcar from Hua Lamphong that needs a reservation, which Wikivoyage does not confirm, so call 1690 or ask at the station. Use a songthaew along Saeng Chuto Road between the station and bridge, keep the return option in writing and have a bus back from the southern terminal as a backup. The line is single-track, so delays can happen."
+     },
+     {
+      "who": "A traveller who uses a wheelchair and wants to cross Bangkok",
+      "plan": "Per a third-party guide, the MRT is accessible at all stations and the BTS only at some, with Siam fully accessible, so start from an MRT-linked stop. City buses are not accessible, and the pages opened do not describe step-free boarding on boats or long-distance trains. A booked car with an agreed vehicle type, or GrabAssist where it is offered, gives more certainty than a street taxi, and the vehicle should be confirmed for ramps, folding chair space and boot size before you rely on it. Avoid the Phaya Thai gap on the airport line if you use a power chair and use the Makkasan link instead."
+     },
+     {
+      "who": "A group of eight with large bags doing Pattaya in a day",
+      "plan": "A government coach from the Ekkamai or Mo Chit 2 terminals takes about two to two and a half hours and arrives at the North Pattaya Road station, but eight people with big bags need to reach the terminal first and then get around Pattaya in shared songthaews that follow fixed routes. A VIP van or two taxis gives direct travel with luggage. Mr. Som's driver service offers VIP vans up to ten seats, with the arrangement agreed in chat and the driver's name, car and plate sent in advance, which suits a group that wants door-to-door service. This site's Pattaya route notes name Friday and Sunday evening as the heavy traffic periods, so plan the return around them."
+     },
+     {
+      "who": "Two travellers heading to Koh Chang in the rainy season",
+      "plan": "Choose a daytime departure from Bangkok so the Ao Thammachat ferry and the island songthaews are still running, since the songthaews stop overnight. Pack everything in plastic bags and carry the hotel's contact number, and check the ferry and weather the evening before. A bus from Ekkamai to Laem Ngop or a minibus can serve the mainland leg, while a taxi or ride-hailing driver may cancel a long trip. Do not rent a motorbike for inexperienced riders in rain. If the ferry queue or weather changes the plan, hold a spare night on the mainland."
+     }
+    ],
+    "limits": [
+     "This page cannot give current timetables, schedules, platform numbers or opening hours: check the State Railway (railway.co.th and call centre 1690), the BTS and MRT operators, the airport pages and the boat operator for the day you travel.",
+     "Rules that changed during 2026 or are marked as drafts, including train booking windows, ride-hailing enforcement and foreign driving permits, should be checked on the Department of Land Transport, the State Railway or the Thai embassy before you rely on them.",
+     "Accessibility details come mostly from a third-party wheelchair travel guide and a Wikivoyage entry, not from operator station-by-station lists, so confirm lifts and boarding with the operator.",
+     "Taxi, tuk-tuk, songthaew and motorcycle taxi negotiation behaviour is described from guides in general terms; this page gives no amounts, and local practice varies by town.",
+     "Travel times for trains, buses and minivans are approximate, come from guide pages that disagree, and are not guarantees; road times for the four day trips come from this site's route data.",
+     "Bolt's current licence outcome, the final form of the international driving permit rules, and which Bangkok piers are operating this week were not confirmed from sources opened."
+    ],
+    "plan": [
+     {
+      "when": "Four to eight weeks before you travel",
+      "do": "Decide the long legs first: sleeper train, domestic flight or road. Open the State Railway D-Ticket page or call 1690 to see the booking window that applies to your date, and check the Department of Land Transport and your embassy for permit rules if you plan to drive."
+     },
+     {
+      "when": "One week before",
+      "do": "Save the numbers 1155, 1584 and 1690 and your hotel's address in Thai. Check the airport page for your arrival transport, decide on a pre-booked car or an airport rank for the first leg, and confirm which ride-hailing apps are currently certified."
+     },
+     {
+      "when": "The day before",
+      "do": "Check train status, ferry and weather, and the rain forecast. Confirm the pickup details, and for any hire car check the plate and hire-car stickers described by the DLT."
+     },
+     {
+      "when": "On arrival",
+      "do": "Use the official airport rank or your booked pickup, insist on the meter or an agreed arrangement, and keep the destination written in Thai. Do not follow people who approach you inside the terminal."
+     },
+     {
+      "when": "On a rain or trouble day",
+      "do": "Shift to rail or river routes, leave extra time for road returns, avoid motorcycle taxis on wet main roads and call 1155 or 1584 for problems with a ride."
+     }
+    ],
+    "faq": [
+     [
+      "Is the Airport Rail Link express train running?",
+      "Wikipedia says only the City Line, stopping at eight stations, operates, and the Express has been suspended since September 2014. The City Line takes about 27 minutes from Phaya Thai to Suvarnabhumi. Check the operator before relying on any schedule."
+     ],
+     [
+      "Do Bangkok taxis have to use the meter?",
+      "Wikipedia says meters have been required since 1992, and Wikivoyage advises leaving a taxi whose driver refuses. The DLT advisory lists complaint hotline 1584 for public transport problems. Outside Bangkok, meter use varies, and Pattaya taxis do not use meters according to Wikivoyage."
+     ],
+     [
+      "Is Grab legal in Thailand?",
+      "A DLT advisory on the government portal lists Grab among certified apps, and a Nation report describes stricter enforcement of app-based ride-hailing from 1 October 2026. Bolt's licence was under review in 2026 and its outcome was not confirmed from sources opened here. Check the DLT list before relying on a particular app."
+     ],
+     [
+      "Can Thai train tickets be booked online, and how far ahead?",
+      "The State Railway lists the D-Ticket system, station counters and call centre 1690 as booking channels. The advance window has been changed repeatedly: an April 2026 report says the maximum is 90 days and depends on route distance, while older pages say 180 days. Confirm on the official site."
+     ],
+     [
+      "Do I need an international driving permit?",
+      "The Thai embassy in London says visitors must hold one with their passport and national licence, and a government portal page says a permit under the 1949 Geneva convention or an ASEAN licence is valid. Draft rules reported in June 2025 would change temporary licence requirements. Check the DLT or your embassy before booking a rental."
+     ],
+     [
+      "Are minivans safe?",
+      "Safety varies by operator. Wikivoyage describes minivans as quick but crowded with little luggage space, and a 2017 Nation report on van safety said vans must carry GPS and be inspected twice a year after a fatal crash. Prefer licensed operators and ask about seat belts."
+     ],
+     [
+      "Which Bangkok station do long-distance trains use?",
+      "Wikipedia and Seat61 both say Krung Thep Aphiwat Central Terminal, which connects underground to the MRT Blue Line. Seat61 says Hua Lamphong still handles some local trains and Thonburi station local trains to Kanchanaburi, so check the departure station on your ticket."
+     ],
+     [
+      "Is the river boat or the metro better for the Grand Palace area?",
+      "The Wikivoyage guide names Tha Chang pier on the Chao Phraya for the Grand Palace and MRT Sanam Chai for Wat Pho and the palace area. The boat gives a river view and avoids road traffic, but it has fixed service periods, while the MRT is step-free at stations per a wheelchair guide. Choose by pier or station proximity and the time of day."
+     ],
+     [
+      "Can I use a pushchair on the BTS or MRT?",
+      "Lifts exist at many stations, and a wheelchair guide says the MRT has them at every station while BTS coverage is partial. The airport line has lifts and escalators but no luggage racks. Plan a route through stations with lifts and avoid the busiest periods."
+     ],
+     [
+      "What is the difference between a taxi and a tuk-tuk?",
+      "A taxi has a meter and plate and DLT registration, while a tuk-tuk has no meter and the terms are agreed before boarding. Tuk-tuks are open-sided and short-trip vehicles, as Wikivoyage describes them. For longer journeys the guides suggest a metered taxi."
+     ],
+     [
+      "How do I reach Koh Chang by ferry?",
+      "Wikivoyage names the Ao Thammachat to Ao Sapparot vehicle ferry as the main crossing and says Centrepoint has been suspended since mid-2024. Buses and minibuses serve the mainland leg. Island songthaews stop overnight, so avoid arriving late."
+     ],
+     [
+      "Can I rent a car at Suvarnabhumi?",
+      "The airport's guide lists self-drive hire at Level 2, Gate 7, and the government airport page says rental counters are on the first floor. Hours and licensing requirements are not listed, so confirm with the rental company and check your permit."
+     ],
+     [
+      "Who do I call about a taxi problem?",
+      "The DLT advisory names 1584, the Passenger Protection Center, as the hotline for public-transport complaints, available 24 hours. For scams or emergencies the Tourist Police hotline is 1155. Note the plate number and time."
+     ],
+     [
+      "Is a private car with a driver sensible for a Hua Hin day trip?",
+      "For groups with luggage, a car with a driver gives door-to-door service on the road trip of about 200 km and roughly three hours used on this site; Mr. Som's service is Bangkok-based and works 24 hours with the arrangement agreed in chat. A solo traveller with a light bag can use the train, about four hours, or a bus."
+     ],
+     [
+      "How should I handle heavy rain in Bangkok?",
+      "Check traffic before leaving, allow time on the return leg and consider rail or boat for the city part. A 2026 Nation report describes flooded roads and congestion during one rain event, and the advice was to avoid the worst roads and consider elevated expressways."
+     ],
+     [
+      "Which airport options are available through the night?",
+      "The Suvarnabhumi guide lists public taxis, Grab, AOT limousine and electric taxi counters as 24-hour, and the government page lists BMTA route 554 as operating around the clock. The Airport Rail Link ends around midnight, according to the airport page."
+     ],
+     [
+      "Are motorcycle taxis safe?",
+      "Wikivoyage describes them as a quick way through traffic but with serious accident risk. Helmets are required for both driver and passenger, and the driver should offer one. Avoid them with luggage, in rain or on fast main roads."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Wikivoyage — Bangkok",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok",
+      "note": "Get around: BTS, MRT, ARL, boats, buses, taxi rules, tuk-tuks, motorbike taxis, scams"
+     },
+     {
+      "name": "Wikivoyage — Thailand",
+      "url": "https://en.wikivoyage.org/wiki/Thailand",
+      "note": "Domestic flights, buses, minivans, rental cars, driving rules, scams"
+     },
+     {
+      "name": "Wikivoyage — Ayutthaya",
+      "url": "https://en.wikivoyage.org/wiki/Ayutthaya",
+      "note": "Train, bus, minivan, local transport at Ayutthaya"
+     },
+     {
+      "name": "Wikivoyage — Kanchanaburi",
+      "url": "https://en.wikivoyage.org/wiki/Kanchanaburi",
+      "note": "Train, bus, minivans, Death Railway ride, local songthaews"
+     },
+     {
+      "name": "Wikivoyage — Hua Hin",
+      "url": "https://en.wikivoyage.org/wiki/Hua_Hin",
+      "note": "Train, bus, minivan, local songthaews"
+     },
+     {
+      "name": "Wikivoyage — Pattaya",
+      "url": "https://en.wikivoyage.org/wiki/Pattaya",
+      "note": "Bus, train, taxi and songthaew behaviour"
+     },
+     {
+      "name": "Wikivoyage — Ko Samet",
+      "url": "https://en.wikivoyage.org/wiki/Ko_Samet",
+      "note": "Ban Phe access, ferries and speedboats"
+     },
+     {
+      "name": "Wikivoyage — Ko Chang",
+      "url": "https://en.wikivoyage.org/wiki/Ko_Chang",
+      "note": "Ferry route, songthaews, flights"
+     },
+     {
+      "name": "Wikipedia — Rail transport in Thailand",
+      "url": "https://en.wikipedia.org/wiki/Rail_transport_in_Thailand",
+      "note": "Operators, gauge, stations, network size"
+     },
+     {
+      "name": "Wikipedia — Airport Rail Link (Bangkok)",
+      "url": "https://en.wikipedia.org/wiki/Airport_Rail_Link_(Bangkok)",
+      "note": "City Line, express suspension, journey time, operator"
+     },
+     {
+      "name": "Wikipedia — Chao Phraya Express Boat",
+      "url": "https://en.wikipedia.org/wiki/Chao_Phraya_Express_Boat",
+      "note": "Boat services, piers, hours"
+     },
+     {
+      "name": "Wikipedia — Transport in Bangkok",
+      "url": "https://en.wikipedia.org/wiki/Transport_in_Bangkok",
+      "note": "Taxi meters, buses, canal boats, terminals"
+     },
+     {
+      "name": "Wikipedia — Don Mueang International Airport",
+      "url": "https://en.wikipedia.org/wiki/Don_Mueang_International_Airport",
+      "note": "Terminals, rail and bus links"
+     },
+     {
+      "name": "Wikipedia — Tuk-tuk",
+      "url": "https://en.wikipedia.org/wiki/Tuk-tuk",
+      "note": "Thai tuk-tuk facts"
+     },
+     {
+      "name": "Wikipedia — Ayutthaya Historical Park",
+      "url": "https://en.wikipedia.org/wiki/Ayutthaya_historical_park",
+      "note": "Core zone and buffer zone sites"
+     },
+     {
+      "name": "Suvarnabhumi Airport (AOT) — Ways to transport to and from the airport",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK",
+      "note": "Airport transfer options, locations and hours"
+     },
+     {
+      "name": "Thai government portal — How to travel from Suvarnabhumi Airport",
+      "url": "https://thailand.go.th/issue-focus-detail/001_01_108",
+      "note": "Coaches, buses, vans, rail link"
+     },
+     {
+      "name": "Thai government portal — How may a tourist or tour operator drive in Thailand?",
+      "url": "https://thailand.go.th/issue-focus-detail/001_01_227",
+      "note": "Foreign-registered vehicle permit rules"
+     },
+     {
+      "name": "Thai government portal — Steps for a temporary driver's licence for tourists",
+      "url": "https://thailand.go.th/event-detail/001_01_226",
+      "note": "Valid licences, temporary licence, tests"
+     },
+     {
+      "name": "Thai government portal — DLT advisory on legal taxis and apps",
+      "url": "https://thailand.go.th/issue-focus-detail/001_08_017?hl=en",
+      "note": "Plates, hire-car stickers, hotline 1584, certified apps"
+     },
+     {
+      "name": "Thai government portal — Traveling around Thailand",
+      "url": "https://thailand.go.th/event-detail/009-001",
+      "note": "Modes of transport overview and TAT contact"
+     },
+     {
+      "name": "Thai government portal — State Railway advance booking",
+      "url": "https://thailand.go.th/event-detail/state-railway-unlocks-advance-booking-for-train-tickets-up-to-180-days-covering-all-routes-with-booking-instructions",
+      "note": "Booking channels, 1690, 180-day announcement of September 2024"
+     },
+     {
+      "name": "Thai government portal — Thailand Tourist Police app",
+      "url": "https://thailand.go.th/issue-focus-detail/stay-connected-and-safe-in-thailand-with-the-thailand-tourist-police-app?hl=en",
+      "note": "1155, app features, languages"
+     },
+     {
+      "name": "TAT News — Tourist Police Thailand",
+      "url": "https://www.tatnews.org/2024/11/tourist-police-thailand-your-first-friend-for-safe-and-secure-travels/",
+      "note": "1155 round the clock"
+     },
+     {
+      "name": "TAT News — SRT opens 90-day advance booking",
+      "url": "https://www.tatnews.org/2024/01/srt-opens-90-day-advance-booking-service-ahead-of-songkran-2024/",
+      "note": "Booking platforms, 90 and 30 day windows, 1690"
+     },
+     {
+      "name": "The Thaiger — SRT shortens booking period to 90 days",
+      "url": "https://thethaiger.com/news/national/srt-shortens-train-ticket-booking-period-from-180-days-to-90-days",
+      "note": "April 2026 announcement"
+     },
+     {
+      "name": "Time Out Bangkok — SRT New Year train tickets",
+      "url": "https://www.timeout.com/bangkok/news/the-state-railway-of-thailand-new-year-train-tickets-092426",
+      "note": "Distance-based booking windows"
+     },
+     {
+      "name": "Seat61 — Train travel in Thailand",
+      "url": "https://www.seat61.com/Thailand.htm",
+      "note": "Classes, stations, booking methods, routes"
+     },
+     {
+      "name": "Grab Thailand — Transport",
+      "url": "https://www.grab.com/th/en/transport/",
+      "note": "Ride types, advance booking, payment, safety"
+     },
+     {
+      "name": "Grab — Suvarnabhumi Airport rides",
+      "url": "https://grab.com/global/airport-rides/suvarnabhumi-airport",
+      "note": "Pickup points and vehicle sizes"
+     },
+     {
+      "name": "The Nation — Ride-hailing enforcement",
+      "url": "https://www.nationthailand.com/news/policy/40071442",
+      "note": "Enforcement from 1 October 2026, named providers"
+     },
+     {
+      "name": "The Thaiger — Bolt operating licence",
+      "url": "https://thethaiger.com/news/national/bolt-licence-2193-legal-cases-dlt",
+      "note": "Bolt licence expiry and DLT warning"
+     },
+     {
+      "name": "The Nation — Draft DLT rules on permits and temporary licences",
+      "url": "https://www.nationthailand.com/blogs/news/general/40051501",
+      "note": "June 2025 draft changes"
+     },
+     {
+      "name": "Thai Embassy London — Driving in Thailand",
+      "url": "https://london.thaiembassy.org/en/publicservice/84710-driving-in-thailand",
+      "note": "International permit, one-year temporary licence, DLT contact"
+     },
+     {
+      "name": "The Nation — Bangkok flooding of 25 September 2026",
+      "url": "https://www.nationthailand.com/news/general/40071470",
+      "note": "Flooded roads and advice"
+     },
+     {
+      "name": "The Nation — Passenger van safety scrutiny",
+      "url": "https://www.nationthailand.com/news/30331606",
+      "note": "GPS, inspections, van safety rules (2017)"
+     },
+     {
+      "name": "Wheelchair Travel — Wheelchair accessible public transportation in Bangkok",
+      "url": "https://wheelchairtravel.org/bangkok-public-transportation/",
+      "note": "Lifts on BTS, MRT, ARL, buses"
+     },
+     {
+      "name": "BTS Skytrain — Home page",
+      "url": "https://www.bts.co.th/eng/index.html",
+      "note": "Lines listed by the operator"
+     },
+     {
+      "name": "Transport Co. Ltd. — Home page",
+      "url": "https://www.transport.co.th/",
+      "note": "Entrance page only; detail pages not read"
+     }
+    ]
+   }
+  }
+ ]
+}

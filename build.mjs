@@ -70,6 +70,16 @@ const BLOG_META = {
   'thailand-seasons-road-trips': { photo: 'khaoyai', related: ['bangkok-to-khao-yai', 'bangkok-to-hua-hin', 'bangkok-to-koh-chang'], date: '2026-12-21' },
   'temple-dress-code-and-etiquette-thailand': { photo: 'ayutthaya', related: ['bangkok-to-ayutthaya', 'suvarnabhumi-airport-to-bangkok'], date: '2026-12-21' },
   'travelling-thailand-with-kids-by-car': { photo: 'huahin', related: ['bangkok-to-pattaya', 'bangkok-to-hua-hin', 'bangkok-to-khao-yai'], date: '2026-12-21' },
+  'suvarnabhumi-airport-arrival-guide': { photo: 'airport', related: ['suvarnabhumi-airport-to-bangkok', 'suvarnabhumi-airport-to-pattaya', 'suvarnabhumi-airport-to-hua-hin'], date: '2026-12-25' },
+  'thailand-entry-requirements-and-arrival-card': { photo: 'airport', related: ['suvarnabhumi-airport-to-bangkok', 'don-mueang-airport-to-pattaya'], date: '2026-12-25' },
+  'thailand-expressways-and-motorways-explained': { photo: 'bangkok', related: ['bangkok-to-pattaya', 'bangkok-to-hua-hin', 'bangkok-to-khao-yai'], date: '2026-12-25' },
+  'bangkok-traffic-and-timing-your-journeys': { photo: 'bangkok', related: ['suvarnabhumi-airport-to-bangkok', 'bangkok-to-ayutthaya'], date: '2026-12-25' },
+  'thai-holidays-and-festivals-travel-planning': { photo: 'palace', related: ['bangkok-to-ayutthaya', 'bangkok-to-pattaya'], date: '2026-12-25' },
+  'khao-yai-national-park-guide': { photo: 'khaoyai', related: ['bangkok-to-khao-yai'], date: '2026-12-25' },
+  'hua-hin-and-cha-am-sights-guide': { photo: 'huahin', related: ['bangkok-to-hua-hin', 'suvarnabhumi-airport-to-hua-hin', 'hua-hin-to-bangkok'], date: '2026-12-25' },
+  'ayutthaya-historical-park-temple-guide': { photo: 'ayutthaya', related: ['bangkok-to-ayutthaya', 'bangkok-to-kanchanaburi'], date: '2026-12-25' },
+  'getting-around-thailand-transport-compared': { photo: 'bangkok', related: ['suvarnabhumi-airport-to-bangkok', 'bangkok-to-pattaya', 'bangkok-to-hua-hin'], date: '2026-12-25' },
+  'day-trips-from-bangkok-compared': { photo: 'damnoen', related: ['bangkok-to-ayutthaya', 'bangkok-to-kanchanaburi', 'bangkok-to-khao-yai'], date: '2026-12-25' },
 };
 const POSTS_RAW = ['data/blog-a.json', 'data/blog-b.json', 'data/en-long-1.json', 'data/en-long-2.json', 'data/en-long-3.json'].flatMap((f) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).posts : []));
 const XL = existsSync('data/xl') ? readdirSync('data/xl').filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(readFileSync('data/xl/' + f, 'utf8')).posts) : [];

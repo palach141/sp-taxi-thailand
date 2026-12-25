@@ -1,0 +1,1362 @@
+{
+ "posts": [
+  {
+   "slug": "suvarnabhumi-airport-arrival-guide",
+   "en": {
+    "title": "Suvarnabhumi Airport arrival guide: terminal, passport control, baggage, exits and ways into Bangkok",
+    "metaTitle": "Suvarnabhumi Airport Arrival Guide: Step by Step",
+    "meta": "How arrival works at Bangkok Suvarnabhumi: concourse walk, TDAC, passport control, baggage, customs, exits and ways into the city. Checked 25 Dec 2026.",
+    "lead": "Arrival at Suvarnabhumi (BKK) follows a fixed order: walk from the concourse, passport control (international flights only), baggage claim on level 2 (carousels 1-4 domestic, 5-23 international), customs, then the public arrivals hall on the same level. Taxis, buses and coaches wait one floor below on level 1, and the Airport Rail Link station is in the basement. Non-Thai nationals need the Thailand Digital Arrival Card, which the official portal lets you submit up to three days before landing. The airport is about 30 km and roughly 30 minutes by car from central Bangkok; the official pages give almost no walking times, so this guide sets the sources side by side.",
+    "facts": [
+     [
+      "Terminal setup",
+      "One main terminal for domestic and international flights, plus the SAT-1 satellite (gates S101-S128) linked by an underground train"
+     ],
+     [
+      "Levels that matter",
+      "Basement B rail link; level 1 taxis, buses, coaches; level 2 baggage claim and arrivals hall; level 4 departures"
+     ],
+     [
+      "Baggage claim",
+      "Level 2 of the main terminal: carousels 1-4 for domestic flights, 5-23 for international flights"
+     ],
+     [
+      "Entry paperwork",
+      "Thailand Digital Arrival Card for all non-Thai nationals entering; submit on tdac.immigration.go.th (checked 25 December 2026)"
+     ],
+     [
+      "Distance to the city",
+      "About 30 km and roughly 30 minutes by car to central Bangkok (the Wikipedia article says about 25 km); Pattaya about 120 km, roughly 1.5 hours"
+     ]
+    ],
+    "takeaways": [
+     "Submit the Thailand Digital Arrival Card on the official portal before you land; one card covers one entry and the portal accepts up to ten travellers per submission.",
+     "The e-gate list was widened to 33 countries and territories in late 2026, but first-time visitors, new passports and visa entries still use staffed counters.",
+     "Domestic arrivals skip passport control and customs and use carousels 1-4; international arrivals use carousels 5-23 after passport control.",
+     "Ground transport is stacked by level: rail link in the basement, taxis, buses and ride-hailing on level 1, limousine and rental counters on level 2.",
+     "Official pages and secondary guides disagree on bus numbers, rail frequency and where the lost-baggage desk is, so check the airport's own pages and signs on the day.",
+     "A pre-booked car, the rail link, a bus and a metered taxi each win in different situations; luggage volume, party size and the time you land decide which."
+    ],
+    "sections": [
+     {
+      "h": "How does arrival at Suvarnabhumi work from the aircraft door to the kerb?",
+      "p": [
+       "Suvarnabhumi has one main passenger terminal that handles domestic and international flights under the same roof, plus a satellite building called SAT-1 that is joined to it by an underground train. Airports of Thailand (AOT), the operator, publishes an arrival procedure for the main terminal that lists the order for international passengers: passport control, quarantine checkpoints, baggage claim, customs, then transport. Domestic passengers skip passport control, quarantine and customs and go straight to baggage claim.",
+       "That official page is short. It names the second floor for baggage claim and the carousel ranges, but it gives no exit numbers, no counter numbers and no walking times. The rest of this guide fills those gaps by laying other sources next to the official ones: AOT transport and facility pages, the Immigration Bureau's arrival card site, Tourism Authority of Thailand (TAT) news, the Thai government portal and a handful of secondary guides. Where they disagree, the difference is shown rather than hidden. Every page was opened on 25 December 2026, and anything that can change, such as eligibility lists, bus numbers or schedules, is marked as check before you travel with the official page named."
+      ],
+      "table": {
+       "head": [
+        "Step",
+        "Who does it",
+        "Where",
+        "What the official AOT page says"
+       ],
+       "rows": [
+        [
+         "Walk from the aircraft",
+         "Everyone",
+         "Concourse A-G of the main terminal, or SAT-1",
+         "Not described; no level, gate or exit details"
+        ],
+        [
+         "Passport control",
+         "International arrivals",
+         "Main terminal, level 2 according to secondary guides",
+         "Automatic gates for Thai, Singaporean and Hong Kong passports (older wording); priority lane list"
+        ],
+        [
+         "Quarantine checkpoints",
+         "International arrivals",
+         "Between passport control and the bags",
+         "Health control, yellow fever certificate check, plant and animal quarantine"
+        ],
+        [
+         "Baggage claim",
+         "Everyone",
+         "Arrival hall, 2nd floor, main terminal",
+         "Carousels 1-4 domestic, 5-23 international"
+        ],
+        [
+         "Customs",
+         "International arrivals",
+         "After baggage claim",
+         "Green channel (nothing to declare) and red channel (goods to declare)"
+        ],
+        [
+         "Arrivals hall and transport",
+         "Everyone",
+         "Level 2 public hall; level 1; basement B",
+         "Taxi kiosks, Grab, limousine, bus, rail link, rental cars"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How long does the whole journey take?",
+        "p": [
+         "No official page gives a total, and the figures that exist in other sources measure different stretches. One guide says to expect ten to fifteen minutes of walking from some gates to passport control. An older Wikivoyage entry says passport control takes at least half an hour and close to two hours on bad days. Another guide gives a three-to-five-minute walk from passport control to the carousels as an example. None of these are measurements by the airport, and none say what season or time of day they describe.",
+         "Treat the walk, passport control and baggage claim as three separate unknowns, and tell anyone meeting you to expect a wide window rather than a single time."
+        ],
+        "table": {
+         "head": [
+          "Stretch",
+          "Figure in the source",
+          "Source",
+          "How solid it is"
+         ],
+         "rows": [
+          [
+           "Gate to passport control",
+           "Ten to fifteen minutes from some gates",
+           "Thailand Insider Guide",
+           "Secondary, no date given"
+          ],
+          [
+           "Concourse G gate to passport control",
+           "About fifteen to twenty minutes at normal pace",
+           "The Traveler (secondary guide)",
+           "Secondary estimate"
+          ],
+          [
+           "Passport control",
+           "Half an hour up to nearly two hours on bad days",
+           "Wikivoyage, Bangkok article",
+           "Community text, older"
+          ],
+          [
+           "Passport control to carousels",
+           "Three to five minutes in an example",
+           "The Traveler",
+           "Illustrative only"
+          ],
+          [
+           "Satellite train",
+           "About three minutes door to door including waiting",
+           "AOT SAT-1 page",
+           "Operator figure"
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "h": "How is the Suvarnabhumi terminal laid out, and which level is which?",
+      "p": [
+       "The main building is a single very large terminal. Wikipedia describes it as the largest passenger terminal built in one phase when it was constructed, at about 563,000 square metres, and says the airport handled roughly 62 million passengers in 2024. Opening was in September 2006, with domestic flights starting about two weeks before international ones. Secondary guides describe the building as an H shape: a long central crossbar with concourses A to G extending from it, concourse D near the middle. These descriptions agree with one another, but AOT's own pages do not draw the plan in text form.",
+       "Levels are easier to pin down because AOT's transport and facility pages name them. The basement holds the Airport Rail Link station. Level 1 is the kerb for taxis, ride-hailing, coaches and city buses. Level 2 holds the baggage hall, the public arrivals hall, the limousine counters and car rental. Level 3 is mainly shops, restaurants and the airside service areas. Level 4 is departures: check-in, the wheelchair lending point and the departures kerb. The doors along the building are numbered 1 to 10, and AOT's transport pages use those numbers to say where each service stops, which matters later when you choose a pickup door."
+      ],
+      "table": {
+       "head": [
+        "Level",
+        "Arrival-relevant contents",
+        "Door or area named by AOT"
+       ],
+       "rows": [
+        [
+         "Basement B",
+         "Airport Rail Link station",
+         "Station under the terminal"
+        ],
+        [
+         "Level 1",
+         "Official taxi queue, ride-hailing pickup, coaches, S1 city bus, medical clinic",
+         "Taxi queue between doors 4 and 7; Grab at door 4; coaches at door 8; S1 bus at door 7"
+        ],
+        [
+         "Level 2",
+         "Baggage claim, customs exit, public arrivals hall, limousine counters, car rental",
+         "Limousine counters at exit A, exits B-C, doors 3-4 and doors 9-10; rental at door 7; Don Mueang shuttle at door 3"
+        ],
+        [
+         "Level 3",
+         "Shops, restaurants, lounges; prayer room at door 7",
+         "Public area at door 7"
+        ],
+        [
+         "Level 4",
+         "Departures and the wheelchair lending point",
+         "Wheelchair point at door 2; pick-up and drop-off at doors 1, 4 and 6"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which sources disagree about the terminal, and which should you trust?",
+        "p": [
+         "Two secondary guides place a hotel on the upper floors under the old Novotel name, while Wikipedia says the 600-room hotel in front of the terminal above the rail link station became a Hyatt Regency in February 2025. The first group of pages therefore predates 2025, which is a useful reminder that layout descriptions on blogs age quickly. The level structure itself has not changed in those guides: arrivals on 2, departures on 4, transport on 1 and rail in the basement.",
+         "The distance to the city also varies. Wikipedia gives about 25 km from downtown Bangkok and Wikivoyage about 30 km. This site's own route data uses 30 km and about half an hour by car, which is the figure used here as a planning number. Treat any single number as approximate."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which concourse will my plane use, and how far is the walk to passport control?",
+      "p": [
+       "The gate letter is on your boarding pass or the airline app, and it can change close to landing. Secondary guides say concourse A mostly serves domestic flights and concourses B to G mostly serve international flights, but they contradict each other on the details. One says A and B are domestic and C, E, F and G international with access from D. A Bangkok Airways page, as summarised by a search result, lists domestic gates A1-A6 and B1-B6 and international gates C1-C10 and D1-D4. None of this is on AOT's arrival page, so the practical rule is simple: follow the overhead signs for your own flight type rather than trusting a letter from a blog.",
+       "Walking distance is the least documented part of the journey. A secondary guide puts a far concourse G gate about fifteen to twenty minutes from passport control at a normal pace, and another says ten to fifteen minutes from some gates. Moving walkways, escalators and lifts are provided along the way, as another guide notes, but the walkways shorten the walk rather than remove it. Travellers with limited mobility should read the accessibility section below before landing, because help on arrival needs to be arranged with the airline.",
+       "Signs show the level, destination and direction, and the sculpture of the Churning of the Milk Ocean is the landmark AOT itself uses to describe where the underground train to SAT-1 boards in the main building."
+      ],
+      "table": {
+       "head": [
+        "What a guide says",
+        "Source",
+        "Reliability note"
+       ],
+       "rows": [
+        [
+         "A mostly domestic; B-G mostly international",
+         "Chiang Rai Times, The Traveler",
+         "Secondary; assignments change"
+        ],
+        [
+         "A and B domestic; C, E, F, G international",
+         "Search summary of secondary guides",
+         "Conflicts with the line above"
+        ],
+        [
+         "Bangkok Airways lists A1-A6, B1-B6 domestic; C1-C10, D1-D4 international",
+         "Airline page seen in search results",
+         "Airline-specific, not all carriers"
+        ],
+        [
+         "Prayer room at concourse C (arrival, level 2) and concourse E (departure, level 3)",
+         "AOT facility page",
+         "Confirms C and E are international concourses"
+        ],
+        [
+         "Satellite gates S101-S128",
+         "AOT SAT-1 page; Nation Thailand",
+         "Official and consistent"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What changes if the flight lands at the SAT-1 satellite terminal?",
+      "p": [
+       "SAT-1, the Midfield Satellite 1, is a separate building with 28 contact gates, eight of them able to take the largest aircraft such as the A380 and the 747-8. AOT says it covers about 251,400 square metres. It opened in stages from late September 2023, and Wikipedia says it was fully open from early 2024. Arriving passengers do not process there: guides describe a ride on the underground automated people mover to the main terminal, where immigration, baggage claim and customs take place. The people mover tunnel is about one kilometre long, and the SAT-1 station is on level B2.",
+       "The trains are driverless, run on rubber tyres, and carry up to 210 passengers each. Wikipedia lists a three-minute interval and about two minutes for a one-way trip, while AOT says about three minutes door to door including waiting. A Nation Thailand advisory from the 2023 opening told passengers to leave at least twenty minutes and said a trial run took no more than eighteen minutes, which reflected a different measure from the train ride alone. The ride is short, but the walk to the SAT-1 station and the queue at the main terminal after arrival are not included in either number.",
+       "AOT's pages do not list which airlines use SAT-1 now (Thai AirAsia X and Thai Vietjet moved first in 2023), so the flight status page and your boarding pass are the only reliable guide. A gate starting with S means the underground train comes before anything else."
+      ],
+      "table": {
+       "head": [
+        "Item",
+        "AOT SAT-1 page",
+        "Wikipedia (people mover)",
+        "Nation Thailand 2023"
+       ],
+       "rows": [
+        [
+         "Ride and wait",
+         "About three minutes door to door",
+         "About two minutes one way, trains every three minutes",
+         "Trial run up to 18 minutes; advises 20 minutes in hand"
+        ],
+        [
+         "Capacity",
+         "Up to 210 passengers per train",
+         "Six two-car sets; about 3,590 passengers per hour one way",
+         "Departs every five minutes"
+        ],
+        [
+         "Tunnel length",
+         "About one kilometre",
+         "About one kilometre",
+         "About one kilometre between terminals"
+        ],
+        [
+         "Station",
+         "B2, four platforms at SAT-1",
+         "Two stations: main terminal and SAT-1",
+         "Not stated"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What must be done online before landing: the Thailand Digital Arrival Card?",
+      "p": [
+       "Foreign nationals entering Thailand by air, land or sea need the Thailand Digital Arrival Card, usually shortened to TDAC. The Immigration Bureau runs it at tdac.immigration.go.th, and the portal's own FAQ is the reference for this section. The FAQ says every non-Thai traveller needs one, including infants and children, and that visa type does not matter: visa-exempt, visa on arrival and visa holders all complete it. Crew members and passengers on technical or transit flights who never pass through immigration are not required, and transit passengers who leave the airport do need one.",
+       "The FAQ gives two phrasings for timing: within three days before arrival including the arrival date, and up to 72 hours before entry. It does not explain the difference, so treat them as the same window. The card is valid for one entry on the expected arrival date, and you need a new one for each later entry. One submission can cover up to ten travellers, which is why families and tour leaders can file together; agents can file for clients who have authorised them. Your address in Thailand is required, which is why the first hotel or flat should be settled before you open the form.",
+       "The FAQ says you cannot save a half-finished form and return later, and it estimates three to five minutes per person once the information is ready. After submission, a QR code and confirmation are sent; if the email is lost, the FAQ points to contact@tdac.immigration.go.th, and if no QR code arrives, to the immigration officer at the checkpoint. Name, passport number, nationality and date of birth cannot be edited with the update function, so a mistake in those fields means a new submission, and the latest valid one counts. Kiosks for the card are listed at five airports including Suvarnabhumi, but they are a fallback, not a plan."
+      ],
+      "list": [
+       "Check before you travel: the rules on who must submit, the timing window and the exemptions on tdac.immigration.go.th, and the entry and visa rules at immigration.go.th and the Thai embassy for your country.",
+       "Use only the official portal address. The Tourism Authority news item of 21 December 2026 names this portal as the official route, so look for the immigration.go.th address in the browser bar.",
+       "The FAQ page was last flagged by a search index as old, so verify the live portal for the current wording on transit passengers and timing."
+      ]
+     },
+     {
+      "h": "Which passport control lane applies: staffed counter, priority lane or automatic gate?",
+      "p": [
+       "Passport control applies to international arrivals only. AOT's arrival page lists three lane types without giving counter numbers. Automatic border control gates are for Thai, Singaporean and Hong Kong passport holders on that page. A priority lane is for diplomatic and official passengers, air crew, holders of Board of Investment and Thailand Privilege status, Buddhist monks, seniors aged 70 and over, pregnant travellers, infants and persons with disabilities. Everyone else uses the staffed counters.",
+       "A secondary guide describes the priority lanes as sitting on the far right, which is plausible but is not stated by AOT. The same guide says the busiest period is roughly one to five in the afternoon and that queues can be shorter in other immigration zones. Another guide says the longest lines come when evening waves of long-haul flights from Europe and the Middle East land together. Neither is an official statistic, but both point the same way: queue length follows how many wide-body aircraft land within the same hour, not the clock alone.",
+       "At the counter, check your permitted stay on the passport stamp or the digital record before you walk on. An officer's mistake or your own is easier to correct at the counter than later."
+      ],
+      "subsections": [
+       {
+        "h": "Who can use the automatic gates now, and who still queues at a counter?",
+        "p": [
+         "The AOT arrival page still names only Thai, Singaporean and Hong Kong passports for the gates, but newer reports describe a much wider rollout. A TAT news item dated 21 December 2026 says the Immigration Bureau offers automated border control at Suvarnabhumi, Don Mueang and Phuket for eligible holders of passports from 33 countries and territories. The conditions listed are entering under the visa exemption scheme, completing the arrival card within three days before arrival, and having previously registered biometric data, meaning a face image and fingerprints, with Thai immigration on the current passport.",
+         "First-time entrants, travellers with a new passport and anyone entering on a visa, including an e-Visa, use staffed counters. TAT says eligibility applies only to the clearance step and does not change entry rules, and it does not say where in the hall the gates are. Time Out Bangkok reported the expansion on 22 September 2026 and said the rollout is phased, so a matching passport does not guarantee a working gate on the day; it also said passports from the United States, China, Taiwan and India were not included for now. Thailand Insider Guide and the TAT item agree on the biometric and first-visit condition. For an authoritative answer on the day, follow the signs and the officers' instructions, as TAT itself advises."
+        ],
+        "table": {
+         "head": [
+          "Source",
+          "Date",
+          "What it says about the automatic gates"
+         ],
+         "rows": [
+          [
+           "AOT arrival page (Arrival_MTB)",
+           "Undated; appears older",
+           "Gates for Thai, Singaporean and Hong Kong passports"
+          ],
+          [
+           "TAT News",
+           "21 Dec 2026",
+           "33 countries and territories; visa-exempt entry, card within three days, biometrics already registered"
+          ],
+          [
+           "Time Out Bangkok",
+           "22 Sep 2026",
+           "Expansion reported; US, China, Taiwan, India not included for now; phased"
+          ],
+          [
+           "Thailand Insider Guide",
+           "Undated",
+           "Eligible travellers may use e-gates; first-time visitors and new passports use counters"
+          ]
+         ]
+        }
+       },
+       {
+        "h": "Which countries are on the list?",
+        "p": [
+         "TAT's list for 2026 names these countries and territories: Australia, Austria, Belgium, Canada, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong SAR, Hungary, Ireland, Italy, Japan, Latvia, Luxembourg, Malaysia, Malta, the Netherlands, New Zealand, Norway, Poland, Portugal, Singapore, Slovakia, Slovenia, South Korea, Spain, Sweden, Switzerland, the United Arab Emirates and the United Kingdom. Time Out's list matches that set. Treat both as check before you travel items: the Immigration Bureau at immigration.go.th is the authority, and the list can be widened or changed without notice."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What are the health, plant and animal checks between passport control and the bags?",
+      "p": [
+       "AOT's arrival page lists three quarantine checkpoints for international passengers after passport control: health control, a check of yellow fever vaccination certificates, and plant and animal quarantine. The page links to separate pages for the list of yellow fever countries, prohibited plants and the animal quarantine station, but gives no locations or floors for the checkpoints. Check before you travel: which countries count as yellow fever risk countries, and whether your journey history triggers a certificate check, is decided by the health authorities, and the AOT page only points to the list.",
+       "For plants, AOT's page is explicit. Fresh fruit from any country is not allowed in, and neither are seeds and cuttings, soil, organic fertiliser, agricultural micro-organisms, or live pests such as snails and earthworms. Fresh vegetables, ornamental plants, grain and some other plant products can enter only if declared to a plant quarantine officer, accompanied by a phytosanitary certificate from the country of origin, and found pest-free. Some fruit varieties are allowed only from listed countries with a permit, and certain frozen fruit is allowed from any country. Anything taken that should not have been is confiscated and destroyed, and the Plant Quarantine Act carries criminal penalties. The practical rule for a leisure traveller is to leave fruit and plants at home, or declare them before the customs channel, not after it.",
+       "Pets are a separate procedure. A Thai government page, last updated in 2023, describes the sequence: clear passport control, collect baggage and the animal, take the animal and its original health certificate to the Suvarnabhumi Airport Animal Quarantine Station, where a veterinary officer checks both and issues an import permit, then present the permit at the red customs channel. Treat this as a check before you travel item: the Department of Livestock Development sets the paperwork, and the 2023 page may be out of date. No source opened here gives an arrival-hall location for the station beyond the airport itself."
+      ],
+      "table": {
+       "head": [
+        "Checkpoint",
+        "What AOT says",
+        "What it does not say"
+       ],
+       "rows": [
+        [
+         "Health control",
+         "Listed for international passengers",
+         "Location, procedure, who is asked for what"
+        ],
+        [
+         "Yellow fever certificates",
+         "Separate page lists countries",
+         "Which travellers are checked on the day"
+        ],
+        [
+         "Plant quarantine",
+         "Fresh fruit, seeds, soil prohibited; others need declaration and certificate",
+         "Counter locations"
+        ],
+        [
+         "Animal quarantine",
+         "Separate station for pets",
+         "Exact position in the arrivals hall"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How does the baggage hall on level 2 work, carousel by carousel?",
+      "p": [
+       "AOT puts the baggage hall in the arrival hall on the second floor of the main terminal. Carousels 1 to 4 are for domestic flights and carousels 5 to 23 are for international flights. Two airline baggage service desks are named on the official page: Thai Airways International near carousel 5 and Bangkok Flight Services near carousel 22. The page gives no carousel-to-airline matching, because that is assigned flight by flight and shown on the screens after passport control. Check the screen for your flight number before walking to a belt, since an early guess means walking the length of the hall twice.",
+       "A secondary guide notes that luggage trolleys are readily available and that overhead screens show the carousel for each flight. With 23 numbered carousels, the belt assigned to your flight may be some distance from the passport control exit. No source opened here gives a typical wait for bags, so none is given; the airline's ground handler decides how quickly bags reach the belt.",
+       "Once you have your bags, they pass through the customs channels described below, and then the sliding doors open into the public arrivals hall. A secondary guide advises meeting arriving passengers in the public arrivals hall on level 2 and not near the immigration counters, which is why the meeting point should be agreed before you land."
+      ],
+      "list": [
+       "Take the screen number, not your memory of the last trip: carousel assignments are per flight.",
+       "Keep the baggage tag stubs from check-in until you have left customs; they are the proof of ownership for a claim."
+      ]
+     },
+     {
+      "h": "What happens if a bag is late, damaged or missing at Suvarnabhumi?",
+      "p": [
+       "The airline, not the airport, owns the baggage problem. AOT's Lost and Found page says luggage left on the aircraft or not collected from baggage claim should be pursued through the airline that carried it. The airport keeps a general lost-property service for items forgotten in the terminal, with an online form on lostandfound.airportthai.co.th, an email address and the Call Center on 1722. The Thai Airways lost and found baggage service is placed behind baggage claim 6 on level 2, according to AOT's page.",
+       "The official pages and the secondary guides do not agree on where the lost-baggage office is. A traveller guide places it at the end of carousel 8 and elsewhere on the same page mentions carousel 6. AOT names desks near carousels 5, 6 and 22 for specific handlers. The reasonable reading is that the office depends on the airline and ground handler, so ask the staff at your carousel or the airline's counter in the hall instead of assuming a fixed room. Whatever the location, the procedure described by several sources is the same: report before leaving the airport, ask for a Property Irregularity Report, and keep a copy together with the file reference.",
+       "The practical details to have ready are the baggage tag number, a description of the bag, the address of your first night in Thailand and a phone number that works. A secondary guide says airlines track bags through an international tracing system, asks the traveller to request the tracking link, and says the station offices follow a case for the first five days before it moves to the airline's tracing department. Claims for damage or theft usually carry a deadline of about a week from arrival, according to that guide and to Thai Airways wording seen in search results; the airline's own conditions decide, so ask for them at the desk."
+      ],
+      "table": {
+       "head": [
+        "Where to report",
+        "Source",
+        "What it says"
+       ],
+       "rows": [
+        [
+         "Thai Airways baggage service near carousel 5; Bangkok Flight Services near carousel 22",
+         "AOT arrival page",
+         "Named airline baggage service desks"
+        ],
+        [
+         "Thai Airways Lost and Found Baggage Service, behind carousel 6",
+         "AOT Lost and Found page",
+         "Location of that airline's desk"
+        ],
+        [
+         "General Lost and Found, behind row Q, 6th floor",
+         "AOT Lost and Found page",
+         "For items forgotten in the terminal"
+        ],
+        [
+         "Office at the end of carousel 8",
+         "Bangkok Travel Ideas",
+         "Secondary guide; also mentions carousel 6"
+        ],
+        [
+         "Airline station or contact centre",
+         "AOT and Nation Thailand",
+         "Airline handles bags not delivered or damaged"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why can baggage take unusually long on a given day?",
+        "p": [
+         "Baggage delays at Suvarnabhumi are usually a ground-handling problem, not a customs problem. Nation Thailand reported on 27 September 2026 that Thai Airways passengers faced departure delays and long waits for bags on 26 and 27 September. The causes named were flooding that made it hard for some ground-handling staff to reach work, leaving too few people on duty, and faulty baggage carts. Passengers were advised to file a delayed-baggage report with the airline so the bags could be traced and delivered.",
+         "Khaosod and Pattaya Mail items seen in search results describe the backlog lasting several days, but those pages were not opened for detail. The point for a traveller is only that a long wait is a reason to file the report before leaving the hall, and a reason to carry essentials in the cabin bag. That item, dated September 2026, shows an unusual event, not the usual state of affairs."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which customs channel applies, and what are the personal allowances?",
+      "p": [
+       "Customs applies to international arrivals after baggage claim. AOT's guidelines page and the Thai government's baggage page describe the same two channels. The green channel, nothing to declare, is for passengers with no dutiable, taxable, prohibited or restricted goods. The red channel, goods to declare, is for everyone else: present the passport and any invoices or receipts, and the officers may inspect baggage, with a risk-management approach to selecting who is checked. Thailand Insider Guide adds that random checks occur in the green channel as well.",
+       "The allowances AOT lists for passengers who do not need to declare are up to 200 cigarettes, or 250 grams of tobacco, or 250 grams of all tobacco types combined, and alcohol of up to one litre. Anything above must be dropped in the box the Customs Department provides before the channel, and AOT warns that failing to do so means prosecution. Personal belongings in reasonable quantity for personal use are exempt provided they are not prohibited, restricted or food. The official pages give a value limit for belongings, but that figure is a money amount and is left out here; read it on the AOT page before you pack gifts.",
+       "The red channel has three outcomes on AOT's page. Personal, non-commercial belongings are assessed for duty and taxes at the counter and released on payment. Prohibited or restricted goods lead to prosecution. Everything else needs an import declaration at the Customs Formality Sub-division, Tax Service Division, on the 2nd floor of the passenger terminal. The Customs Call Center number is 1164. The AOT page does not list prohibited and restricted goods, so check the Customs Department before packing items such as vaping devices; travel guides widely report restrictions on them, but no official page opened for this guide lists them, and that claim is unverified here."
+      ],
+      "table": {
+       "head": [
+        "Item",
+        "What AOT and the Thai government page say"
+       ],
+       "rows": [
+        [
+         "Cigarettes",
+         "Up to 200"
+        ],
+        [
+         "Loose tobacco",
+         "Up to 250 grams, or 250 grams for all tobacco types combined"
+        ],
+        [
+         "Alcohol",
+         "Up to one litre"
+        ],
+        [
+         "Excess tobacco or alcohol",
+         "Put in the Customs box; otherwise prosecution"
+        ],
+        [
+         "Cash above a set threshold",
+         "A Thai government page updated in 2023 requires a declaration above a threshold; a Bank of Thailand notice seen in search results gives a different figure. Amounts are not quoted here; ask Customs"
+        ],
+        [
+         "Contacts",
+         "Customs Call Center 1164; AOT Call Center 1722"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What does the level 2 arrivals hall offer: meeting points, information desks and phone connection?",
+      "p": [
+       "Past customs, sliding doors open into the public arrivals hall on level 2. Secondary guides say the hall holds meeting points, SIM and eSIM counters, car rental counters and the limousine counters, and that taxis and buses are reached by going down to level 1 and the rail link by going down to the basement. AOT's own pages confirm the limousine counters on level 2 and the rental desks at door 7. They also list currency, ATM and exchange services and visa on arrival as service categories on the facilities page, but without locations in the text that could be read.",
+       "For phone connection, secondary guides report that the three main Thai networks, AIS, True and dtac, sell tourist SIM cards and eSIMs at Suvarnabhumi, and that stores sit in the arrivals hall and in the basement. Guides disagree on exact positions, so the airport signs are the better reference. None of those pages are operator or AOT pages, so check the operators' own sites for current plans.",
+       "AOT offers its own app, SAWASDEE by AOT, which covers the six AOT airports, including Suvarnabhumi. According to AOT's page it provides a real-time flight board, flight tracking with notifications, an airport map with routing from your current position, public transport stops and shuttle information, a way to request an airport taxi within one kilometre of the designated pickup points, and airport Wi-Fi access for up to three hours. The page shows English only. If you want the airport Wi-Fi to cover the stretch between landing and finding your driver, install the app before the flight, since the first minutes after landing are the worst time to download anything."
+      ],
+      "table": {
+       "head": [
+        "Service",
+        "Where it is said to be",
+        "Source quality"
+       ],
+       "rows": [
+        [
+         "Information desks",
+         "Arrivals hall; help if a driver is missing",
+         "Secondary guide"
+        ],
+        [
+         "SIM and eSIM counters",
+         "Arrivals hall and basement; some booths before and after customs",
+         "Secondary guides, not AOT"
+        ],
+        [
+         "Limousine counters",
+         "Level 2: exit A, exits B-C, doors 3-4, doors 9-10",
+         "AOT transport page"
+        ],
+        [
+         "Rental car desks",
+         "Level 2, door 7",
+         "AOT transport page"
+        ],
+        [
+         "Airport Wi-Fi",
+         "Through the SAWASDEE by AOT app, up to three hours",
+         "AOT app page"
+        ],
+        [
+         "Currency, ATM and exchange services; visa on arrival",
+         "Listed as categories on AOT's services page",
+         "AOT, no locations readable"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Where do I wait for a pickup, and what should the meeting message say?",
+      "p": [
+       "The arrivals hall on level 2 is the shared waiting area, and secondary guides say to meet people in the public hall and not near immigration counters. AOT's limousine page labels two of its four level 2 counters as transit area and two as public area, so some counters sit before the public hall and some in it; the page does not explain the labels in words, so look at the signs. For a meeting with a driver or a friend, a named door or counter is more useful than the words arrivals hall, because the hall is long and its doors are numbered.",
+       "A usable meeting message names four things: the flight number and landing time, the door number nearest to where you will exit, a phone number that will work after landing, and a fallback such as the information desk. Ride-hailing is different, because AOT states that Grab rides must use the designated pickup point on level 1 at door 4, labelled entrance 4, even though a ride can be requested from anywhere in the airport. The app pin and the signs decide the exact spot, as another guide notes that pickup points can change.",
+       "If your plane lands at SAT-1 or a far concourse, the person waiting needs to know that the passport control walk or the train ride adds time. A driver who waits at the arrivals hall cannot see how far into the building you are. A short message when you have cleared passport control, and another when you have your bags, closes that gap."
+      ],
+      "list": [
+       "Say the door number you will exit from, not only the word arrivals.",
+       "If using a Grab, set the pin at the designated level 1 point, not at the arrivals doors.",
+       "If nobody turns up, use the information desk or call the AOT Call Center on 1722 before walking away from the hall."
+      ]
+     },
+     {
+      "h": "Which ground transport leaves from which door at Suvarnabhumi?",
+      "p": [
+       "AOT's transport page for the airport gives the most complete map of where each option stops. It is the reference for the table below, supplemented by the AOT public bus page. Public transport is gathered at two places: the kerb on level 1 of the main terminal, and the Public Transportation Center, also called the Bus Terminal, which is a separate building reached by an airport shuttle. The rail link station is in the basement. Money is not covered in this guide, so the table lists only where each option starts and what is known about it."
+      ],
+      "table": {
+       "head": [
+        "Option",
+        "Where it starts",
+        "Notes from AOT or other sources"
+       ],
+       "rows": [
+        [
+         "Official metered taxi",
+         "Level 1, between doors 4 and 7, inner kerb",
+         "Queue ticket from the counter or kiosks; regular and short-distance types"
+        ],
+        [
+         "Electric VIP taxis",
+         "Level 1, doors 4 and 7 (EV Society) and door 3 (CABBY), middle kerb",
+         "Separate operators listed by AOT"
+        ],
+        [
+         "Grab and other app cars",
+         "Level 1, door 4, outer kerb",
+         "Designated pickup only"
+        ],
+        [
+         "AOT Limousine",
+         "Level 2 counters",
+         "Walk-in counter booking; also an app and website"
+        ],
+        [
+         "Airport Rail Link",
+         "Basement B",
+         "All-stops City Line to Phaya Thai"
+        ],
+        [
+         "City buses",
+         "Public Transportation Center; S1 at level 1, door 7",
+         "Routes and operators have changed between AOT pages"
+        ],
+        [
+         "Intercity coaches",
+         "Public Transportation Center; Pattaya, Hua Hin and Koh Chang services at level 1, door 8",
+         "Operators' own schedules"
+        ],
+        [
+         "Public vans",
+         "Public Transportation Center",
+         "Routes to Min Buri, Future Park Rangsit, Don Mueang and On Nut"
+        ],
+        [
+         "Chartered vans and buses",
+         "Level 1, near door 8",
+         "Several operators listed by AOT"
+        ],
+        [
+         "Rental cars",
+         "Level 2, door 7",
+         "Cars are collected from the parking area, according to a secondary guide"
+        ],
+        [
+         "Don Mueang shuttle",
+         "Level 2, door 3",
+         "Only for passengers connecting between the two airports, with ticket and passport"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How does the Airport Rail Link work from the basement station?",
+      "p": [
+       "The Airport Rail Link station is in the basement of the main terminal, under the terminal building, with platform screen doors on all platforms according to Wikipedia. The line is about 28 km long and has eight stations: Suvarnabhumi, Lat Krabang, Ban Thap Chang, Hua Mak, Ramkhamhaeng, Makkasan, Ratchaprarop and Phaya Thai. Phaya Thai is the terminus and meets the BTS Sukhumvit line. Makkasan meets the MRT Blue Line at Phetchaburi station, and Hua Mak meets the MRT Yellow Line since that opened in July 2023, though one source says that transfer is far from instant.",
+       "Only the all-stops City Line runs now. The faster Express service was suspended in September 2014 for lack of passengers and trains, according to Wikipedia, and Wikivoyage notes that there is no express service now. The thailand.go.th page adds a detail that explains the confusion: some City Line trains still carry a red Express logo, but they stop everywhere. The Makkasan city air terminal, where passengers could once check in for flights, ended at the same time. If a guide tells you to check your bag in town, it is out of date.",
+       "The sources give the ride as 26 to about 30 minutes, with the Thai government page saying no more than 30 minutes. Frequency is given as ten to eleven minutes at peak and twelve to thirteen otherwise by Wikipedia; a hotel guide in search results says ten and fifteen. All sources show service from early morning to around midnight, not around the clock, and AOT's page repeats that. The rail link suits a destination near a station and light luggage, and suits several large bags, small children or a hotel far from the stations poorly, because the last leg is by taxi anyway."
+      ],
+      "table": {
+       "head": [
+        "Detail",
+        "Wikipedia",
+        "Thai government page",
+        "Wikivoyage"
+       ],
+       "rows": [
+        [
+         "Length",
+         "About 28.6 km",
+         "About 28 km",
+         "Not stated"
+        ],
+        [
+         "Ride Phaya Thai to airport",
+         "About 27 minutes (City Line)",
+         "No more than 30 minutes",
+         "About 26 minutes"
+        ],
+        [
+         "Frequency",
+         "10-11 minutes at peak; 12-13 off peak",
+         "Not stated",
+         "Roughly 10-13 minutes"
+        ],
+        [
+         "Service pattern",
+         "City Line only; Express suspended since September 2014",
+         "Only City Line; some trains show an Express logo",
+         "No express service"
+        ],
+        [
+         "Operator",
+         "Private consortium since October 2021; state railway plans to take over on 1 February 2027",
+         "Not stated",
+         "Not stated"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which rail link transfers do the sources name, and what do they leave out?",
+        "p": [
+         "Three connections are named. Phaya Thai, the terminus, links to the BTS Sukhumvit line. Makkasan links to the MRT Blue Line at Phetchaburi station. Hua Mak links to the MRT Yellow Line, which opened in July 2023, though one source calls that transfer anything but immediate. None of the opened pages give walking times between platforms or say whether lifts serve every transfer, so passengers with heavy luggage or limited mobility should ask the operator.",
+         "Check before you travel: the line's operator is changing, and timetables, frequencies and transfer arrangements should be confirmed on the operator's website or with the State Railway of Thailand. AOT's transport page gives a call centre number for the rail link, but a number printed in a guide can be out of date by the time you read it."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which buses, vans and coaches start from the Public Transportation Center?",
+      "p": [
+       "Buses and vans do not leave from the arrivals kerb. Most of them start at the Public Transportation Center, a separate bus terminal building that AOT also calls the Bus Terminal. Reaching it requires the airport's internal shuttle: AOT lists an Express shuttle route that runs between the center and the main terminal at the 4th floor exit 5 and 2nd floor exit 5, and other shuttle lines for airport staff and cargo areas. Wikivoyage says a shuttle links the arrival terminal and the bus terminal around the clock, but the AOT page gives no schedule, so that is unconfirmed.",
+       "AOT's current transport page lists city routes 554 to Rangsit via Ram Intra Road, S6 (555) to Krung Thep Aphiwat Central Terminal, 558 to Central Rama 2, and S1 from level 1 at door 7 to Khao San Road via Sanam Luang. Coaches to Pattaya, Laem Ngop, Chanthaburi, Trat, Chonburi, Si Racha, Laem Chabang and Mo Chit start from the center; Pattaya, Hua Hin and Koh Chang services also board at level 1 door 8. Public vans run to Min Buri, Future Park Rangsit, Don Mueang and On Nut. A second, older AOT page, dated January 2022, lists a different numbering, for example 555 to Rangsit by the Rama 9 expressway and different service windows for the S1.",
+       "That conflict is the reason bus routes are a check before you travel item. Use the AOT transport page and the operator, the Bangkok Mass Transit Authority for city buses, for the day's reality, and ask at the Public Transportation Center information counter, which AOT lists. Buses are the better choice for a single traveller with one bag going to Rangsit, Min Buri or the north-eastern suburbs, where no direct rail line exists, and coaches suit Pattaya, Chanthaburi and Trat when the operator's departures fit. Heavy bags make both harder."
+      ],
+      "table": {
+       "head": [
+        "Route as listed",
+        "Starts at",
+        "Source",
+        "Conflict between AOT pages"
+       ],
+       "rows": [
+        [
+         "554 to Rangsit via Ram Intra",
+         "Public Transportation Center",
+         "AOT transport guide",
+         "Older page shows 555 to Rangsit via the Rama 9 expressway"
+        ],
+        [
+         "S6 (555) to Krung Thep Aphiwat",
+         "Public Transportation Center",
+         "AOT transport guide",
+         "Not on the older page"
+        ],
+        [
+         "558 to Central Rama 2",
+         "Public Transportation Center",
+         "AOT transport guide; older page",
+         "Consistent, with different service windows"
+        ],
+        [
+         "S1 to Khao San Road via Sanam Luang",
+         "Level 1, door 7",
+         "Both AOT pages",
+         "Different service windows"
+        ],
+        [
+         "Coaches to Pattaya, Hua Hin, Koh Chang",
+         "Level 1, door 8; also the center",
+         "AOT transport guide",
+         "Older page shows other operators"
+        ],
+        [
+         "Vans 549, 559, 555, 552B",
+         "Public Transportation Center",
+         "AOT transport guide",
+         "Older page uses 552 and 552A"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Metered taxi, app car or limousine counter: how do the kerbside options at Suvarnabhumi differ?",
+      "p": [
+       "The official taxi service runs from level 1 of the main terminal, on the inner kerb between doors 4 and 7. AOT says passengers must take a queue ticket first, from the service information counter or the automatic ticket machines at that spot, and that the waiting time depends on demand. The page names two kinds of trip: short-distance trips around the airport up to about 20 km, and normal-distance trips for longer journeys, where the transport department's rules allow passenger and driver to agree terms alongside the meter. The taxi service counter is on +66 2 132 0360 and complaints go to the AOT Call Center on 1722 or AOT Chat. Wikivoyage adds that the ticket booth issues a numbered slip showing the bay, that there is a choice of normal or big taxi, and that you should keep the slip in case of a dispute with the driver.",
+       "Two electric premium taxi operators are listed on the middle kerb, EV Society at doors 4 and 7 and CABBY at door 3, both on level 1. Grab, with its taxi, car and Just Grab products, uses door 4 on the outer kerb, and AOT says a ride can be requested from anywhere in the airport but must use the designated pickup point. The airport's guide notes that pickup points can change, so follow the signs and the app pin. Wikivoyage and AOT both direct travellers away from touts in the hall: only the queue, the counters and the app points are official.",
+       "AOT Limousine is described as the airport's sole official partner for limousine service. Counters are on level 2 at exit A, exits B-C, doors 3-4 and doors 9-10, and AOT's guide says booking is walk-in at the counter; the SAWASDEE app page mentions the service too. The vehicle list on the transport page shows seat counts: sedans carry up to three passengers, premium and standard vans up to five and up to eight, and an SUV up to three. That is the most useful fact for a party with luggage, because a sedan with three passengers and three suitcases is already tight."
+      ],
+      "table": {
+       "head": [
+        "Option",
+        "Where",
+        "How you get it",
+        "Capacity or limit stated"
+       ],
+       "rows": [
+        [
+         "Official taxi",
+         "Level 1, doors 4-7",
+         "Queue ticket from counter or machines",
+         "Hired cars with up to seven passengers fall under transport rules; normal or big taxi per Wikivoyage"
+        ],
+        [
+         "EV Society electric taxi",
+         "Level 1, doors 4 and 7",
+         "Operator counter; call centre listed by AOT",
+         "Not stated"
+        ],
+        [
+         "CABBY electric taxi",
+         "Level 1, door 3",
+         "Operator counter; phone listed by AOT",
+         "Not stated"
+        ],
+        [
+         "Grab",
+         "Level 1, door 4, outer kerb",
+         "App; designated pickup",
+         "Depends on the booked product"
+        ],
+        [
+         "AOT Limousine",
+         "Level 2 counters",
+         "Walk-in counter; website listed by AOT",
+         "Sedans up to 3; vans up to 5 or 8 by class"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What do the official pages not say about taxis?",
+        "p": [
+         "AOT's taxi page gives no step-by-step procedure for the queue ticket, no accessible-taxi information and no stated vehicle classes. The pages do not say how long the queue takes at any hour. Whether a vehicle takes a folded wheelchair is answered nowhere in the opened pages, so it has to be asked of the operator in advance."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "When does a pre-booked car make sense next to the rail link, a bus and a metered taxi?",
+      "p": [
+       "No single option wins everywhere. The rail link wins when the hotel is within a short walk of Phaya Thai, Makkasan or another station, and the traveller has one or two bags: it avoids road traffic and the ride is about 26 to 30 minutes by the sources. A bus is the plain choice for a destination on a bus route from the Public Transportation Center, and an ordinary taxi from the queue is the plain choice for one to three people with moderate luggage who are going to a single central address and do not mind queueing. Those are the cases where nothing else is needed.",
+       "A pre-booked transfer matters when the variables stack up: several people or more than three suitcases, young children, a long drive such as Pattaya at about 120 km or roughly 1.5 hours, a hotel far from any station, or a landing time when public options are thin. Somwang On Tour is a Bangkok-based private driver service that works 24/7 with sedans, 7-seat SUVs and MPVs, and vans up to 10 seats; the driver is on standby 30 minutes before pickup, the driver's name, car and plate are sent in advance, the price is fixed and agreed in chat before the trip, and the flight number can be sent when booking. Booking is by WhatsApp, LINE or phone. A pre-booked driver removes the queue and the meeting-point guesswork, but it adds an arrangement that has to be made before the flight, so it is worth it only when those problems are real.",
+       "The comparison below is a judgement built from the facts in this guide, not a measurement: no source ranks these options."
+      ],
+      "table": {
+       "head": [
+        "Situation",
+        "Rail link",
+        "City bus or coach",
+        "Metered taxi",
+        "Pre-booked car"
+       ],
+       "rows": [
+        [
+         "One traveller, one bag, hotel near a station",
+         "Strong fit",
+         "Possible if on a route",
+         "Works",
+         "Not needed"
+        ],
+        [
+         "Two to three people, normal luggage, central hotel",
+         "Works if stations are close",
+         "Awkward with bags",
+         "Strong fit",
+         "Works"
+        ],
+        [
+         "Family with small children and many bags",
+         "Hard: platforms, transfers",
+         "Hard",
+         "Works; ask for a big taxi",
+         "Strong fit"
+        ],
+        [
+         "Group of four or more",
+         "Possible with little luggage",
+         "Possible",
+         "Needs two cars or a big taxi",
+         "Strong fit with a van"
+        ],
+        [
+         "Pattaya or another long ride",
+         "Not applicable",
+         "Direct coach from level 1 door 8 or the center",
+         "Possible; agree the plan at the queue",
+         "Strong fit for door to door"
+        ],
+        [
+         "Wheelchair user",
+         "Check lifts with the operator",
+         "Check vehicle",
+         "Ask about vehicle space",
+         "Ask about vehicle space in advance"
+        ],
+        [
+         "Landing outside rail and bus hours",
+         "Not running",
+         "Mostly not running",
+         "Official queue operates",
+         "Arranged in advance"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do wheelchair users, older travellers and anyone with limited mobility get through the arrival?",
+      "p": [
+       "AOT's page on facilities for persons with disabilities and elderly passengers lists the building features: ramps with handrails and anti-slip floors, lifts with Braille buttons and spoken floor announcements, accessible restrooms with grab bars and emergency buttons, tactile paving leading to key service points, accessible information counters and seating, and accessible parking at the front of the terminal. It also says dedicated immigration channels for persons with disabilities exist, and the arrival page's priority lane includes persons with disabilities, seniors aged 70 and over, pregnant travellers and infants.",
+       "What the pages leave out matters more. The wheelchair lending point is on level 4, door 2, in the departures area, and the lending page describes a service before check-in: ID, passport or driving licence is shown and the chair is kept for up to three hours. The pages do not describe a lending point for arrivals, and none of them gives a lead time or request procedure for help on arrival. The only guidance is that passengers who need a wheelchair after check-in ask their airline, and that persons who use wheelchairs, elderly passengers and unaccompanied minors should tell the airline in advance. For arrival help, the airline's special assistance desk at booking is therefore the channel; the AOT Call Center on 1722 and AOT Chat are the airport's general contacts.",
+       "Plan for the distances rather than the facilities. The walk from a far concourse, the passport control queue and the baggage hall are the parts that tire people, and the sources give no seating counts. Ask the airline for assistance from the aircraft door through to the exit so that the same staff handle the walk, the priority lane and the bags."
+      ],
+      "list": [
+       "Check before you travel: arrival assistance, its lead time and which airline staff provide it, with your airline.",
+       "AOT's pages do not state whether the rail link stations and every transfer have lifts; ask the operator.",
+       "A taxi or van that takes a folded wheelchair is not documented on any opened page; ask when booking."
+      ],
+      "subsections": [
+       {
+        "h": "How do families with small children and heavy luggage manage the arrival?",
+        "p": [
+         "The official priority lane list includes infants and pregnant travellers, and a secondary guide says families with very young children can use it as well; AOT's own wording names infants only, so confirm at the lane rather than assume. Luggage trolleys are described as readily available in the baggage hall, but no source says whether they can go all the way to the kerb or the taxi bays, so ask at the exit. The airport's SAT-1 page lists a baby care room and meditation rooms in the satellite; no opened page names a baby care room in the main terminal arrival hall.",
+         "For the road leg, the seat counts in AOT's limousine list and the big taxi option noted by Wikivoyage are the documented ways to fit a family with large bags. Child seat availability in taxis and app cars is not documented in any opened source, and AOT's pages do not mention it, so a family that needs one should settle it in advance with the operator."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do transit, connecting and domestic arrivals differ from an international arrival?",
+      "p": [
+       "Transit passengers who stay airside never reach passport control, baggage claim or customs, and the arrival card is not needed if you do not leave the airport. AOT's guidance on connecting flights says to follow the signs for Transfer, Transit or Connecting Flights and to stay inside the transit area. AOT's connection page quotes minimum times by itinerary type: 60 to 90 minutes domestic, at least 120 minutes international, and 150 to 180 minutes from international to domestic, and says the minimum connection time at Suvarnabhumi is about 90 minutes but each airport sets its own. Wheelchair users, older passengers and unaccompanied minors should add 30 to 60 minutes and tell the airline in advance. Separate tickets carry more risk because a late first flight can mean missing the second.",
+       "For transfers inside the main terminal, a search summary of the AOT connecting-flights page describes following the sign for connecting flights to gates S101-S128, a transfer desk, and a security check; that page returned an error when opened, so treat the detail as unconfirmed. SAT-1's second floor is described by AOT as the arrival and connecting-flight level, and the underground train serves the connection. If you leave the transit area, you pass passport control and the arrival card requirement applies.",
+       "Domestic arrivals are simpler. There is no passport control, no quarantine and no customs, so the sequence is the walk from the concourse, carousels 1 to 4, then the arrivals hall on level 2. The same level 1 kerb, rail station and limousine counters serve domestic and international passengers, and AOT says the limousine counters handle both. Secondary guides say concourse A is the main domestic concourse, which can mean a shorter walk to the baggage hall than from a far international concourse, but the sources do not measure it. A domestic passenger who connects from an international flight is a special case: that traveller goes through passport control and customs first, and the transit-time advice above applies."
+      ],
+      "table": {
+       "head": [
+        "Arrival type",
+        "Passport control",
+        "Quarantine and customs",
+        "Baggage",
+        "Arrival card"
+       ],
+       "rows": [
+        [
+         "International, ending trip in Bangkok",
+         "Yes",
+         "Yes",
+         "Carousels 5-23",
+         "Yes, for non-Thai nationals"
+        ],
+        [
+         "International to international transfer, airside",
+         "No, if staying in transit",
+         "No",
+         "Depends on through check-in with the airline",
+         "Not needed if you stay airside"
+        ],
+        [
+         "International to domestic connection",
+         "Depends on the itinerary",
+         "Depends on the itinerary",
+         "AOT says some routes need collection and recheck",
+         "Needed if you pass passport control"
+        ],
+        [
+         "Domestic",
+         "No",
+         "No",
+         "Carousels 1-4",
+         "No"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What if the flight is early, late or diverted, and which parts of the arrival change in the evening?",
+      "p": [
+       "The airport's flight status page, with separate arrivals and departures views, is the official live source, and the SAWASDEE by AOT app adds notifications for a flight you track. AOT also posted a notice on 23 December 2026 advising extra travel time to the airport during the festive season, according to the headline seen on its site. For a delayed arrival, the checks that follow are practical ones: tell whoever is meeting you, confirm the pickup point has not changed, and note that the rail link, buses and some counters work to their own schedules and do not wait for a late flight.",
+       "Which parts of the arrival change in the evening can be read from the labels on AOT's own pages. Taxi, Grab, EV Society, CABBY, AOT Limousine and the prayer rooms are listed as 24 hours. The Airport Rail Link runs from early morning to around midnight and the people mover is listed as running around the clock by Wikipedia. City buses and coaches work to routes with their own service windows, which differ between AOT pages. The guide on late-night arrivals covers the queue and the practicalities after midnight, so this guide does not repeat it."
+      ],
+      "table": {
+       "head": [
+        "Service",
+        "Around the clock on AOT's page?",
+        "Notes"
+       ],
+       "rows": [
+        [
+         "Official taxi queue",
+         "Yes, 24 hours",
+         "Queue ticket needed"
+        ],
+        [
+         "Grab pickup",
+         "Yes, 24 hours",
+         "Designated point, door 4"
+        ],
+        [
+         "AOT Limousine counters",
+         "Labelled 24 hours",
+         "The page's labels are unclear; confirm"
+        ],
+        [
+         "Airport Rail Link",
+         "No",
+         "Early morning to around midnight"
+        ],
+        [
+         "City buses and public vans",
+         "No",
+         "Routes and windows differ between AOT pages"
+        ],
+        [
+         "Don Mueang shuttle",
+         "No",
+         "Only for connecting passengers"
+        ],
+        [
+         "Satellite people mover",
+         "Yes, per Wikipedia",
+         "Train every few minutes"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What else does the terminal offer, and which official phone numbers are worth saving?",
+      "p": [
+       "The medical clinic is on level 1 in the public area of the main terminal, staffed by doctors and nurses, according to AOT's page, though the page shows a closed-day marker it does not explain and gives no clinic telephone number; the SAT-1 page lists a clinic number of 0-2132-7777. Muslim prayer rooms are on level 3 of the main terminal near door 7, in concourse C on level 2 in the arrival zone, and in concourse E on level 3 in the departure zone. The SAT-1 building has baby care rooms, smart toilets and benches with USB ports. Shops and restaurants line the airside levels and the basement beside the rail station, and a hotel stands in front of the terminal above the rail link station.",
+       "For lost property, AOT's general Lost and Found is behind row Q on the sixth floor, with an online form on lostandfound.airportthai.co.th and an email address baggage.services@airportthai.co.th, and the SAT-1 page lists two lost and found telephone numbers. The Customs Call Center is 1164, and AOT's own call centre and chat are the first contact for anything unclear. Tourist police and immigration police numbers appear on the SAT-1 page, and AOT lists its call centre 1722 for complaints about the official taxi service.",
+       "AOT's facilities page also lists special assistance, bank, ATM and exchange services, VAT refund, visa on arrival and lounges without readable detail, so nothing is claimed about their locations or hours here."
+      ],
+      "table": {
+       "head": [
+        "Contact",
+        "Number or address",
+        "Source"
+       ],
+       "rows": [
+        [
+         "AOT Call Center",
+         "1722",
+         "AOT site and pages"
+        ],
+        [
+         "Customs Call Center",
+         "1164",
+         "AOT guidelines page"
+        ],
+        [
+         "Taxi service counter",
+         "+66 2 132 0360",
+         "AOT transport page"
+        ],
+        [
+         "Public Transportation Center information",
+         "+66 2 132 9509",
+         "AOT transport page"
+        ],
+        [
+         "Tourist police (SAT-1 page list)",
+         "0-2132-1155",
+         "AOT SAT-1 page"
+        ],
+        [
+         "Immigration police (SAT-1 page list)",
+         "0-2134-0320",
+         "AOT SAT-1 page"
+        ],
+        [
+         "Lost and found (SAT-1 page list)",
+         "0-2132-1880 or 0-2132-1890",
+         "AOT SAT-1 page"
+        ],
+        [
+         "Lost property form",
+         "lostandfound.airportthai.co.th",
+         "AOT Lost and Found page"
+        ],
+        [
+         "Rail link call centre",
+         "+66 2 091 1595",
+         "AOT transport page"
+        ]
+       ]
+      }
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "First visit, non-Thai passport, one carry-on and one checked bag, landing mid-afternoon",
+      "plan": "Submit the arrival card on tdac.immigration.go.th in the three days before landing and keep the QR code as a screenshot. Expect a staffed counter, because first-time entrants are listed as not eligible for the automatic gates. Read the carousel number on the screens after passport control, collect the bag, and use the green channel only if there is nothing to declare. Then decide in the arrivals hall: rail link from the basement if the hotel is near a station, or the official taxi queue on level 1 between doors 4 and 7. Keep the taxi queue slip until the end of the ride."
+     },
+     {
+      "who": "Repeat visitor from a country on the 2026 automatic gate list, visa-exempt, on the same passport as last time",
+      "plan": "This traveller meets all three conditions TAT lists: visa-exempt entry, the arrival card submitted within three days, and biometrics registered on the current passport. Follow the signs to the automatic gates, and if a gate rejects the passport, go to a staffed counter. A passport renewed since the last visit means a counter again, because a new passport is listed as not eligible."
+     },
+     {
+      "who": "Family of four with two children under five and four large suitcases",
+      "plan": "File one arrival card submission for all four, since up to ten travellers can share a submission. Use the priority lane if the officers confirm it applies to the infant, and ask the airline in advance about help with the walk. Count seats before choosing transport: AOT lists limousine sedans for up to three passengers and vans for five or eight, so a standard sedan does not fit the family and the bags. A van-sized vehicle, a big taxi or a pre-booked car with luggage space is the practical answer; a driver from Somwang On Tour with the car and plate sent beforehand is one such option, and the rail link is the weakest fit."
+     },
+     {
+      "who": "Passenger with reduced mobility landing at a far concourse",
+      "plan": "Ask the airline for assistance at booking and again at check-in, and ask that it covers the walk, the priority lane for persons with disabilities and the baggage hall. AOT's lending wheelchairs are at level 4, door 2, in departures, and no opened page describes an arrivals lending point. Agree the pickup door in advance and ask the operator whether the vehicle takes a folded chair."
+     },
+     {
+      "who": "Connecting passenger with two separate tickets and a bag checked only to Bangkok",
+      "plan": "Separate tickets mean the bag has to be collected and checked in again, so passport control, baggage claim and customs happen in the middle of the connection. AOT's connection guidance gives a minimum of at least 120 minutes for international connections and 150 to 180 for international to domestic, and says separate tickets are riskier. The arrival card is needed, because the traveller leaves the transit area. A flight from SAT-1 adds the underground train. If the first flight is late, contact the airline before leaving the aircraft zone."
+     },
+     {
+      "who": "Traveller whose checked bag does not appear on the carousel after the belt stops",
+      "plan": "Stay in the baggage hall and go to the airline's baggage service desk, since AOT says baggage not collected at claim is the airline's matter; desks are named near carousels 5 and 22, and Thai Airways' lost and found baggage service is behind carousel 6. Ask for a written Property Irregularity Report and keep the file reference. Give the address of the first night's stay and a working phone number. Ask how the airline tracks the report online and for the conditions on claims."
+     }
+    ],
+    "limits": [
+     "This page cannot tell you how long the queues will be on your day: no official page publishes passport control or baggage waits, and the figures quoted are from secondary guides. Check the live flight status on suvarnabhumi.airportthai.co.th.",
+     "Eligibility for the automatic gates, the arrival card rules and entry or visa requirements can change; check immigration.go.th and tdac.immigration.go.th. The country list here is TAT's list of 21 December 2026.",
+     "Bus and van route numbers, service windows and operators differ between two AOT pages and cannot be settled here; ask AOT on 1722 or the Public Transportation Center information counter.",
+     "Customs allowances, prohibited and restricted goods, plant and animal import rules and currency declarations are set by the Customs Department and the quarantine authorities; AOT's page does not list prohibited goods, and money thresholds are deliberately not quoted here.",
+     "Help for arriving passengers with reduced mobility, accessible taxis and lift access at the rail link are not described on any opened official page; ask the airline and the operators.",
+     "Exact counter, carousel and exit positions can change with works or airline moves; the signs in the building are the final reference, and the AOT airport map page returned no usable map text."
+    ],
+    "plan": [
+     {
+      "when": "Three days before landing",
+      "do": "Submit the Thailand Digital Arrival Card on tdac.immigration.go.th, save the QR code, and note your first address in Thailand. Check the automatic gate conditions if you think you qualify."
+     },
+     {
+      "when": "The day before",
+      "do": "Check the flight status page for your arrival, install SAWASDEE by AOT if you want its notifications and airport Wi-Fi, and agree the meeting door or pickup point with whoever is collecting you."
+     },
+     {
+      "when": "On landing",
+      "do": "Switch to flight mode off, read the signs for your flight type, and head for passport control or, if domestic, straight to carousels 1-4. If your gate starts with S, expect the underground train first."
+     },
+     {
+      "when": "At the baggage hall and customs",
+      "do": "Read the carousel on the screen, collect bags, choose the green or red channel honestly, and report a missing bag at the airline desk before leaving."
+     },
+     {
+      "when": "In the arrivals hall",
+      "do": "Go to the door you agreed, or down to level 1 for taxi, Grab or coaches, or to the basement for the rail link. Keep the taxi queue slip and use only official queues and counters."
+     }
+    ],
+    "faq": [
+     [
+      "Do I need the Thailand Digital Arrival Card to enter Thailand by air?",
+      "The official FAQ says all non-Thai nationals entering by air, land or sea need one, including children, and that crew and passengers who stay airside in transit do not. You can submit within three days before arrival on tdac.immigration.go.th. Check the portal for current rules before you travel."
+     ],
+     [
+      "Which baggage carousel will I use at Suvarnabhumi?",
+      "AOT says carousels 1 to 4 are for domestic flights and 5 to 23 for international flights, all on the second floor of the main terminal. Your exact carousel is shown on the screens for your flight after passport control, and it changes by flight."
+     ],
+     [
+      "Can I use the automatic passport gates?",
+      "TAT lists 33 countries and territories as eligible as of 21 December 2026, provided you enter visa-exempt, submit the arrival card, and have registered biometrics on the current passport. First-time visitors, new passports and visa entries use staffed counters. Time Out reported a phased rollout, so follow the signs and the officers."
+     ],
+     [
+      "How long does it take from landing to the exit?",
+      "No official source gives a figure. Secondary guides mention ten to fifteen minutes of walking from some gates, passport control that ranges from about half an hour to nearly two hours on bad days, and a few minutes to the carousels. Plan for a wide window and tell anyone meeting you."
+     ],
+     [
+      "Where is the official taxi queue?",
+      "It is on level 1 of the main terminal, on the inner kerb between doors 4 and 7, where you take a queue ticket from the counter or machines. Keep the slip, as Wikivoyage advises, in case of a dispute. The service operates around the clock according to AOT's page."
+     ],
+     [
+      "Does the Airport Rail Link run all night?",
+      "No. Sources describe service from early morning to around midnight, and AOT's page repeats that. Only the all-stops City Line runs, since the Express was suspended in September 2014. Check the operator for the current timetable."
+     ],
+     [
+      "Where do I meet someone arriving at Suvarnabhumi?",
+      "Secondary guides advise meeting in the public arrivals hall on level 2, not near the immigration counters. Because the hall is long and its doors are numbered, agree a door number or a named counter beforehand, plus a phone number that will work after landing."
+     ],
+     [
+      "What should I do if my bag does not arrive?",
+      "Report it to the airline's baggage service before leaving the airport, ask for a Property Irregularity Report and a file reference, and give your address and phone number. AOT says missing or unclaimed bags are the airline's responsibility, with desks near carousels 5, 6 and 22."
+     ],
+     [
+      "Which customs channel should I use?",
+      "Use the green channel if you have nothing to declare and the red channel if you have goods to declare. AOT lists allowances of 200 cigarettes or 250 grams of tobacco and up to one litre of alcohol. Excess goes in the Customs box. Customs can be reached on 1164."
+     ],
+     [
+      "Can I bring fruit or plants into Thailand?",
+      "AOT says fresh fruit from any country is prohibited, as are seeds, cuttings and soil. Some other plant products need a declaration and a phytosanitary certificate. Items that are not allowed are confiscated and destroyed, and penalties can apply."
+     ],
+     [
+      "Is there airport Wi-Fi and a SIM counter in the arrivals area?",
+      "AOT's SAWASDEE app page says airport Wi-Fi is available for up to three hours through the app. Secondary guides report that AIS, True and dtac sell tourist SIMs and eSIMs in the arrivals hall and basement. Counter positions are not on AOT's pages, so follow the signs."
+     ],
+     [
+      "Do domestic passengers go through passport control and customs?",
+      "No. Domestic arrivals skip passport control, quarantine and customs, collect bags at carousels 1 to 4 and enter the same level 2 arrivals hall. The kerb, rail station and limousine counters are shared with international passengers."
+     ],
+     [
+      "Do transit passengers need the arrival card?",
+      "Not if they stay airside without passing through immigration, according to the official FAQ. If you leave the airport you need one. Follow the signs for Transfer, Transit or Connecting Flights, and allow the connection times AOT recommends."
+     ],
+     [
+      "How do I get from SAT-1 to the main terminal when arriving?",
+      "Guides describe the underground automated people mover from the SAT-1 station on level B2 to the main terminal, where immigration, baggage and customs take place. AOT says the ride is about three minutes door to door; the 2023 advisory told passengers to allow at least twenty minutes. A gate starting with S means SAT-1."
+     ],
+     [
+      "Can a Grab car pick me up anywhere in the terminal?",
+      "AOT says you can request a ride from anywhere in the airport but must use the designated pickup point, which is level 1, door 4, the outer kerb. The airport guide notes pickup points can change, so follow the signs and the pin in the app."
+     ],
+     [
+      "How far is Suvarnabhumi from central Bangkok and from Pattaya?",
+      "This site uses about 30 km and roughly 30 minutes by car to central Bangkok; Wikipedia says about 25 km. Pattaya is about 120 km and roughly 1.5 hours by car. These are approximate and depend on traffic and the destination."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Airports of Thailand — Suvarnabhumi Airport home page",
+      "url": "https://suvarnabhumi.airportthai.co.th/",
+      "note": "Site structure, flight status, contact channels, SAT-1 link; opened 25 December 2026"
+     },
+     {
+      "name": "Airports of Thailand — corporate home page",
+      "url": "https://www.airportthai.co.th/en/",
+      "note": "Notice of 23 December 2026 on extra travel time during the festive season (headline only)"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Arrival Procedure (Main Terminal)",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Arrival_MTB",
+      "note": "Order of arrival steps, passport control lanes, quarantine checkpoints, carousels 1-4 and 5-23, customs channels"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Ways to transport",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK",
+      "note": "Pickup levels and doors for taxis, Grab, limousine, buses, coaches, vans, shuttles, rail link"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Public Taxi",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/transportation/detail/304",
+      "note": "Queue ticket location, short and normal distance types, complaint contacts"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Grab pick-up and drop-off points",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/transportation/detail/927",
+      "note": "Level 1, door 4, designated pickup rule"
+     },
+     {
+      "name": "AOT Suvarnabhumi — AOT Limousine",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/transportation/detail/253",
+      "note": "Level 2 counter locations and partner status"
+     },
+     {
+      "name": "AOT Suvarnabhumi — SAWASDEE by AOT app",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/transportation/detail/1295",
+      "note": "App features: flight board, map, Wi-Fi access"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Public bus services (older page)",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/way-to-airport/detail/754",
+      "note": "Older bus numbering that conflicts with the newer guide; dated January 2022 on the page"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Shuttle bus services around the airport",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/way-to-airport/detail/shuttle_bus_services_around_Suvarnabhumi_airport",
+      "note": "Internal shuttle lines and the Public Transportation Center hub"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Midfield Satellite 1 (SAT-1)",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/way-to-airport/detail/suvarnabhumi_airport_SAT-1",
+      "note": "Gates, levels, train, facilities, contact numbers"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Departure Procedures (MTB to SAT-1)",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Dep_Sat1toMTB",
+      "note": "Train boarding point near the Churning of the Milk Ocean sculpture; S101-S128 sign"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Connection time guidance",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/transportation/detail/1288",
+      "note": "Minimum connection time guidance and extra time for assistance"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Connecting Flight Procedures (SAT-1)",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/ConnectingFlightProceduresinsideSAT-1",
+      "note": "Seen in search results only; the page returned an error when opened"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Facilities for Persons with Disabilities and Elderly Passengers",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Facilities_for_Disabilities_Elderly",
+      "note": "Building accessibility features and dedicated immigration channels"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Wheelchair Service",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1294",
+      "note": "Lending point at level 4, door 2; limits of the service"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Guidelines for Airport Passengers",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Guidelines_for_Airport_Passengers_BKK",
+      "note": "Customs channels, allowances, red channel outcomes, contacts"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Prohibited Plant for Import",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/ProhibitedPlantforImport",
+      "note": "Plant quarantine rules"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Plant Quarantine service",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1072",
+      "note": "Prohibited and permitted plant items, contacts"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Lost and Found",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/321",
+      "note": "Lost and found locations, online form, airline responsibility for bags"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Medical Clinic",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/235",
+      "note": "Clinic on level 1"
+     },
+     {
+      "name": "AOT Suvarnabhumi — Muslim Prayer Room",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/264",
+      "note": "Prayer room locations including concourses C and E"
+     },
+     {
+      "name": "Immigration Bureau — Thailand Digital Arrival Card FAQ",
+      "url": "https://tdac.immigration.go.th/manual/en/faq.html",
+      "note": "Who must submit, timing, group limit, corrections, transit exemption"
+     },
+     {
+      "name": "Tourism Authority of Thailand — Automated Border Control at three airports",
+      "url": "https://www.tatnews.org/2026/12/thailands-automated-border-control-available-at-three-international-airports-for-eligible-travellers-from-33-countries-and-territories/",
+      "note": "Eligibility conditions and 33-country list, 21 December 2026"
+     },
+     {
+      "name": "Time Out Bangkok — Suvarnabhumi auto gates expand to 33 nationalities",
+      "url": "https://www.timeout.com/bangkok/news/suvarnabhumi-airport-auto-gates-expand-to-33-nationalities-092226",
+      "note": "September 2026 report; phased rollout; excluded passports"
+     },
+     {
+      "name": "Nation Thailand — SAT-1 passenger advisory",
+      "url": "https://nationthailand.com/thailand/general/40031475",
+      "note": "2023 advice on time to allow, train interval, S101-S128 gates"
+     },
+     {
+      "name": "Nation Thailand — Thai Airways baggage delays at Suvarnabhumi",
+      "url": "https://www.nationthailand.com/news/general/40071553",
+      "note": "September 2026 baggage delay causes and advice"
+     },
+     {
+      "name": "Thai government portal — Entering Thailand by air: baggage rules",
+      "url": "https://www.thailand.go.th/event-detail/002_016",
+      "note": "Green and red channels, allowances"
+     },
+     {
+      "name": "Thai government portal — Airport Rail Link from Suvarnabhumi",
+      "url": "https://www.thailand.go.th/event-detail/001_01_107-2",
+      "note": "Stations, connections, City Line only"
+     },
+     {
+      "name": "Thai government portal — Passengers bringing pets into Thailand",
+      "url": "https://thailand.go.th/event-detail/001_01_164",
+      "note": "Pet import steps; page last updated 2023"
+     },
+     {
+      "name": "Thai government portal — Bringing currency into or out of the Kingdom",
+      "url": "https://thailand.go.th/issue-focus-detail/009-010",
+      "note": "Existence of a declaration rule; page updated 2023; figures not quoted here"
+     },
+     {
+      "name": "Wikipedia — Suvarnabhumi Airport",
+      "url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+      "note": "History, terminal size, SAT-1, hotel, distance, passenger numbers"
+     },
+     {
+      "name": "Wikipedia — Airport Rail Link (Bangkok)",
+      "url": "https://en.wikipedia.org/wiki/Airport_Rail_Link_(Bangkok)",
+      "note": "Route, journey time, headways, Express suspension, operator change"
+     },
+     {
+      "name": "Wikipedia — Suvarnabhumi Airport Automated People Mover",
+      "url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport_Automated_People_Mover",
+      "note": "Interval, ride time, capacity, operation"
+     },
+     {
+      "name": "Wikivoyage — Bangkok",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok",
+      "note": "Taxi slip, touts, immigration waits, S1 bus, rail link notes (community text)"
+     },
+     {
+      "name": "Thailand Insider Guide — Suvarnabhumi Airport (BKK)",
+      "url": "https://thailandinsiderguide.com/en/getting-around/transportation/suvarnabhumi-airport-bkk/",
+      "note": "Secondary guide on walking time, lanes, levels, transport"
+     },
+     {
+      "name": "The Traveler — Suvarnabhumi terminal layout explained",
+      "url": "https://www.thetraveler.org/bangkok-suvarnabhumi-airport-terminals-layout-explained/",
+      "note": "Secondary guide on levels, concourses, arrivals flow"
+     },
+     {
+      "name": "Chiang Rai Times — Getting around Suvarnabhumi main terminal",
+      "url": "https://www.chiangraitimes.com/destinations/getting-around-suvarnabhumi-airports-main-terminal/",
+      "note": "Secondary guide on H-shaped layout, doors, meeting points (outdated hotel name)"
+     },
+     {
+      "name": "Bangkok Travel Ideas — Lost baggage",
+      "url": "https://bangkok-travel-ideas.com/lost-baggage.html",
+      "note": "Secondary guide to the lost baggage procedure and office location"
+     },
+     {
+      "name": "Khaosod English — Suvarnabhumi explains flight delays, baggage backlog amid floods",
+      "url": "https://www.khaosodenglish.com/featured/2026/09/27/suvarnabhumi-explains-flight-delays-baggage-backlog-amid-floods/",
+      "note": "Seen in search results only; September 2026 backlog"
+     },
+     {
+      "name": "Trip.com — Thailand SIM card guide",
+      "url": "https://www.trip.com/guide/phone/thailand-sim-card.html",
+      "note": "Seen in search results only; SIM and eSIM availability reports are from secondary guides like this"
+     }
+    ]
+   }
+  }
+ ]
+}

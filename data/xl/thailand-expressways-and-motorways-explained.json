@@ -1,0 +1,1486 @@
+{
+ "posts": [
+  {
+   "slug": "thailand-expressways-and-motorways-explained",
+   "en": {
+    "title": "Thailand's expressways and motorways: route numbers, toll lanes, speed limits and the roads out of Bangkok",
+    "metaTitle": "Thailand expressways and motorways near Bangkok explained",
+    "meta": "How Bangkok's expressways and Thailand's M-numbered motorways fit together: route numbers, toll lanes, M-Flow, speed limits, rules and roads to Pattaya.",
+    "lead": "Around Bangkok two separate systems meet: elevated city expressways run by the Expressway Authority of Thailand (EXAT) and its concession partners, and intercity motorways with M numbers run by the Department of Highways (DOH). The motorways that matter most are M7 to Pattaya and Map Ta Phut (149.3 km), M9, the outer ring (169 km by one source, 181 km by another), and M81 to Kanchanaburi (about 96 km). Toll collection is moving from tickets and cash booths toward plate-reading cameras, so the lane you pick matters more than the road you pick. Breakdown help is 1543 on EXAT roads, 1586 for the DOH and 1193 for the Highway Police; motorcycles, tuk-tuks and bicycles are not allowed on either kind of road.",
+    "facts": [
+     [
+      "Who runs what",
+      "EXAT runs Bangkok's expressways (some with BEM as partner); the DOH runs the M-numbered intercity motorways"
+     ],
+     [
+      "Motorways near Bangkok",
+      "M7 Bangkok to Map Ta Phut, M9 outer ring, M81 Bang Yai to Kanchanaburi, M6 Bang Pa-in toward Korat, M82 along Rama II (trial sections)"
+     ],
+     [
+      "Help numbers",
+      "1543 EXAT, 1586 DOH, 1193 Highway Police, 1669 medical emergencies"
+     ],
+     [
+      "Not allowed",
+      "Motorcycles, tuk-tuks and bicycles on expressways and motorways"
+     ],
+     [
+      "Rules checked",
+      "25 December 2026; toll systems, speed limits and openings change often, so check the named official pages"
+     ]
+    ],
+    "takeaways": [
+     "Expressway and motorway are different systems with different operators, different electronic tags and different hotlines.",
+     "Route numbers carry meaning: the first digit shows the region, and the M prefix marks DOH intercity motorways.",
+     "Toll lanes differ by colour and position, and M-Flow lanes use cameras with no barrier, so an unregistered car can still be billed afterwards.",
+     "Sources disagree on speed limits for elevated expressways (100 or 110 km/h), M-Flow payment windows (2 or 7 days) and several road lengths, so posted signs and official pages override any guide.",
+     "Congestion forms at known spots: Burapha Withi beyond the toll plaza, M7 toward Pattaya on holiday Fridays, Rangsit after 7 am on the way north, and the Rama II corridor toward Hua Hin.",
+     "Navigation apps lag behind new motorway exits, so a closed ramp can still appear as open on the screen."
+    ],
+    "sections": [
+     {
+      "h": "What is the difference between a highway, an expressway and a motorway in Thailand?",
+      "p": [
+       "Thai law sorts roads by who owns and maintains them. Wikipedia's summary of the Highways Act of 1992 (revised 2006) lists five types: national highways and special highways kept by the Department of Highways, rural highways kept by the Department of Rural Roads, local highways kept by local authorities, and concession highways governed by a government concession. The network is stated as more than 70,000 km. Wikivoyage describes the special highways as the motorways built for high-speed traffic.",
+       "An expressway in everyday Bangkok speech means something narrower: the mostly elevated toll roads of the Expressway Authority of Thailand, a state enterprise under the Ministry of Transport founded in 1972. Wikipedia says the first expressway opened in 1981 and that the system totalled 207.9 km in 2015 data. The same page says seven expressways and four links, then lists nine entries, so the count of routes depends on how links are grouped. EXAT does not run the intercity motorways.",
+       "The split matters on the road because each operator brought its own electronic tag, its own hotline and its own rules. The tag of EXAT is called Easy Pass, the DOH tag is M-Pass, and the camera system on motorways is M-Flow. Operators also differ inside the city: Bangkok Expressway and Metro (BEM) works parts of the Chaloem Maha Nakhon, Si Rat and Udon Ratthaya routes, and a separate company, Don Mueang Tollway Public Company, operates the airport tollway under a concession that Wikipedia says runs to 11 September 2034."
+      ],
+      "table": {
+       "head": [
+        "Type",
+        "Authority",
+        "Typical examples near Bangkok",
+        "What a rider notices"
+       ],
+       "rows": [
+        [
+         "City expressway",
+         "EXAT, partly with BEM",
+         "Chaloem Maha Nakhon, Si Rat, Chalong Rat, Burapha Withi",
+         "Elevated, ramps named after streets, Easy Pass lanes, 1543 hotline"
+        ],
+        [
+         "Intercity motorway",
+         "Department of Highways, sometimes with a concessionaire",
+         "M7, M9, M81, M6, M82",
+         "Ground level or elevated, M-Pass and M-Flow, 1586 hotline"
+        ],
+        [
+         "Airport tollway",
+         "Don Mueang Tollway Public Company under a DOH concession",
+         "Uttaraphimuk elevated tollway to Don Mueang",
+         "Own booths, links to Chaloem Maha Nakhon and Si Rat"
+        ],
+        [
+         "National highway",
+         "Department of Highways",
+         "Highway 1 Phahonyothin, 3 Sukhumvit, 4 Phetkasem, 34 Bang Na-Trat",
+         "Signalised crossings, local traffic, no tag needed"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How are Thai route numbers built, and where do Highways 1, 2, 3, 4 and 7 go?",
+      "p": [
+       "Thai highway numbers carry information. A one-digit number is a trunk road from the capital, two digits mark a principal regional road, three digits a secondary regional road, and four digits a road inside one province that links the provincial capital to its districts. The first digit gives the region: 1 for the north, 2 for the northeast, 3 for the centre and east including the upper south, 4 for the south. Wikipedia and Wikivoyage give the same scheme.",
+       "The four trunk roads have Thai street names that appear on every sign: Highway 1 is Phahonyothin Road, Highway 2 is Mittraphap Road, Highway 3 is Sukhumvit Road and Highway 4 is Phetkasem Road. Wikipedia gives Highway 1 as 994.749 km from Bangkok to Mae Sai, Highway 2 as 495.409 km from Saraburi to Nong Khai, and Highway 3 as 426.931 km from Bangkok to Ban Hat Lek. Wikivoyage points out that Highway 2 starts at Saraburi and does not enter Bangkok, so a driver reaches it from Bangkok by way of Highway 1, even though Wikipedia lists it among the four roads that radiate from the capital.",
+       "Motorway numbers sit on top of this system. The M prefix comes from the motorway master plan that a Cabinet resolution launched in 1997. Several roads once carried motorway numbers and were later downgraded: Wikipedia lists Route 35 (Dao Khanong to Wang Manao, now Highway 35 Rama II) downgraded on 31 October 2013, and Route 338 downgraded on 20 September 2013. Older printed maps may therefore show M numbers that no longer apply."
+      ],
+      "table": {
+       "head": [
+        "Number",
+        "Name on signs",
+        "Direction from Bangkok",
+        "What one source adds"
+       ],
+       "rows": [
+        [
+         "Highway 1",
+         "Phahonyothin Road",
+         "North toward Ayutthaya and beyond to Mae Sai",
+         "994.749 km; shares Asian Highway labels AH1, AH2 and AH13 (Wikipedia)"
+        ],
+        [
+         "Highway 2",
+         "Mittraphap Road",
+         "Starts at Saraburi, reached from Highway 1",
+         "495.409 km to Nong Khai; serves Pak Chong and Khao Yai"
+        ],
+        [
+         "Highway 3",
+         "Sukhumvit Road",
+         "East toward Chonburi, Rayong and Trat",
+         "426.931 km to Ban Hat Lek; Wikivoyage ends it at Trat"
+        ],
+        [
+         "Highway 4",
+         "Phetkasem Road",
+         "Southwest toward Phetchaburi and Hua Hin, then the south",
+         "Wikivoyage: Bangkok to Sadao via Hat Yai; Wikipedia gives no length"
+        ],
+        [
+         "Highway 34",
+         "Bang Na-Trat / Debaratna Road",
+         "East from Bang Na",
+         "Burapha Withi Expressway runs above it"
+        ],
+        [
+         "Highway 35",
+         "Rama II Road",
+         "Southwest, Chom Thong to Pak Tho",
+         "84.041 km (Wikipedia); the route toward Hua Hin"
+        ],
+        [
+         "M7",
+         "Bangkok-Ban Chang Motorway",
+         "East to Chonburi, Pattaya, Map Ta Phut",
+         "149.3 km; absorbed the former Highway 36 section between Chonburi and Pattaya"
+        ],
+        [
+         "M9",
+         "Kanchanaphisek Road, outer ring",
+         "Circles the city",
+         "Replaced sections of Highway 37 and Highway 340"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which motorways carry an M number, and in what state is each one?",
+      "p": [
+       "Wikipedia's page on the Thai motorway network works from the master plan: Motorway 5 north from Din Daeng, 6 to the northeast, 7 to the east, 8 to the south, 9 the second ring, 81 to the west and 82 along the Rama II corridor, plus planned numbers such as 71, 72 and 91. Many entries are still plans. Only a handful matter for a trip from Bangkok today, and the more specific pages give a clearer picture than the network table, which dates from a 2015 list.",
+       "The sources do not always agree on lengths, which is normal for roads that were extended in stages and measured from different junctions. The table sets them side by side. For planning, treat any length as approximate and measure from the junction where you actually join the road, not from central Bangkok. Openings and trial arrangements are time-sensitive: the status above was read on 25 December 2026, and the Department of Highways site (doh.go.th) is the page to check before you travel."
+      ],
+      "table": {
+       "head": [
+        "Motorway",
+        "Route",
+        "Length as given",
+        "Status as given (page date)"
+       ],
+       "rows": [
+        [
+         "M5",
+         "Din Daeng north through Rangsit toward Bang Pa-in",
+         "Network page lists 7.3 km operational; controlled-access page lists Rangsit-Bang Pa-in, 22 km, as an approved project",
+         "Mostly planned; the Don Mueang Tollway is described as a future part of it"
+        ],
+        [
+         "M6",
+         "Bang Pa-in to Nakhon Ratchasima (Korat)",
+         "196 km for the Bang Pa-in to Korat section",
+         "Pak Chong to Korat section on extended trial use since June 2024; full opening pushed back to at least 2026 (Wikipedia)"
+        ],
+        [
+         "M7",
+         "Bangkok to Pattaya and Map Ta Phut",
+         "149.3 km in total; about 125.9 km from Bangkok to Pattaya",
+         "Operating; Pattaya to Map Ta Phut extension (32 km) opened in 2020 and later carried tolls"
+        ],
+        [
+         "M9",
+         "Outer ring, Bang Pa-in to Bang Khun Thian and Bang Phli",
+         "169 km (M9 page) or 181 km (network page)",
+         "Operating; the west side has no toll collection per the controlled-access page"
+        ],
+        [
+         "M81",
+         "Bang Yai to Kanchanaburi",
+         "About 96 km (Thai government page); 96.41 km elsewhere",
+         "Tolls began 16 January 2026 after a trial that started 31 October 2025"
+        ],
+        [
+         "M82",
+         "Bang Khun Thian toward Ban Phaeo along Rama II",
+         "74 km or 78 km planned in total; 24.6 km for the Bang Khun Thian-Ban Phaeo piece",
+         "Bang Khun Thian-Ekkachai opened as a trial on 22 October 2025, Ekkachai-Ban Phaeo on 28 August 2026; further section under study"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How is the Bangkok expressway network laid out, from Chaloem Maha Nakhon to Chalong Rat?",
+      "p": [
+       "Think of the network as a cross with a ring. The first expressway, Chaloem Maha Nakhon, forms the cross in the middle of the city; the Si Rat corridor runs north to south through the dense centre; Chalong Rat and Udon Ratthaya reach the northern suburbs; Burapha Withi leaves for Chonburi; and the Kanchanaphisek expressway section and M9 close the ring around the outside. Names are Thai, but every ramp is also signed with the road or district it serves.",
+       "The table gives one line per route with the lengths the Wikipedia pages show. Pages for the same road sometimes differ by a kilometre or two, and where that happens both figures appear in the notes below the table."
+      ],
+      "table": {
+       "head": [
+        "Expressway",
+        "Termini as given",
+        "Length",
+        "Operator as given"
+       ],
+       "rows": [
+        [
+         "Chaloem Maha Nakhon (first stage)",
+         "Din Daeng, Tha Ruea junction, Bang Na and Dao Khanong",
+         "27.1 km in three legs",
+         "EXAT, with BEM sharing revenue 60:40 per one page"
+        ],
+        [
+         "Si Rat (second stage)",
+         "Bang Khlo to Chaeng Watthana, with a branch Phaya Thai to Srinagarindra",
+         "38.4 km",
+         "BEM maintains it"
+        ],
+        [
+         "Chalong Rat",
+         "At Narong junction to Ram Inthra, then to the outer ring road",
+         "27.1 or 28.2 km",
+         "EXAT"
+        ],
+        [
+         "Burapha Withi (Bang Na-Chonburi)",
+         "Bang Na interchange to Chonburi",
+         "About 55 km",
+         "EXAT"
+        ],
+        [
+         "S1",
+         "Bang Na to At Narong",
+         "4.1 km",
+         "EXAT"
+        ],
+        [
+         "Udon Ratthaya",
+         "Chaeng Watthana to Chiang Rak, then to Kanchanaphisek at Bang Pa In",
+         "22.0 km plus 10.0 km",
+         "BEM"
+        ],
+        [
+         "Prachim Ratthaya",
+         "Si Rat interchange to Chim Phli",
+         "16.7 km",
+         "Not stated; opened 22 August 2016"
+        ],
+        [
+         "Kanchanaphisek Expressway (south)",
+         "Wat Salut to Bang Kru",
+         "22.1 km",
+         "EXAT; part of the M9 ring"
+        ],
+        [
+         "Don Mueang Tollway",
+         "Din Daeng toward Don Mueang airport and Rangsit",
+         "28.1 km (infobox) or 21.9 km (text)",
+         "Don Mueang Tollway Public Company; owner is the DOH"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Where are the junction hubs that join the expressways to each other?",
+        "p": [
+         "Wikipedia's list of shared interchanges works as a map of where to change roads. Din Daeng joins Chaloem Maha Nakhon with the Don Mueang Tollway and Si Rat. Tha Ruea is the hub of the three legs of Chaloem Maha Nakhon. Bang Na joins Chaloem Maha Nakhon, Burapha Withi and the S1. At Narong joins Chalong Rat, S1 and Chaloem Maha Nakhon. Asok and Pracha Chuen are junctions inside Si Rat itself. Srinagarindra joins Si Rat Section D with Motorway 7, which is the junction that matters for Suvarnabhumi, Chonburi and Pattaya.",
+         "Chaeng Watthana links Si Rat to Udon Ratthaya in the north, Bang Khlo links Si Rat Section B to the Rama III side, and Wat Salut and Bang Kru tie the Kanchanaphisek Expressway to Motorway 9. Ramkhamhaeng junction on Chalong Rat has an eastbound link to Si Rat toward Suvarnabhumi, according to the Chalong Rat page. The Si Rat page adds that the Srinagarindra branch is the link to M7."
+        ]
+       },
+       {
+        "h": "What is still being built, and what do the sources disagree on?",
+        "p": [
+         "Several links are in construction or planning. The Rama III-Dao Khanong-Western Bangkok Outer Ring Road expressway (18.7 km, from Bang Khlo to Bang Khun Thian) is listed with a year of 2025 but an unclear status. Chalong Rat Section 3 (16.2 km) has an expected opening in 2027, a Si Rat-Sukhontasawat underground link (10.32 km) is under construction, and a Burapha Withi extension of 4.5 km is in planning. A Srinagarindra to Suvarnabhumi elevated road of 18.5 km is listed as an approved project, not a road you can drive.",
+         "Opening dates also differ by page. Burapha Withi's own article gives 7 February 2000 for full opening after bridge completion in January 2000, while the controlled-access list gives 9 April 1998 for the first section, so the two may describe different stages. Si Rat Section D is dated 2 December 1998 on one page and 1 April 2000 on another. None of this changes how you drive, but it explains why two guides can contradict each other about a road's age and length."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which roads and expressways lead to Suvarnabhumi and to Don Mueang?",
+      "p": [
+       "The two airports sit on opposite sides of the city and are reached by different roads. Suvarnabhumi is in Samut Prakan on the eastern side, and the Thai government's airport page lists approach roads by compass direction: from the north the Bangkok-Chonburi elevated road, from the northeast Rom Klao or King Kaeo roads, from the east On Nut Road, from the west King Kaew Road, and from the south Bang Na-Trat Road and the Burapha Withi tollway. Wikipedia adds that Motorway 7 links the airport to Bangkok and the eastern seaboard.",
+       "Inside the expressway network, three links lead east. The Si Rat branch between Phaya Thai and Srinagarindra ends at M7, which is the road toward Suvarnabhumi and Chonburi. The Chalong Rat page says its Ramkhamhaeng junction has an eastbound link to Si Rat toward the airport. Burapha Withi has its own Suvarnabhumi interchange and a junction at Wat Salut with the outer ring road. A planned elevated road of 18.5 km from Srinagarindra to the airport is listed as approved, not built, so it should not be assumed on a map.",
+       "Don Mueang is in the north, and its official ground-transport page names two car routes: the Uttaraphimuk elevated road, which is the Don Mueang Tollway, joining the Si Rat and Chaloem Maha Nakhon expressways, and Phahonyothin Road without tolls. Wikipedia gives the airport address as 222 Vibhavadi Rangsit Road and describes the tollway and Vibhavadi Rangsit as two routes running one above the other. The tollway starts at the Din Daeng end of Chaloem Maha Nakhon and a 1998 extension along Vibhavadi Rangsit (Route 31) to Phahonyothin added 7.34 km."
+      ],
+      "table": {
+       "head": [
+        "Question",
+        "Suvarnabhumi",
+        "Don Mueang"
+       ],
+       "rows": [
+        [
+         "Side of the city",
+         "East, Samut Prakan",
+         "North, along Vibhavadi Rangsit"
+        ],
+        [
+         "Elevated road that serves it",
+         "Burapha Withi (own interchange); Si Rat branch to M7",
+         "Don Mueang Tollway from Din Daeng"
+        ],
+        [
+         "Ground-level road",
+         "Bang Na-Trat, On Nut, Rom Klao, King Kaeo",
+         "Vibhavadi Rangsit, Phahonyothin"
+        ],
+        [
+         "Distance from the centre, as given",
+         "About 25 km (Wikipedia); about 39 km (Wikivoyage)",
+         "Not stated on the pages reviewed for this guide"
+        ],
+        [
+         "Taxi time to the city, as given",
+         "About 45 to 60 minutes (Wikivoyage)",
+         "Not stated on the pages reviewed for this guide"
+        ],
+        [
+         "Link between the two airports",
+         "Shuttle on the expressway, about one hour (Wikivoyage)",
+         "Same shuttle"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why do two sources give such different distances to Suvarnabhumi?",
+        "p": [
+         "Wikipedia says about 25 km east of the city centre and Wikivoyage says about 39 km. Neither names a starting point. A straight-line figure from the Bangkok core and a driven figure from Silom or Sukhumvit can differ by this much, so the useful number is the time in traffic that Wikivoyage reports and not either distance. Which expressway a car takes also changes the driven distance, because the elevated roads cut corners that surface roads cannot.",
+         "A practical point from Wikivoyage: taxi drivers may ask whether to use the tollway, and the guide suggests saying yes except after midnight, when traffic is thin and the expressway saves little time. The airport-to-hotel details, terminal levels and queues belong to the guide on Suvarnabhumi versus Don Mueang and to the guide on late-night arrivals, so they are not repeated here."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do expressway entrances, exits and ramps work, and what happens if you miss one?",
+      "p": [
+       "Most Bangkok expressways are elevated, so a junction is a ramp structure with a name taken from a street or district: Sukhumvit 62, Phetchaburi, Phloen Chit, Phra Ram 4 and Sathu Pradit appear on Chaloem Maha Nakhon, and Ramkhamhaeng, Pracha Uthit and Lat Phrao on Chalong Rat. Wikipedia's route table for Burapha Withi lists entry plazas at Bang Na (km 6), the Bang Pakong River and Chonburi. The page also says the elevated structure widens to twelve lanes where the two plazas are.",
+       "Distances between exits grow once the road leaves the city. M81 has eight interchanges over about 96 km, which averages in the order of a dozen kilometres per gap, and the page lists them: Bang Yai (Highways 9 and 302), Nakhon Chaisri (Highway 3323), the Nakhon Chaisri junction with Motorway 91, East Nakhon Pathom (3036), West Nakhon Pathom (321), Tha Maka (3394), Tha Muang (3081) and Kanchanaburi (Highway 324). A missed turn on such a road means driving to the next interchange, because there are no U-turns. The calculation is arithmetic, not an official figure.",
+       "The Google Maps incident of October 2025 shows why. A driver was routed onto M81 when trying to reach a shopping centre in Bangkok and was told to make a U-turn that the motorway does not allow. Other motorists said an exit near that mall had been closed since 30 September, but the app still showed it open. The DOH asked Google to update every M81 gateway and exit and said it would add M81 lane markings and guide signs at junctions such as the Bang Yai gate on Rattanathibet Road."
+      ],
+      "list": [
+       "Kilometre markers use a plus format: 49+300 means 49.3 km, as in the DOH's M-Flow service points (Bang Pakong service area on M7) and the 93+500 marker for the Sriracha rest village.",
+       "Orange SOS phones stand about every 1 to 2 km on M7 and M9 and reach the highway control centre when a mobile signal is missing (Motorist, 30 July 2025).",
+       "Ramps can close while an expressway works on a new link: the inbound Dao Khanong entrance, damaged in the March 2025 collapse, reopened on 20 March 2025 with staff directing traffic to designated lanes.",
+       "On M82 the Maha Chai 2 and Ban Phaeo entries were open in the trial, while Samut Sakhon 1 and 2 stayed closed for construction, with completion expected at the end of 2026. Check before you travel on the DOH page for M82."
+      ]
+     },
+     {
+      "h": "Which toll lane is which: cash, Easy Pass, M-Pass, M-Flow and the plate-reading cash lanes on M7?",
+      "p": [
+       "Toll plazas mix several lane types, and sources describe them differently. The Thaiger guide of November 2025 says cash lanes are usually on the left, Easy Pass and M-Pass lanes are in the middle or on the right, and M-Flow lanes are the far-right lanes. Thailandguru says Easy Pass lanes have big blue signs with white letters, blue stripes on the road before the booth and a yellow light at night, and that they cannot take cash. A 2026 toll guide mentions green M-Pass signs, so colours are a hint and the overhead sign is the rule.",
+       "M7 changed the picture in March 2026. Thairath reports that the DOH began using automatic plate recognition in cash lanes on 3 March 2026, with signs reading no ticket issuance, so drivers no longer stop for a ticket at entry and pay once at the exit booth, with all booths due to follow by mid-March 2026. That sentence is what the article says; whether every booth is converted today, and whether any lanes still issue tickets, is not confirmed by a page reviewed for this guide. Check the DOH motorway page before you travel."
+      ],
+      "table": {
+       "head": [
+        "Lane or system",
+        "Operator",
+        "How it works",
+        "Where the sources place it"
+       ],
+       "rows": [
+        [
+         "Cash lane",
+         "Any plaza",
+         "Staffed booth; driver slows and pays by hand",
+         "Usually the left side (Thaiger)"
+        ],
+        [
+         "Easy Pass",
+         "EXAT",
+         "Tag on the windscreen read at a slowed lane with a barrier; cannot take cash",
+         "Blue signs and stripes (Thailandguru); middle or right (Thaiger)"
+        ],
+        [
+         "M-Pass",
+         "DOH",
+         "Same tag concept for the motorways; Thaiger says the two tags are now interchangeable and warns to use only one per car",
+         "Dedicated lanes; green signs mentioned by one guide"
+        ],
+        [
+         "M-Flow",
+         "DOH, also on EXAT's Chalong Rat gates",
+         "Cameras read the plate with no barrier; bill arrives afterwards",
+         "Far-right lanes (Thaiger)"
+        ],
+        [
+         "Plate-recognition cash lane",
+         "DOH, M7",
+         "Camera reads the plate on approach; one cash payment at exit",
+         "Cash lanes on M7 (Thairath, 4 March 2026)"
+        ],
+        [
+         "Top-up lane",
+         "EXAT",
+         "Hand a card and cash to an attendant to add credit; not an Easy Pass lane",
+         "Marked by a sign at some booths (Thailandguru)"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What does a passenger notice at a toll plaza, and what if the lane is wrong?",
+        "p": [
+         "In a car with a driver, the toll plaza is the driver's job, but the stops and reversals make sense once you know the lanes. Cash and top-up lanes involve a short stop and a window opening. Easy Pass and M-Pass lanes read the tag as the car rolls up, then the barrier lifts, and thailandguru advises leaving at least 5 m behind the car ahead. In M-Flow lanes the car does not stop at all, which is why a passenger may never see a toll taken.",
+         "If the car has no tag and enters a tag-only lane, the barrier stays down. The Thaiger advice is to switch on the hazard lights and reverse out slowly, and thailandguru adds that if a working tag is not detected, the driver should sound the horn so an attendant comes. Lanes crowd on weekdays and weekends from about 7:30 to 9:30 and 16:30 to 18:30 per Thaiger, a window close to the 7 to 9 and 16 to 19 range that another Thaiger guide gives for city rush hours.",
+         "Rental cars are a separate problem. Thaiger recommends cash lanes for rentals, because the car may lack a tag and M-Flow billing can create trouble with the rental company, and a 2026 toll guide says major rental firms generally do not include an M-Pass, so the traveller should confirm at pickup."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How does M-Flow work, and how does a foreign visitor settle a toll without a tag?",
+      "p": [
+       "M-Flow is a postpaid system: gateways with cameras and artificial intelligence read the number plate, and the toll is billed after the trip. The Nation's explainer of 15 February 2022 says it began that day at four gates on Motorway 9 (Thap Chang 1 and 2 and Thanyaburi 1 and 2), and that registration was open at mflowthai.com with monthly or per-use billing. EXAT planned to add it on Chalong Rat at the Sukhapiban 5-1, Sukhapiban 5-2 and Jatuchote plazas by July 2022 (Nation). M81 began tolling on 16 January 2026 with eight plazas, and the DOH said unregistered users have seven days to pay through the MFlowThai app, the LINE account @mflowthai, the website or 7-Eleven service counters.",
+       "Payment routes differ by source and by year. The 2022 Nation article lists the M-Flow site and app, a mobile-banking scan of the QR code on a mailed invoice, direct debit and credit card. A 2026 starter guide says you can look up your plate on the M-Flow site and pay by mobile payment, and that balances can take about a day to appear. Thaiger recommends that foreigners link a credit card to the M-Flow account for automatic payment, but no page reviewed for this guide explains how a foreign-plated or rental car is registered, or whether every foreign card is accepted."
+      ],
+      "table": {
+       "head": [
+        "Question",
+        "Nation, 19 February 2022",
+        "Thaiger, 26 November 2025",
+        "Pattaya Mail, 12 January 2026"
+       ],
+       "rows": [
+        [
+         "Window to pay if unregistered",
+         "Two days",
+         "Seven days",
+         "Seven days on M81"
+        ],
+        [
+         "Late payment",
+         "A DOH letter asks for a multiple of the toll; extra penalty after 12 days; licence renewal problems",
+         "Late payment can bring penalties",
+         "Not described"
+        ],
+        [
+         "Where to register or pay",
+         "mflowthai.com, LINE @mflowthai, QR invoice",
+         "M-Flow site or app",
+         "App, LINE @mflowthai, website, 7-Eleven counters"
+        ],
+        [
+         "Can Easy Pass or M-Pass pay?",
+         "M-Pass not yet; DOH developing it",
+         "No, unless upgraded to Easy Pass Plus",
+         "Upgraded Easy Pass or M-Pass accounts can be charged"
+        ],
+        [
+         "Speed through the gate",
+         "Up to 120 km/h",
+         "Not stated",
+         "Not stated"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why do the sources disagree about the payment window and the speed through M-Flow gates?",
+        "p": [
+         "The 2022 article describes the rules at launch, and the DOH changed them as the system grew. The 2025 and 2026 sources agree on seven days, so seven days is the working figure, but the DOH's own notice is the one to read. The reporting above was checked on 25 December 2026; check before you travel on mflowthai.com or with the DOH line 1586. Another toll guide puts the gate speed at up to 80 km/h, against the 120 km/h in the 2022 article, so the speed limit shown on the gantry decides.",
+         "Real-world confusion is documented too. On the first days at Thap Chang the M-Flow lane stayed empty while drivers queued in cash and tag lanes. The practical lesson is that the far-right lane looks open, but a car without a registered plate still gets billed, which is why the account or the payment step must exist before the car passes."
+        ]
+       },
+       {
+        "h": "Where are the M-Flow service points?",
+        "p": [
+         "Motorist Thailand (15 January 2025) lists service points on M9 at the Thanyaburi checkpoints (km 25+800 and 26+900) and the Thap Chang rest area (km 49+200) and checkpoint (km 49+035), and on M7 at the Bang Pakong service area (km 49+300) and the Pattaya control centre building (km 2+700 from the Map Prachan-Pattaya interchange). The article says the Lat Krabang building has no RFID. Contact routes are LINE @mflowthai and 1586, press 1. The article counts nine points but names eight, so confirm the list on the DOH page."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What are the speed limits on expressways and motorways, and why do the sources differ?",
+      "p": [
+       "Speed limits come from ministerial rules and can change by section. Wikipedia's table gives cars up to 2,200 kg 120 km/h on motorways, 110 km/h on expressways and 100 km/h on elevated expressways, with lower limits for buses, trucks, heavy cars and anything towing a trailer. Wikivoyage says ground-level expressways have 110 km/h for cars since 30 July 2022. The Nation reported on 11 March 2021 that divided highways with four or more lanes on straight stretches with no crossings allow up to 120 km/h for vehicles with fewer than 7 seats, up to 100 km/h for 7 to under 15 seats, and a minimum of 100 km/h in the right-most lane where signs show a range.",
+       "The seat-count rule affects 7-seat SUVs and MPVs, which fall into the 100 km/h class in that report, whereas Wikipedia sorts by weight. The two systems differ on a Fortuner or Innova, so the signs at the gantry decide. M7 is capped at 120 km/h and Wikipedia says speed cameras enforce it. On M82, Wikipedia reports trial guidance of 80 km/h for most vehicles and 65 km/h for trucks."
+      ],
+      "table": {
+       "head": [
+        "Road or class",
+        "Source and date",
+        "Cars",
+        "Trucks and buses"
+       ],
+       "rows": [
+        [
+         "Motorway in general",
+         "Wikipedia, Speed limits in Thailand",
+         "120 km/h up to 2,200 kg",
+         "100 km/h; 90 km/h if over 2,200 kg; 80 km/h with a trailer"
+        ],
+        [
+         "Expressway, ground level",
+         "Wikipedia; Wikivoyage (from 30 July 2022)",
+         "110 km/h",
+         "90 km/h (Wikipedia)"
+        ],
+        [
+         "Expressway, elevated",
+         "Wikipedia",
+         "100 km/h",
+         "80 km/h"
+        ],
+        [
+         "Divided 4+ lane highway, straight sections",
+         "Nation, 11 March 2021",
+         "120 km/h under 7 seats; 100 km/h for 7 to under 15 seats",
+         "90 km/h over 15 seats or 2,200 kg"
+        ],
+        [
+         "M81 after tolling began",
+         "Pattaya Mail, 12 January 2026",
+         "120 km/h",
+         "100 km/h for buses and trucks; 80 km/h for heavy trucks and trailers"
+        ],
+        [
+         "M81 during the trial",
+         "Nation, 2 May 2025",
+         "80 km/h, private four-wheelers only",
+         "Not stated"
+        ],
+        [
+         "M82 trial sections",
+         "Wikipedia, Motorway 82",
+         "80 km/h guidance",
+         "65 km/h guidance"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which vehicles are barred from expressways and motorways, and what does that mean for motorcycles and tuk-tuks?",
+      "p": [
+       "Motorcycles of every size are barred from expressways and motorways. Motorist Thailand (9 July 2024) cites the Land Traffic Act of 1979, Section 139, and the 1981 regulations on traffic in special lanes, and gives the reasons as speed differences, vulnerability in a crash and traffic management. It says the rule is strictly enforced although violations are frequent, and it mentions no exceptions. Wikipedia's speed table also lists motorcycles and motor rickshaws (tuk-tuks) as not allowed on motorways and expressways.",
+       "M81 has its own written ban. A directive signed by the Director of Special Highways under Section 54 of the Highways Act 1992 is dated 29 October 2025, was published in the Royal Gazette on 3 November and took effect on 31 October 2025, according to Thaiger. The Nation and Thaiger both list seven barred classes: bicycles, motorcycles, three-wheeled motor vehicles, tractors, road rollers, agricultural vehicles, and vehicles moved by people or animals such as carts. The Nation article is dated 2 November and still describes 31 October as upcoming, which is why the exact start date should be read from the Gazette notice.",
+       "For a visitor the practical meaning is simple. A motorcycle taxi or a tuk-tuk cannot take an expressway or motorway at all, so a trip on those roads is a car, taxi, van or bus trip. Ordinary taxis and cars can use them. Whether a given taxi uses the expressway is a decision made with the passenger, as Wikivoyage notes for airport rides."
+      ],
+      "table": {
+       "head": [
+        "Vehicle",
+        "Bangkok expressways",
+        "M7 and M9",
+        "M81"
+       ],
+       "rows": [
+        [
+         "Car, van, SUV",
+         "Allowed",
+         "Allowed",
+         "Allowed"
+        ],
+        [
+         "Motorcycle",
+         "Not allowed (Motorist, Wikipedia)",
+         "Not allowed (Motorist)",
+         "Named in the October 2025 directive"
+        ],
+        [
+         "Tuk-tuk (three-wheeler)",
+         "Not allowed (Wikipedia)",
+         "Not allowed (Wikipedia)",
+         "Named in the directive"
+        ],
+        [
+         "Bicycle",
+         "Not stated on the pages reviewed for this guide",
+         "Not stated",
+         "Named in the directive"
+        ],
+        [
+         "Tractor, road roller, farm vehicle",
+         "Not stated",
+         "Not stated",
+         "Named in the directive"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What do the sources say about trucks, lorries and time bans around Bangkok?",
+      "p": [
+       "Trucks follow lower speed limits than cars, so they are the slow end of any motorway: Wikipedia gives 100 km/h for trucks and buses without a trailer on motorways, 90 km/h for vehicles over 2,200 kg and 80 km/h with a trailer, and the Pattaya Mail report of 12 January 2026 gives the same bands for M81. M82 trial guidance is 65 km/h for trucks.",
+       "Time and route bans are mostly set by the police and the DOH for holidays, and a source that applies to one year may not apply to the next. The Nation reported on 5 April 2023 that vehicles with 10 wheels or more were barred on listed stretches on 12 to 14 and 16 to 18 April. The headline said six routes, the text listed seven, and operators could request permission from the provincial traffic police chief. In Bangkok itself, the Nation reported on 27 August 2019 that the Transport Minister was considering letting trucks and large vehicles run only from midnight to 4 am in congested areas. The article says trucks were already restricted in the morning and afternoon rush hours and does not say the plan took effect.",
+       "No source reviewed for this guide gives a current Bangkok table of truck time bans by wheel count, and the 2019 minister statement is a proposal. Assume trucks share elevated expressways and motorways in daytime, and check the Bangkok Metropolitan Police traffic division and the DOH for notices before holiday travel."
+      ],
+      "table": {
+       "head": [
+        "Restriction",
+        "Date of source",
+        "Scope",
+        "Status"
+       ],
+       "rows": [
+        [
+         "Ban on vehicles with 10 wheels or more",
+         "5 April 2023 (Nation)",
+         "Highway 1 at Saraburi (about 7 km) and Nakhon Sawan (about 15 km); Highway 2 from Kaeng Khoi (about 84 km); Highway 117; Highway 304 in Prachinburi (about 57 km); Highway 348; Highway 362",
+         "Songkran 2023 dates; check each year"
+        ],
+        [
+         "Midnight to 4 am curfew idea for trucks and large vehicles",
+         "27 August 2019 (Nation)",
+         "Congested city areas, no roads named",
+         "Proposal; no sign that it was implemented"
+        ],
+        [
+         "Request that truck operators avoid highways",
+         "3 September 2020 (Nation)",
+         "Highways in general during a long weekend",
+         "A request, not a ban"
+        ],
+        [
+         "Speed bands for trucks",
+         "12 January 2026 (Pattaya Mail)",
+         "M81",
+         "100 km/h trucks and buses; 80 km/h for heavy trucks and trailers"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Who do you call in a breakdown or crash on an expressway or motorway: 1543, 1586, 1193 and 1669?",
+      "p": [
+       "The numbers below were found on more than one page reviewed for this guide and checked on 25 December 2026; check them again on the EXAT and DOH sites before you travel. The Thai government's tourist-information page lists 191 for urgent police matters, 1669 for the National Institute of Emergency Medicine, 1193 for the Highway Police, 1197 as a traffic hotline, 1543 for EXAT and 1586 for the DOH hotline. Motorist Thailand (30 July 2025) adds 1146 for the Department of Rural Roads and 1584 for the Department of Land Transport and calls them active 24 hours. Thairath (16 March 2026) repeats 1543, 1586 and 1193 and adds the accident reporting centre numbers 1137 and 1644.",
+       "Which one to try first follows the road. On EXAT's Bangkok expressways the operator is 1543. On DOH motorways such as M7, M9 and M81 it is 1586, and the M-Flow service line is also 1586 with option 1. The 1193 Highway Police line is named for road incidents, and 1669 is for medical emergencies with injured people. The tourist-information page also lists 1155 for the Tourist Police but shows the same number against fire, so treat that line as a point to check, not as a fire number."
+      ],
+      "table": {
+       "head": [
+        "Number",
+        "Who answers",
+        "Found on"
+       ],
+       "rows": [
+        [
+         "1543",
+         "Expressway Authority of Thailand",
+         "Thailand.go.th tourist page, Motorist 30 July 2025, Thairath 16 March 2026"
+        ],
+        [
+         "1586",
+         "Department of Highways hotline; M-Flow centre",
+         "Same three, plus the DOH home page and Thaiger on Rama II"
+        ],
+        [
+         "1193",
+         "Highway Police",
+         "Thailand.go.th, Motorist, Thairath"
+        ],
+        [
+         "1669",
+         "Medical emergencies, National Institute of Emergency Medicine",
+         "Thailand.go.th tourist page"
+        ],
+        [
+         "191",
+         "Police, all urgent matters",
+         "Thailand.go.th tourist page"
+        ],
+        [
+         "1137 or 1644",
+         "Accident reporting centre (JS100) and FM91",
+         "Thairath; Thailand.go.th"
+        ],
+        [
+         "1146 / 1584",
+         "Department of Rural Roads / Department of Land Transport",
+         "Motorist 30 July 2025; Thailand.go.th"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What should a stalled car do on a tolled road?",
+        "p": [
+         "Thairath's advice of 16 March 2026 is to steer to the left shoulder as soon as possible, turn on the indicator and hazard lights, stay in the vehicle and call one of the hotlines. It warns against leaving the vehicle to look for fuel on foot because it is very dangerous. Officials can bring fuel or arrange a tow to a safe place.",
+         "Orange SOS phones along M7 and M9 about every 1 to 2 km connect to highway control centres when the mobile signal fails. The DOH to Travel app has an Emergency Call function listing nearby highway units, hospitals and police stations with numbers, an incident report function showing the ten latest incidents with colour-coded status, and a Smart Map that shows highway camera images; the thailand.go.th page does not state languages. The Highway Traffic app lists more than 100 highway cameras and Motorist notes that some features may not be shown in real time. Whether an English-speaking operator answers on each line is not stated by the pages reviewed for this guide."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Where are the rest areas and service centres on M7, M81 and the ring road?",
+      "p": [
+       "The stops with the most documentation are on M7. Wikipedia lists Lat Krabang Rest Stop, Bang Pakong Service Area, Nong Ri Rest Stop, Si Racha Service Center and Bang Lamung Service Area, and the M-Flow service-point list in Motorist places the Bang Pakong Highway Service Area at km 49+300. The Rest Village at the Sriracha Highway Service Centre sits at km 93 to 93+500 on the outbound side toward Pattaya. Pattaya Mail (30 November 2026) says its first phase is open with restaurants, a 24-hour PTT fuel station, convenience stores, air-conditioned toilets, parking for about 1,000 vehicles and 60 EV charging bays, with more than 200 shops and restaurants planned.",
+       "Dates and sizes disagree. The 21 September 2026 Pattaya Mail report says partial operation began on 3 April and full opening is planned for June 2027, with an area of 121 rai, while the 30 November report gives 113 rai. A report of 24 October 2026 gives September 2027 for the Sriracha toll plaza and service-centre opening, and the interchange at km 93 is also expected in September 2027. Treat all of these as targets and check the DOH page.",
+       "On M81, the Thai government page on M81 lists three stops: service stations at Nakhon Chaisri and Mueang Nakhon Pathom and a rest area at Tha Maka. On M9 the Thap Chang rest area (km 49+200) appears in the M-Flow list. For M6 a single travel guide says rest areas are every 20 to 30 km, which no other page reviewed here confirms. The 11 DOH rest areas in Motorist's 2023 list are all on numbered highways, not motorways, and include the Animal Crossing Tunnel on Highway 304 in Prachinburi and the Lam Takhong parking area in Nakhon Ratchasima."
+      ],
+      "table": {
+       "head": [
+        "Road",
+        "Stop as named",
+        "What the source says",
+        "Check before travel"
+       ],
+       "rows": [
+        [
+         "M7",
+         "Lat Krabang Rest Stop",
+         "Listed by Wikipedia",
+         "Current status"
+        ],
+        [
+         "M7",
+         "Bang Pakong Service Area, km 49+300",
+         "Listed by Wikipedia and Motorist's M-Flow list",
+         "Hours and facilities"
+        ],
+        [
+         "M7",
+         "Sriracha Service Centre and Rest Village, km 93",
+         "First phase open; full opening June or September 2027 by report",
+         "Which phases are open"
+        ],
+        [
+         "M7",
+         "Nong Ri Rest Stop; Bang Lamung Service Area",
+         "Both listed by Wikipedia",
+         "Whether open"
+        ],
+        [
+         "M81",
+         "Nakhon Chaisri, Mueang Nakhon Pathom, Tha Maka",
+         "Two service stations and one rest area (thailand.go.th, 2023 data)",
+         "Current status"
+        ],
+        [
+         "M9",
+         "Thap Chang rest area, km 49+200",
+         "M-Flow service point",
+         "Facilities"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which bridges, river crossings and ferry piers sit on these routes?",
+      "p": [
+       "The expressway network crosses the Chao Phraya River several times, and each crossing is a known pinch point. Chaloem Maha Nakhon crosses on the Rama IX Bridge section, which Wikipedia says was widened from 2020 with completion expected in 2023. The Kanchanaphisek Expressway crosses on the Kanchanaphisek Bridge and has the Bhumibol Bridge interchange that connects to Rama III Road. Burapha Withi has an entry plaza named for the Bang Pakong River.",
+       "The Dao Khanong section is the example of a bridge becoming a closure. A concrete beam from the Rama III-Dao Khanong elevated project collapsed onto the existing structure on 15 March 2025, and the inbound entrance reopened on the morning of 20 March under EXAT staff and police direction, ahead of the one-week estimate. The outbound ramp toward Rama II Road was heavily damaged and was expected to stay closed for about a month, and Wikipedia says it was repaired and reopened in April. Reports list different death tolls, so none is repeated here.",
+       "Ferries come after the road. The site's routes data gives about 310 km and about 4.5 hours by car from central Bangkok to the Laem Ngop pier in Trat for Koh Chang, and about 200 km and about 3 hours to Ban Phe for Koh Samet. A pier guide gives four road options to Ban Phe, with Highway 3 and Highway 34 both about 220 km, Highway 36 about 210 km and M7 plus Highway 36 about 175 km. Boats from Ban Phe are run by several operators with large ferries and speedboats, and the page says cars cannot currently cross to the island. Boat schedules are operator-run and change by season, so check the operator, and see the guides on Koh Samet and Koh Chang for piers and sea conditions."
+      ]
+     },
+     {
+      "h": "Where does traffic actually jam: Burapha Withi, M7, Rangsit, Rama II and the toll gates?",
+      "p": [
+       "Reports of jams are single events, not statistics, but they point at repeating bottlenecks. On Friday 23 October 2026, the first day of a three-day holiday, Pattaya Mail reported severe delays on Burapha Withi beyond the toll plaza where three lanes narrowed to one for roadworks, heavy traffic on the inbound motorway toward Chonburi, and an M7 queue of about 18 km, with one motorist saying the trip had already taken over an hour. The article reported no contraflow or U-turn closures.",
+       "On the northern side, Renndriver says Rangsit on the way to Khao Yai becomes congested quickly after 7 am and suggests leaving Bangkok by 6 am on a Saturday. Thaiger (31 December 2025) described an M6 jam at km 114 near Ban Pin Thong and km 4 at Nong Nam Daeng as holiday traffic returned to Bangkok. Toward Hua Hin, Rama II is the problem road: Thaiger (26 June 2025) cites 2,245 crashes, 136 deaths and 1,320 injuries from 2018 to 2024 and describes continuous roadworks."
+      ],
+      "table": {
+       "head": [
+        "Location",
+        "What was reported",
+        "Date and source",
+        "How to read it"
+       ],
+       "rows": [
+        [
+         "Burapha Withi beyond the toll plaza",
+         "Three lanes narrowed to one for roadworks",
+         "23 October 2026, Pattaya Mail",
+         "One holiday Friday; roadworks may have ended"
+        ],
+        [
+         "M7 toward Pattaya",
+         "About 18 km of queue, direction not stated",
+         "23 October 2026, Pattaya Mail",
+         "Unverified single report"
+        ],
+        [
+         "M6 at km 114 and km 4",
+         "Kilometres of tailback on the return",
+         "31 December 2025, Thaiger",
+         "New Year return peak"
+        ],
+        [
+         "Rangsit on Highway 1",
+         "Congestion builds soon after 7 am",
+         "Renndriver guide",
+         "Typical weekday and weekend morning pattern"
+        ],
+        [
+         "Rama II (Highway 35)",
+         "Roadworks, crashes, heavy traffic",
+         "26 June 2025, Thaiger",
+         "Detour via Highway 338 adds about 125 km"
+        ],
+        [
+         "Thap Chang M-Flow gates",
+         "Cash lanes crowded while M-Flow lane stayed empty",
+         "19 February 2022, Nation",
+         "Launch week confusion"
+        ],
+        [
+         "City rush hours",
+         "About 7 to 9 am and 4 to 7 pm; a 10 km trip can exceed two hours",
+         "15 November 2023, Thaiger",
+         "Applies to Bangkok streets and plazas"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which roads does each trip from Bangkok use: Pattaya, Hua Hin, Khao Yai, Ayutthaya, Kanchanaburi, Rayong and Koh Chang?",
+      "p": [
+       "The site's route pages give one distance and time per destination, measured from central Bangkok. Published road numbers show how those trips chain together, and sources that start from a motorway junction instead of a hotel give shorter figures. The table sets the site's figures against what the sources say, and every non-site figure is approximate.",
+       "Mr. Som's private-driver service is Bangkok-based and runs 24/7 on these routes; the price is fixed and agreed in chat before the trip, and the driver's name, car and plate are sent in advance."
+      ],
+      "table": {
+       "head": [
+        "Destination",
+        "Site figure",
+        "Road chain from the sources",
+        "Other figures seen"
+       ],
+       "rows": [
+        [
+         "Pattaya",
+         "About 150 km, about 2 hours",
+         "M7 from the Srinagarindra end to the Pattaya interchange (meets Route 36); or Highway 3 Sukhumvit; Burapha Withi above Highway 34 to Chonburi",
+         "M7 Bangkok to Pattaya about 125.9 km from its start (Wikipedia)"
+        ],
+        [
+         "Hua Hin",
+         "About 200 km, about 3 hours",
+         "Highway 35 Rama II, then Highway 4 Phetkasem; M82 elevated sections along Rama II in trial; Highway 338 detour",
+         "Detour adds about 125 km (Thaiger, 26 June 2025)"
+        ],
+        [
+         "Khao Yai",
+         "About 200 km, about 2.5 hours",
+         "M6 to Pak Chong, then Thanarat Road (Highway 2090) to the gate; or Highway 1 then Highway 2 via Saraburi",
+         "About 172 km to Pak Chong and about 200 km to the visitor centre; Highway 2 route about 205 km in 3 to 3.5 hours (Renndriver)"
+        ],
+        [
+         "Ayutthaya",
+         "About 80 km, about 1.5 hours",
+         "Highway 1 Phahonyothin north; or Si Rat to Udon Ratthaya (32 km in two phases) to the Bang Pa In junction with M9, which is in Ayutthaya Province",
+         "Last stretch to the old city is ordinary road; the pages reviewed for this guide do not detail it"
+        ],
+        [
+         "Kanchanaburi",
+         "About 130 km, about 2 hours",
+         "M81 from Bang Yai (96 km, eight plazas) to the Kanchanaburi interchange on Highway 324",
+         "Central Bangkok hotel to Kanchanaburi 125 to 130 km, about 2 hours (Visit Thailand Today)"
+        ],
+        [
+         "Rayong and Ban Phe pier",
+         "About 200 km, about 3 hours",
+         "M7 to Chonburi then Highway 36; or Highway 3 Sukhumvit; M7 extension ends at Highway 3 at Map Ta Phut",
+         "About 175 km on M7 plus Highway 36; about 210 to 220 km on Highways 3, 34 and 36 (Love Thailand)"
+        ],
+        [
+         "Koh Chang (Laem Ngop pier, Trat)",
+         "About 310 km, about 4.5 hours",
+         "Highway 3 Sukhumvit toward Trat; the planned Motorway 72 (Chonburi to Trat via Rayong, 271 km) is a plan",
+         "No other figure found on the pages reviewed for this guide"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What changes on the Pattaya side of M7?",
+        "p": [
+         "Wikipedia lists the M7 interchanges from Bangkok as Thap Chang (Kanchanaphisek Road, M9), Rom Klao, Lat Krabang, Bang Khwai, Bang Pakong, Phan Thong, Chonburi, Khiri Nakhon, Nong Kham (Laem Chabang spur), Pattaya (Route 36), then Map Prachan, Huai Yai and Khao Shi Aon, ending at U-Tapao on Sukhumvit Road. Toll plazas are listed at Lat Krabang, Bang Pakong, Phan Thong, Chonburi, Khiri Nakhon, Nong Kham, Pattaya (Pong) and Map Ta Phut. The 32 km Pattaya to Map Ta Phut extension has three plazas at Huai Yai, Khao Shi Aon and Map Ta Phut, and it opened in May 2020 (Nation).",
+         "The interchange lists above show two ways in. A trip that starts at Suvarnabhumi can reach M7 through the Bang Samak and Bang Wua links of Burapha Withi or through the M9 junction at Thap Chang, while a trip from the centre can run Si Rat to the Srinagarindra branch. Pattaya sights and the Koh Larn piers have their own guide on this blog, as does Koh Samet."
+        ]
+       },
+       {
+        "h": "What are the unknowns on the Hua Hin and Khao Yai roads?",
+        "p": [
+         "M82 along Rama II opened in sections on a trial basis, and Wikipedia says the Ban Phaeo to Pak Tho piece is only under study, so the direct motorway does not yet reach Phetchaburi. The pages reviewed for this guide do not say whether a driver can leave the M81 at West Nakhon Pathom (Highway 321) and join Highway 4 as a shortcut, so that is unverified.",
+         "For Khao Yai, the park's guidance as quoted by Visit Thailand Today is M6 to the Pak Chong toll plaza and then Thanarat Road, and the same guide warns that other places also called Khao Yai exist near Cha-am and in Kanchanaburi. Wikipedia says the Pak Chong to Korat part of M6 was on extended trial since June 2024 and that full opening was pushed back to at least 2026, so the status of the Bang Pa-in to Pak Chong piece should be checked on the DOH page before travel."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What changes on holiday weekends: toll suspensions, one-way operation and truck bans?",
+      "p": [
+       "Holidays change the roads more than any other factor. The site's own route page for Pattaya advises leaving Bangkok early in the morning or outside the Friday evening and Sunday evening rush. Official measures follow the same pattern: for the 2025 to 2026 New Year, the DOH opened the 196 km Bang Pa-in to Pak Chong section of M6 as a one-way outbound route at the start of the holiday, closed it from 00:01 to 06:00 on 2 January to clear vehicles and reverse the flow toward Bangkok, and suspended toll collection on M7 and M9 from 30 December 2025 to 5 January 2026 (Thaiger, 31 December 2025).",
+       "The Nation reported on 1 December 2026 that the Cabinet approved draft ministerial regulations to suspend tolls on M7, M9 and M81 on 16 December 2026 and from 30 December 2026 to 4 January 2027. The article calls them drafts and gives no start date, so confirm the status on the DOH page before relying on it. Queues form on holidays whatever the toll arrangement, as Pattaya Mail's report of the October 2026 holiday shows for M7 and Burapha Withi."
+      ],
+      "table": {
+       "head": [
+        "Measure",
+        "When",
+        "Where",
+        "Source"
+       ],
+       "rows": [
+        [
+         "One-way outbound operation, then reversal",
+         "New Year 2025 to 2026",
+         "M6, Bang Pa-in to Pak Chong, 196 km",
+         "Thaiger, 31 December 2025"
+        ],
+        [
+         "Toll collection suspended",
+         "30 December 2025 to 5 January 2026",
+         "M7 and M9",
+         "Thaiger, 31 December 2025"
+        ],
+        [
+         "Draft suspension of tolls",
+         "16 December 2026; 30 December 2026 to 4 January 2027",
+         "M7, M9, M81",
+         "Nation, 1 December 2026"
+        ],
+        [
+         "Ban on vehicles with 10 wheels or more",
+         "12 to 14 and 16 to 18 April 2023",
+         "Listed stretches of Highways 1, 2, 117, 304, 348, 362",
+         "Nation, 5 April 2023"
+        ],
+        [
+         "Request that trucks avoid highways",
+         "Long weekend of September 2020",
+         "Highways generally",
+         "Nation, 3 September 2020"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which road works and closures will change the network in 2027, and how do detours behave?",
+      "p": [
+       "Several projects have expected dates, and any ramp near them can be shut. The Sri Racha interchange on M7 at km 93 and its service area are expected in September 2027 (Pattaya Mail, 4 April 2026). Chalong Rat Section 3 (16.2 km) has an expected 2027 opening on Wikipedia, and the Si Rat-Sukhontasawat underground link (10.32 km) is under construction. M82 system installation was in tendering, with work expected to begin in 2027 (Wikipedia). All of these dates are targets from news reports, and ramps near work sites can close during construction, as the Dao Khanong and M82 examples show.",
+       "Detours on the Rama II corridor are documented in unusual detail. Thaiger (26 June 2025) says outbound drivers can take Borommaratchachonnani Road (Highway 338) to Phetkasem Road (Highway 4), which bypasses Nakhon Pathom and Ratchaburi and adds about 125 km. Inbound, it suggests Phetkasem via Ratchaburi and Nakhon Pathom, Highway 375 through Ban Phaeo from Samut Songkhram or Bang Thorat, or Setthakit Road from Samut Sakhon via Phutthasakhon and Phutthamonthon Sai 4 to Borommaratchachonnani. It also notes resurfacing at Takiab in Hua Hin from 24 June to 3 July 2025 as a one-off."
+      ],
+      "list": [
+       "Burapha Withi: three lanes narrowed to one beyond the Chonburi toll plaza for roadworks on 23 October 2026 (Pattaya Mail).",
+       "M81: an exit near a Bangkok mall had been closed since 30 September 2025 while map data still showed it open (ASEAN News Network, 7 October 2025).",
+       "Dao Khanong: the Rama III-Dao Khanong elevated project is still listed as under construction around the 2025 collapse site (Wikipedia), so confirm ramp status with EXAT.",
+       "Practical check: the DOH to Travel app lists the ten latest incidents with colour-coded status, and the Highway Traffic app shows cameras, though Motorist says some data is not real-time."
+      ]
+     },
+     {
+      "h": "How do flooding, mountain fog and night driving affect these roads?",
+      "p": [
+       "Flooding hits surface roads before elevated expressways. On 25 September 2026, the Nation reported a top 24-hour rainfall of 105.5 mm in Khlong Sam Wa, water on Vibhavadi Rangsit near Lak Si station, Chaeng Watthana near the Pak Kret expressway exit, Debaratna Road outbound from the Bang Na junction and several Nonthaburi roads. Motorists near Muang Thong Thani were told to use the expressway entrances at Muang Thong Thani or Si Saman where appropriate and to consider elevated routes instead of flooded surface roads. A day later Bangkok's flood prevention centre flagged seven locations as impassable for small cars, including Ramkhamhaeng Road in front of the university and Lat Krabang Road near the King Kaeo junction.",
+       "Underpasses are a separate hazard. The Bang Sue underpass closed on 13 November 2025 after stolen cables knocked out its pump system and heavy rain filled it, so a flooded underpass can have a non-weather cause. For rainy-season trips to the mountains, Renndriver warns of flash floods on Khao Yai roads from June to October, morning mist in the cool season, and park-road speed limits of 40 to 60 km/h. The Thaiger guide of November 2023 adds that flash floods are common in every province.",
+       "At night the hazards shift. Thaiger (5 March 2024) lists unlit vehicles, roadside parked vehicles, animals, glare, pedestrians and sharp bends, and it notes that trucks and buses can hide a car. Wikivoyage advises avoiding or minimising overnight road travel and says many drivers forget headlights at night. WHO and Thailand's Ministry of Public Health launched a campaign on 8 December 2025 calling drowsy driving the third leading cause of crashes per police reports. Fatigue is the reason to use the rest areas on M7 and M81 on a night run. The late-night arrival guide covers airport pickups after midnight."
+      ]
+     },
+     {
+      "h": "How do navigation apps behave on tolled roads, and which official apps add to them?",
+      "p": [
+       "Navigation apps know the road geometry but lag behind changes. The M81 case is the clearest one on record: the DOH asked Google Maps on 6 October 2025 to update every gateway and exit on M81 and to review the date and time restrictions on use, because the app routed drivers to a closed exit. A route that looks plausible on screen can therefore include a ramp that is not open, and the overhead sign is the rule. Thaiger (15 November 2023) recommends Google Maps for planning because it has real-time traffic, Maps.Me for offline use, and Waze and the Department of Disaster Prevention and Mitigation for incidents and floods.",
+       "Apps also do not choose the lane for you. They show the road, not which toll lane suits a car with no tag, and the lane rules in sections above decide that. Place names can mislead as well: the Visit Thailand Today guide warns that Khao Yai exists as a name near Cha-am and in Kanchanaburi, and recommends typing Khao Yai National Park or Pak Chong into the navigation. Two DOH apps help: DOH to Travel for routes, camera images and incident reports, and Highway Traffic for more than 100 highway cameras and congestion colours."
+      ],
+      "table": {
+       "head": [
+        "App or tool",
+        "Publisher",
+        "What it shows",
+        "Limit given by the source"
+       ],
+       "rows": [
+        [
+         "Google Maps",
+         "Google",
+         "Routes and live traffic",
+         "M81 exit data lagged in October 2025"
+        ],
+        [
+         "Waze",
+         "Waze",
+         "Incidents and floods (Thaiger)",
+         "Not stated by the source"
+        ],
+        [
+         "Maps.Me",
+         "Third party",
+         "Offline routes",
+         "No traffic updates (Thaiger)"
+        ],
+        [
+         "DOH to Travel",
+         "Department of Highways",
+         "Route analysis, camera images, incident report, emergency call list",
+         "Language list not given on the page"
+        ],
+        [
+         "Highway Traffic",
+         "Department of Highways",
+         "More than 100 cameras, speeds and flow, rest-point map",
+         "Some features may not be real-time (Motorist, 12 May 2022)"
+        ]
+       ]
+      }
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "A couple landing at Suvarnabhumi at midday with a hotel in the Sukhumvit area",
+      "plan": "Midday traffic on the Bangkok side is the normal case for the expressway question. The airport page names Burapha Withi as the south approach, and the Si Rat branch to Srinagarindra links to M7 toward the airport. Wikivoyage reports taxi times of about 45 to 60 minutes into town and advises using the tollway except after midnight. In a car with a driver the lane choice at each plaza is not the passenger's task, but knowing the names helps a passenger follow the route toward Bang Na or Srinagarindra. The guide on the two airports covers terminals and kerbside details."
+     },
+     {
+      "who": "A family going to Pattaya on a Friday evening before a long weekend",
+      "plan": "This is the scenario the October 2026 reports describe: heavy inbound traffic toward Chonburi, roadworks on Burapha Withi narrowing three lanes to one, and an M7 queue of about 18 km. The site's own Pattaya page advises avoiding the Friday evening and Sunday evening rush. An earlier start, or a departure after the evening peak, avoids the worst of it, and a stop at the Bang Pakong service area or the Sriracha Rest Village fits the trip once traffic is moving. M7 has speed cameras and a 120 km/h cap, so the time lost in a queue is not recovered by driving faster. Confirm holiday toll arrangements on the DOH page, because the Cabinet's December 2026 decisions were reported as drafts."
+     },
+     {
+      "who": "Visitors planning a day on the River Kwai side with a car and driver",
+      "plan": "M81 is the road that shortens the trip: about 96 km from Bang Yai to Kanchanaburi with eight toll plazas and a final interchange on Highway 324. The Thai government page on M81 forecast about 50 minutes for Bang Yai to Kanchanaburi against 2 hours 30 minutes on the national highway, a forecast made before full opening. Tolls began on 16 January 2026 with M-Flow and cash, so unregistered plates are billed afterwards. Motorcycles, tuk-tuks and bicycles have been barred since 31 October 2025. A day like this can be booked with Mr. Som's service by WhatsApp, LINE or phone, and the Kanchanaburi guide on this blog covers the sights and the bridge."
+     },
+     {
+      "who": "A traveller who wants a motorcycle taxi to the airport to avoid traffic",
+      "plan": "A motorcycle taxi cannot use an expressway or motorway, because motorcycles are barred on both and tuk-tuks are listed as not allowed by Wikipedia. The ride would use ground-level roads such as Bang Na-Trat, On Nut or Vibhavadi Rangsit and would meet the same rush hours, 7 to 9 am and 4 to 7 pm. For an early flight a car on the elevated roads, a train link or a bus is the better tool, depending on the luggage."
+     },
+     {
+      "who": "A group heading to Khao Yai for the weekend and returning on Sunday",
+      "plan": "Renndriver suggests leaving Bangkok by 6 am on a Saturday because Rangsit congests soon after 7 am, taking the motorway out and returning on Highway 2 on Sunday afternoon with stops. The M6 status needs checking on the DOH page, since Wikipedia describes parts as trial use and Thaiger reported kilometres of queues on the M6 return in December 2025. The final road is Thanarat Road (Highway 2090), and the park's gate hours limit arrival and departure times, so a late Sunday return should allow for the climb down. If the car has 7 seats, the 100 km/h class reported by the Nation may apply on divided highways."
+     },
+     {
+      "who": "Guests in Bangkok on a September rainy afternoon with a flight to catch",
+      "plan": "On 25 and 26 September 2026 the Nation reported water on Vibhavadi Rangsit, Chaeng Watthana, Ramkhamhaeng and Debaratna Road, with seven spots impassable for small cars. The advice then was to consider elevated expressway routes and to use the Muang Thong Thani or Si Saman entrances near the north side. Underpasses fail too, as the Bang Sue case in November 2025 shows. The plan is to leave earlier, ask the driver which ramps are open, keep 1543 and 1586 at hand in case of a stall."
+     }
+    ],
+    "limits": [
+     "The EXAT website (exat.co.th) could not be opened from here, so EXAT facts come from Wikipedia, news and government pages; check exat.co.th for Easy Pass terms, hotline hours and ramp closures.",
+     "The Department of Highways home page (doh.go.th) opened but is mostly in Thai, and M-Flow rules come from news reports from 2022 to 2026; check mflowthai.com and the DOH motorway pages for the payment window and registration steps.",
+     "No page reviewed for this guide confirms whether each Bangkok expressway plaza issues tickets, charges a flat amount or uses plate recognition, or whether every M7 booth now uses the plate-recognition lanes reported in March 2026.",
+     "No source gives a current Bangkok table of truck time bans by wheel count, and no page explains how foreign-registered or rental cars are registered with M-Flow, so ask the rental company or operator.",
+     "Road lengths, opening dates and speed limits differ between Wikipedia pages and news items; the signs on the road and the DOH notice for the day decide.",
+     "This guide states no toll amounts by design, because they change; EXAT, the DOH and the plaza signs show current figures."
+    ],
+    "plan": [
+     {
+      "when": "A week before the trip",
+      "do": "Check the DOH site and the Royal Gazette for holiday toll suspensions, truck bans and motorway openings, and look at the EXAT page for ramp closures. If a driver is booked with Mr. Som's service by WhatsApp, LINE or phone, the flight number can be sent with the booking."
+     },
+     {
+      "when": "The day before",
+      "do": "Open the DOH to Travel app and the Highway Traffic app, look at camera images for the roads on the route, and save the numbers 1543, 1586, 1193 and 1669 in the phone. Decide the departure time against the 7 to 9 am and 4 to 7 pm rush hours."
+     },
+     {
+      "when": "At the start of the drive",
+      "do": "Enter the exact destination name in the map app, for example Khao Yai National Park or Pak Chong, and compare the route with the road numbers in this guide. Treat a ramp that looks open in the app as unconfirmed until the overhead sign agrees."
+     },
+     {
+      "when": "At toll plazas",
+      "do": "Pick the lane by the overhead sign, not by colour alone. Cash lanes are usually on the left, tag lanes in the middle or right, and M-Flow lanes on the far right. If the barrier does not lift, hazard lights on and reverse slowly."
+     },
+     {
+      "when": "After the trip",
+      "do": "If the car crossed an M-Flow gate without a registered account, look up the plate on the M-Flow site and settle the toll within the window the DOH states, which sources give as seven days."
+     }
+    ],
+    "faq": [
+     [
+      "What is the difference between an expressway and a motorway in Thailand?",
+      "An expressway is a Bangkok toll road run by EXAT, mostly elevated, with names such as Chaloem Maha Nakhon and Si Rat. A motorway has an M number and is an intercity road run by the Department of Highways, such as M7 to Pattaya or M81 to Kanchanaburi. They have different tags, hotlines and some different rules."
+     ],
+     [
+      "Which number do I call if the car breaks down on a tolled road?",
+      "On EXAT expressways the number is 1543, on Department of Highways motorways it is 1586, and 1193 is the Highway Police line. For medical emergencies the number is 1669. These were found on more than one page reviewed for this guide, but the EXAT site itself could not be opened from here."
+     ],
+     [
+      "Can a motorcycle or tuk-tuk use an expressway or motorway?",
+      "No. Motorcycles are banned on expressways and motorways, and Wikipedia lists motorcycles and tuk-tuks as not allowed. M81 has a Royal Gazette directive naming seven barred classes, from motorcycles and bicycles to farm vehicles and carts."
+     ],
+     [
+      "What do the toll lane colours mean?",
+      "One guide describes Easy Pass lanes with blue signs, blue stripes and a yellow light at night, and another mentions green M-Pass signs. The Thaiger puts cash lanes on the left, tag lanes in the middle or right and M-Flow on the far right. Use the overhead sign, because layouts differ."
+     ],
+     [
+      "What is M-Flow and do foreign visitors need to register?",
+      "M-Flow is a camera-based system with no barrier, where the plate is read and a bill follows. Registration is done on the MFlowThai site or app. Thaiger recommends linking a credit card, but the pages reviewed for this guide do not explain how a rental or foreign-plated car is registered."
+     ],
+     [
+      "How long is the window to pay an unregistered M-Flow toll?",
+      "The sources differ by year. The Nation in February 2022 said two days, while Thaiger in November 2025 and Pattaya Mail in January 2026 said seven days. Check the DOH notice, because late payment can bring penalties."
+     ],
+     [
+      "Does Easy Pass work on the motorways?",
+      "A 2026 starter guide says Easy Pass works on EXAT expressways, motorways 7 and 9 and the Don Muang Tollway. Thaiger says Easy Pass and M-Pass are interchangeable, but neither works with M-Flow unless the account is upgraded to Easy Pass Plus. Another guide says full national integration is targeted for 2027."
+     ],
+     [
+      "What is the speed limit on M7?",
+      "Wikipedia gives 120 km/h for cars and says speed cameras enforce it. The Nation reported in 2021 that vehicles with 7 to under 15 seats are limited to 100 km/h on such highways, so a 7-seat SUV may fall in the lower class. Posted signs decide."
+     ],
+     [
+      "Is M7 the same as Highway 7?",
+      "Yes in daily use: M7 is the Bangkok to Ban Chang motorway, which Wikipedia says absorbed the former Highway 36 section between Chonburi and Pattaya and extends to Map Ta Phut. Older maps and the network list show Route 7 and Route 36 as earlier designations of parts of it."
+     ],
+     [
+      "Which expressways lead to the airports?",
+      "For Suvarnabhumi, the Burapha Withi interchange, M7 and the Si Rat branch to Srinagarindra. For Don Mueang, the Uttaraphimuk elevated tollway, with Phahonyothin as the ground-level alternative. The airport pages name these routes but give no times."
+     ],
+     [
+      "Are there rest areas on M7?",
+      "Wikipedia lists Lat Krabang, Bang Pakong, Nong Ri, Si Racha and Bang Lamung stops, and the Rest Village at the Sriracha service centre (km 93) has a first phase open with fuel, food and EV charging bays. Full opening was reported for June or September 2027."
+     ],
+     [
+      "Which road goes to Kanchanaburi?",
+      "M81 from Bang Yai to Kanchanaburi, about 96 km with eight plazas, ending on Highway 324. The Thai government page on M81 forecast about 50 minutes against 2 hours 30 minutes on the national highway. Tolls began on 16 January 2026."
+     ],
+     [
+      "Is there a motorway to Khao Yai?",
+      "M6 runs from Bang Pa-in toward Korat, and the park's guidance, as quoted by Visit Thailand Today, is to take it to the Pak Chong toll plaza then Thanarat Road. Wikipedia describes parts of M6 as trial use, so check the DOH page for status before travel."
+     ],
+     [
+      "When are the roads out of Bangkok worst?",
+      "Weekday rush hours are about 7 to 9 am and 4 to 7 pm, holiday Fridays and Sundays are the worst for Pattaya and Khao Yai, and Rangsit congests soon after 7 am on the way north. The October 2026 holiday saw an M7 queue of about 18 km and Burapha Withi narrowed to one lane."
+     ],
+     [
+      "Do navigation apps show closed ramps correctly?",
+      "Not always. In October 2025 Google Maps still showed an M81 exit as open after it had closed on 30 September, and the DOH asked Google to update its data. Follow the overhead signs and check the DOH to Travel app for incidents."
+     ],
+     [
+      "Can trucks use the same expressways?",
+      "Trucks use expressways and motorways under lower speed limits, but holiday bans can restrict vehicles with 10 wheels or more on listed highways. In Bangkok, a midnight to 4 am curfew was considered in 2019 and no source reviewed for this guide says it took effect."
+     ],
+     [
+      "Is night driving on these roads advisable?",
+      "Wikivoyage advises avoiding or minimising overnight travel, and Thaiger lists unlit vehicles, glare, animals and roadside parked vehicles as night hazards. WHO and the Ministry of Public Health launched a drowsy-driving campaign on 8 December 2025. A rest stop and a daylight arrival are safer when the schedule allows."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Wikipedia - Highways in Thailand",
+      "url": "https://en.wikipedia.org/wiki/Highways_in_Thailand",
+      "note": "Route numbering scheme, lengths of Highways 1, 2, 3, 35, maintenance categories under the 1992 Highway Act"
+     },
+     {
+      "name": "Wikipedia - Thai expressway system",
+      "url": "https://en.wikipedia.org/wiki/Thai_expressway_system",
+      "note": "EXAT founding 1972, 207.9 km total in 2015 data, list of routes"
+     },
+     {
+      "name": "Wikipedia - Expressway Authority of Thailand",
+      "url": "https://en.wikipedia.org/wiki/Expressway_Authority_of_Thailand",
+      "note": "Expressway list in order of completion"
+     },
+     {
+      "name": "Wikipedia - Controlled-access highways in Thailand",
+      "url": "https://en.wikipedia.org/wiki/Controlled-access_highways_in_Thailand",
+      "note": "Route table with termini, lengths, opening dates, operators, shared interchanges"
+     },
+     {
+      "name": "Wikipedia - Chaloem Maha Nakhon Expressway",
+      "url": "https://en.wikipedia.org/wiki/Chaloem_Maha_Nakhon_Expressway",
+      "note": "Three legs, junction names, Dao Khanong collapse and reopening"
+     },
+     {
+      "name": "Wikipedia - Si Rat Expressway",
+      "url": "https://en.wikipedia.org/wiki/Si_Rat_Expressway",
+      "note": "Sections A to D, link to M7 at Srinagarindra"
+     },
+     {
+      "name": "Wikipedia - Burapha Withi Expressway",
+      "url": "https://en.wikipedia.org/wiki/Burapha_Withi_Expressway",
+      "note": "Interchanges including Suvarnabhumi, Wat Salut, entry plazas"
+     },
+     {
+      "name": "Wikipedia - Chalong Rat Expressway",
+      "url": "https://en.wikipedia.org/wiki/Chalong_Rat_Expressway",
+      "note": "Termini, interchanges, Ramkhamhaeng link toward Suvarnabhumi"
+     },
+     {
+      "name": "Wikipedia - Don Muang Tollway",
+      "url": "https://en.wikipedia.org/wiki/Don_Muang_Tollway",
+      "note": "Route, operator, concession to 2034, 1998 extension"
+     },
+     {
+      "name": "Wikipedia - Thai motorway network",
+      "url": "https://en.wikipedia.org/wiki/Thai_motorway_network",
+      "note": "Motorway master plan list, former motorway numbers"
+     },
+     {
+      "name": "Wikipedia - Motorway 7 (Thailand)",
+      "url": "https://en.wikipedia.org/wiki/Motorway_7_(Thailand)",
+      "note": "Length, interchanges, toll plazas, rest stops, 120 km/h"
+     },
+     {
+      "name": "Wikipedia - Motorway 9 (Thailand)",
+      "url": "https://en.wikipedia.org/wiki/Motorway_9_(Thailand)",
+      "note": "Outer ring sections, M-Flow start, connections"
+     },
+     {
+      "name": "Wikipedia - Motorway 6 (Thailand)",
+      "url": "https://en.wikipedia.org/wiki/Motorway_6_(Thailand)",
+      "note": "Bang Pa-in to Korat, trial status"
+     },
+     {
+      "name": "Wikipedia - Motorway 82 (Thailand)",
+      "url": "https://en.wikipedia.org/wiki/Motorway_82_(Thailand)",
+      "note": "Trial sections, interchange status, speed guidance"
+     },
+     {
+      "name": "Wikipedia - Speed limits in Thailand",
+      "url": "https://en.wikipedia.org/wiki/Speed_limits_in_Thailand",
+      "note": "Speed table by vehicle class for motorways and expressways"
+     },
+     {
+      "name": "Wikipedia - Suvarnabhumi Airport",
+      "url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+      "note": "Link to Motorway 7, approximate distance"
+     },
+     {
+      "name": "Wikipedia - Don Mueang International Airport",
+      "url": "https://en.wikipedia.org/wiki/Don_Mueang_International_Airport",
+      "note": "Don Mueang Tollway and Vibhavadi Rangsit access"
+     },
+     {
+      "name": "Wikivoyage - Driving in Thailand",
+      "url": "https://en.wikivoyage.org/wiki/Driving_in_Thailand",
+      "note": "Route number scheme, 110 km/h ground-level expressways, night driving"
+     },
+     {
+      "name": "Wikivoyage - Suvarnabhumi Airport",
+      "url": "https://en.wikivoyage.org/wiki/Suvarnabhumi_Airport",
+      "note": "Distance, taxi times, tollway advice, airport shuttle"
+     },
+     {
+      "name": "Wikivoyage - Thailand",
+      "url": "https://en.wikivoyage.org/wiki/Thailand",
+      "note": "Driving side, general road safety note"
+     },
+     {
+      "name": "Thai government tourist information - Important phone numbers during your stay in Thailand",
+      "url": "https://thailand.go.th/issue-focus-detail/009_152",
+      "note": "191, 1155, 1193, 1197, 1543, 1586, 1669 and related road numbers"
+     },
+     {
+      "name": "Thai government tourist information - How to travel from Suvarnabhumi Airport",
+      "url": "https://thailand.go.th/issue-focus-detail/001_01_108",
+      "note": "Approach roads to Suvarnabhumi by direction"
+     },
+     {
+      "name": "Thai government tourist information - Bang Yai-Kanchanaburi Motorway",
+      "url": "https://thailand.go.th/event-detail/001_08_021",
+      "note": "96 km, eight interchanges, three rest facilities, time forecast"
+     },
+     {
+      "name": "Thai government tourist information - DOH to Travel app",
+      "url": "https://thailand.go.th/useful-information-detail/001_08_028",
+      "note": "Features of the DOH route and incident app"
+     },
+     {
+      "name": "Don Mueang Airport - Ways to the airport",
+      "url": "https://donmueang.airportthai.co.th/service/way-to-airport/detail/95",
+      "note": "Tollway and Phahonyothin car routes"
+     },
+     {
+      "name": "Department of Highways - home page",
+      "url": "https://www.doh.go.th/",
+      "note": "Hotline 1586, DOH to Travel route tool, M6, M81 and M82 project headings"
+     },
+     {
+      "name": "Thaiger - How to use Thailand's toll roads: Easy Pass, M-PASS, M-Flow and more",
+      "url": "https://thethaiger.com/guides/automotive/how-to-use-thailands-toll-roads-easy-pass-m-pass-m-flow-more",
+      "note": "Lane positions, tags, M-Flow, rental advice, wrong-lane procedure (26 November 2025)"
+     },
+     {
+      "name": "Thaiger - Navigating Thailand's highways",
+      "url": "https://thethaiger.com/guides/automotive/navigating-thailands-highways-a-guide-to-smooth-travel",
+      "note": "Navigation apps, rush hours, rest stops (15 November 2023)"
+     },
+     {
+      "name": "Thaiger - Night driving in Thailand",
+      "url": "https://thethaiger.com/guides/automotive/night-driving-in-thailand-essential-safety-tips-unveiled",
+      "note": "Night hazards (5 March 2024)"
+     },
+     {
+      "name": "Thaiger - Detour de force: drivers dodge Rama II",
+      "url": "https://thethaiger.com/news/national/detour-de-force-drivers-dodge-rama-ii-death-trap-to-reach-hua-hin",
+      "note": "Rama II crash figures and detour routes (26 June 2025)"
+     },
+     {
+      "name": "Thaiger - New M81 motorway bans bikes, motorcycles, tractors",
+      "url": "https://thethaiger.com/news/national/new-m81-motorway-bans-bikes-motorcycles-tractors",
+      "note": "Directive of 29 October 2025, seven barred classes"
+     },
+     {
+      "name": "Thaiger - M6 jammed for kilometers as crowds rush back to Bangkok",
+      "url": "https://thethaiger.com/news/national/m6-jammed-for-kilometers-as-crowds-rush-back-to-bangkok-before-new-year",
+      "note": "M6 tailback, one-way operation, toll suspension (31 December 2025)"
+     },
+     {
+      "name": "The Nation - What is M-Flow toll collection system and how can you use it?",
+      "url": "https://nationthailand.com/in-focus/40012362",
+      "note": "M-Flow launch on M9 (15 February 2022)"
+     },
+     {
+      "name": "The Nation - Confused by new M-Flow toll gates?",
+      "url": "https://nationthailand.com/in-focus/40012527",
+      "note": "Two-day payment window, penalties, Thap Chang lane confusion (19 February 2022)"
+     },
+     {
+      "name": "The Nation - M-Flow plates added on Chalong Rat Expressway",
+      "url": "https://www.nationthailand.com/in-focus/40013029",
+      "note": "M-Flow on EXAT's Chalong Rat plazas (2022)"
+     },
+     {
+      "name": "The Nation - Raised speed limit of 120 km/hr now in effect",
+      "url": "https://www.nationthailand.com/news/30403563",
+      "note": "Speed limits by seat count (11 March 2021)"
+     },
+     {
+      "name": "The Nation - Transport Minister eyes strict truck curfew",
+      "url": "https://www.nationthailand.com/news/30375411",
+      "note": "Midnight to 4 am truck proposal (27 August 2019)"
+     },
+     {
+      "name": "The Nation - Large trucks banned from 6 routes during Songkran exodus",
+      "url": "https://www.nationthailand.com/thailand/general/40026348",
+      "note": "10-wheel ban listed stretches (5 April 2023)"
+     },
+     {
+      "name": "The Nation - Trucks urged to steer clear of highways during long holiday weekend",
+      "url": "https://www.nationthailand.com/news/30393948",
+      "note": "DLT request to truck operators (3 September 2020)"
+     },
+     {
+      "name": "The Nation - Toll suspension for M7, M9 and M81 on 16 December and over New Year",
+      "url": "https://www.nationthailand.com/news/general/40074148",
+      "note": "Draft toll suspension dates (1 December 2026)"
+     },
+     {
+      "name": "The Nation - Motorway M81 ban: seven vehicle types barred",
+      "url": "https://www.nationthailand.com/news/policy/40057630",
+      "note": "Seven barred classes and Section 54 of the Highways Act"
+     },
+     {
+      "name": "The Nation - M81 Motorway open Friday to Monday trial",
+      "url": "https://www.nationthailand.com/news/general/40049514",
+      "note": "Trial hours, 80 km/h, private four-wheelers only (2 May 2025)"
+     },
+     {
+      "name": "The Nation - Motorists can zip down new Pattaya-Map Ta Phut motorway",
+      "url": "https://www.nationthailand.com/news/30388028",
+      "note": "32 km extension and three plazas"
+     },
+     {
+      "name": "The Nation - Dao Khanong Expressway inbound lane to reopen earlier than expected",
+      "url": "https://nationthailand.com/thailand/bangkok/40047601",
+      "note": "Reopening of inbound entrance (19 March 2025)"
+     },
+     {
+      "name": "The Nation - Bangkok faces widespread road flooding after prolonged rainfall",
+      "url": "https://www.nationthailand.com/news/general/40071470",
+      "note": "Flooded roads, expressway entrance advice (25 September 2026)"
+     },
+     {
+      "name": "The Nation - Bangkok warns small cars off 7 flooded locations on Sept 26",
+      "url": "https://www.nationthailand.com/thailand/40071509",
+      "note": "Seven impassable locations (26 September 2026)"
+     },
+     {
+      "name": "The Nation - Bang Sue underpass closed after pump system fails",
+      "url": "https://www.nationthailand.com/news/general/40058178",
+      "note": "Underpass closure (13 November 2025)"
+     },
+     {
+      "name": "Thairath - Stalled car on a toll road, hotline numbers",
+      "url": "https://en.thairath.co.th/lifestyle/auto/2920332",
+      "note": "1543, 1586, 1193, stalled-car advice (16 March 2026)"
+     },
+     {
+      "name": "Thairath - Motorway 7 plate recognition at toll booths",
+      "url": "https://en.thairath.co.th/news/governmentpolicy/2917779",
+      "note": "No ticket issuance on M7 from 3 March 2026"
+     },
+     {
+      "name": "Pattaya Mail - Toll collection on M81 Bang Yai-Kanchanaburi from 16 January",
+      "url": "https://www.pattayamail.com/?p=532231",
+      "note": "Eight plazas, M-Flow, seven-day window, speed limits by class (12 January 2026)"
+     },
+     {
+      "name": "Pattaya Mail - Holiday traffic snarls choke routes into Chonburi and Pattaya",
+      "url": "https://www.pattayamail.com/latestnews/news/holiday-traffic-snarls-choke-routes-into-chonburi-and-pattaya-569520",
+      "note": "Burapha Withi and M7 queues (24 October 2026)"
+     },
+     {
+      "name": "Pattaya Mail - The Rest Village opens on Motorway 7",
+      "url": "https://www.pattayamail.com/latestnews/news/the-rest-village-opens-major-new-motorway-stop-with-200-shops-on-route-to-pattaya-573551",
+      "note": "Km 93 stop, facilities (30 November 2026)"
+     },
+     {
+      "name": "Pattaya Mail - Sriracha motorway rest area, planned full opening",
+      "url": "https://www.pattayamail.com/latestnews/news/thailands-largest-motorway-rest-area-set-to-fully-open-in-sriracha-565699",
+      "note": "Km 93+500, June 2027 target (21 September 2026)"
+     },
+     {
+      "name": "Pattaya Mail - Sriracha M7 toll plaza scheduled to open in September 2027",
+      "url": "https://www.pattayamail.com/news/sriracha-m7-motorway-toll-plaza-scheduled-to-open-in-september-2027-569512",
+      "note": "Toll plaza target (24 October 2026)"
+     },
+     {
+      "name": "Pattaya Mail - Construction of Sri Racha Interchange on Motorway M7",
+      "url": "https://www.pattayamail.com/news/construction-of-sri-racha-interchange-on-motorway-m7-progresses-opening-expected-in-2027-541978",
+      "note": "Interchange at km 93 (4 April 2026)"
+     },
+     {
+      "name": "Pattaya Mail - Thai Prime Minister opens Pattaya-Map Ta Phut highway",
+      "url": "https://www.pattayamail.com/news/thai-prime-minister-opens-pattaya-map-ta-phut-highway-312223",
+      "note": "Extension opening, U-Tapao access (24 August 2020)"
+     },
+     {
+      "name": "Motorist Thailand - Emergency SOS points on Thai highways",
+      "url": "https://www.motorist.co.th/en/article/4890/emergency-sos-points-on-thai-highways-locations-routes-and-hotlines-you-should-know",
+      "note": "Orange SOS phones, hotlines (30 July 2025)"
+     },
+     {
+      "name": "Motorist Thailand - Why are motorcycles prohibited on expressways in Thailand?",
+      "url": "https://motorist.co.th/en/article/3081/why-are-motorcycles-prohibited-on-expressways-in-thailand",
+      "note": "Motorcycle ban basis (9 July 2024)"
+     },
+     {
+      "name": "Motorist Thailand - Latest M-Flow service points",
+      "url": "https://www.motorist.co.th/en/article/4102/here-they-are-the-latest-m-flow-service-points-updated-for-convenience-in-every-journey",
+      "note": "Service points with kilometre markers (15 January 2025)"
+     },
+     {
+      "name": "Motorist Thailand - Highway Department rest areas",
+      "url": "https://www.motorist.co.th/en/article/2292/highway-department-rest-areas-11-points-across-11-provinces",
+      "note": "Eleven DOH rest areas on numbered highways (29 September 2023)"
+     },
+     {
+      "name": "Motorist Thailand - Highway Traffic application",
+      "url": "https://www.motorist.co.th/en/article/1440/highway-traffic-application-for-all-your-route-planning-needs",
+      "note": "Camera and speed data, real-time caveat (12 May 2022)"
+     },
+     {
+      "name": "ASEAN News Network - Highways department asks Google Maps to update routes",
+      "url": "https://asianews.network/?p=231211",
+      "note": "M81 exit closed since 30 September 2025, DOH request of 6 October 2025"
+     },
+     {
+      "name": "Thailand Starter Kit - Complete guide to Easy Pass and M-Flow",
+      "url": "https://www.thailandstarterkit.com/transportation/easy-pass-and-m-flow/",
+      "note": "Which roads accept which system, seven-day window (December 2026)"
+     },
+     {
+      "name": "Thailandguru - Easy Pass, Bangkok expressway",
+      "url": "https://www.thailandguru.com/easy-pass-bangkok-expressway.html",
+      "note": "Lane signs, 5 m gap, undetected tag procedure"
+     },
+     {
+      "name": "TollGuru - Thailand toll roads guide",
+      "url": "https://tollguru.com/toll-wiki/thailand-toll",
+      "note": "Systems overview, integration target, rental car note"
+     },
+     {
+      "name": "Visit Thailand Today - Bangkok to Khao Yai",
+      "url": "https://www.visitthailandtoday.com/guides/bangkok-to-khao-yai",
+      "note": "M6 and Thanarat Road, place-name warning"
+     },
+     {
+      "name": "Visit Thailand Today - Bangkok to Kanchanaburi",
+      "url": "https://www.visitthailandtoday.com/guides/bangkok-to-kanchanaburi",
+      "note": "125 to 130 km, M81 dates"
+     },
+     {
+      "name": "Renndriver - Bangkok to Khao Yai road trip",
+      "url": "https://renndriver.com/guides/bangkok-khao-yai-road-trip/",
+      "note": "M6 versus Highway 2, Rangsit timing, monsoon and mist notes"
+     },
+     {
+      "name": "Love Thailand - Ban Phe Pier",
+      "url": "https://www.lovethailand.org/travel/-/60-Rayong/2615-Ban-Phe-Pier.html",
+      "note": "Road options to Ban Phe, ferry operators"
+     },
+     {
+      "name": "WHO Thailand - Thailand takes action to combat drowsy driving",
+      "url": "https://www.who.int/thailand/news/detail/10-12-2025-thailand-takes-action-to-combat-drowsy-driving",
+      "note": "Campaign of 8 December 2025"
+     }
+    ]
+   }
+  }
+ ]
+}

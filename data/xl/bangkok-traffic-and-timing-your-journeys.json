@@ -1,0 +1,1515 @@
+{
+ "posts": [
+  {
+   "slug": "bangkok-traffic-and-timing-your-journeys",
+   "en": {
+    "title": "Bangkok traffic: rush hours, rain, events and how to time a journey",
+    "metaTitle": "Bangkok Traffic: Rush Hours, Rain and Journey Timing",
+    "meta": "Bangkok peaks run roughly 6-10 am and 3-7 pm, and Fridays, rain and closures add delay. Sources compared, plus day-trip departure timing.",
+    "lead": "Published sources put Bangkok's weekday peaks at roughly 6 to 10 in the morning and 3 to 7 in the evening, with no single official window. Index figures differ with the method: TomTom's 2025 index, as reported by seasia.co, gives 67.9 percent congestion and about 115 hours lost at peak, while individual corridors have been measured crawling at under 10 km/h. Friday, school-term mornings, heavy rain, road closures for events and the start of long holidays add delay on top. This guide sets the sources side by side, names the corridors that jam, and shows how to build a day around fixed appointments and day-trip departures. All time-sensitive items were checked on 25 December 2026.",
+    "facts": [
+     [
+      "Peak windows in sources",
+      "About 6-10 am and 3-7 pm on weekdays (ranges vary by source)"
+     ],
+     [
+      "Annual index (TomTom 2025, via seasia.co)",
+      "67.9% congestion, about 115 hours lost at rush hour"
+     ],
+     [
+      "Wettest month (Wikipedia climate table)",
+      "September, about 336 mm of rain; rainy season mid-May to October"
+     ],
+     [
+      "Airport reference (site route data)",
+      "Suvarnabhumi is about 30 km and around 30 minutes from central Bangkok"
+     ],
+     [
+      "Live traffic line (Traffic Police)",
+      "1197, reported by Nation Thailand as a 24-hour line; checked 25 Dec 2026"
+     ]
+    ],
+    "takeaways": [
+     "Plan around the widest window the sources give, roughly 6 to 10 am and 3 to 7 pm, because no official table fixes the hours.",
+     "A citywide index and the speed on one corridor are different measures, so judge your route by its own corridor and hour.",
+     "Friday, the first week of a school term, rain before 7 am and the first day of a long holiday are the days that break an otherwise normal plan.",
+     "Expressways save time on long crossings, but the exits and merges feed back onto surface roads, and motorcycles are barred from them.",
+     "Rail and river boats beat a car when your start and end points are both near a station or pier and you carry little; a car wins with luggage, mobility needs, several stops or late hours.",
+     "Build fixed appointments backwards from the anchor time, add a margin sized to the day, and check live maps and official closure notices the evening before and again before leaving."
+    ],
+    "sections": [
+     {
+      "h": "Which hours count as rush hour in Bangkok, and where do the sources disagree?",
+      "p": [
+       "No single official table fixes Bangkok's rush hour. A 2012 report in The Nation gave the morning as 6 am to 10 am and the evening as 3 pm to 7 pm. The Office of Transport and Traffic Policy and Planning (OTP) ranking reported by The Nation in February 2019 measured 6 to 9 am and 4 to 7 pm. A January 2025 explainer in Thaiger says about 7 to 9 am and about 4 to 7 pm, and adds that these are approximate and that congestion is present nearly around the clock.",
+       "The windows differ because the sources measure different things. The 2012 piece describes the period when roads were visibly slow, the 2019 study sampled speeds on named corridors, and the 2023 academic paper in Sustainability simulated a typical December weekday and concentrated on the hours when speeds fall. None of them is a Traffic Police count, and no current published police table of peak hours turned up in this research."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "Date",
+        "Morning window",
+        "Evening window",
+        "What the window is based on"
+       ],
+       "rows": [
+        [
+         "The Nation, In Focus on Bangkok traffic",
+         "Dec 2012",
+         "6 am to 10 am",
+         "3 pm to 7 pm",
+         "Reported peak periods in a news feature"
+        ],
+        [
+         "OTP road ranking, reported by The Nation",
+         "Feb 2019",
+         "6 am to 9 am",
+         "4 pm to 7 pm",
+         "Speed survey windows on named corridors"
+        ],
+        [
+         "Thaiger explainer on Bangkok traffic",
+         "Jan 2025",
+         "About 7 am to 9 am",
+         "About 4 pm to 7 pm",
+         "General description, stated as approximate"
+        ],
+        [
+         "Sustainability (MDPI) school-trip simulation",
+         "2023",
+         "Focus on about 7 am to 8 am",
+         "Focus on about 4 pm to 6 pm",
+         "Model calibrated on 2018 weekday December speeds"
+        ],
+        [
+         "Thaiger on Samsen Road works",
+         "Oct 2025",
+         "Road fully closed 5:30 to 9 am",
+         "Closed 2 pm to 5 pm",
+         "Roadworks closure windows, not a congestion measure"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What should you plan for when the windows do not match?",
+        "p": [
+         "Use the widest window as the working assumption: roughly 6 to 10 in the morning and 3 to 7 in the evening. The evening end is the part travellers underestimate, because the 2012 and 2019 sources both start it at 3 or 4 pm, well before offices close. On the first day of a school term the build-up can begin earlier still: Thaiger's report on the October 2025 school reopening quotes motorcycle taxi drivers saying traffic started building before 6 am.",
+         "Midday is not empty either. Thaiger says congestion is present nearly around the clock, and Wikipedia describes the Bangkok stretch of Sukhumvit Road as often congested, including late evenings and early mornings. The difference between the peak and the shoulder is one of degree, which is why a live map matters more than any fixed rule."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What do TomTom, INRIX and the OTP speed surveys say about Bangkok, and why do the figures not match?",
+      "p": [
+       "Congestion figures for Bangkok come in three families: annual indexes from navigation companies, government speed surveys, and academic models. They answer different questions. An index summarises a year of trips across a whole city, a survey reports the speed on a named road segment in a named hour, and a model reports a simulated network average.",
+       "The table puts the figures the research could open side by side. TomTom's own Bangkok page did not render its figures when opened for this guide, so the TomTom numbers come from a regional ranking article on seasia.co that reproduces them. INRIX appears only as cited by Thaiger. Treat both as secondary."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "Year",
+        "Figure reported",
+        "What the figure measures"
+       ],
+       "rows": [
+        [
+         "TomTom Traffic Index, via seasia.co",
+         "2025",
+         "67.9% congestion (up 1.3 points on 2024); about 115 hours lost per year at peak; average speed 26.1 km/h",
+         "Whole-city year of trips; the article's example is a 30-minute trip taking about 48 minutes at peak"
+        ],
+        [
+         "INRIX, as cited by Thaiger",
+         "2023",
+         "Ranked 14th among cities; about 63 hours a year spent in traffic",
+         "Annual hours in traffic per driver; method not given in the Thaiger piece"
+        ],
+        [
+         "OTP, via The Nation",
+         "Oct 2012",
+         "Morning peak average speed fell from 19 to 18 km/h; evening from 24 to 23 km/h",
+         "Average speeds on main roads at peak"
+        ],
+        [
+         "OTP, via The Nation",
+         "Feb 2019",
+         "Slowest morning segment 6.8 km/h (Krung Thonburi Road, Krung Thonburi to Surasak); slowest evening segment 8.6 km/h (Phayathai Road, Samyan to Victory Monument)",
+         "Speed on single road segments in a 3-hour window"
+        ],
+        [
+         "Sustainability (MDPI) simulation",
+         "2023",
+         "Baseline about 38 km/h at 7 am and about 35 km/h at 6 pm",
+         "Network average from a 1 percent sample model calibrated on 2018 data"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why can Bangkok have a high congestion percentage but a fairly high average speed?",
+        "p": [
+         "The seasia.co article notes that Bangkok has the highest congestion percentage among the Southeast Asian cities it lists, yet also the highest average speed, and it attributes this to wider roads and tolled highways. It also notes that Bangkok's 115 lost hours is below several other cities in the region, such as Manila and Hanoi. In other words, a lot of the network moves quickly, and the delay is concentrated on specific corridors and junctions.",
+         "That fits the OTP surveys, where the slowest segments crawl at 7 to 12 km/h while the citywide figures are several times higher. For a traveller the lesson is practical: the useful number is the speed on your own corridor at your own hour, which the district sections below describe, not the city headline."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How much does the school run change a Bangkok morning?",
+      "p": [
+       "The clearest numbers come from the 2023 Sustainability paper by Prakayaphun, Hayashi, Vichiensan and Takeshita, which simulates the Bangkok region in MATSim and calibrates it on iTIC speed data from December 2018. In its baseline, removing school trips raised average network speed by about 8 percent at 7 am and about 9 percent at 6 pm. Shifting school start times by two hours raised morning speed by about 7 percent but slowed the evening, and flexible work hours gave only about 2 percent in the morning.",
+       "The authors list their own limits: a 1 percent population sample, a queue-based model, and trips about 20 percent shorter than the household survey. Read the figures as the size of the effect, not a forecast for a given street. The effect is real on the ground too. Thaiger's October 2025 report on the reopening of schools describes heavy traffic that morning, an unusually high vehicle count reported by BMA traffic officers, and added feeder buses and shuttle routes around Vachira Hospital and Sirindhorn MRT station."
+      ],
+      "table": {
+       "head": [
+        "Evidence",
+        "What it shows",
+        "Limit"
+       ],
+       "rows": [
+        [
+         "Sustainability simulation (2023)",
+         "No school trips: about 8 percent faster at 7 am, about 9 percent at 6 pm",
+         "Model, 1 percent sample, December 2018 calibration"
+        ],
+        [
+         "Thaiger, school reopening (27 Oct 2025)",
+         "Heavy morning traffic on reopening day; build-up reported before 6 am; extra buses added",
+         "One morning, also affected by Samsen Road subsidence"
+        ],
+        [
+         "The Nation, school-start feature (May 2018)",
+         "A Sukhumvit school keeps its drop-off lane moving with arrow signs and stops of no more than five seconds",
+         "One school, described as a ten-year practice"
+        ],
+        [
+         "The Nation, In Focus (Dec 2012)",
+         "Silom and Samsen named as areas where offices and schools raise rush-hour delay",
+         "Journalistic, no speeds given"
+        ],
+        [
+         "Coconuts Bangkok (Jan 2019)",
+         "One school moved its start to 9:30 am, for air quality rather than traffic",
+         "Single school; shows start times are not uniform"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which weeks of the year carry the school effect?",
+        "p": [
+         "Public school terms follow Ministry of Education announcements, and international schools publish their own calendars, so no single date list covers the whole city. The practical rule from the sources is that the first days of a semester are the heaviest, as in the October 2025 report, and that a weekday in term is slower in the morning than the same weekday in a school holiday. For a precise date, check the calendar of the school nearest your route; the Ministry of Education and each school post these.",
+         "The sources above tie school-run delay to Sukhumvit, Silom and Samsen. If your hotel or meeting sits on one of these, the 7 to 9 am slot is the one to avoid or to cover with a longer margin."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which days of the week and month are heavier: Fridays, Sundays, month-end and paydays?",
+      "p": [
+       "Thaiger's 2025 explainer is the most direct source: Fridays, end-of-month periods and rainy days make traffic worse, and Sunday is the lightest day. The article does not give figures for these claims, so they describe a pattern rather than a measurement. The eve of a public holiday behaves like a Friday with extra weight: the Pattaya Mail report on Friday 23 October 2026, the first day of a three-day holiday, describes queues of about 18 km on Motorway 7 and one driver saying the trip had already taken more than an hour.",
+       "Payday is the weakest claim. The research found no published measurement of month-end traffic inside Bangkok, only the general statement in Thaiger. A Pattaya Mail item on a holiday weekend mentioned end-of-month income adding to travel, but that concerns trips to Pattaya, not city commuting. Treat month-end as a reason for a slightly larger margin, not as a calibrated effect."
+      ],
+      "table": {
+       "head": [
+        "Pattern",
+        "What the source says",
+        "Strength of evidence"
+       ],
+       "rows": [
+        [
+         "Friday",
+         "Heavier traffic than other weekdays (Thaiger, Jan 2025)",
+         "Stated, no figures"
+        ],
+        [
+         "Sunday",
+         "Lightest traffic in the city (Thaiger, Jan 2025); but Sunday afternoon is the return leg on roads such as the M6 near Pak Chong",
+         "City: stated; roads out of town: reported by day"
+        ],
+        [
+         "End of month",
+         "Listed with Fridays and rain as heavier (Thaiger)",
+         "Stated, no figures"
+        ],
+        [
+         "Payday",
+         "No measurement found for Bangkok",
+         "Anecdotal only"
+        ],
+        [
+         "Eve of a long holiday",
+         "About 18 km queue on Motorway 7 on 23 Oct 2026 (Pattaya Mail)",
+         "Reported incident on one road and date"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What happens on the roads when a long holiday starts, and what do the New Year 2026-27 figures show?",
+      "p": [
+       "Long holidays turn the roads out of Bangkok into a separate traffic system. Nation Thailand's 2 December 2026 report on the government's New Year travel plan gives a four-day holiday from 31 December to 3 January, an expected start of outbound travel on 26 December, and forecasts of about 11.06 million vehicles on main highways and motorways and about 14.64 million on expressways over the ten-day travel period. The same article forecasts 3.68 million inter-provincial public transport journeys, up about 10 percent, and says the Department of Land Transport will run vehicle inspection points. The article gives 1356 as the line for information and accident reports.",
+       "These are forecasts, not outcomes, and they are for the country, not a single road. The useful reading is the shape: the pressure starts days before the holiday, peaks on the first day, and returns on the last day. Reports from earlier holidays fit this: Pattaya Mail described queues of more than 1.5 km at Ao Sapparot pier on Koh Chang on the Songkran return in April 2026, and an 18 km queue on Motorway 7 on the first day of a three-day holiday in October 2026."
+      ],
+      "table": {
+       "head": [
+        "Road or pier",
+        "What was reported",
+        "Source and date"
+       ],
+       "rows": [
+        [
+         "Motorway 7 toward Chonburi and Pattaya",
+         "Queues of about 18 km on the first day of a three-day holiday; roadworks narrowed Burapha Withi from three lanes to one past the plaza",
+         "Pattaya Mail, 23-24 Oct 2026"
+        ],
+        [
+         "Ao Sapparot pier, Koh Chang",
+         "Vehicle queue longer than 1.5 km on the Songkran return day; officials said about 150 to 180 vehicles per hour could be moved",
+         "Pattaya Mail, 16 Apr 2026"
+        ],
+        [
+         "Motorway 6 and Mittraphap Road, Khao Yai",
+         "Since 8 Nov 2026 a Sunday reversible lane lets Bangkok-bound traffic stay on the M6 through Pak Chong (reported, not checked against the official notice)",
+         "Deep Arrival, 6 Nov 2026 (secondary)"
+        ],
+        [
+         "Motorway 81, Kanchanaburi side",
+         "Announced as open Friday afternoon to Monday morning for four-wheeled vehicles toward the south; confirm current arrangements",
+         "Nation Thailand, 19 May 2025"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which departure days are safest for a holiday trip?",
+        "p": [
+         "The sources describe the outbound surge on the day before and the first day of a holiday and the return surge on its last day. A departure before the holiday starts, or a day later than the crowd, sits outside both. The Pattaya Mail Songkran report adds a detail that matters for island trips: a ferry queue clears at a fixed rate, so arriving earlier in the day shortens the wait, while an arrival at the peak of the return can mean waiting for several loads.",
+         "Check the Department of Highways notices for temporary lanes and the Highway Police for recommended avoidance routes in the week before; these change with each holiday and the 2026-27 arrangements were still being announced when this guide was checked on 25 December 2026."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Where does Sukhumvit Road jam, from Asok to Ekkamai?",
+      "p": [
+       "Sukhumvit is Highway 3, which runs about 488 km from central Bangkok to the Cambodian border at Ban Hat Lek in Trat, according to Wikipedia. Inside the city it is the spine of the east: the BTS Sukhumvit Line runs above it from Siam to Kheha, and side streets (sois) are numbered from west to east with odd numbers on the northeast side and even numbers on the southwest side. That numbering is useful for a driver, because a soi's number tells you roughly how far along the road it is.",
+       "Two sources name specific stretches. The OTP evening ranking of 2019 lists Inner Sukhumvit between Nana and Asoke as the second-slowest evening segment, at 9.8 km/h. Thaiger's 2025 explainer singles out Thong Lo and Ekkamai among the places that jam. Wikipedia describes the Asok intersection, where Ratchadaphisek crosses and the BTS and MRT meet, as known for severe rush-hour traffic."
+      ],
+      "table": {
+       "head": [
+        "Stretch",
+        "What sources say",
+        "Practical note"
+       ],
+       "rows": [
+        [
+         "Nana to Asok (around Soi 3 to Soi 21)",
+         "Second-slowest evening segment in the 2019 OTP ranking at 9.8 km/h",
+         "Nana has a BTS station and Asok has BTS and MRT; on foot or by rail may be quicker at 4 to 7 pm"
+        ],
+        [
+         "Asok intersection (Soi 21)",
+         "Crossing with Ratchadaphisek; known for severe rush-hour traffic (Wikipedia)",
+         "Avoid timing a pick-up here at peak; move the meeting point to a side soi"
+        ],
+        [
+         "Thong Lo (Soi 55) and Ekkamai (Soi 63)",
+         "Named by Thaiger among the places that jam; nightlife and restaurant clusters",
+         "Evening restaurant bookings here need the largest margin"
+        ],
+        [
+         "Chaloem Maha Nakhon exit at Soi 1 and access near Soi 62",
+         "Wikipedia lists the expressway interchanges",
+         "Expressway access can bypass the middle stretch; see the expressway section"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why does a short trip along Sukhumvit take so long at 5 pm?",
+        "p": [
+         "Sukhumvit is both a through road and a destination: offices, hospitals, shopping malls, schools and nightlife all sit on or off it, so through traffic competes with vehicles turning into sois and with traffic from the sois emerging onto the main road. Wikipedia notes the stretch is often congested even late in the evening and early in the morning.",
+         "For a driver the practical consequence is that the distance between two points matters less than the number of turns and soi mouths between them. A pick-up from a deep soi may take longer to leave the soi than to drive the next kilometre along the main road, which is why agreeing a meeting point on the main road or at a named landmark is a sensible option at peak hours."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do Rama IV, Silom and Sathorn behave as a business-district grid?",
+      "p": [
+       "These three roads form the south-central business district and they share a pattern: office towers feed the evening peak, the roads are fed by narrow sois, and they cross at junctions that other corridors also use. The OTP 2019 ranking has Inner Rama IV (Kasemrat to Hua Lamphong) at 12 km/h in the morning, Charoen Krung (Surawong to Thanon Tok) at 10.9 km/h in the evening, and Sathorn (Wireless Road to Surasak) at 11.6 km/h in the evening.",
+       "Wikipedia describes Rama IV as running from Mo Mi Junction in the Chinatown area to Phra Khanong Junction, where it meets Sukhumvit, with the MRT Blue Line beneath it between Wat Mangkon and Queen Sirikit National Convention Centre. Sathon Road has two carriageways separated by Khlong Sathon: Sathon Nuea runs eastbound and Sathon Tai westbound, with the Taksin Bridge at the river end and the BTS Silom Line along most of its length. Si Lom Road ends at Sala Daeng Intersection, where Rama IV and Ratchadamri meet and where BTS Sala Daeng connects to MRT Si Lom."
+      ],
+      "table": {
+       "head": [
+        "Road (OTP segment)",
+        "Slowest period in 2019 ranking",
+        "Speed",
+        "Rail alternative"
+       ],
+       "rows": [
+        [
+         "Inner Rama IV, Kasemrat to Hua Lamphong",
+         "Morning, 6 to 9 am",
+         "12.0 km/h",
+         "MRT Blue Line runs beneath Rama IV"
+        ],
+        [
+         "Hua Lamphong to Kasemrat, evening (the article prints Inner Rama IX, which looks like a typo for Rama IV)",
+         "Evening, 4 to 7 pm",
+         "12.3 km/h",
+         "MRT Blue Line stations around Hua Lamphong"
+        ],
+        [
+         "Sathorn, Wireless Road to Surasak",
+         "Evening",
+         "11.6 km/h",
+         "BTS Silom Line along the road"
+        ],
+        [
+         "Charoen Krung, Surawong to Thanon Tok",
+         "Evening",
+         "10.9 km/h",
+         "BTS Saphan Taksin connects to the Sathon river pier"
+        ],
+        [
+         "Phayathai, Samyan to Victory Monument",
+         "Evening (slowest evening segment)",
+         "8.6 km/h",
+         "BTS Sukhumvit Line serves Phaya Thai, where the Airport Rail Link also interchanges"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What is the Sathorn Model and did it change anything?",
+        "p": [
+         "The Nation's September 2018 feature describes the Sathorn Model as a traffic programme launched in 2015 on Sathorn and Silom roads and funded by the Toyota Mobility Foundation. It encourages commuters to park at park-and-ride sites and use buses or the Skytrain, and asks participating employers to stagger shift end times. The article calls it effective but gives no figures. For a visitor, the practical effect is limited: it does not change the evening peak on the roads, so the evening segment speeds above remain the better guide."
+        ]
+       },
+       {
+        "h": "How does a closure for a run or a ceremony change the district?",
+        "p": [
+         "Because this district sits on the routes of city events, closures appear here first. The Nation's list for the Amazing Thailand Marathon Bangkok on 28 and 29 November 2026 names Rama IV, Silom, Ratchadamri, Witthayu and Phaya Thai among the closed roads, with most reopening by 8 to 9:30 am. See the section on event closures for how those notices are published."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What makes Ratchadaphisek, Phahonyothin, Vibhavadi Rangsit and Lat Phrao slow in the north and east of the centre?",
+      "p": [
+       "These roads form an inner ring and radial spokes. Ratchadaphisek Road is the Inner Ring Road, about 45 km long, and it crosses Sukhumvit, Phahon Yothin, Vibhavadi Rangsit, Lat Phrao, Phet Kasem and Rama IV, according to Wikipedia; the MRT Blue Line runs along it in two long sections. Phahonyothin is Highway 1, which starts at Victory Monument and runs north through Chatuchak, Bang Khen, Don Mueang and Sai Mai before leaving Bangkok toward Ayutthaya and the north. Vibhavadi Rangsit is Highway 31, which runs from Din Daeng past Don Mueang International Airport; Wikipedia gives its length as either 23.51 km or 28.5 km on the same page, so treat the length as approximate.",
+       "The OTP 2019 ranking is the most detailed figure set for these corridors: Rama IX (Ramkhamhaeng to Rama IX) was second-slowest in the morning at 7.7 km/h, Phaholyothin between Lak Si Monument and Victory Monument ran at 11.8 km/h in the morning and 10.9 km/h in the evening, Lat Phrao (Bang Kapi to Lat Phrao) at 12.1 km/h in the morning, and Ratchavithi at 9.9 km/h in the evening (Upai to Bang Plad)."
+      ],
+      "table": {
+       "head": [
+        "Road",
+        "What a source says",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Ratchadaphisek (Inner Ring Road)",
+         "About 45 km; crosses Sukhumvit, Phahon Yothin, Vibhavadi Rangsit, Lat Phrao, Phet Kasem and Rama IV; MRT Blue Line beneath and elevated",
+         "Wikipedia"
+        ],
+        [
+         "Phahonyothin (Highway 1)",
+         "Starts at Victory Monument; 11.8 km/h morning and 10.9 km/h evening on Lak Si to Victory Monument",
+         "Wikipedia; OTP 2019 via The Nation"
+        ],
+        [
+         "Vibhavadi Rangsit (Highway 31)",
+         "Passes Don Mueang airport; Uttaraphimuk elevated tollway above; named in the September 2026 flood report near Lak Si",
+         "Wikipedia; Nation Thailand, 25 Sep 2026"
+        ],
+        [
+         "Lat Phrao",
+         "12.1 km/h morning, Bang Kapi to Lat Phrao",
+         "OTP 2019 via The Nation"
+        ],
+        [
+         "Ramkhamhaeng to Rama IX",
+         "7.7 km/h in the morning, second-slowest of the top ten",
+         "OTP 2019 via The Nation"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why do these roads matter for the airports?",
+        "p": [
+         "Don Mueang Airport sits on Vibhavadi Rangsit Road, and the Chaloem Maha Nakhon Expressway connects at Din Daeng to the Don Mueang Tollway, with signed access toward the airport, according to Wikipedia. A journey between the two airports or from the north of the city to the east therefore passes Din Daeng, Ratchadaphisek or Lat Phrao at some point. The separate guide on the two airports covers the airport choice; this guide only notes that any of these roads can be the slow link in the chain."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What are the pinch points on the eastern road to Bang Na, Suvarnabhumi and Chonburi?",
+      "p": [
+       "East of the centre, three routes run side by side. Bang Na-Trat Highway (Debaratna Road) is about 58.9 km long from Bang Na to Chonburi, and the Burapha Withi Expressway runs alongside it for almost the whole way, according to Wikipedia. Motorway 7 starts at the Si Nagarindra Interchange in Suan Luang and runs 149.3 km to Map Ta Phut, with the Bangkok-to-Pattaya section about 125.9 km and a posted limit of 120 km/h. Wikipedia notes that the Bangkok-Chonburi Motorway (route 7) passes Suvarnabhumi Airport, and the site's route data puts it about 30 km and around 30 minutes from central Bangkok.",
+       "The pinch points reported in the sources are at the edges of this system, not along the straight sections. The Nation's report on the 25 September 2026 floods lists water on the outbound parallel lanes of Debaratna Road from the Bang Na intersection. Pattaya Mail's report on 23 October 2026 describes congestion on Burapha Withi past the toll plaza where roadworks reduced three lanes to one, and an 18 km queue on Motorway 7."
+      ],
+      "table": {
+       "head": [
+        "Piece of the eastern corridor",
+        "Length or role",
+        "What was reported"
+       ],
+       "rows": [
+        [
+         "Debaratna Road (Bang Na-Trat Highway)",
+         "About 58.9 km from the Bang Na intersection to Chonburi",
+         "Outbound parallel lanes had standing water on 25 Sep 2026"
+        ],
+        [
+         "Burapha Withi Expressway",
+         "Runs alongside Debaratna Road for most of its length",
+         "Lane reduction due to roadworks past the plaza, 23 Oct 2026"
+        ],
+        [
+         "Motorway 7",
+         "149.3 km from Suan Luang to Map Ta Phut; Bangkok to Pattaya section about 125.9 km",
+         "About 18 km queue on a holiday Friday, 23 Oct 2026"
+        ],
+        [
+         "Chaloem Maha Nakhon Expressway",
+         "27.1 km; exits signed for Suvarnabhumi at At Narong and Bang Na",
+         "Link between the centre and the eastern roads"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "When does an expressway beat the surface road, and when does it not?",
+      "p": [
+       "Bangkok's elevated expressways are run mainly by the Expressway Authority of Thailand (EXAT), a state enterprise whose network Wikipedia gives as 207.9 km in 2015; the intercity motorways such as the M7 are a separate system. The Chaloem Maha Nakhon Expressway alone is 27.1 km and carried an average of about 302,791 vehicles a day in the 2022 fiscal year. The seasia.co analysis credits Bangkok's relatively high average speed to wide roads and tolled highways, which suggests the expressways carry a large share of the fast kilometres.",
+       "The catch is at the ends. Thaiger lists expressways that feed traffic back onto congested city roads among the causes of Bangkok's jams, so the time saved on the elevated section can be lost at the exit ramp. A further practical risk is a closure: after a bridge collapse on the Dao Khanong section of the Chaloem Maha Nakhon Expressway in March 2025, the affected outbound section reopened on 5 April 2025 according to Wikipedia, a reminder that a single link can change a route."
+      ],
+      "table": {
+       "head": [
+        "Trip type",
+        "Expressway logic",
+        "Surface-road logic"
+       ],
+       "rows": [
+        [
+         "Long crossing, such as north to east or airport to a far district",
+         "Usually the better choice when the exit lands close to the destination",
+         "Many junctions and signals along the way"
+        ],
+        [
+         "Short hop of 3 to 5 km inside one district",
+         "Ramps and queues at the entrance can erase the saving",
+         "Usually simpler; or use rail"
+        ],
+        [
+         "Evening peak, 4 to 7 pm",
+         "Exits and merges back up onto surface roads (Thaiger)",
+         "Inner Sukhumvit and Phayathai were measured at 8.6 to 9.8 km/h in the OTP 2019 data"
+        ],
+        [
+         "After heavy rain",
+         "Elevated sections are above standing water, and authorities advised elevated routes in Muang Thong Thani during the Sept 2026 flooding",
+         "Low points and underpasses can flood"
+        ],
+        [
+         "Motorcycle taxi or rental scooter",
+         "Barred from tolled EXAT expressways, per a rental-company guide; check EXAT",
+         "Allowed on ground-level roads"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do you decide on the day?",
+        "p": [
+         "Compare two routes on a live map and look at the segment where the expressway ends, not at the headline duration. If the exit lands on a red segment, the two options may finish at nearly the same time, and the surface route may be less sensitive to an incident on the elevated deck. The Nation's report on the September 2026 floods shows the opposite case: drivers in Muang Thong Thani and Chaeng Watthana were advised to use the elevated expressways, including the Muang Thong Thani and Si Saman entrances, because the roads below were flooded."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How much does rain slow a Bangkok journey, and at what time of day does it matter most?",
+      "p": [
+       "Rain matters most when it falls just before or during a peak. The Nation's report of 10 January 2018 on an unseasonal storm the day before says rain began around 5 am, the BMA flood centre reported flooded roads at 6:45 am, and the morning rush was severe. One bank employee's trip took twice as long as usual, and a company worker's commute rose from under an hour to about three hours. Conditions improved significantly in the afternoon, and by late in the day the BMA said main roads were clear.",
+       "The same report notes the city typically handles about 60 mm of rain per hour. A single day can exceed that: the Nation's report of 26 September 2026 gives up to 210 mm in 24 hours at Chatuchak and over 200 mm at four other stations. Fallen trees add to delay even without flooding. On the morning of 3 October 2025 the Nation recorded a fallen tree on Kamphaeng Phet 2 Road with a jam stretching toward the Rama 7 Bridge, a tree on Phahonyothin near Sena Nikhom, and a tree plus water on inbound Srinakarin Road that backed traffic up to Sri Path intersection."
+      ],
+      "table": {
+       "head": [
+        "Episode",
+        "What the report says",
+        "Delay effect named"
+       ],
+       "rows": [
+        [
+         "Storm reported 10 Jan 2018 (Nation)",
+         "Rain from about 5 am; 90 mm or more in many areas over 24 hours; Nong Chok 119.5 mm; water up to 30 cm on some roads",
+         "A trip took twice as long; one commute rose from under 1 hour to about 3 hours"
+        ],
+        [
+         "3 Oct 2025 (Nation)",
+         "Moderate to light rain but trees down from 6:25 am on Kamphaeng Phet 2, Phahonyothin and Srinakarin roads",
+         "Jams reaching the Rama 7 Bridge and Sri Path intersection"
+        ],
+        [
+         "25-26 Sep 2026 (Nation)",
+         "Up to 210 mm in 24 hours; Khlong Sam Wa 105.5 mm in one morning reading; canals critical",
+         "Widespread flooding; Sri Ayutthaya Road down to its central lane"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which months carry the rain risk?",
+        "p": [
+         "Wikipedia's climate figures for Bangkok put the rainy season from around mid-May to October, with September the wettest month at about 335.9 mm, October about 288.7 mm, August about 227.1 mm and May about 216.8 mm, and an annual total of about 1,702 mm. The cool dry season runs from about October to February and the hot season peaks in April and May with occasional summer storms. Rain can still happen outside the rainy season, as the January 2018 storm shows.",
+         "For timing, the pattern in the three episodes is that the delay hits hardest when rain overlaps the 6 to 9 am or 4 to 7 pm window. A fixed appointment at 8 am in September deserves a larger margin than the same appointment at 11 am."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Where does water collect, and how do you check flooding before you leave?",
+      "p": [
+       "Wikipedia describes Bangkok as flat and low-lying, averaging about 1.5 m above sea level with parts about 1 m below, and lists heavy downpours, upstream runoff, inadequate drainage, blocked drains and land subsidence among the causes of flooding. The Nation's report of 25 September 2026 names the spots in the north and east that took water that day: Vibhavadi Rangsit near Lak Si railway station, Ngam Wong Wan Road, Chaeng Watthana Road near the expressway exit toward Pak Kret, Ram Inthra Road toward Lak Si, Khae Rai and Tiwanon roads, Muang Thong Thani, the outbound parallel lanes of Debaratna Road at Bang Na, the Bang Bua Bridge U-turn at Bang Khen, and parts of Sai Mai.",
+       "A list like this is a snapshot of one storm, not a standing map of flood-prone roads, and the research found no official current list of them. The tools below show what is flooded now."
+      ],
+      "table": {
+       "head": [
+        "Tool",
+        "What it shows",
+        "Source"
+       ],
+       "rows": [
+        [
+         "BMA Drainage and Sewerage Department road flood map (floodbangkok.bangkok.go.th)",
+         "Flooded locations on a map",
+         "Nation Thailand, 28 Sep 2026"
+        ],
+        [
+         "Longdo Traffic (traffic.longdo.com)",
+         "Traffic conditions, incidents and flooded locations",
+         "Nation Thailand, 28 Sep 2026"
+        ],
+        [
+         "iTIC Live (live.iticfoundation.org)",
+         "CCTV images and incidents on a map",
+         "Nation Thailand, 28 Sep 2026"
+        ],
+        [
+         "Bangkok Helpline 1555 and flood-centre line 0 2248 5115; LINE @traffyfondue",
+         "Reporting flooding, fallen trees or damaged signs; 1555 reported as 24-hour",
+         "Nation Thailand, 3 Oct 2025"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How should you read a flood report?",
+        "p": [
+         "Check the date and what the figure counts. The Nation's 26 September 2026 piece says the official road-flooding report listing 66 locations was dated 25 September and included entries where water had already cleared, so it should not be read as 66 flooded roads on the 26th. The same report says drainage crews ran pumps at full capacity, so a road can be clear within hours of the rain stopping.",
+         "A practical check before leaving: open the flood map and a live traffic map, look at the roads on your route, and note a second route that avoids the low points. If a canal is at a critical level, the DDPM alerts quoted in the report advise people beside canals to move belongings upward; for a visitor in a car, the equivalent advice in the reports is to avoid roads with deep standing water."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How are event closures announced, and what did the November and December 2026 closures look like?",
+      "p": [
+       "Temporary closures in Bangkok are issued as traffic regulations by Bangkok's chief traffic officer and published in the Royal Gazette, as the Nation reported for both the Amazing Thailand Marathon Bangkok and the Royal Cremation Ceremony of Queen Sirikit. The Gazette notice for the marathon was published on 20 November 2026 for races on 28 and 29 November; the notice for the ceremony is dated 9 December 2026 for 15 to 19 December. That is about a week of lead time in these two cases, with press coverage of the road lists in the last days.",
+       "The scale of these closures is large. The Nation's report on the marathon counts 95 closures, 45 routes on Saturday and 50 on Sunday, starting at 12:01 am, with most roads reopening by 8 to 9:30 am on Sunday and some Saturday reopenings from about 6:30 to 9:30 am. Roads named include Phaya Thai, Rama I, Ratchadamri, Silom, Rama IV, Witthayu, Ratchadamnoen Nok, the Rama VIII Bridge (Sunday) and the Pinklao Bridge (Saturday), and the areas named are Pathum Wan, Ratchaprasong, Silom, Sathorn, Phaya Thai, Dusit, Rattanakosin and Phetchaburi."
+      ],
+      "table": {
+       "head": [
+        "Event",
+        "Dates",
+        "What the reports say about roads",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Amazing Thailand Marathon Bangkok",
+         "28-29 Nov 2026",
+         "95 closures; start 12:01 am; staggered reopening, most by 8 to 9:30 am on Sunday; about 70,000 runners expected",
+         "Nation Thailand, 26 Nov 2026"
+        ],
+        [
+         "Royal Cremation Ceremony of Queen Sirikit (processions and rites)",
+         "15-19 Dec 2026",
+         "11 procession routes closed from 2 pm on 15 Dec; 16 roads near Sanam Luang and the Grand Palace from 3 pm; one-way Bang Lamphu circuit; parking bans on 23 roads; up to 35 roads on 19 Dec from 2 to 9 pm",
+         "Nation Thailand, 14 Dec 2026 and later reports"
+        ],
+        [
+         "Temple and palace closures around royal funeral ceremonies",
+         "June 2026 notice",
+         "Grand Palace temporarily closed to general visitors; main routes open but slowdowns likely around Sanam Luang",
+         "thailand.go.th travel advisory, 16 Jun 2026"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do royal ceremonies and other gatherings affect a visitor's plan?",
+        "p": [
+         "Treat any closure around the Grand Palace and Sanam Luang with the same respect as the ceremony itself: follow police instructions, expect checkpoints and temporary one-way systems, and avoid cycling or recreational walking in the area when police ask. In the December 2026 notices, police asked people to avoid the Rattanakosin area for exercise and cycling during set hours and gave 1197 as the traffic line, plus a Traffic Control and Command Centre number of 02-515-3016 in the Nation's 16-19 December report. The thailand.go.th advisory from June 2026 advised mourners to use the MRT or BTS and then shuttle buses.",
+         "Sports events and public gatherings follow the same pattern: a notice from the chief traffic officer or the police, a list of roads, and set hours. The research did not open a specific notice for a protest or march, so no figures are given for those; the practical step is the same, which is to check the live map and 1197 for the day. Closures can also be extended or reduced at short notice, so check before you travel against the Royal Gazette notice, the Metropolitan Police Bureau announcements and the Traffic Police line, all checked here on 25 December 2026."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which one-way arrangements, truck restrictions and zone rules change a Bangkok route?",
+      "p": [
+       "Three kinds of rule change the route a car can take. First, temporary one-way and reversible-lane schemes: on Nakhon Ratchasima Road, Thaiger's October 2025 report says a reverse lane allows three outbound lanes toward Sanghi Bridge in the evening, and Samsen Road was fully closed from 5:30 to 9 am and 2 to 5 pm because of road subsidence near Vachira Hospital. For the December 2026 ceremonies, the Nation lists a one-way Bang Lamphu circuit (Phra Sumen, Chakraphong, Chao Fa and Phra Athit roads) and Krung Kasem Road.",
+       "Second, truck restrictions. The Nation's August 2019 report says trucks were then restricted during the morning and afternoon-to-evening peaks, and the transport minister was considering limiting large vehicles to midnight to 4 am in congested areas. Whether that proposal was adopted is not shown in the sources opened here. A separate 2025 measure, reported by the Nation on 22 January 2025, banned unregistered trucks with six wheels or more from nine inner districts within the Ratchadaphisek ring road on two days, as part of a low emission zone aimed at PM2.5. Third, vehicle-type rules: in July 2026 the Department of Land Transport opened consultation on barring combustion-engine tuk-tuks from inner Bangkok, and the outcome was not known when this guide was checked."
+      ],
+      "table": {
+       "head": [
+        "Rule type",
+        "What the source says",
+        "Status to check"
+       ],
+       "rows": [
+        [
+         "Reverse lane, Nakhon Ratchasima Road",
+         "Three outbound lanes toward Sanghi Bridge in the evening (Oct 2025)",
+         "Temporary; check the BMA announcement"
+        ],
+        [
+         "Samsen Road full closure",
+         "5:30 to 9 am and 2 to 5 pm, due to subsidence at Vachira Hospital (Oct 2025)",
+         "Roadworks, may have ended"
+        ],
+        [
+         "Bang Lamphu one-way circuit",
+         "Phra Sumen, Chakraphong, Chao Fa, Phra Athit; 15-17 and 19 Dec 2026",
+         "Event-linked, now ended"
+        ],
+        [
+         "Truck curfew proposal",
+         "Midnight to 4 am for large vehicles (Aug 2019 proposal)",
+         "Adoption not confirmed in sources"
+        ],
+        [
+         "Low emission zone truck ban",
+         "Unregistered 6-wheel and larger trucks, nine inner districts, 23-24 Jan 2025",
+         "Applied on high-PM2.5 days; check BMA"
+        ],
+        [
+         "Combustion tuk-tuks in inner Bangkok",
+         "DLT draft consultation, 28 Jul to 27 Aug 2026",
+         "Outcome not known"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What does a rule like this mean for a private car?",
+        "p": [
+         "For a car carrying passengers, truck rules matter indirectly: on days a truck ban applies, the roads clear slightly, but the sources give no measurement of the effect. One-way and closure rules matter directly, because a route that is open at 10 am may be closed at 5:30 am to 9 am. If a closure is listed as 'full closure' for set windows, plan the legs outside those windows or take the parallel road named in the notice."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do motorcycle taxis, motorcycle lanes and narrow parked-up sois change the first and last kilometre?",
+      "p": [
+       "Wikipedia says Bangkok grew organically without a regular grid, and that about 100,000 to 200,000 motorcycle taxi drivers in numbered vests work from roughly 5,000 ranks. As general reasoning, since the sources opened here do not measure it, that explains the first and last kilometre of a trip: a soi is a narrow lane serving a block of buildings, parked cars and deliveries take up its edge, and a car may have to wait for oncoming traffic.",
+       "Motorcycles themselves follow different rules from cars. A rental-company guide on byklo.rent states that motorcycles of any size are barred from the elevated EXAT tollways (Chalerm Maha Nakhon, Si Rat, Burapha Withi and Udon Ratthaya), that machines under 400 cc are barred from Motorways 7 and 9, and that the ground-level lanes beneath tollways such as Rama II and Borommaratchachonnani stay open to scooters. Nation Thailand's M81 report likewise says only four-wheeled vehicles may use that motorway, at up to 80 km/h. These are secondary statements; EXAT and the Department of Highways publish the rules."
+      ],
+      "table": {
+       "head": [
+        "Situation",
+        "What happens",
+        "What helps"
+       ],
+       "rows": [
+        [
+         "Pick-up from a deep soi at peak",
+         "The car leaves the soi slowly because the main-road junction is queued",
+         "Agree a meeting point on the main road or at a landmark"
+        ],
+        [
+         "Narrow soi with parked cars along it",
+         "A car may need to reverse or wait for oncoming vehicles",
+         "Share a map pin and the soi number; allow a few extra minutes"
+        ],
+        [
+         "Hotel entrance on a one-way street",
+         "The car can only approach from one direction",
+         "Ask the hotel which direction the entrance faces"
+        ],
+        [
+         "Short trip to a station or pier",
+         "A motorcycle taxi can use the gaps; a car cannot",
+         "For a solo traveller with light luggage, a motorcycle taxi to the station can save minutes"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What happened with motorcycles and pavements in 2026?",
+        "p": [
+         "A Khaosod English headline from April 2026 reports barriers to stop motorbikes riding on pavements at Bangkok junctions; a search listing places the work at the Rama IV and Sukhumvit junction at Phra Khanong. The article page returned an access error when opened for this guide, so only the headline is cited and no details are claimed."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How much buffer should an airport run carry, according to the sources?",
+      "p": [
+       "Sources give two rules of thumb and a disagreement. For the journey to the airport, Thaiger's 2025 explainer suggests a buffer of about 30 minutes for ordinary journeys, and advises leaving earlier if rain is likely. For the airport itself, Airports of Thailand told passengers in March 2023 that three hours before an international departure was enough, while Thai Airways recommended four hours that month because a checkpoint zone was closed for equipment installation, as Thaiger reported on 14 March 2023. That dispute was tied to temporary works, so the 2023 numbers show how much the advice can change, not a current rule.",
+       "The site's route data puts Suvarnabhumi about 30 km and around 30 minutes from central Bangkok, which is a light-traffic estimate. The Airport Rail Link takes about 27 minutes between Phaya Thai and Suvarnabhumi on the City Line according to Wikipedia, with Express services suspended since September 2014. A car can be quicker door to door, but it carries the traffic risk that a train does not."
+      ],
+      "table": {
+       "head": [
+        "Component",
+        "What the sources give",
+        "How to use it"
+       ],
+       "rows": [
+        [
+         "Drive to the airport",
+         "About 30 minutes light-traffic estimate (site data); ordinary journeys deserve about 30 extra minutes (Thaiger)",
+         "Check a live map for your departure hour; add the buffer on top"
+        ],
+        [
+         "Time in the terminal before an international departure",
+         "Airport operator said 3 hours; an airline said 4 hours during works (March 2023)",
+         "Follow your airline's current instruction; check the AOT notice"
+        ],
+        [
+         "Rain or a Friday evening",
+         "Thaiger lists rain and Fridays among the heavier periods",
+         "Move departure earlier, not just the buffer"
+        ],
+        [
+         "Rail alternative",
+         "Airport Rail Link, City Line only, about 27 minutes Phaya Thai to Suvarnabhumi (Wikipedia)",
+         "Use when the road looks red and your luggage is manageable"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Is there a rule for Don Mueang?",
+        "p": [
+         "The sources opened here give no separate buffer rule for Don Mueang. It sits on Vibhavadi Rangsit Road with an elevated tollway above, so the northern corridors in the district section apply. The separate guide on choosing between the two airports compares them; for timing, the rule is the same: build the plan backwards from the check-in or boarding instruction, add the road buffer, and check the live map before leaving.",
+         "Mr. Som's drivers are on standby 30 minutes before pickup, and a flight number can be sent when booking. The road rules above still apply to the drive itself."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which live traffic tools are useful in Bangkok, and what do they not show?",
+      "p": [
+       "Google Maps uses colours for current traffic: green means little or no delay, orange a moderate amount, and red delays, with darker red meaning slower, according to Google's help page. Thaiger's explainer adds that the app shows live congestion and next-day estimates and recommends leaving with a buffer; Google's help page opened for this guide does not describe the departure-time feature, so check inside the app.",
+       "Longdo Traffic (traffic.longdo.com) presents Bangkok and Thailand traffic in Thai and English, and the Nation lists it for traffic conditions, incidents and flooded locations. iTIC Live shows CCTV images and incidents on a map. For roads outside the city, the Department of Highways runs hotlines: 1586, with the digit 6 for the M6 and 7 for the M81, as the Deep Arrival and Nation reports state. The Traffic Police line 1197 is the 24-hour traffic line named in the Nation's December 2026 closure reports."
+      ],
+      "table": {
+       "head": [
+        "Tool",
+        "Shows",
+        "Does not show"
+       ],
+       "rows": [
+        [
+         "Google Maps traffic layer",
+         "Live speed colours; route times",
+         "Closure notices that have not been entered by authorities"
+        ],
+        [
+         "Longdo Traffic",
+         "Traffic, incidents, flooded locations (per Nation Thailand)",
+         "A guarantee of timing; data depends on reports"
+        ],
+        [
+         "iTIC Live",
+         "CCTV and incidents on a map",
+         "Conditions outside camera coverage"
+        ],
+        [
+         "BMA flood map",
+         "Flooded roads",
+         "Congestion"
+        ],
+        [
+         "Traffic Police line 1197",
+         "Spoken traffic and closure information, 24 hours",
+         "Door-to-door timing"
+        ],
+        [
+         "Department of Highways 1586",
+         "Motorway and highway information by option number",
+         "City streets"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do you use them together the evening before and the morning of?",
+        "p": [
+         "The evening before, look at the typical pattern for your corridor and hour and check for notices of closures. On the morning, check the live map before getting in the car and again halfway to a fixed appointment. No Waze page was opened for this guide, so nothing specific is claimed about its data."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "When do the BTS, MRT, Airport Rail Link and river boats beat a car in Bangkok?",
+      "p": [
+       "Rail is not subject to the roads. Wikipedia gives the BTS Sukhumvit Line as 53.58 km with 47 stations and the Silom Line as 14.67 km with 14 stations, plus the short Gold Line, with Siam as the interchange and about 723,167 daily trips in 2024. The MRT has four lines in service, Blue, Purple, Pink and Yellow, with a Blue Line carrying about 424,000 daily trips in 2024, and the Airport Rail Link has eight stations between Phaya Thai and Suvarnabhumi. Phaya Thai links the Airport Rail Link to the BTS, and Saphan Taksin links the BTS to the Sathon river pier.",
+       "Boats add a third layer. The Chao Phraya Express Boat's own site lists the Orange, Yellow, Green-Yellow and Red lines as Monday to Friday services between Nonthaburi, Pakkret, Sathorn and Rajsingkorn, while Wikipedia says weekday service runs later than weekend service. The Saen Saep canal boat runs between the Golden Mount area and NIDA, parallel to Phetchaburi Road, and Wikipedia gives it a mixed reputation. Thaiger warns that both river and canal boats can be crowded at rush hour. Operating hours and timetables for rail and boats change, so check the operator's own page."
+      ],
+      "table": {
+       "head": [
+        "Trip",
+        "Car",
+        "Rail or boat",
+        "Better choice"
+       ],
+       "rows": [
+        [
+         "Hotel near BTS to a meeting near BTS at 5 pm",
+         "Crawls at 9 to 12 km/h on Sukhumvit and Silom corridors",
+         "Not tied to road speed",
+         "Rail"
+        ],
+        [
+         "Suvarnabhumi to the Phaya Thai area with light luggage",
+         "About 30 km, road-dependent",
+         "About 27 minutes on the City Line",
+         "Rail"
+        ],
+        [
+         "Suvarnabhumi to a hotel on a deep soi with heavy luggage and children",
+         "Door to door",
+         "Station plus walk or transfer",
+         "Car"
+        ],
+        [
+         "Old town temples to the Sathorn area on a weekday",
+         "Congested around the old town, plus closures around ceremonies",
+         "River boat from the old town piers to Sathorn, weekday service",
+         "Boat, if the lines run"
+        ],
+        [
+         "Late night after rail has closed",
+         "Available",
+         "Not available",
+         "Car or taxi"
+        ],
+        [
+         "Three stops in one afternoon in different districts",
+         "Door to door",
+         "Transfers each time",
+         "Car"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What do public transport sources not tell you?",
+        "p": [
+         "The Wikipedia and operator pages do not give a current timetable, crowding level or accessibility detail for each station, and the first and last services vary by line and day. For a traveller with limited mobility, check whether the station and the route between the platform and the street have lifts; this was not verified here for specific stations. A taxi or private car is the plain answer when the plan involves heavy luggage, a wheelchair, several small stops or an arrival after the last train."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do you build a day around a flight, a tour pick-up or a restaurant booking?",
+      "p": [
+       "Start from the anchor and work backwards. The anchor is the time that cannot move: a check-in instruction, a tour meeting time, a table booking. Subtract the drive time for that hour of day from a live map, then add a margin. Thaiger's explainer gives about 30 minutes as an ordinary buffer and says to leave earlier if rain is likely. This guide adds a rule of thumb that is its own reasoning, not a sourced figure: size the margin to the risk, so a flight gets the most and a casual meal the least.",
+       "A day with two anchors needs the second anchor to be checked against the first. If a morning tour ends at a fixed time and a dinner booking follows in a district named in the congestion sections, treat the transfer as its own anchor, and let the live map decide whether to leave the tour a little early. Do not stack three anchors across the evening peak in one day unless the legs are short or on rail."
+      ],
+      "table": {
+       "head": [
+        "Anchor",
+        "What goes wrong in the sources",
+        "Margin logic"
+       ],
+       "rows": [
+        [
+         "Departure flight",
+         "Airport terminal times changed in 2023 and airlines and the operator gave different advice; road delay on a Friday or in rain",
+         "Largest margin; build from the airline instruction, then add the road buffer"
+        ],
+        [
+         "Tour or day-trip pick-up",
+         "School-term mornings, heavy rain before 7 am, event closures near the pick-up point",
+         "Move pick-up earlier or to a main road; check closures the evening before"
+        ],
+        [
+         "Restaurant booking in Thong Lo, Silom or Sukhumvit",
+         "Evening segments at 9 to 12 km/h in the OTP data",
+         "Use rail or a boat for the last leg, or leave earlier than the map suggests"
+        ],
+        [
+         "Temple or palace visit",
+         "Closures and slowdowns around ceremonies; temporary one-way systems",
+         "Check the Royal Gazette and police announcements before travelling"
+        ],
+        [
+         "Meeting at an embassy or hospital near a main road",
+         "Sukhumvit, Rama IV and Sathorn segments in the OTP ranking",
+         "Aim for the shoulder of the peak, around 10 am to 3 pm"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What is the order of checks on the day?",
+        "list": [
+         "The evening before: check the forecast, closure notices (1197 and the Royal Gazette), and the typical traffic on your route.",
+         "At breakfast: open the live map and the flood map; compare the expressway and surface options.",
+         "Before leaving: check the map again; if the route is red, switch to rail or a boat if your luggage allows.",
+         "Halfway: recheck the time left against the anchor, and call ahead if the margin has gone."
+        ]
+       },
+       {
+        "h": "Where does a private driver fit?",
+        "p": [
+         "A pre-booked car removes the search for a taxi and the wait at a queue, but it does not remove the traffic. Mr. Som's service is Bangkok-based and runs 24 hours, with the price fixed and agreed in chat before the trip; that helps a plan with fixed anchors because the pick-up time and car are settled in advance. For short trips between two stations, rail remains the quicker option at peak."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How does the departure time change a day trip to Ayutthaya, Kanchanaburi, Pattaya, Hua Hin, Khao Yai, Koh Samet or Koh Chang?",
+      "p": [
+       "The site's route data gives the distances and typical drive times below, and they are for light traffic: Ayutthaya about 80 km and 1.5 hours, Kanchanaburi about 130 km and 2 hours, Pattaya about 150 km and 2 hours, Hua Hin about 200 km and 3 hours, Khao Yai about 200 km and 2.5 hours, Ban Phe pier for Koh Samet about 200 km and 3 hours, and Laem Ngop pier for Koh Chang about 310 km and 4.5 hours. These are approximate, and the site's own tips for Pattaya, Hua Hin and Khao Yai ask travellers to avoid Friday evening and Sunday evening; the tips for Ayutthaya, Kanchanaburi, Samet and Koh Chang ask for an early start.",
+       "The OTP's 2019 segments show why direction matters. Phahonyothin from Lak Si to Victory Monument is on the morning list at 11.8 km/h, and the opposite direction, Victory Monument to Lak Si, is on the evening list at 10.9 km/h. A northbound departure at 5 pm is therefore in the slow direction, as is an eastbound departure on Rama IX and Ramkhamhaeng in the evening. These are only the segments the OTP measured, not the whole route, but they explain why leaving after work can add noticeable time to a day trip."
+      ],
+      "table": {
+       "head": [
+        "Destination",
+        "Site route data",
+        "Road or pier facts from sources",
+        "Timing logic"
+       ],
+       "rows": [
+        [
+         "Ayutthaya",
+         "About 80 km, about 1.5 h",
+         "Phahonyothin (Highway 1) runs north out of the city via Chatuchak, Bang Khen, Don Mueang and Sai Mai",
+         "Early departure clears the morning peak and is before the heat; the evening return meets the slow northern segments"
+        ],
+        [
+         "Kanchanaburi",
+         "About 130 km, about 2 h",
+         "M81 Bang Yai-Kanchanaburi was announced as open Fri afternoon to Mon morning for four-wheeled traffic at up to 80 km/h (May 2025; check)",
+         "Weekend trips can use the motorway; Erawan is busiest on weekends and holidays (site tip)"
+        ],
+        [
+         "Pattaya",
+         "About 150 km, about 2 h",
+         "Motorway 7 Bangkok-Pattaya section about 125.9 km; 18 km queue on a three-day-holiday Friday (Oct 2026)",
+         "Avoid Friday and Sunday evenings; leave early in the morning"
+        ],
+        [
+         "Hua Hin",
+         "About 200 km, about 3 h",
+         "Rama II: 2,245 crashes and 136 deaths from 2018 to 2024; a detour via Borommaratchachonnani and Phetkasem adds 125 km (Thaiger, June 2025)",
+         "Avoid Friday and Sunday evenings; allow time for roadworks"
+        ],
+        [
+         "Khao Yai",
+         "About 200 km, about 2.5 h",
+         "Sunday reversible lane on the M6 between km 109 and km 82 reported since 8 Nov 2026; helpline 1586, option 6",
+         "Go Friday or Saturday, or leave before 1 pm on Sunday (Deep Arrival, secondary)"
+        ],
+        [
+         "Koh Samet (Ban Phe pier)",
+         "About 200 km, about 3 h",
+         "Boats run in daytime (site tip); Motorway 7 ends at Map Ta Phut and joins Sukhumvit Road",
+         "Work backwards from the last practical crossing; confirm with the boat operator"
+        ],
+        [
+         "Koh Chang (Laem Ngop pier)",
+         "About 310 km, about 4.5 h",
+         "Ao Sapparot queue over 1.5 km on Songkran return day; 150-180 vehicles per hour moved (Apr 2026)",
+         "Most travellers stay overnight (site tip); arrive early in the day"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which of these trips change most with the day of the week?",
+        "p": [
+         "Pattaya, Hua Hin and Khao Yai are the weekend-heavy ones: the sources record queues on Motorway 7 on a holiday Friday, advise avoiding Friday evening on Rama II, and describe the Sunday afternoon return on the M6 and Mittraphap Road at Pak Chong. A weekday trip on any of these three has a very different profile from a Friday-evening departure. Ayutthaya and Kanchanaburi are shorter, so a day trip starting at 7 or 8 am can finish before the evening peak, whereas a day trip to Koh Chang or Koh Samet is limited by daytime ferries and is normally an overnight trip.",
+         "The separate guides on Koh Samet, Koh Chang, Kanchanaburi and Pattaya sights give the on-the-ground detail once the departure window is chosen. Hua Hin and Khao Yai are covered here only for the road timing."
+        ]
+       },
+       {
+        "h": "What do the Rama II and Hua Hin reports tell a driver?",
+        "p": [
+         "Thaiger's June 2025 article calls Rama II one of the country's deadliest routes, with construction, heavy traffic and a high crash rate, and quotes a motorist describing it as \"a never-ending obstacle course of cones, diggers, and ambulances.\" The detour adds 125 km, which at ordinary speeds is well over an hour, so it is a decision about risk rather than saving time. The M81 weekend arrangement was announced to reduce pressure on Phetkasem and Rama II; confirm that it is running on your date with the Department of Highways on 1586, option 7."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do heat, PM2.5 and heat-index days change a day on the road?",
+      "p": [
+       "Air quality became a planning factor in the December 2026 coverage; a cool-season pattern is described in Thai government and media explainers, but the one found in search results could not be opened, so check the seasons guide and the daily readings rather than a fixed month range. In the Nation's report of 2 December 2026, seven monitoring locations in and around the capital exceeded the PM2.5 standard, with readings from 21.9 to 53.2 micrograms per cubic metre, and the advice was to use Air4Thai.com, airbkk.com or the matching apps. Nature World News reported on 14 December 2026 that the BMA asked agencies, companies, schools and universities to allow work or study from home on 14 and 15 December, a voluntary request, and gave the national 24-hour standard as 37.5 micrograms per cubic metre.",
+       "Heat is the other seasonal factor. Wikipedia's climate figures put April highest, with a mean daily maximum of about 35.7 degrees Celsius and a record of 41.0 degrees on 7 May 2023. The Nation reported on 19 April 2026 that the forecast heat index for Bangkok was 42.0 to 51.9 degrees, the dangerous category, and the advice was to avoid outdoor activity from 11 am to 3 pm. In a car the main consequence is for the walking legs at each stop, not for the drive."
+      ],
+      "table": {
+       "head": [
+        "Condition",
+        "What the source says",
+        "Effect on the plan"
+       ],
+       "rows": [
+        [
+         "PM2.5 above standard (Dec 2026)",
+         "Seven locations above the limit on 2 Dec; BMA voluntary work-from-home request on 14-15 Dec",
+         "Fewer commuters on peak days, but outdoor stops are harder for children, older travellers and people with respiratory conditions"
+        ],
+        [
+         "Low emission zone truck ban",
+         "Unregistered 6-wheel trucks barred from nine inner districts on two days in Jan 2025",
+         "Possible fewer trucks on days with hazardous PM2.5; check BMA announcements"
+        ],
+        [
+         "Heat index in the dangerous category (April 2026)",
+         "Forecast 42.0 to 51.9 degrees; avoid outdoors 11 am to 3 pm",
+         "Put outdoor sightseeing in the early morning or late afternoon; keep midday for the car or indoor stops"
+        ],
+        [
+         "Air quality by hour",
+         "A 2019 Bangkok school article says average air quality is poorest in the hours before its new late-morning start and better from about 9:30 am to 6 pm",
+         "Single-school report, a hint only; check Air4Thai for the day"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which days call for a different plan?",
+        "p": [
+         "On a day of heavy haze, keep the schedule short at outdoor sites such as Ayutthaya's ruins and use the car as the cool, filtered stop. On a day of dangerous heat, start the outdoor part at first light and finish before 11 am. Both conditions are forecastable, so the evening-before check should include air quality and heat in addition to traffic. The separate guide on seasons gives the month-by-month pattern across the country."
+        ]
+       }
+      ]
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "A traveller on a Sukhumvit hotel with an early international departure from Suvarnabhumi",
+      "plan": "The anchor is the check-in instruction from the airline, which the 2023 dispute between the operator and an airline shows can differ from the general advice. Subtract the drive from a live map for the departure hour, then add the buffer Thaiger gives for ordinary journeys and more if rain is forecast. If the morning is a school-term weekday, the 6 to 9 am window is the one to beat. If the map shows red on the road and the luggage is light, the Airport Rail Link from Phaya Thai is about 27 minutes, so the Sukhumvit BTS to Phaya Thai is the alternative."
+     },
+     {
+      "who": "A family with school-age children and grandparents going to Ayutthaya on a weekday",
+      "plan": "Ayutthaya is about 80 km and about 1.5 hours in light traffic by the site's data. The 2023 Sustainability study suggests school trips slow the morning by roughly 8 percent at 7 am, and the Thaiger report of the October 2025 school reopening shows build-up before 6 am on a first day of term. Leaving the hotel before the build-up, or after about 9:30 or 10 am, avoids most of it. The return leg is against the evening list for Phahonyothin, so plan to be back before about 4 pm or accept the slow northern segments at the end."
+     },
+     {
+      "who": "A business traveller with three meetings in Silom, Ratchada and Sukhumvit in the rainy season",
+      "plan": "The OTP ranking puts Sathorn, Charoen Krung, Inner Sukhumvit and Phayathai at about 8.6 to 11.6 km/h in the evening, and September is the wettest month at about 336 mm. Place the Ratchada meeting at the shoulder of the day, between about 10 am and 3 pm, and use the MRT Blue Line between districts where the rail runs along the road. Check the BMA flood map before each leg and keep a second route that avoids the low points named in September 2026. If rain starts before 7 am, add the margin to the first meeting only and re-time the others."
+     },
+     {
+      "who": "A couple with a restaurant booking in Thong Lo on a Friday evening",
+      "plan": "Thaiger names Fridays and the Thong Lo and Ekkamai area as heavy, and the OTP ranking has Inner Sukhumvit between Nana and Asoke at 9.8 km/h in the evening. Take the BTS to Thong Lo and walk or take a motorcycle taxi for the last stretch, and use a car only for the return after the peak. If a car is needed, agree a drop-off on Sukhumvit rather than deep in a soi, and leave well ahead of the booking."
+     },
+     {
+      "who": "A group of friends heading to Pattaya on the Friday that starts a long weekend",
+      "plan": "Pattaya Mail recorded an 18 km queue on Motorway 7 on 23 October 2026, a three-day holiday Friday, with one driver saying the trip had already taken over an hour. The site's own tips say to avoid Friday evening and Sunday evening. Leave in the morning of the holiday Friday or on the Thursday if the day before is a working day, and return on the Monday or on Sunday before the evening queue. Check Department of Highways updates on 1586 before leaving."
+     },
+     {
+      "who": "A traveller with limited mobility and heavy luggage arriving during a PM2.5 episode",
+      "plan": "Rail to a hotel requires stairs, lifts and transfers that were not verified for specific stations here, so a car or taxi from the airport door to the hotel entrance is the plain choice. Check Air4Thai or airbkk on the evening before, keep walking legs short, and avoid midday outdoor stops if the heat index is also high. Ask the hotel which side of the street its entrance faces so the car can stop there, and expect a little extra time at peak for the soi."
+     }
+    ],
+    "limits": [
+     "This page cannot give a current Traffic Police table of peak hours; none was found. Use the live map and the Traffic Police line 1197 on the day.",
+     "TomTom's own Bangkok page did not display its figures when opened, so the TomTom numbers are taken from seasia.co and INRIX from Thaiger; check both companies' pages for current values.",
+     "Closures, one-way schemes, lane arrangements, truck rules and the tuk-tuk consultation can change at short notice. Check the Royal Gazette, Metropolitan Police Bureau, BMA and Department of Highways before you travel; everything time-sensitive here was checked on 25 December 2026.",
+     "No source opened measured the effect of paydays or month-end on Bangkok traffic, and none measured the effect of a protest or march; those are not quantified here.",
+     "Station accessibility, rail and boat timetables and first or last services were not verified; check BTS, MRT, SRT and the boat operators for current service.",
+     "Flood lists in the reports are snapshots of single storms, not a standing map of flood-prone roads; use the flood map on the day."
+    ],
+    "plan": [
+     {
+      "when": "A week before travel",
+      "do": "Note your fixed appointments and check closure notices for events near them, such as races or ceremonies. Check the Department of Highways and Highway Police for holiday arrangements if you are leaving Bangkok on a long weekend."
+     },
+     {
+      "when": "The evening before",
+      "do": "Check the forecast, air quality (Air4Thai or airbkk) and the live map for your corridor. Decide the departure time by working backwards from the anchor and adding a margin sized to the risk."
+     },
+     {
+      "when": "On the morning",
+      "do": "Open the live map and the BMA flood map before leaving. Compare an expressway route with a surface route and with rail or a boat. If rain began before 7 am, widen the margin."
+     },
+     {
+      "when": "On the way",
+      "do": "Recheck the time left against the anchor halfway. If the margin has gone, switch to rail or a boat for the last leg or call ahead."
+     },
+     {
+      "when": "After the appointment",
+      "do": "Plan the return outside the 3 to 7 pm window if the schedule allows, and avoid Friday evening and Sunday evening on roads out of the city."
+     }
+    ],
+    "faq": [
+     [
+      "What time is rush hour in Bangkok?",
+      "Sources give roughly 6 to 10 am and 3 to 7 pm on weekdays, with narrower ranges such as 7 to 9 am and 4 to 7 pm in some. No official table was found, so treat the widest range as the planning window and check a live map."
+     ],
+     [
+      "Is Bangkok traffic worse on Fridays?",
+      "Thaiger's 2025 explainer lists Fridays, end-of-month periods and rainy days as heavier, and says Sunday is the lightest day. The article gives no figures. The eve of a long holiday is heavier still, as the 18 km Motorway 7 queue on 23 October 2026 shows."
+     ],
+     [
+      "How long do traffic jams last in the morning?",
+      "The OTP's 2019 ranking measured 6 to 9 am, and a 2012 report gave 6 to 10 am. Motorcycle taxi drivers told Thaiger that traffic began building before 6 am on a school reopening day in October 2025."
+     ],
+     [
+      "How much slower is Bangkok when it rains?",
+      "No single figure applies. In the January 2018 storm, one trip took twice as long and one commute rose from under an hour to about three hours, with the heaviest effect when rain overlapped the morning peak. Fallen trees and flooding add delay even in light rain."
+     ],
+     [
+      "Which roads are the most congested?",
+      "The OTP 2019 ranking has Krung Thonburi (morning) and Phayathai (evening) as the slowest segments, and Thaiger lists Sukhumvit, Rama IV, Phahonyothin, Ratchadaphisek, Asok Montri, Srinakarin, Bang Na, Lat Phrao, Sathorn and Phetchaburi among the roads that jam. Speeds on these segments were about 7 to 13 km/h at peak."
+     ],
+     [
+      "Is the expressway faster than the surface roads?",
+      "Usually for a long crossing, because the elevated roads carry a large share of fast kilometres. Thaiger notes that expressways feed traffic back onto city roads, so compare the exit area on a live map. Motorcycles are barred from the tolled expressways."
+     ],
+     [
+      "Can motorcycles use Bangkok expressways?",
+      "A rental-company guide says motorcycles of any size are barred from the elevated EXAT expressways and that scooters under 400 cc are barred from Motorways 7 and 9. Ground-level roads beneath the elevated sections are open to scooters. EXAT and the Department of Highways publish the official rules."
+     ],
+     [
+      "How early should I leave for Suvarnabhumi?",
+      "The site's data puts it about 30 km and about 30 minutes from central Bangkok in light traffic. Thaiger suggests a 30-minute buffer for ordinary journeys, and the terminal time depends on your airline; in 2023 the operator and an airline gave different advice. Check your airline's current instruction."
+     ],
+     [
+      "Is the Airport Rail Link better than a car?",
+      "It takes about 27 minutes between Phaya Thai and Suvarnabhumi on the City Line and is not tied to road traffic. A car is better with heavy luggage, a hotel not near a station, or travel when the rail is not running."
+     ],
+     [
+      "Are the boats a good alternative at peak hours?",
+      "The Chao Phraya Express Boat is presented as a way to avoid traffic and its official page lists four weekday lines. Thaiger says boats can also be crowded at rush hour. Check the operator for service days and hours."
+     ],
+     [
+      "Do event closures affect tourists?",
+      "Yes, when roads or temples near the event are closed. The Amazing Thailand Marathon Bangkok on 28 and 29 November 2026 had 95 closures, and the royal ceremony in December 2026 closed up to 35 roads on its largest day. Check the Royal Gazette notice and police announcements."
+     ],
+     [
+      "What should I do about a road closure for a royal ceremony?",
+      "Follow police instructions, avoid the area if you have no business there, and use rail or shuttle buses where advised. Dress and behave respectfully near the Grand Palace and Sanam Luang. The traffic line is 1197."
+     ],
+     [
+      "How do I check whether roads are flooded?",
+      "Use the BMA road flood map, Longdo Traffic and iTIC Live named in the Nation's September 2026 report, and report problems on 1555 or via LINE @traffyfondue. Check the date on any list, since a report can include locations that have already cleared."
+     ],
+     [
+      "When should I leave Bangkok for Pattaya or Hua Hin?",
+      "The site's tips say to avoid Friday evening and Sunday evening on both routes, and to leave early in the morning. For Hua Hin, Rama II has been described as busy and dangerous, and the M81 was announced as a weekend alternative."
+     ],
+     [
+      "Can I do Khao Yai as a day trip without the Sunday queue?",
+      "The Deep Arrival report says to go on Friday or Saturday, or leave before 1 pm on Sunday, and notes a Sunday reversible lane on the M6 from 8 November 2026. Confirm with the Department of Highways on 1586, option 6."
+     ],
+     [
+      "Does air quality change traffic?",
+      "It can change how many people commute: the BMA asked agencies, companies and schools to allow work or study from home on 14 and 15 December 2026, a voluntary request. It also affects the outdoor parts of a day, so check Air4Thai or airbkk."
+     ],
+     [
+      "Is month-end or payday traffic worse?",
+      "Thaiger lists end-of-month periods among the heavier ones, but no source opened measured a payday effect in Bangkok. Treat it as a reason for a slightly larger margin, not a fixed rule."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Thaiger - Why is the traffic in Bangkok so bad and can we avoid it at all?",
+      "url": "https://thethaiger.com/travel/bangkok-travel/why-is-the-traffic-in-bangkok-so-bad-and-can-we-avoid-it-at-all",
+      "note": "Peak hours, congested roads, INRIX 2023 citation, buffer and transit advice (Jan 2025)."
+     },
+     {
+      "name": "The Nation - Krung Thonburi, Phayathai most congested roads",
+      "url": "https://www.nationthailand.com/news/30363619",
+      "note": "OTP 2019 ranking of morning and evening segment speeds."
+     },
+     {
+      "name": "The Nation - Rush-hour traffic slowing down",
+      "url": "https://www.nationthailand.com/national/30192114",
+      "note": "OTP average speeds, Oct 2012."
+     },
+     {
+      "name": "The Nation - In Focus on Bangkok traffic, Dec 2012",
+      "url": "https://www.nationthailand.com/in-focus/30196104",
+      "note": "6-10 am and 3-7 pm peak description; Silom and Samsen; school and office delay."
+     },
+     {
+      "name": "Coconuts Bangkok - Traffic office proposes changing business hours",
+      "url": "https://coconuts.co/bangkok/news/news-traffic-office-proposes-changing-bangkok-business-hours-to-fight-gridlock",
+      "note": "OTP proposal, speed ranges, Kiak Kai and Samsen pilot (2012)."
+     },
+     {
+      "name": "seasia.co - The most congested cities in Southeast Asia in 2025",
+      "url": "https://seasia.co/2026/04/19/the-most-congested-cities-in-southeast-asia-in-2025",
+      "note": "TomTom 2025 Bangkok figures: 67.9 percent, about 115 hours, 26.1 km/h."
+     },
+     {
+      "name": "TomTom - Bangkok traffic report",
+      "url": "https://www.tomtom.com/traffic-index/bangkok-traffic",
+      "note": "Official index page; its figures did not display when opened, so figures are cited via seasia.co."
+     },
+     {
+      "name": "MDPI Sustainability - School trips and congestion in the Bangkok region (2023)",
+      "url": "https://mdpi.com/2071-1050/15/23/16244",
+      "note": "MATSim simulation: effect of school trips, shifted starts and flexible work on speeds."
+     },
+     {
+      "name": "Thaiger - Major traffic jams hit Samsen Road as schools reopen",
+      "url": "https://thethaiger.com/news/national/major-traffic-jams-hit-samsen-road-as-schools-reopen-in-bangkok",
+      "note": "School reopening morning, 27 Oct 2025; Samsen closure windows; reverse lane on Nakhon Ratchasima Road."
+     },
+     {
+      "name": "The Nation - Start of school years doesn't have to mean traffic jams",
+      "url": "https://www.nationthailand.com/in-focus/30345525",
+      "note": "School drop-off practice on Sukhumvit (May 2018)."
+     },
+     {
+      "name": "Coconuts Bangkok - School adjusts registration time to avoid heavy air pollution",
+      "url": "https://coconuts.co/bangkok/news/bangkok-school-adjusts-registration-time-kids-can-avoid-heavy-air-pollution",
+      "note": "Single-school start time move for air quality (Jan 2019)."
+     },
+     {
+      "name": "The Nation - Sathorn Model expansion",
+      "url": "https://www.nationthailand.com/in-focus/30354366",
+      "note": "Sathorn Model description and proposed measures (Sep 2018)."
+     },
+     {
+      "name": "Nation Thailand - Thailand plans safety checks for New Year travel",
+      "url": "https://www.nationthailand.com/news/40074191",
+      "note": "2026-27 New Year holiday dates and traffic forecasts (2 Dec 2026)."
+     },
+     {
+      "name": "Pattaya Mail - Holiday traffic snarls choke routes into Chonburi and Pattaya",
+      "url": "https://www.pattayamail.com/latestnews/news/holiday-traffic-snarls-choke-routes-into-chonburi-and-pattaya-569520",
+      "note": "18 km Motorway 7 queue, 23 Oct 2026."
+     },
+     {
+      "name": "Pattaya Mail - Tourists begin leaving Trat islands, jams at ferry piers",
+      "url": "https://www.pattayamail.com/news/tourists-begin-leaving-thailands-three-major-trat-islands-traffic-jams-stretch-over-1-5-km-at-ferry-piers-544107",
+      "note": "Ao Sapparot queue and ferry throughput, Songkran 2026."
+     },
+     {
+      "name": "Deep Arrival - Khao Yai M6 Pak Chong-Muak Lek Sunday reversible lane",
+      "url": "https://deeparrival.com/news/khao-yai-m6-pak-chong-muak-lek-sunday-reversible-lane-2026/",
+      "note": "Secondary report of Sunday reversible lane from 8 Nov 2026; official notice not checked."
+     },
+     {
+      "name": "Nation Thailand - Motorway M81 opens for weekend travel to southern Thailand",
+      "url": "https://www.nationthailand.com/news/general/40050168",
+      "note": "M81 weekend opening arrangement and restrictions (May 2025)."
+     },
+     {
+      "name": "Thaiger - Detour de force: Drivers dodge Rama II to reach Hua Hin",
+      "url": "https://thethaiger.com/news/national/detour-de-force-drivers-dodge-rama-ii-death-trap-to-reach-hua-hin",
+      "note": "Rama II crash data and 125 km detour (Jun 2025)."
+     },
+     {
+      "name": "Wikipedia - Sukhumvit Road",
+      "url": "https://en.wikipedia.org/wiki/Sukhumvit_Road",
+      "note": "Route, soi numbering, Asok, Thong Lo, Ekkamai, expressway interchanges."
+     },
+     {
+      "name": "Wikipedia - Rama IV Road",
+      "url": "https://en.wikipedia.org/wiki/Rama_IV_Road",
+      "note": "Route and MRT Blue Line beneath it."
+     },
+     {
+      "name": "Wikipedia - Sathon Road",
+      "url": "https://en.wikipedia.org/wiki/Sathon_Road",
+      "note": "Two carriageways, Taksin Bridge, BTS Silom Line."
+     },
+     {
+      "name": "Wikipedia - Silom Road",
+      "url": "https://en.wikipedia.org/wiki/Silom_Road",
+      "note": "Sala Daeng intersection and BTS/MRT interchange."
+     },
+     {
+      "name": "Wikipedia - Ratchadaphisek Road",
+      "url": "https://en.wikipedia.org/wiki/Ratchadaphisek_Road",
+      "note": "Inner Ring Road, about 45 km, crossings and MRT."
+     },
+     {
+      "name": "Wikipedia - Vibhavadi Rangsit Road",
+      "url": "https://en.wikipedia.org/wiki/Vibhavadi_Rangsit_Road",
+      "note": "Route past Don Mueang; inconsistent length figures on the page."
+     },
+     {
+      "name": "Wikipedia - Phahonyothin Road",
+      "url": "https://en.wikipedia.org/wiki/Phahonyothin_Road",
+      "note": "Highway 1 route out of Bangkok toward Ayutthaya."
+     },
+     {
+      "name": "Wikipedia - Bang Na-Trat Highway",
+      "url": "https://en.wikipedia.org/wiki/Bang_Na-Trat_Highway",
+      "note": "Debaratna Road route and Burapha Withi alongside."
+     },
+     {
+      "name": "Wikipedia - Motorway 7 (Thailand)",
+      "url": "https://en.wikipedia.org/wiki/Motorway_7_(Thailand)",
+      "note": "Length, interchanges, 120 km/h limit."
+     },
+     {
+      "name": "Wikipedia - Chaloem Maha Nakhon Expressway",
+      "url": "https://en.wikipedia.org/wiki/Chaloem_Maha_Nakhon_Expressway",
+      "note": "Length, connections, signed airport exits, 2025 collapse and reopening."
+     },
+     {
+      "name": "Wikipedia - Expressway Authority of Thailand",
+      "url": "https://en.wikipedia.org/wiki/Expressway_Authority_of_Thailand",
+      "note": "EXAT role and network length."
+     },
+     {
+      "name": "Wikipedia - Transport in Bangkok",
+      "url": "https://en.wikipedia.org/wiki/Transport_in_Bangkok",
+      "note": "Road network, rail, boats, motorcycle taxis overview."
+     },
+     {
+      "name": "Wikipedia - Bangkok (climate and flooding)",
+      "url": "https://en.wikipedia.org/wiki/Bangkok",
+      "note": "Monthly rainfall, rainy season, elevation and flood causes."
+     },
+     {
+      "name": "Nation Thailand - Heavy rain causes flooding and traffic chaos (Jan 2018)",
+      "url": "https://www.nationthailand.com/news/30335950",
+      "note": "Rain timing, delay effects, 60 mm per hour capacity."
+     },
+     {
+      "name": "Nation Thailand - Heavy rain and strong winds cause flooding and fallen trees",
+      "url": "https://www.nationthailand.com/thailand/bangkok/40056285",
+      "note": "3 Oct 2025 incidents; 1555 and LINE reporting channels."
+     },
+     {
+      "name": "Nation Thailand - Bangkok faces widespread road flooding after prolonged rainfall",
+      "url": "https://www.nationthailand.com/news/general/40071470",
+      "note": "25 Sep 2026 flooded roads, rainfall and advice."
+     },
+     {
+      "name": "Nation Thailand - Bangkok rain hits 210mm in 24 hours",
+      "url": "https://www.nationthailand.com/news/general/40071516",
+      "note": "26 Sep 2026 rainfall and road conditions."
+     },
+     {
+      "name": "Nation Thailand - Flood monitoring systems available in Bangkok",
+      "url": "https://www.nationthailand.com/news/general/40071599",
+      "note": "BMA flood map, Longdo Traffic, iTIC Live and other monitoring links."
+     },
+     {
+      "name": "Nation Thailand - Bangkok to close 16 roads on Dec 15-16",
+      "url": "https://www.nationthailand.com/news/general/40074611",
+      "note": "Royal ceremony closures, parking bans, one-way systems, legal basis."
+     },
+     {
+      "name": "Nation Thailand - Bangkok to close up to 35 roads for royal rites",
+      "url": "https://www.nationthailand.com/news/general/40074702",
+      "note": "Closures 16-19 Dec 2026; hotline 1197 and command centre number."
+     },
+     {
+      "name": "Nation Thailand - 95 road closures for Amazing Thailand Marathon Bangkok",
+      "url": "https://www.nationthailand.com/news/general/40073975",
+      "note": "28-29 Nov 2026 closure counts, hours, roads and areas."
+     },
+     {
+      "name": "Thailand official portal (thailand.go.th) - Travel advisory on the memorial and condolence signing",
+      "url": "https://thailand.go.th/issue-focus-detail/travel-advisory-attending-the-memorial-and-condolence-signing-for-hrh-princess-bajrakitiyabha",
+      "note": "June 2026 advisory on temporary Grand Palace closure, transport advice and 1197."
+     },
+     {
+      "name": "The Nation - Transport minister eyes strict truck curfew",
+      "url": "https://www.nationthailand.com/news/30375411",
+      "note": "2019 proposal for a midnight to 4 am truck curfew."
+     },
+     {
+      "name": "Nation Thailand - Unregistered trucks banned from Bangkok streets",
+      "url": "https://www.nationthailand.com/health-wellness/40045437",
+      "note": "Jan 2025 low emission zone truck ban in nine inner districts."
+     },
+     {
+      "name": "Nation Thailand - DLT consults on inner Bangkok ban for tuk-tuks",
+      "url": "https://www.nationthailand.com/news/general/40069238",
+      "note": "July 2026 consultation on combustion tuk-tuks."
+     },
+     {
+      "name": "byklo.rent - Can motorbikes use Bangkok expressways? (2026 rules)",
+      "url": "https://www.byklo.rent/en/blog/bangkok-expressway-motorbike-restrictions/",
+      "note": "Commercial guide to motorcycle limits on tollways and motorways; check official rules."
+     },
+     {
+      "name": "Khaosod English - Bangkok installs barriers to stop motorbikes on pavements",
+      "url": "https://www.khaosodenglish.com/news/2026/04/25/bangkok-installs-barriers-to-stop-motorbikes-on-pavements/",
+      "note": "Headline seen; the page returned an access error, so no details are cited."
+     },
+     {
+      "name": "Google Maps Help - Live traffic colours",
+      "url": "https://support.google.com/maps/answer/3092439?hl=en",
+      "note": "Meaning of green, orange and red traffic colours."
+     },
+     {
+      "name": "Longdo Traffic",
+      "url": "https://traffic.longdo.com/",
+      "note": "Bilingual Bangkok and Thailand traffic information page."
+     },
+     {
+      "name": "Wikipedia - Airport Rail Link (Bangkok)",
+      "url": "https://en.wikipedia.org/wiki/Airport_Rail_Link_(Bangkok)",
+      "note": "Stations, City Line only, 27 minutes, interchanges."
+     },
+     {
+      "name": "Wikipedia - BTS Skytrain",
+      "url": "https://en.wikipedia.org/wiki/BTS_Skytrain",
+      "note": "Lines, lengths, interchanges, 2024 ridership."
+     },
+     {
+      "name": "Wikipedia - MRT (Bangkok)",
+      "url": "https://en.wikipedia.org/wiki/MRT_(Bangkok)",
+      "note": "Lines and 2024 ridership."
+     },
+     {
+      "name": "Chao Phraya Express Boat - official site",
+      "url": "https://www.chaophrayaexpressboat.com/en/home/",
+      "note": "Four weekday lines and endpoints."
+     },
+     {
+      "name": "Wikipedia - Chao Phraya Express Boat",
+      "url": "https://en.wikipedia.org/wiki/Chao_Phraya_Express_Boat",
+      "note": "Lines, key stops, weekday and weekend service pattern, crowding."
+     },
+     {
+      "name": "Wikipedia - Khlong Saen Saep",
+      "url": "https://en.wikipedia.org/wiki/Khlong_Saen_Saep",
+      "note": "Canal boat route between Golden Mount and NIDA, reputation."
+     },
+     {
+      "name": "Thaiger - THAI says Suvarnabhumi passengers should arrive 4 hours early, AOT says not true",
+      "url": "https://thethaiger.com/news/national/thai-airways-says-suvarnabhumi-airport-passengers-should-arrive-4-hours-early-aot-says-not-true",
+      "note": "March 2023 disagreement over arrival times."
+     },
+     {
+      "name": "Nation Thailand - PM2.5 levels exceed the limit in parts of Bangkok",
+      "url": "https://www.nationthailand.com/news/general/40074194",
+      "note": "2 Dec 2026 readings and health advice."
+     },
+     {
+      "name": "Nature World News - Bangkok asks offices and schools to work from home as PM2.5 builds",
+      "url": "https://www.natureworldnews.com/articles/74450/20261214/bangkok-asks-offices-schools-work-home-pm25-pollution-builds.htm",
+      "note": "BMA voluntary request for 14-15 Dec 2026; 37.5 standard."
+     },
+     {
+      "name": "Nation Thailand - Bangkok heat index hits dangerous level despite good air",
+      "url": "https://www.nationthailand.com/health-wellness/40065220",
+      "note": "19 Apr 2026 heat index forecast and advice."
+     }
+    ]
+   }
+  }
+ ]
+}
