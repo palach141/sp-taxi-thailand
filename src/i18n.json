@@ -427,7 +427,17 @@
       "faqT": "Questions about this car",
       "all": "All cars",
       "pickT": "Book this car",
-      "pickP": "The booking form below already has this car selected. Add the date, route and group size, and the message opens in WhatsApp."
+      "pickP": "The booking form below already has this car selected. Add the date, route and group size, and the message opens in WhatsApp.",
+      "quickT": "Quick answers",
+      "tripsT": "Typical trips with this car",
+      "tripsHead": [
+        "Route",
+        "Distance",
+        "Drive time"
+      ],
+      "stepsT": "How booking this car works",
+      "updated": "Updated",
+      "hubGroupT": "Which car for how many people?"
     }
   },
   "ru": {
@@ -858,7 +868,17 @@
       "faqT": "Вопросы об этой машине",
       "all": "Все машины",
       "pickT": "Заказать эту машину",
-      "pickP": "В форме ниже эта машина уже выбрана. Добавьте дату, маршрут и число людей, и сообщение откроется в WhatsApp."
+      "pickP": "В форме ниже эта машина уже выбрана. Добавьте дату, маршрут и число людей, и сообщение откроется в WhatsApp.",
+      "quickT": "Коротко",
+      "tripsT": "Типичные поездки на этой машине",
+      "tripsHead": [
+        "Маршрут",
+        "Расстояние",
+        "Время в пути"
+      ],
+      "stepsT": "Как проходит заказ этой машины",
+      "updated": "Обновлено",
+      "hubGroupT": "Какая машина для скольких людей"
     }
   },
   "th": {
@@ -1289,7 +1309,17 @@
       "faqT": "คำถามเกี่ยวกับรถคันนี้",
       "all": "รถทั้งหมด",
       "pickT": "จองรถคันนี้",
-      "pickP": "แบบฟอร์มด้านล่างเลือกรถคันนี้ไว้ให้แล้ว เพิ่มวันที่ เส้นทาง และจำนวนคน แล้วข้อความจะเปิดใน WhatsApp"
+      "pickP": "แบบฟอร์มด้านล่างเลือกรถคันนี้ไว้ให้แล้ว เพิ่มวันที่ เส้นทาง และจำนวนคน แล้วข้อความจะเปิดใน WhatsApp",
+      "quickT": "สรุปสั้น ๆ",
+      "tripsT": "ทริปที่พบบ่อยกับรถคันนี้",
+      "tripsHead": [
+        "เส้นทาง",
+        "ระยะทาง",
+        "เวลาเดินทาง"
+      ],
+      "stepsT": "ขั้นตอนการจองรถคันนี้",
+      "updated": "อัปเดต",
+      "hubGroupT": "รถแบบไหนเหมาะกับกี่คน"
     }
   }
 }

@@ -592,3 +592,6 @@ details p{margin:0 0 18px}
 .carphoto{margin:26px 0 0;max-width:560px}
 .carphoto img{width:100%;height:auto;border-radius:var(--r);background:#fff}
 .qf--car{margin:22px 0}
+
+.upd{margin:10px 0 0;font-size:.85rem;opacity:.75}
+.quick li{margin:8px 0}.quick b{color:var(--ink)}

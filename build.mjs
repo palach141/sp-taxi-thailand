@@ -73,11 +73,11 @@ const ALLR = [...ROUTES, ...EXTRA];
 const CARS = existsSync('data/cars.json') ? JSON.parse(readFileSync('data/cars.json', 'utf8')) : { cars: [], hub: {} };
 const CAR_SEATS = [7, 4, 4, 7, 10], CAR_BODY = ['Sedan or MPV', 'Sedan', 'Sedan', 'SUV', 'Van'];
 const CAR_ROUTES = {
-  'private-taxi': ['suvarnabhumi-airport-to-bangkok', 'suvarnabhumi-airport-to-pattaya', 'don-mueang-airport-to-bangkok', 'bangkok-to-ayutthaya'],
-  'toyota-altis': ['suvarnabhumi-airport-to-sukhumvit', 'bangkok-to-suvarnabhumi-airport', 'bangkok-to-ayutthaya', 'suvarnabhumi-airport-to-siam-pratunam'],
-  'toyota-camry': ['bangkok-to-hua-hin', 'bangkok-to-pattaya', 'suvarnabhumi-airport-to-hua-hin', 'bangkok-to-chiang-mai'],
-  'toyota-fortuner': ['bangkok-to-khao-yai', 'bangkok-to-kanchanaburi', 'bangkok-to-koh-chang', 'bangkok-to-damnoen-saduak'],
-  'luxury-vip-van': ['suvarnabhumi-airport-to-pattaya', 'bangkok-to-hua-hin', 'bangkok-to-kanchanaburi', 'bangkok-to-koh-samet'],
+  'private-taxi': ['suvarnabhumi-airport-to-bangkok', 'suvarnabhumi-airport-to-pattaya', 'don-mueang-airport-to-bangkok', 'bangkok-to-ayutthaya', 'bangkok-to-kanchanaburi', 'u-tapao-airport-to-pattaya'],
+  'toyota-altis': ['suvarnabhumi-airport-to-sukhumvit', 'suvarnabhumi-airport-to-silom-sathorn', 'suvarnabhumi-airport-to-siam-pratunam', 'bangkok-to-suvarnabhumi-airport', 'bangkok-to-ayutthaya', 'don-mueang-airport-to-sukhumvit'],
+  'toyota-camry': ['bangkok-to-hua-hin', 'bangkok-to-pattaya', 'bangkok-to-khao-yai', 'suvarnabhumi-airport-to-hua-hin', 'bangkok-to-lopburi', 'bangkok-to-chiang-mai'],
+  'toyota-fortuner': ['bangkok-to-khao-yai', 'bangkok-to-kanchanaburi', 'bangkok-to-koh-chang', 'bangkok-to-koh-samet', 'bangkok-to-damnoen-saduak', 'bangkok-to-pattaya'],
+  'luxury-vip-van': ['suvarnabhumi-airport-to-pattaya', 'bangkok-to-hua-hin', 'bangkok-to-kanchanaburi', 'bangkok-to-koh-samet', 'suvarnabhumi-airport-to-ayutthaya', 'bangkok-to-khao-yai'],
 };
 const CAR_GUIDES = {
   'private-taxi': ['suvarnabhumi-airport-arrival-guide', 'getting-around-thailand-transport-compared'],
@@ -684,6 +684,7 @@ ${tail({ lang, base, home, book, payload: formPayload(t) })}`;
 const carRoutesList = (lang, home, slugs) => `<ul class="rlinks">${slugs.map((sl) => ALLR.find((r) => r.slug === sl)).filter(Boolean).map((r) => { const x = rmeta(r, lang), t = T[lang]; return `<li><a href="${home}${r.slug}/"><b>${x.from} → ${x.to}</b><span>≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)}</span>${I.arrow}</a></li>`; }).join('')}</ul>`;
 const carCmpTable = (lang, cur, hrefBase) => { const t = T[lang], hub = CARS.hub[lang];
   return tableHtml({ head: hub.cmpHead, rows: CARS.cars.map((cr) => { const f = t.fleet[cr.idx], c = cr[lang]; const nm = `<a href="${hrefBase}${cr.slug}/">${cr.slug === cur ? `<strong>${f.name}</strong>` : f.name}</a>`; return [nm, ...c.cmp.slice(0, 1), c.cmp[1], c.cmp[2]]; }) }); };
+const CAR_DATE = '2026-12-26';
 function carPage(lang, path, car) {
   const t = T[lang], c = car[lang], f = t.fleet[car.idx], k = t.car;
   const base = path ? '../../../' : '../../', home = '../../';
@@ -697,7 +698,10 @@ function carPage(lang, path, car) {
     { '@type': 'Service', '@id': url + '#service', name: c.h1, description: c.meta, serviceType: 'Private driver with car', provider: { '@id': BIZ }, url, image: `${SITE}img/${f.img}.webp`,
       areaServed: { '@type': 'Country', name: 'Thailand' }, availableChannel: { '@type': 'ServiceChannel', serviceUrl: 'https://wa.me/' + PHONE, servicePhone: '+' + PHONE }, isRelatedTo: { '@id': url + '#car' } },
     { '@type': 'Car', '@id': url + '#car', name: f.name, image: `${SITE}img/${f.img}.webp`, vehicleSeatingCapacity: CAR_SEATS[car.idx], bodyType: CAR_BODY[car.idx], ...(car.idx ? { brand: { '@type': 'Brand', name: 'Toyota' } } : {}) },
-    { '@type': 'WebPage', '@id': url + '#page', url, name: c.title, description: c.meta, inLanguage: lang, isPartOf: { '@id': SITE + '#website' }, about: { '@id': url + '#service' } },
+    { '@type': 'WebPage', '@id': url + '#page', url, name: c.title, description: c.meta, inLanguage: lang, isPartOf: { '@id': SITE + '#website' }, about: { '@id': url + '#service' }, datePublished: CAR_DATE, dateModified: CAR_DATE,
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lead', '.quick'] } },
+    { '@type': 'HowTo', '@id': url + '#howto', name: k.stepsT, inLanguage: lang, step: t.steps.map(([a, b], n) => ({ '@type': 'HowToStep', position: n + 1, name: a, text: b })) },
+    { '@type': 'ItemList', '@id': url + '#trips', name: k.tripsT, itemListElement: (CAR_ROUTES[car.slug] || []).map((sl) => ALLR.find((r) => r.slug === sl)).filter(Boolean).map((r, n) => ({ '@type': 'ListItem', position: n + 1, url: SITE + path + r.slug + '/', name: `${rmeta(r, lang).from} → ${rmeta(r, lang).to}` })) },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.r.home, item: SITE + path }, { '@type': 'ListItem', position: 2, name: k.crumb, item: SITE + path + 'cars/' }, { '@type': 'ListItem', position: 3, name: f.name, item: url }] },
     faqNode(url, lang, c.faq)] };
   const guides = lang === 'en' ? (CAR_GUIDES[car.slug] || []).map((sl) => POSTS.find((q) => q.slug === sl)).filter(Boolean) : [];
@@ -711,9 +715,16 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'cars/
     <p class="kicker">${k.kicker}</p>
     <h1>${c.h1}</h1>
     <p class="lead">${c.lead}</p>
+    <p class="upd">${k.updated}: <time datetime="${CAR_DATE}">${fmtDate(CAR_DATE, lang)}</time></p>
     <dl class="qf qf--car">${c.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
     ${ctaRow(t, book)}
     <figure class="carphoto"><img src="${base}img/${f.img}.webp" width="720" height="405" alt="${esc(f.name)} — ${esc(f.seats)}" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <aside class="tk quick"><h2>${k.quickT}</h2><ul>${c.quick.map(([q, a]) => `<li><b>${q}</b> ${a}</li>`).join('')}</ul></aside>
   </div>
 </section>
 
@@ -728,15 +739,20 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'cars/
   <div class="wrap post">
     <h2>${k.goodT}</h2>
     ${c.good.map((x) => `<p>${x}</p>`).join('')}
+    ${c.uses.map((u) => `<h2>${u.h}</h2>${u.p.map((x) => `<p>${x}</p>`).join('')}`).join('')}
+    <h2>${c.vs.h}</h2>
+    ${c.vs.p.map((x) => `<p>${x}</p>`).join('')}
     <h2>${k.cmpT}</h2>
     ${carCmpTable(lang, car.slug, '../')}
+    <h2>${k.tripsT}</h2>
+    ${tableHtml({ head: k.tripsHead, rows: (CAR_ROUTES[car.slug] || []).map((sl) => ALLR.find((r) => r.slug === sl)).filter(Boolean).map((r) => { const x = rmeta(r, lang); return [`<a href="${home}${r.slug}/">${x.from} → ${x.to}</a>`, `≈ ${x.km} ${t.km}`, `≈ ${dur(x.hours, lang)}`]; }) })}
+    <h2>${k.stepsT}</h2>
+    <ol class="steps__list">${t.steps.map(([a, b]) => `<li><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol>
   </div>
 </section>
 
 <section class="sec dist">
   <div class="wrap">
-    <h2>${k.routesT}</h2>
-    ${carRoutesList(lang, home, CAR_ROUTES[car.slug] || [])}
     ${guides.length ? `<h2 style="margin-top:34px">${k.guidesT}</h2>${postCards(lang, base, home + 'blog/', guides)}` : ''}
   </div>
 </section>
@@ -788,6 +804,10 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'cars/
   <div class="wrap post">
     <h2>${h.howTitle}</h2>
     <ul>${h.how.map((x) => `<li>${x}</li>`).join('')}</ul>
+    <h2>${h.groupTitle}</h2>
+    ${tableHtml({ head: h.groupHead, rows: h.group })}
+    <h2>${h.airportTitle}</h2>
+    ${h.airport.map((x) => `<p>${x}</p>`).join('')}
     <h2>${h.cmpTitle}</h2>
     ${carCmpTable(lang, '', './')}
   </div>

@@ -5,8 +5,8 @@
    "idx": 0,
    "en": {
     "h1": "Private taxi with a driver in Bangkok: sedan or 7-seat MPV",
-    "title": "Private Taxi in Bangkok: Sedan or 7-Seat MPV",
-    "meta": "Private taxi with a driver across Thailand: a 4-seat sedan or a 7-seat MPV for couples, families and airport transfers. Choose the car and book in chat.",
+    "title": "Private Taxi Bangkok: Sedan or 7-Seat MPV with Driver",
+    "meta": "Book a private taxi with a driver in Bangkok and across Thailand: a 4-seat sedan or a 7-seat MPV for couples, families and airport transfers. Price agreed in chat.",
     "lead": "Private Taxi is the flexible everyday choice: a comfortable 4-seat sedan or a 7-seat MPV, driven by Mr. Som's team. It fits couples, families and most airport transfers, and you can pick this car in the booking form below, with the price agreed in chat before the trip.",
     "cmp": [
      "4 or 7 seats",
@@ -53,14 +53,14 @@
     "faq": [
      [
       "How many people fit in a Private Taxi?",
-      "The sedan has 4 seats and the MPV has 7. For comfort with luggage, a sedan suits one to three travellers, and the 7-seat MPV suits families and larger groups."
+      "The sedan has 4 seats and the MPV has 7. For comfort with luggage a sedan suits one to three travellers, and the 7-seat MPV suits families and larger groups."
      ],
      [
       "Is Private Taxi a regular metered taxi?",
       "No. It is a private car with a driver, booked in advance by chat. The price is fixed and agreed before the trip, and the driver's name, car and plate are sent in advance."
      ],
      [
-      "Can I choose the sedan or the MPV?",
+      "Can I choose between the sedan and the MPV?",
       "Yes. Tell us how many passengers and bags you have and which you prefer, and the driver confirms the vehicle in chat."
      ],
      [
@@ -68,15 +68,82 @@
       "Yes. It is the easy choice for transfers from Suvarnabhumi, Don Mueang and U-Tapao airports. Send your flight number when booking."
      ],
      [
+      "Can a Private Taxi take me outside Bangkok?",
+      "Yes. The service covers intercity rides and day trips across Thailand, such as Pattaya, Hua Hin, Khao Yai, Ayutthaya and Kanchanaburi."
+     ],
+     [
+      "Is the driver available at night?",
+      "Yes. The service runs 24/7, so late arrivals and early departures can be booked."
+     ],
+     [
+      "How early will the driver arrive?",
+      "The driver is on standby 30 minutes before the agreed pickup time."
+     ],
+     [
+      "Will I know the driver and car in advance?",
+      "Yes. The driver's name, the car and the plate number are sent before the trip."
+     ],
+     [
+      "What if I have more luggage than I expected?",
+      "Tell us in the same chat as early as possible. The driver can confirm whether the car is big enough or suggest a larger vehicle for your date."
+     ],
+     [
       "How do I book this car?",
       "Choose Private Taxi in the booking form on this page, or send the date, route and group size on WhatsApp, LINE or by phone."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "Which car is the Private Taxi?",
+      "It is the flexible everyday choice: a comfortable 4-seat sedan or a 7-seat MPV (Innova-type), chosen to match your group and luggage."
+     ],
+     [
+      "Who is it for?",
+      "Couples, families and anyone doing an airport transfer who wants a driver and one fixed price."
+     ],
+     [
+      "How do I book it?",
+      "Select Private Taxi in the booking form, add date, route and passengers, and the message opens in WhatsApp. The driver confirms the vehicle in chat."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Airport transfers with the Private Taxi",
+      "p": [
+       "It is the usual choice for transfers from Suvarnabhumi, Don Mueang and U-Tapao airports to a hotel in Bangkok, Pattaya, Hua Hin or Ayutthaya. The driver is on standby 30 minutes before pickup, and your name, car and plate number are sent in advance, so you know which vehicle to look for.",
+       "Send your flight number when you book. The pickup time then follows your landing, and a delay does not leave you without a ride."
+      ]
+     },
+     {
+      "h": "Day trips from Bangkok",
+      "p": [
+       "For a day to Ayutthaya, Kanchanaburi or the floating markets, the sedan fits a couple or a small group, and the 7-seat MPV suits a family with grandparents or children. The driver stays with you during the day, so stops can follow your pace instead of a tour schedule."
+      ]
+     },
+     {
+      "h": "Hotel-to-hotel and city rides",
+      "p": [
+       "Inside Bangkok the same car moves you between hotels, the airport and meetings. Because the price is agreed before the trip, you do not need to negotiate or watch a meter in traffic."
+      ]
+     },
+     {
+      "h": "Families and older travellers",
+      "p": [
+       "A family of four to seven fits the MPV together, and the sedan is easier for one to three travellers who prefer a smaller car. Tell us about children, strollers or reduced mobility when you book so the driver can plan the pickup point."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Private Taxi or one of the named cars?",
+     "p": [
+      "The Private Taxi is the category to choose when you want the right vehicle for your group without choosing a model. If you prefer a named sedan, the Toyota Altis is the quiet city option and the Toyota Camry is the business-class sedan for long roads. For a group with golf bags or hill roads, the Toyota Fortuner is the 7-seat SUV, and a group of eight to ten needs the VIP van."
+     ]
+    }
    },
    "ru": {
     "h1": "Private Taxi с водителем в Бангкоке: седан или 7-местный минивэн",
-    "title": "Private Taxi в Бангкоке: седан или 7-местный минивэн",
-    "meta": "Private Taxi с водителем по Таиланду: 4-местный седан или 7-местный минивэн для пар, семей и трансферов из аэропорта. Выберите машину и бронируйте в чате.",
+    "title": "Private Taxi с водителем в Бангкоке: седан или минивэн",
+    "meta": "Закажите Private Taxi с водителем в Бангкоке и по Таиланду: 4-местный седан или 7-местный минивэн для пар, семей и трансферов. Цена в чате.",
     "lead": "Private Taxi — гибкий вариант на каждый день: удобный 4-местный седан или 7-местный минивэн, за рулём команда мистера Сома. Подходит парам, семьям и большинству трансферов из аэропорта. Выбрать эту машину можно в форме бронирования ниже, а цена согласуется в чате до поездки.",
     "cmp": [
      "4 или 7 мест",
@@ -130,7 +197,7 @@
       "Нет. Это частная машина с водителем, которую заказывают заранее в чате. Цена фиксируется и согласуется до поездки, а имя водителя, машина и номер приходят заранее."
      ],
      [
-      "Можно ли выбрать седан или минивэн?",
+      "Можно ли выбрать между седаном и минивэном?",
       "Да. Напишите, сколько у вас пассажиров и багажа и что вы предпочитаете, а водитель подтвердит автомобиль в чате."
      ],
      [
@@ -138,15 +205,82 @@
       "Да. Это простой выбор для трансферов из аэропортов Суварнабхуми, Донмыанг и У-Тапао. При бронировании пришлите номер рейса."
      ],
      [
+      "Может ли Private Taxi отвезти меня за пределы Бангкока?",
+      "Да. Сервис охватывает поездки между городами и однодневные поездки по Таиланду, например в Паттайю, Хуахин, Кхао Яй, Аюттхаю и Канчанабури."
+     ],
+     [
+      "Работает ли водитель ночью?",
+      "Да. Сервис работает круглосуточно, поэтому можно заказать поздний прилёт или ранний выезд."
+     ],
+     [
+      "За сколько приедет водитель?",
+      "Водитель будет на месте за 30 минут до согласованного времени подачи."
+     ],
+     [
+      "Буду ли я знать водителя и машину заранее?",
+      "Да. Имя водителя, марка машины и номер приходят до поездки."
+     ],
+     [
+      "Что делать, если багажа больше, чем я думал?",
+      "Напишите об этом в тот же чат как можно раньше. Водитель подтвердит, хватит ли места в машине, или предложит более вместительный автомобиль на вашу дату."
+     ],
+     [
       "Как забронировать эту машину?",
       "Выберите Private Taxi в форме бронирования на этой странице или отправьте дату, маршрут и число людей в WhatsApp, LINE или по телефону."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "Какая машина — Private Taxi?",
+      "Это гибкий вариант на каждый день: удобный 4-местный седан или 7-местный минивэн (типа Innova), который подбирают под вашу компанию и багаж."
+     ],
+     [
+      "Для кого он подходит?",
+      "Для пар, семей и тех, кому нужен трансфер из аэропорта с водителем и одной фиксированной ценой."
+     ],
+     [
+      "Как его забронировать?",
+      "Выберите Private Taxi в форме бронирования, добавьте дату, маршрут и число пассажиров, и сообщение откроется в WhatsApp. Водитель подтвердит автомобиль в чате."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Трансферы из аэропорта на Private Taxi",
+      "p": [
+       "Это обычный выбор для трансферов из аэропортов Суварнабхуми, Донмыанг и У-Тапао до отеля в Бангкоке, Паттайе, Хуахине или Аюттхае. Водитель будет на месте за 30 минут до подачи, а имя водителя, машина и номер приходят заранее, так что вы знаете, какую машину искать.",
+       "Пришлите номер рейса при бронировании. Тогда время подачи зависит от вашей посадки, и задержка рейса не оставит вас без машины."
+      ]
+     },
+     {
+      "h": "Поездки на день из Бангкока",
+      "p": [
+       "Для поездки на день в Аюттхаю, Канчанабури или на плавучие рынки седан подходит паре или небольшой компании, а 7-местный минивэн — семье с бабушками и дедушками или детьми. Водитель остаётся с вами весь день, поэтому остановки зависят от вашего темпа, а не от расписания экскурсии."
+      ]
+     },
+     {
+      "h": "Между отелями и по городу",
+      "p": [
+       "По Бангкоку эта же машина возит вас между отелями, аэропортом и встречами. Поскольку цена согласуется до поездки, не нужно торговаться и следить за счётчиком в пробках."
+      ]
+     },
+     {
+      "h": "Семьи и пассажиры старшего возраста",
+      "p": [
+       "Семья из четырёх-семи человек поместится в минивэне вместе, а седан удобнее для одного-трёх путешественников, которые предпочитают машину поменьше. Сообщите о детях, колясках или ограниченной подвижности при бронировании, чтобы водитель продумал место подачи."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Private Taxi или конкретная модель?",
+     "p": [
+      "Private Taxi — категория для тех, кому нужна подходящая машина для компании без выбора модели. Если вы предпочитаете конкретный седан, Toyota Altis — тихий городской вариант, а Toyota Camry — седан бизнес-класса для длинных дорог. Для компании с гольф-сумками или для горных дорог Toyota Fortuner — 7-местный внедорожник, а компании из восьми-десяти человек нужен VIP-минивэн."
+     ]
+    }
    },
    "th": {
     "h1": "แท็กซี่ไพรเวทพร้อมคนขับในกรุงเทพฯ: รถเก๋งหรือรถ MPV 7 ที่นั่ง",
-    "title": "แท็กซี่ไพรเวทในกรุงเทพฯ: รถเก๋งหรือ MPV 7 ที่นั่ง",
-    "meta": "แท็กซี่ไพรเวทพร้อมคนขับทั่วไทย รถเก๋ง 4 ที่นั่งหรือ MPV 7 ที่นั่ง เหมาะกับคู่รัก ครอบครัว และรับส่งสนามบิน เลือกรถแล้วจองผ่านแชท",
+    "title": "แท็กซี่ไพรเวทในกรุงเทพฯ: รถเก๋งหรือ MPV 7 ที่นั่งพร้อมคนขับ",
+    "meta": "จองแท็กซี่ไพรเวทพร้อมคนขับในกรุงเทพฯ และทั่วไทย รถเก๋ง 4 ที่นั่งหรือ MPV 7 ที่นั่ง เหมาะกับคู่รัก ครอบครัว และรับส่งสนามบิน ตกลงราคาในแชท",
     "lead": "แท็กซี่ไพรเวทเป็นตัวเลือกยืดหยุ่นสำหรับใช้ทุกวัน มีทั้งรถเก๋ง 4 ที่นั่งที่นั่งสบาย และรถ MPV 7 ที่นั่ง ขับโดยทีมของ Mr. Som เหมาะกับคู่รัก ครอบครัว และการรับส่งสนามบินส่วนใหญ่ คุณเลือกรถคันนี้ได้ในแบบฟอร์มจองด้านล่าง โดยตกลงราคากันในแชทก่อนเดินทาง",
     "cmp": [
      "4 หรือ 7 ที่นั่ง",
@@ -200,7 +334,7 @@
       "ไม่ใช่ เป็นรถส่วนตัวพร้อมคนขับที่จองล่วงหน้าผ่านแชท ราคาเหมาตกลงกันก่อนเดินทาง และจะส่งชื่อคนขับ รถ และทะเบียนให้ล่วงหน้า"
      ],
      [
-      "เลือกรถเก๋งหรือ MPV ได้ไหม?",
+      "เลือกระหว่างรถเก๋งกับ MPV ได้ไหม?",
       "ได้ บอกเราว่ามีผู้โดยสารและกระเป๋ากี่ใบ และชอบรถแบบไหน แล้วคนขับจะยืนยันรถในแชท"
      ],
      [
@@ -208,19 +342,86 @@
       "เหมาะ เป็นตัวเลือกที่ง่ายสำหรับรับส่งที่สนามบินสุวรรณภูมิ ดอนเมือง และอู่ตะเภา กรุณาส่งหมายเลขเที่ยวบินตอนจอง"
      ],
      [
+      "แท็กซี่ไพรเวทไปนอกกรุงเทพฯ ได้ไหม?",
+      "ได้ บริการครอบคลุมการเดินทางระหว่างเมืองและทริปหนึ่งวันทั่วประเทศไทย เช่น พัทยา หัวหิน เขาใหญ่ อยุธยา และกาญจนบุรี"
+     ],
+     [
+      "มีคนขับให้บริการตอนกลางคืนไหม?",
+      "มี บริการเปิด 24 ชั่วโมง จึงจองรถสำหรับเที่ยวบินที่ถึงดึกและการออกเดินทางแต่เช้าได้"
+     ],
+     [
+      "คนขับจะมาถึงก่อนเวลาเท่าไร?",
+      "คนขับจะสแตนบายก่อนเวลารับที่ตกลงไว้ 30 นาที"
+     ],
+     [
+      "จะรู้จักคนขับและรถล่วงหน้าไหม?",
+      "ได้ ชื่อคนขับ รถ และเลขทะเบียนจะส่งให้ก่อนเดินทาง"
+     ],
+     [
+      "ถ้ามีสัมภาระมากกว่าที่คิดไว้ต้องทำอย่างไร?",
+      "แจ้งเราในแชทเดิมโดยเร็วที่สุด คนขับจะยืนยันว่ารถใหญ่พอหรือไม่ หรือแนะนำรถที่ใหญ่กว่าสำหรับวันที่คุณเดินทาง"
+     ],
+     [
       "จองรถคันนี้ได้อย่างไร?",
       "เลือก แท็กซี่ไพรเวท ในแบบฟอร์มจองบนหน้านี้ หรือส่งวันที่ เส้นทาง และจำนวนผู้เดินทางทาง WhatsApp, LINE หรือโทรศัพท์"
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "แท็กซี่ไพรเวทคือรถแบบไหน?",
+      "เป็นตัวเลือกยืดหยุ่นสำหรับใช้ทุกวัน คือรถเก๋ง 4 ที่นั่งที่นั่งสบาย หรือ MPV 7 ที่นั่ง (แบบ Innova) เลือกให้เหมาะกับกลุ่มและสัมภาระของคุณ"
+     ],
+     [
+      "เหมาะกับใคร?",
+      "คู่รัก ครอบครัว และผู้ที่รับส่งสนามบินและต้องการคนขับพร้อมราคาเหมาราคาเดียว"
+     ],
+     [
+      "จองอย่างไร?",
+      "เลือก แท็กซี่ไพรเวท ในแบบฟอร์มจอง ใส่วันที่ เส้นทาง และจำนวนผู้โดยสาร ข้อความจะเปิดใน WhatsApp แล้วคนขับจะยืนยันรถในแชท"
+     ]
+    ],
+    "uses": [
+     {
+      "h": "รับส่งสนามบินด้วยแท็กซี่ไพรเวท",
+      "p": [
+       "เป็นตัวเลือกที่ใช้กันทั่วไปสำหรับรับส่งจากสนามบินสุวรรณภูมิ ดอนเมือง และอู่ตะเภา ไปโรงแรมในกรุงเทพฯ พัทยา หัวหิน หรืออยุธยา คนขับจะสแตนบายก่อนเวลารับ 30 นาที และส่งชื่อ รถ และเลขทะเบียนให้ล่วงหน้า คุณจึงรู้ว่าต้องมองหารถคันไหน",
+       "ส่งหมายเลขเที่ยวบินตอนจอง เวลารับจะเป็นไปตามเวลาที่เครื่องลง หากเที่ยวบินล่าช้า คุณก็ไม่ต้องไร้รถรับ"
+      ]
+     },
+     {
+      "h": "ทริปหนึ่งวันจากกรุงเทพฯ",
+      "p": [
+       "สำหรับทริปหนึ่งวันไปอยุธยา กาญจนบุรี หรือตลาดน้ำ รถเก๋งเหมาะกับคู่รักหรือกลุ่มเล็ก และ MPV 7 ที่นั่งเหมาะกับครอบครัวที่มีปู่ย่าตายายหรือเด็ก คนขับอยู่กับคุณตลอดวัน จุดแวะจึงเป็นไปตามจังหวะของคุณ ไม่ใช่ตามตารางทัวร์"
+      ]
+     },
+     {
+      "h": "โรงแรมถึงโรงแรมและการเดินทางในเมือง",
+      "p": [
+       "ในกรุงเทพฯ รถคันเดียวกันพาคุณไปมาระหว่างโรงแรม สนามบิน และที่ประชุมได้ เมื่อตกลงราคากันก่อนเดินทาง คุณจึงไม่ต้องต่อรองหรือคอยดูมิเตอร์ท่ามกลางรถติด"
+      ]
+     },
+     {
+      "h": "ครอบครัวและผู้เดินทางสูงวัย",
+      "p": [
+       "ครอบครัวสี่ถึงเจ็ดคนนั่ง MPV ด้วยกันได้ และรถเก๋งสะดวกกว่าสำหรับผู้เดินทางหนึ่งถึงสามคนที่ชอบรถคันเล็ก บอกเราเรื่องเด็ก รถเข็นเด็ก หรือผู้ที่เคลื่อนไหวลำบากตอนจอง เพื่อให้คนขับวางแผนจุดรับได้"
+      ]
+     }
+    ],
+    "vs": {
+     "h": "แท็กซี่ไพรเวทหรือรถที่ระบุรุ่น?",
+     "p": [
+      "แท็กซี่ไพรเวทเป็นหมวดที่เหมาะเมื่อคุณต้องการรถที่เหมาะกับกลุ่มโดยไม่ต้องเลือกรุ่น หากชอบรถเก๋งที่ระบุรุ่น Toyota Altis เป็นตัวเลือกเงียบสำหรับในเมือง และ Toyota Camry เป็นรถเก๋งระดับผู้บริหารสำหรับเส้นทางไกล สำหรับกลุ่มที่มีถุงกอล์ฟหรือเส้นทางขึ้นเขา Toyota Fortuner เป็น SUV 7 ที่นั่ง และกลุ่มแปดถึงสิบคนต้องใช้รถตู้ VIP"
+     ]
+    }
    }
   },
   {
    "slug": "toyota-altis",
    "idx": 1,
    "en": {
-    "h1": "Toyota Altis with a private driver in Thailand",
-    "title": "Toyota Altis with Driver: Quiet City & Short-Trip Sedan",
-    "meta": "Toyota Altis sedan with a private driver in Bangkok and across Thailand. Quiet and economical, for one to three travellers on city rides and short trips.",
+    "h1": "Toyota Altis with a private driver in Bangkok and across Thailand",
+    "title": "Toyota Altis with Driver in Bangkok: City and Short Trips",
+    "meta": "Toyota Altis sedan with a private driver in Bangkok and Thailand: quiet and economical for city rides, airport transfers and short trips for one to three travellers.",
     "lead": "The Toyota Altis is a quiet, economical sedan for city rides and short trips. It suits one to three travellers with luggage, and you can select it in the booking form below, with the price fixed and agreed in chat before the trip.",
     "cmp": [
      "Sedan",
@@ -282,15 +483,81 @@
       "Yes. It works for day trips with one to three travellers, such as Ayutthaya, and the driver stays with you during the day."
      ],
      [
+      "Can the Altis take golf bags?",
+      "For one or two bags a sedan can work, but golf trips are usually better in the Toyota Fortuner. Tell us the number of bags and players when booking."
+     ],
+     [
+      "Does the Altis come with a driver?",
+      "Yes. Every booking includes the driver, and you receive the driver's name, the car and the plate number in advance."
+     ],
+     [
+      "Is the Altis available 24 hours?",
+      "Yes. The service runs 24/7, so night and early-morning transfers can be booked."
+     ],
+     [
+      "Can I choose the Altis for the return trip too?",
+      "Yes. Ask for both directions in the same chat so the pickup times are agreed together."
+     ],
+     [
+      "How early does the driver arrive?",
+      "The driver is on standby 30 minutes before the agreed pickup time."
+     ],
+     [
       "How do I book this car?",
       "Choose Toyota Altis in the booking form on this page, or send the date, route and group size on WhatsApp, LINE or by phone."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "What is the Toyota Altis best for?",
+      "City rides, airport transfers and short trips for one to three travellers who want a quiet, economical sedan."
+     ],
+     [
+      "How many passengers and bags?",
+      "It is a sedan: comfortable for one to three travellers with normal luggage. Larger groups should choose an MPV, SUV or van."
+     ],
+     [
+      "How do I book it?",
+      "Select Toyota Altis in the booking form; the driver confirms the car in chat and sends the name and plate in advance."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Airport transfers in an Altis",
+      "p": [
+       "For one to three travellers, the Altis is a straightforward way to reach a hotel in Bangkok from Suvarnabhumi or Don Mueang. The airport ride from Suvarnabhumi into the city is about 30 km and roughly 45 minutes to an hour, depending on the district and traffic."
+      ]
+     },
+     {
+      "h": "City rides and meetings",
+      "p": [
+       "A compact sedan is easier in dense traffic and narrow streets, which is why it suits business travellers and couples moving between hotels, restaurants and meetings. The price is agreed in advance, so there is nothing to negotiate in the car."
+      ]
+     },
+     {
+      "h": "Short trips out of Bangkok",
+      "p": [
+       "For a short intercity ride such as Ayutthaya, about 80 km and 1.5 hours on the site's own figures, a quiet sedan is enough for one to three people. For many hours on the road, the Toyota Camry is the sedan with softer seats."
+      ]
+     },
+     {
+      "h": "When the Altis is not the right size",
+      "p": [
+       "With four or more travellers, several large suitcases or golf bags, choose the Private Taxi MPV, the Toyota Fortuner or the VIP van instead. Tell us the passenger and bag count in the booking form and the driver will say so if the car is too small."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Altis or Camry?",
+     "p": [
+      "Both are sedans for one to three travellers. The Altis is the quiet, economical choice for city rides and short trips. The Camry is the business-class sedan with soft seats for long roads such as Bangkok to Hua Hin, Khao Yai or Chiang Mai. If your ride is mostly within Bangkok or under two hours, the Altis does the job."
+     ]
+    }
    },
    "ru": {
-    "h1": "Toyota Altis с личным водителем в Таиланде",
-    "title": "Toyota Altis с водителем: тихий седан для города",
-    "meta": "Седан Toyota Altis с личным водителем в Бангкоке и по Таиланду. Тихий и экономичный, для одного-трёх путешественников: поездки по городу и недалеко.",
+    "h1": "Toyota Altis с личным водителем в Бангкоке и по Таиланду",
+    "title": "Toyota Altis с водителем в Бангкоке: город и поездки",
+    "meta": "Седан Toyota Altis с личным водителем в Бангкоке и по Таиланду: тихий и экономичный, для города, трансферов и коротких поездок для одного-трёх человек.",
     "lead": "Toyota Altis — тихий экономичный седан для поездок по городу и недалеко. Подходит для одного-трёх путешественников с багажом. Выбрать его можно в форме бронирования ниже, а цена фиксируется и согласуется в чате до поездки.",
     "cmp": [
      "Седан",
@@ -352,15 +619,81 @@
       "Да. Он подходит для однодневных поездок для одного-трёх путешественников, например в Аюттхаю, а водитель остаётся с вами весь день."
      ],
      [
+      "Поместятся ли в Altis гольф-сумки?",
+      "Одна-две сумки в седан могут поместиться, но для гольф-поездок обычно лучше Toyota Fortuner. Сообщите число сумок и игроков при бронировании."
+     ],
+     [
+      "Включён ли водитель при заказе Altis?",
+      "Да. В каждое бронирование входит водитель, а его имя, марку машины и номер вы получаете заранее."
+     ],
+     [
+      "Работает ли Altis круглосуточно?",
+      "Да. Сервис работает круглосуточно, поэтому можно заказать ночные и раннеутренние трансферы."
+     ],
+     [
+      "Можно ли выбрать Altis и для обратной поездки?",
+      "Да. Попросите оба направления в одном чате, чтобы время подачи согласовать сразу."
+     ],
+     [
+      "За сколько приедет водитель?",
+      "Водитель будет на месте за 30 минут до согласованного времени подачи."
+     ],
+     [
       "Как забронировать эту машину?",
       "Выберите Toyota Altis в форме бронирования на этой странице или отправьте дату, маршрут и число людей в WhatsApp, LINE или по телефону."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "Для чего лучше всего подходит Toyota Altis?",
+      "Для поездок по городу, трансферов из аэропорта и коротких поездок для одного-трёх путешественников, которым нужен тихий экономичный седан."
+     ],
+     [
+      "Сколько пассажиров и багажа?",
+      "Это седан: комфортно для одного-трёх путешественников с обычным багажом. Большим компаниям лучше выбрать минивэн, внедорожник или VIP-минивэн."
+     ],
+     [
+      "Как его забронировать?",
+      "Выберите Toyota Altis в форме бронирования; водитель подтвердит машину в чате и заранее пришлёт имя и номер."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Трансферы из аэропорта на Altis",
+      "p": [
+       "Для одного-трёх путешественников Altis — простой способ добраться до отеля в Бангкоке из Суварнабхуми или Донмыанга. Дорога из Суварнабхуми в город — около 30 км и примерно от 45 минут до часа, в зависимости от района и пробок."
+      ]
+     },
+     {
+      "h": "Поездки по городу и встречи",
+      "p": [
+       "Компактному седану легче в плотном потоке и на узких улицах, поэтому он подходит деловым путешественникам и парам, которые ездят между отелями, ресторанами и встречами. Цена согласуется заранее, так что в машине торговаться не нужно."
+      ]
+     },
+     {
+      "h": "Короткие поездки из Бангкока",
+      "p": [
+       "Для короткой поездки между городами, например в Аюттхаю (около 80 км и 1,5 часа по данным сайта), тихого седана достаточно для одного-трёх человек. Если в дороге много часов, седан с более мягкими креслами — Toyota Camry."
+      ]
+     },
+     {
+      "h": "Когда Altis не подходит по размеру",
+      "p": [
+       "Если вас четверо и больше, есть несколько больших чемоданов или гольф-сумки, выбирайте минивэн Private Taxi, Toyota Fortuner или VIP-минивэн. Укажите число пассажиров и багажа в форме бронирования, и водитель скажет, если машина мала."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Altis или Camry?",
+     "p": [
+      "Оба — седаны для одного-трёх путешественников. Altis — тихий экономичный вариант для поездок по городу и недалеко. Camry — седан бизнес-класса с мягкими креслами для длинных дорог, например из Бангкока в Хуахин, Кхао Яй или Чиангмай. Если поездка в основном по Бангкоку или короче двух часов, Altis справится."
+     ]
+    }
    },
    "th": {
-    "h1": "Toyota Altis พร้อมคนขับส่วนตัวในประเทศไทย",
-    "title": "Toyota Altis พร้อมคนขับ: รถเก๋งเงียบสำหรับในเมือง",
-    "meta": "Toyota Altis รถเก๋งพร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย เงียบและประหยัด เหมาะกับผู้เดินทางหนึ่งถึงสามคน สำหรับในเมืองและระยะใกล้",
+    "h1": "Toyota Altis พร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย",
+    "title": "Toyota Altis พร้อมคนขับในกรุงเทพฯ: ในเมืองและระยะใกล้",
+    "meta": "Toyota Altis รถเก๋งพร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย เงียบและประหยัด สำหรับในเมือง รับส่งสนามบิน และระยะใกล้ เหมาะกับผู้เดินทางหนึ่งถึงสามคน",
     "lead": "Toyota Altis เป็นรถเก๋งที่เงียบและประหยัด เหมาะกับการเดินทางในเมืองและระยะใกล้ รองรับผู้เดินทางหนึ่งถึงสามคนพร้อมสัมภาระ คุณเลือกรถคันนี้ได้ในแบบฟอร์มจองด้านล่าง โดยราคาเหมาตกลงกันในแชทก่อนเดินทาง",
     "cmp": [
      "รถเก๋ง",
@@ -422,19 +755,85 @@
       "ได้ เหมาะกับทริปหนึ่งวันสำหรับผู้เดินทางหนึ่งถึงสามคน เช่น อยุธยา และคนขับจะอยู่กับคุณตลอดวัน"
      ],
      [
+      "Altis บรรทุกถุงกอล์ฟได้ไหม?",
+      "หากมีหนึ่งหรือสองถุง รถเก๋งพอไหว แต่ทริปกอล์ฟมักเหมาะกับ Toyota Fortuner มากกว่า กรุณาบอกจำนวนถุงและจำนวนผู้เล่นตอนจอง"
+     ],
+     [
+      "Altis มีคนขับให้ไหม?",
+      "มี ทุกการจองรวมคนขับ และคุณจะได้รับชื่อคนขับ รถ และเลขทะเบียนล่วงหน้า"
+     ],
+     [
+      "Altis ให้บริการ 24 ชั่วโมงไหม?",
+      "ให้บริการ บริการเปิด 24 ชั่วโมง จึงจองรับส่งช่วงกลางคืนและเช้ามืดได้"
+     ],
+     [
+      "เลือก Altis สำหรับเที่ยวกลับด้วยได้ไหม?",
+      "ได้ แจ้งทั้งสองขาในแชทเดียวกัน เพื่อตกลงเวลารับพร้อมกัน"
+     ],
+     [
+      "คนขับจะมาถึงก่อนเวลาเท่าไร?",
+      "คนขับจะสแตนบายก่อนเวลารับที่ตกลงไว้ 30 นาที"
+     ],
+     [
       "จองรถคันนี้ได้อย่างไร?",
       "เลือก Toyota Altis ในแบบฟอร์มจองบนหน้านี้ หรือส่งวันที่ เส้นทาง และจำนวนผู้เดินทางทาง WhatsApp, LINE หรือโทรศัพท์"
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "Toyota Altis เหมาะกับอะไรที่สุด?",
+      "การเดินทางในเมือง รับส่งสนามบิน และระยะใกล้ สำหรับผู้เดินทางหนึ่งถึงสามคนที่ต้องการรถเก๋งเงียบและประหยัด"
+     ],
+     [
+      "รองรับผู้โดยสารและกระเป๋าได้เท่าไร?",
+      "เป็นรถเก๋ง นั่งสบายสำหรับผู้เดินทางหนึ่งถึงสามคนที่มีสัมภาระปกติ กลุ่มที่ใหญ่กว่าควรเลือก MPV SUV หรือรถตู้"
+     ],
+     [
+      "จองอย่างไร?",
+      "เลือก Toyota Altis ในแบบฟอร์มจอง คนขับจะยืนยันรถในแชท และส่งชื่อกับทะเบียนให้ล่วงหน้า"
+     ]
+    ],
+    "uses": [
+     {
+      "h": "รับส่งสนามบินด้วย Altis",
+      "p": [
+       "สำหรับผู้เดินทางหนึ่งถึงสามคน Altis เป็นวิธีที่ตรงไปตรงมาในการไปโรงแรมในกรุงเทพฯ จากสุวรรณภูมิหรือดอนเมือง ระยะทางจากสนามบินสุวรรณภูมิเข้าเมืองประมาณ 30 กม. ใช้เวลาราว 45 นาทีถึงหนึ่งชั่วโมง ขึ้นอยู่กับย่านและการจราจร"
+      ]
+     },
+     {
+      "h": "เดินทางในเมืองและไปประชุม",
+      "p": [
+       "รถเก๋งขนาดกะทัดรัดคล่องตัวกว่าในที่การจราจรหนาแน่นและถนนแคบ จึงเหมาะกับนักเดินทางธุรกิจและคู่รักที่ไปมาระหว่างโรงแรม ร้านอาหาร และที่ประชุม ราคาตกลงกันล่วงหน้า จึงไม่ต้องต่อรองในรถ"
+      ]
+     },
+     {
+      "h": "ทริประยะใกล้นอกกรุงเทพฯ",
+      "p": [
+       "สำหรับการเดินทางระหว่างเมืองระยะสั้น เช่น อยุธยา ประมาณ 80 กม. และ 1.5 ชั่วโมงตามตัวเลขของเว็บไซต์ รถเก๋งเงียบๆ ก็เพียงพอสำหรับหนึ่งถึงสามคน หากต้องอยู่บนถนนหลายชั่วโมง Toyota Camry เป็นรถเก๋งที่เบาะนุ่มกว่า"
+      ]
+     },
+     {
+      "h": "เมื่อ Altis มีขนาดไม่เหมาะ",
+      "p": [
+       "หากมีผู้เดินทางสี่คนขึ้นไป กระเป๋าใบใหญ่หลายใบ หรือถุงกอล์ฟ ให้เลือก MPV แท็กซี่ไพรเวท Toyota Fortuner หรือรถตู้ VIP แทน บอกจำนวนผู้โดยสารและกระเป๋าในแบบฟอร์มจอง หากรถเล็กเกินไป คนขับจะแจ้งให้ทราบ"
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Altis หรือ Camry?",
+     "p": [
+      "ทั้งสองเป็นรถเก๋งสำหรับผู้เดินทางหนึ่งถึงสามคน Altis เป็นตัวเลือกที่เงียบและประหยัดสำหรับในเมืองและระยะใกล้ ส่วน Camry เป็นรถเก๋งระดับผู้บริหารที่เบาะนุ่มสำหรับเส้นทางไกล เช่น กรุงเทพฯ ไปหัวหิน เขาใหญ่ หรือเชียงใหม่ หากการเดินทางส่วนใหญ่อยู่ในกรุงเทพฯ หรือไม่เกินสองชั่วโมง Altis ก็เพียงพอ"
+     ]
+    }
    }
   },
   {
    "slug": "toyota-camry",
    "idx": 2,
    "en": {
-    "h1": "Toyota Camry with a private driver in Thailand",
-    "title": "Toyota Camry with Driver: Business Sedan for Long Roads",
-    "meta": "Toyota Camry business sedan with a private driver in Bangkok and across Thailand. Soft seats for long roads and a calm ride. Choose it in the booking form.",
+    "h1": "Toyota Camry with a private driver in Bangkok and across Thailand",
+    "title": "Toyota Camry with Driver in Bangkok: Business Sedan",
+    "meta": "Toyota Camry business-class sedan with a private driver in Bangkok and Thailand: soft seats for long roads and a calm ride for one to three travellers. Book in chat.",
     "lead": "The Toyota Camry is a business-class sedan with soft seats for long roads. It suits one to three travellers who want a calm, comfortable ride on intercity trips, and you can select it in the booking form below, with the price agreed in chat before the trip.",
     "cmp": [
      "Business sedan",
@@ -496,15 +895,81 @@
       "Yes. It works for transfers from Suvarnabhumi, Don Mueang and U-Tapao. Send your flight number when booking."
      ],
      [
+      "Can the Camry go to Chiang Mai?",
+      "Yes, on request. The route is about 700 km, roughly 9 hours of driving, and many travellers split it over two days. Ask in chat to plan the stops."
+     ],
+     [
+      "Does the Camry come with a driver?",
+      "Yes. Every booking includes the driver, and you receive the driver's name, the car and the plate number in advance."
+     ],
+     [
+      "Is the Camry suitable for business trips?",
+      "Yes. It is the business-class sedan in the fleet, with a calm ride and a driver on standby 30 minutes before pickup."
+     ],
+     [
+      "Can I book a Camry for several days?",
+      "Ask in chat. Multi-day driver bookings are planned together with the route and the overnight stops."
+     ],
+     [
+      "Is the Camry available 24 hours?",
+      "Yes. The service runs 24/7, so night and early-morning rides can be booked."
+     ],
+     [
       "How do I book this car?",
       "Choose Toyota Camry in the booking form on this page, or send the date, route and group size on WhatsApp, LINE or by phone."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "What is the Toyota Camry best for?",
+      "Long roads and business travel for one to three travellers who want soft seats and a calm ride."
+     ],
+     [
+      "Is it different from the Altis?",
+      "Yes. The Camry is the business-class sedan; the Altis is the quiet economical sedan for city rides and short trips."
+     ],
+     [
+      "How do I book it?",
+      "Select Toyota Camry in the booking form; the driver confirms in chat and sends the name, car and plate in advance."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Long intercity drives in a Camry",
+      "p": [
+       "Bangkok to Hua Hin is about 200 km and roughly 3 hours on the site's figures, Bangkok to Pattaya about 150 km and 2 hours, and Khao Yai about 200 km and 2.5 hours. On roads like these seat comfort matters, which is where a business sedan helps."
+      ]
+     },
+     {
+      "h": "Business and corporate travel",
+      "p": [
+       "For meetings, airport runs and a quiet ride between offices, the Camry gives a professional impression. The driver is on standby 30 minutes before pickup, and you receive the driver's name, the car and the plate number in advance."
+      ]
+     },
+     {
+      "h": "Couples and older passengers",
+      "p": [
+       "Soft seats and a calm ride suit older travellers and couples on longer days. If someone has reduced mobility, mention it when you book so the driver can plan the pickup point."
+      ]
+     },
+     {
+      "h": "When to choose something else",
+      "p": [
+       "A group of four or more, golf bags or many large suitcases call for a larger vehicle: the Toyota Fortuner for groups and hill roads, or the VIP van for up to ten. For short city rides the Toyota Altis serves the same group size."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Camry or Fortuner for a long road?",
+     "p": [
+      "For one to three travellers on mostly highway roads, the Camry is the calm, comfortable sedan. For four or more travellers, golf bags or the mountain roads towards Khao Yai, the 7-seat Toyota Fortuner is the more practical choice, with its higher seating and space for the group."
+     ]
+    }
    },
    "ru": {
-    "h1": "Toyota Camry с личным водителем в Таиланде",
-    "title": "Toyota Camry с водителем: бизнес-седан для длинных дорог",
-    "meta": "Бизнес-седан Toyota Camry с личным водителем в Бангкоке и по Таиланду. Мягкие кресла для длинных дорог. Выберите его в форме бронирования.",
+    "h1": "Toyota Camry с личным водителем в Бангкоке и по Таиланду",
+    "title": "Toyota Camry с водителем в Бангкоке: бизнес-седан",
+    "meta": "Бизнес-седан Toyota Camry с личным водителем в Бангкоке и по Таиланду: мягкие кресла для длинных дорог, для одного-трёх человек. Бронируйте в чате.",
     "lead": "Toyota Camry — седан бизнес-класса с мягкими креслами для длинных дорог. Подходит для одного-трёх путешественников, которым нужна спокойная и удобная поездка между городами. Выбрать его можно в форме бронирования ниже, а цена согласуется в чате до поездки.",
     "cmp": [
      "Бизнес-седан",
@@ -566,15 +1031,81 @@
       "Да. Он подходит для трансферов из Суварнабхуми, Донмыанга и У-Тапао. При бронировании пришлите номер рейса."
      ],
      [
+      "Может ли Camry поехать в Чиангмай?",
+      "Да, по запросу. Маршрут — около 700 км, примерно 9 часов за рулём, и многие путешественники делят его на два дня. Напишите в чате, чтобы спланировать остановки."
+     ],
+     [
+      "Включён ли водитель при заказе Camry?",
+      "Да. В каждое бронирование входит водитель, а его имя, марку машины и номер вы получаете заранее."
+     ],
+     [
+      "Подходит ли Camry для деловых поездок?",
+      "Да. Это седан бизнес-класса в автопарке: спокойная поездка и водитель на месте за 30 минут до подачи."
+     ],
+     [
+      "Можно ли заказать Camry на несколько дней?",
+      "Напишите в чате. Бронирования с водителем на несколько дней планируются вместе с маршрутом и ночёвками."
+     ],
+     [
+      "Работает ли Camry круглосуточно?",
+      "Да. Сервис работает круглосуточно, поэтому можно заказать ночные и раннеутренние поездки."
+     ],
+     [
       "Как забронировать эту машину?",
       "Выберите Toyota Camry в форме бронирования на этой странице или отправьте дату, маршрут и число людей в WhatsApp, LINE или по телефону."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "Для чего лучше всего подходит Toyota Camry?",
+      "Для длинных дорог и деловых поездок для одного-трёх путешественников, которым нужны мягкие кресла и спокойная поездка."
+     ],
+     [
+      "Отличается ли он от Altis?",
+      "Да. Camry — седан бизнес-класса, а Altis — тихий экономичный седан для поездок по городу и недалеко."
+     ],
+     [
+      "Как его забронировать?",
+      "Выберите Toyota Camry в форме бронирования; водитель подтвердит в чате и заранее пришлёт имя, марку машины и номер."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Дальние поездки между городами на Camry",
+      "p": [
+       "От Бангкока до Хуахина около 200 км и примерно 3 часа по данным сайта, до Паттайи около 150 км и 2 часа, до Кхао Яя около 200 км и 2,5 часа. На таких дорогах важен комфорт кресел, и здесь помогает бизнес-седан."
+      ]
+     },
+     {
+      "h": "Деловые и корпоративные поездки",
+      "p": [
+       "Для встреч, поездок в аэропорт и тихой дороги между офисами Camry создаёт профессиональное впечатление. Водитель будет на месте за 30 минут до подачи, а имя водителя, марку машины и номер вы получаете заранее."
+      ]
+     },
+     {
+      "h": "Пары и пассажиры старшего возраста",
+      "p": [
+       "Мягкие кресла и спокойная поездка подходят пассажирам старшего возраста и парам в долгие дни. Если у кого-то ограниченная подвижность, сообщите об этом при бронировании, чтобы водитель продумал место подачи."
+      ]
+     },
+     {
+      "h": "Когда выбрать другую машину",
+      "p": [
+       "Компании из четырёх и более человек, гольф-сумки или много больших чемоданов требуют машины побольше: Toyota Fortuner для компаний и горных дорог или VIP-минивэн до десяти человек. Для коротких поездок по городу ту же компанию вместит Toyota Altis."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Camry или Fortuner для длинной дороги?",
+     "p": [
+      "Для одного-трёх путешественников на дорогах в основном по трассе Camry — спокойный и удобный седан. Для четырёх и более путешественников, гольф-сумок или горных дорог в сторону Кхао Яя практичнее 7-местный Toyota Fortuner: у него выше посадка и больше места для компании."
+     ]
+    }
    },
    "th": {
-    "h1": "Toyota Camry พร้อมคนขับส่วนตัวในประเทศไทย",
-    "title": "Toyota Camry พร้อมคนขับ: รถเก๋งผู้บริหารสำหรับทางไกล",
-    "meta": "Toyota Camry รถเก๋งระดับผู้บริหารพร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย เบาะนุ่มสำหรับทางไกล นั่งสบายเงียบสงบ เลือกในแบบฟอร์มจองได้เลย",
+    "h1": "Toyota Camry พร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย",
+    "title": "Toyota Camry พร้อมคนขับในกรุงเทพฯ: รถเก๋งผู้บริหาร",
+    "meta": "Toyota Camry รถเก๋งระดับผู้บริหารพร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย เบาะนุ่มสำหรับทางไกล นั่งสบายสงบสำหรับหนึ่งถึงสามคน จองผ่านแชท",
     "lead": "Toyota Camry เป็นรถเก๋งระดับผู้บริหาร เบาะนุ่มสำหรับเส้นทางไกล เหมาะกับผู้เดินทางหนึ่งถึงสามคนที่ต้องการนั่งสบายและสงบในการเดินทางระหว่างเมือง คุณเลือกรถคันนี้ได้ในแบบฟอร์มจองด้านล่าง โดยตกลงราคากันในแชทก่อนเดินทาง",
     "cmp": [
      "รถเก๋งผู้บริหาร",
@@ -636,19 +1167,85 @@
       "ได้ ใช้ได้กับการรับส่งที่สนามบินสุวรรณภูมิ ดอนเมือง และอู่ตะเภา กรุณาส่งหมายเลขเที่ยวบินตอนจอง"
      ],
      [
+      "Camry ไปเชียงใหม่ได้ไหม?",
+      "ได้ ตามคำขอ เส้นทางยาวประมาณ 700 กม. ขับราว 9 ชั่วโมง และผู้เดินทางหลายคนแบ่งเป็นสองวัน สอบถามในแชทเพื่อวางแผนจุดแวะ"
+     ],
+     [
+      "Camry มีคนขับให้ไหม?",
+      "มี ทุกการจองรวมคนขับ และคุณจะได้รับชื่อคนขับ รถ และเลขทะเบียนล่วงหน้า"
+     ],
+     [
+      "Camry เหมาะกับการเดินทางธุรกิจไหม?",
+      "เหมาะ เป็นรถเก๋งระดับผู้บริหารของกลุ่มรถ นั่งสงบ และคนขับสแตนบายก่อนเวลารับ 30 นาที"
+     ],
+     [
+      "จอง Camry หลายวันได้ไหม?",
+      "สอบถามในแชท การจองคนขับหลายวันจะวางแผนพร้อมกับเส้นทางและจุดพักค้างคืน"
+     ],
+     [
+      "Camry ให้บริการ 24 ชั่วโมงไหม?",
+      "ให้บริการ บริการเปิด 24 ชั่วโมง จึงจองการเดินทางช่วงกลางคืนและเช้ามืดได้"
+     ],
+     [
       "จองรถคันนี้ได้อย่างไร?",
       "เลือก Toyota Camry ในแบบฟอร์มจองบนหน้านี้ หรือส่งวันที่ เส้นทาง และจำนวนผู้เดินทางทาง WhatsApp, LINE หรือโทรศัพท์"
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "Toyota Camry เหมาะกับอะไรที่สุด?",
+      "เส้นทางไกลและการเดินทางธุรกิจ สำหรับผู้เดินทางหนึ่งถึงสามคนที่ต้องการเบาะนุ่มและการเดินทางที่สงบ"
+     ],
+     [
+      "ต่างจาก Altis ไหม?",
+      "ต่าง Camry เป็นรถเก๋งระดับผู้บริหาร ส่วน Altis เป็นรถเก๋งเงียบและประหยัดสำหรับในเมืองและระยะใกล้"
+     ],
+     [
+      "จองอย่างไร?",
+      "เลือก Toyota Camry ในแบบฟอร์มจอง คนขับจะยืนยันในแชท และส่งชื่อ รถ และทะเบียนให้ล่วงหน้า"
+     ]
+    ],
+    "uses": [
+     {
+      "h": "เดินทางไกลระหว่างเมืองด้วย Camry",
+      "p": [
+       "กรุงเทพฯ ไปหัวหินประมาณ 200 กม. ราว 3 ชั่วโมงตามตัวเลขของเว็บไซต์ กรุงเทพฯ ไปพัทยาประมาณ 150 กม. และ 2 ชั่วโมง และเขาใหญ่ประมาณ 200 กม. และ 2.5 ชั่วโมง บนเส้นทางแบบนี้ความสบายของเบาะสำคัญ และรถเก๋งระดับผู้บริหารช่วยได้"
+      ]
+     },
+     {
+      "h": "การเดินทางธุรกิจและองค์กร",
+      "p": [
+       "สำหรับการประชุม ไปสนามบิน และการเดินทางเงียบๆ ระหว่างออฟฟิศ Camry สร้างความประทับใจแบบมืออาชีพ คนขับสแตนบายก่อนเวลารับ 30 นาที และคุณจะได้รับชื่อคนขับ รถ และเลขทะเบียนล่วงหน้า"
+      ]
+     },
+     {
+      "h": "คู่รักและผู้โดยสารสูงวัย",
+      "p": [
+       "เบาะนุ่มและการเดินทางที่สงบเหมาะกับผู้เดินทางสูงวัยและคู่รักในวันที่เดินทางนานขึ้น หากมีผู้ที่เคลื่อนไหวลำบาก กรุณาแจ้งตอนจอง เพื่อให้คนขับวางแผนจุดรับได้"
+      ]
+     },
+     {
+      "h": "เมื่อควรเลือกรถแบบอื่น",
+      "p": [
+       "กลุ่มสี่คนขึ้นไป ถุงกอล์ฟ หรือกระเป๋าเดินทางใบใหญ่หลายใบ ต้องใช้รถที่ใหญ่กว่า: Toyota Fortuner สำหรับกลุ่มและทางขึ้นเขา หรือรถตู้ VIP สำหรับสูงสุดสิบคน สำหรับการเดินทางสั้นๆ ในเมือง Toyota Altis รองรับกลุ่มขนาดเดียวกันได้"
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Camry หรือ Fortuner สำหรับทางไกล?",
+     "p": [
+      "สำหรับผู้เดินทางหนึ่งถึงสามคนบนเส้นทางที่ส่วนใหญ่เป็นทางหลวง Camry เป็นรถเก๋งที่สงบและนั่งสบาย สำหรับผู้เดินทางสี่คนขึ้นไป ถุงกอล์ฟ หรือเส้นทางภูเขาไปทางเขาใหญ่ Toyota Fortuner 7 ที่นั่งเป็นตัวเลือกที่ใช้งานได้จริงกว่า ด้วยที่นั่งที่สูงกว่าและพื้นที่สำหรับทั้งกลุ่ม"
+     ]
+    }
    }
   },
   {
    "slug": "toyota-fortuner",
    "idx": 3,
    "en": {
-    "h1": "Toyota Fortuner 7-seat SUV with a private driver in Thailand",
-    "title": "Toyota Fortuner 7-Seat SUV with Driver in Thailand",
-    "meta": "Toyota Fortuner 7-seat SUV with a private driver: for groups, golf bags and the mountain roads to Khao Yai. Select it in the booking form and book in chat.",
+    "h1": "Toyota Fortuner 7-seat SUV with a private driver in Bangkok and Thailand",
+    "title": "7-Seat SUV with Driver in Bangkok: Toyota Fortuner",
+    "meta": "Toyota Fortuner 7-seat SUV with a private driver in Bangkok and Thailand: for groups, golf bags and the mountain roads to Khao Yai. Select it in the booking form.",
     "lead": "The Toyota Fortuner is a high 7-seat SUV for groups, golf bags and the mountain roads to Khao Yai. You can select it in the booking form below, with the price agreed in chat before the trip.",
     "cmp": [
      "SUV · 7 seats",
@@ -699,7 +1296,7 @@
      ],
      [
       "Is the Fortuner good for Khao Yai?",
-      "Yes. It is the vehicle we recommend for groups and for the mountain roads to Khao Yai, where a higher car is more comfortable."
+      "Yes. It is the vehicle suited to groups and to the mountain roads to Khao Yai, where a higher car is more comfortable."
      ],
      [
       "Can the Fortuner carry golf bags?",
@@ -710,15 +1307,81 @@
       "Yes, for groups. For one to three travellers a sedan is usually enough; for many suitcases consider the van."
      ],
      [
+      "Can the Fortuner be booked for several days?",
+      "Ask in chat. Multi-day bookings with a driver are planned together with the route and overnight stops."
+     ],
+     [
+      "Does the Fortuner come with a driver?",
+      "Yes. Every booking includes the driver, and you receive the driver's name, the car and the plate number in advance."
+     ],
+     [
+      "Is the Fortuner comfortable for children and older passengers?",
+      "Its higher seating makes getting in and out easier for many travellers. Mention children or reduced mobility when you book so the driver can plan the pickup."
+     ],
+     [
+      "Can I use the Fortuner outside Bangkok?",
+      "Yes. The service covers intercity rides and day trips across Thailand, such as Pattaya, Hua Hin, Khao Yai and Kanchanaburi."
+     ],
+     [
+      "How early does the driver arrive?",
+      "The driver is on standby 30 minutes before the agreed pickup time."
+     ],
+     [
       "How do I book this car?",
       "Choose Toyota Fortuner in the booking form on this page, or send the date, route and group size on WhatsApp, LINE or by phone."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "What is the Toyota Fortuner best for?",
+      "Groups of four to seven, golf bags and hill roads such as the way to Khao Yai."
+     ],
+     [
+      "How many seats?",
+      "Seven. With all seats used, luggage space is limited, so tell us your bag count when booking."
+     ],
+     [
+      "How do I book it?",
+      "Select Toyota Fortuner in the booking form; the driver confirms the vehicle in chat and sends the name and plate in advance."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Khao Yai and mountain roads",
+      "p": [
+       "Khao Yai is about 200 km and roughly 2.5 hours from Bangkok on the site's figures, and the last part climbs into hills and the national park. A higher SUV is more comfortable on these roads than a sedan, and it has room for a group's hiking gear."
+      ]
+     },
+     {
+      "h": "Group day trips",
+      "p": [
+       "Four to seven travellers can share one vehicle with one driver on days such as Kanchanaburi, Ayutthaya or the floating markets. The driver stays with you, so stops and timing follow your group."
+      ]
+     },
+     {
+      "h": "Golf trips",
+      "p": [
+       "The Fortuner is the usual choice for golf bags together with passengers. Tell us how many players and bags are coming so the driver can confirm the space."
+      ]
+     },
+     {
+      "h": "Airport transfers for groups",
+      "p": [
+       "For a group arriving together at Suvarnabhumi or Don Mueang, one SUV is simpler than two sedans. If you have many suitcases on top of seven passengers, consider the VIP van instead."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Fortuner, Private Taxi MPV or VIP van?",
+     "p": [
+      "The Private Taxi category includes a 7-seat MPV and is the easy choice for families. The Fortuner is the SUV: higher, built for groups, golf bags and hill roads. If your party is eight to ten, or has a lot of luggage on top of a full car, the 10-seat VIP van is the right size."
+     ]
+    }
    },
    "ru": {
-    "h1": "Toyota Fortuner: 7-местный внедорожник с личным водителем в Таиланде",
-    "title": "Toyota Fortuner с водителем: 7-местный внедорожник",
-    "meta": "7-местный внедорожник Toyota Fortuner с личным водителем: для компаний, гольф-сумок и горных дорог Кхао Яя. Выберите его в форме бронирования.",
+    "h1": "Toyota Fortuner: 7-местный внедорожник с личным водителем в Бангкоке и Таиланде",
+    "title": "Toyota Fortuner с водителем в Бангкоке: 7-местный SUV",
+    "meta": "7-местный внедорожник Toyota Fortuner с личным водителем в Таиланде: для компаний, гольф-сумок и горных дорог Кхао Яя. Выбор в форме бронирования.",
     "lead": "Toyota Fortuner — высокий 7-местный внедорожник для компаний, гольф-сумок и горных дорог Кхао Яя. Выбрать его можно в форме бронирования ниже, а цена согласуется в чате до поездки.",
     "cmp": [
      "Внедорожник · 7 мест",
@@ -769,7 +1432,7 @@
      ],
      [
       "Подходит ли Fortuner для Кхао Яя?",
-      "Да. Мы рекомендуем эту машину для компаний и для горных дорог Кхао Яя, где высокий автомобиль удобнее."
+      "Да. Это машина для компаний и для горных дорог Кхао Яя, где высокий автомобиль удобнее."
      ],
      [
       "Поместятся ли в Fortuner гольф-сумки?",
@@ -780,15 +1443,81 @@
       "Да, для компаний. Для одного-трёх путешественников обычно достаточно седана; для большого количества чемоданов рассмотрите VIP-минивэн."
      ],
      [
+      "Можно ли заказать Fortuner на несколько дней?",
+      "Напишите в чате. Бронирования с водителем на несколько дней планируются вместе с маршрутом и ночёвками."
+     ],
+     [
+      "Включён ли водитель при заказе Fortuner?",
+      "Да. В каждое бронирование входит водитель, а его имя, марку машины и номер вы получаете заранее."
+     ],
+     [
+      "Удобен ли Fortuner для детей и пассажиров старшего возраста?",
+      "Высокая посадка облегчает посадку и выход многим путешественникам. Сообщите о детях или ограниченной подвижности при бронировании, чтобы водитель продумал подачу."
+     ],
+     [
+      "Можно ли ездить на Fortuner за пределами Бангкока?",
+      "Да. Сервис охватывает поездки между городами и однодневные поездки по Таиланду, например в Паттайю, Хуахин, Кхао Яй и Канчанабури."
+     ],
+     [
+      "За сколько приедет водитель?",
+      "Водитель будет на месте за 30 минут до согласованного времени подачи."
+     ],
+     [
       "Как забронировать эту машину?",
       "Выберите Toyota Fortuner в форме бронирования на этой странице или отправьте дату, маршрут и число людей в WhatsApp, LINE или по телефону."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "Для чего лучше всего подходит Toyota Fortuner?",
+      "Для компаний из четырёх-семи человек, гольф-сумок и горных дорог, например по пути в Кхао Яй."
+     ],
+     [
+      "Сколько мест?",
+      "Семь. Когда заняты все места, для багажа остаётся немного места, поэтому при бронировании сообщите число сумок."
+     ],
+     [
+      "Как его забронировать?",
+      "Выберите Toyota Fortuner в форме бронирования; водитель подтвердит машину в чате и заранее пришлёт имя и номер."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Кхао Яй и горные дороги",
+      "p": [
+       "До Кхао Яя от Бангкока около 200 км и примерно 2,5 часа по данным сайта, а последний участок поднимается в горы и национальный парк. На таких дорогах высокому внедорожнику удобнее, чем седану, и в нём есть место для походного снаряжения компании."
+      ]
+     },
+     {
+      "h": "Поездки на день для компаний",
+      "p": [
+       "Четыре-семь путешественников могут ехать в одной машине с одним водителем, например в Канчанабури, Аюттхаю или на плавучие рынки. Водитель остаётся с вами, поэтому остановки и время подстраиваются под вашу компанию."
+      ]
+     },
+     {
+      "h": "Гольф-поездки",
+      "p": [
+       "Fortuner — обычный выбор для гольф-сумок вместе с пассажирами. Сообщите, сколько игроков и сумок едет, чтобы водитель подтвердил место."
+      ]
+     },
+     {
+      "h": "Трансферы из аэропорта для компаний",
+      "p": [
+       "Для компании, которая прилетает вместе в Суварнабхуми или Донмыанг, один внедорожник проще, чем два седана. Если помимо семи пассажиров у вас много чемоданов, рассмотрите VIP-минивэн."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Fortuner, минивэн Private Taxi или VIP-минивэн?",
+     "p": [
+      "В категорию Private Taxi входит 7-местный минивэн, это простой выбор для семей. Fortuner — внедорожник: выше, создан для компаний, гольф-сумок и горных дорог. Если вас восемь-десять человек или помимо полной машины много багажа, подойдёт 10-местный VIP-минивэн."
+     ]
+    }
    },
    "th": {
-    "h1": "Toyota Fortuner SUV 7 ที่นั่งพร้อมคนขับส่วนตัวในประเทศไทย",
-    "title": "Toyota Fortuner SUV 7 ที่นั่งพร้อมคนขับในประเทศไทย",
-    "meta": "Toyota Fortuner SUV 7 ที่นั่งพร้อมคนขับส่วนตัว สำหรับกลุ่มเพื่อน ถุงกอล์ฟ และทางขึ้นเขาใหญ่ เลือกรถในแบบฟอร์มจองแล้วจองผ่านแชท",
+    "h1": "Toyota Fortuner SUV 7 ที่นั่งพร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย",
+    "title": "SUV 7 ที่นั่งพร้อมคนขับในกรุงเทพฯ: Toyota Fortuner",
+    "meta": "Toyota Fortuner SUV 7 ที่นั่งพร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย สำหรับกลุ่ม ถุงกอล์ฟ และทางภูเขาไปเขาใหญ่ เลือกในแบบฟอร์มจอง",
     "lead": "Toyota Fortuner เป็น SUV 7 ที่นั่งตัวสูง สำหรับกลุ่มเดินทาง ถุงกอล์ฟ และเส้นทางภูเขาไปเขาใหญ่ คุณเลือกรถคันนี้ได้ในแบบฟอร์มจองด้านล่าง โดยตกลงราคากันในแชทก่อนเดินทาง",
     "cmp": [
      "SUV · 7 ที่นั่ง",
@@ -839,7 +1568,7 @@
      ],
      [
       "Fortuner เหมาะกับเขาใหญ่ไหม?",
-      "เหมาะ เป็นรถที่เราแนะนำสำหรับกลุ่มเดินทางและเส้นทางภูเขาไปเขาใหญ่ ที่รถตัวสูงนั่งสบายกว่า"
+      "เหมาะ เป็นรถที่เหมาะกับกลุ่มเดินทางและเส้นทางภูเขาไปเขาใหญ่ ที่รถตัวสูงนั่งสบายกว่า"
      ],
      [
       "Fortuner บรรทุกถุงกอล์ฟได้ไหม?",
@@ -850,19 +1579,85 @@
       "เหมาะสำหรับกลุ่มเดินทาง หากเป็นผู้เดินทางหนึ่งถึงสามคน รถเก๋งมักเพียงพอ หากมีกระเป๋าเดินทางจำนวนมาก ให้พิจารณารถตู้"
      ],
      [
+      "จอง Fortuner หลายวันได้ไหม?",
+      "สอบถามในแชท การจองพร้อมคนขับหลายวันจะวางแผนพร้อมกับเส้นทางและจุดพักค้างคืน"
+     ],
+     [
+      "Fortuner มีคนขับให้ไหม?",
+      "มี ทุกการจองรวมคนขับ และคุณจะได้รับชื่อคนขับ รถ และเลขทะเบียนล่วงหน้า"
+     ],
+     [
+      "Fortuner นั่งสบายสำหรับเด็กและผู้โดยสารสูงวัยไหม?",
+      "ที่นั่งที่สูงกว่าทำให้ขึ้นลงรถง่ายขึ้นสำหรับผู้เดินทางหลายคน แจ้งเรื่องเด็กหรือผู้ที่เคลื่อนไหวลำบากตอนจอง เพื่อให้คนขับวางแผนการรับ"
+     ],
+     [
+      "ใช้ Fortuner นอกกรุงเทพฯ ได้ไหม?",
+      "ได้ บริการครอบคลุมการเดินทางระหว่างเมืองและทริปหนึ่งวันทั่วประเทศไทย เช่น พัทยา หัวหิน เขาใหญ่ และกาญจนบุรี"
+     ],
+     [
+      "คนขับจะมาถึงก่อนเวลาเท่าไร?",
+      "คนขับจะสแตนบายก่อนเวลารับที่ตกลงไว้ 30 นาที"
+     ],
+     [
       "จองรถคันนี้ได้อย่างไร?",
       "เลือก Toyota Fortuner ในแบบฟอร์มจองบนหน้านี้ หรือส่งวันที่ เส้นทาง และจำนวนผู้เดินทางทาง WhatsApp, LINE หรือโทรศัพท์"
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "Toyota Fortuner เหมาะกับอะไรที่สุด?",
+      "กลุ่มสี่ถึงเจ็ดคน ถุงกอล์ฟ และทางขึ้นเขา เช่น เส้นทางไปเขาใหญ่"
+     ],
+     [
+      "มีกี่ที่นั่ง?",
+      "เจ็ดที่นั่ง เมื่อใช้ที่นั่งครบ พื้นที่วางสัมภาระมีจำกัด กรุณาบอกจำนวนกระเป๋าตอนจอง"
+     ],
+     [
+      "จองอย่างไร?",
+      "เลือก Toyota Fortuner ในแบบฟอร์มจอง คนขับจะยืนยันรถในแชท และส่งชื่อกับทะเบียนให้ล่วงหน้า"
+     ]
+    ],
+    "uses": [
+     {
+      "h": "เขาใหญ่และทางขึ้นเขา",
+      "p": [
+       "เขาใหญ่อยู่ห่างจากกรุงเทพฯ ประมาณ 200 กม. ราว 2.5 ชั่วโมงตามตัวเลขของเว็บไซต์ และช่วงท้ายเป็นทางขึ้นเนินเขาและอุทยานแห่งชาติ SUV ตัวสูงนั่งสบายกว่ารถเก๋งบนเส้นทางเหล่านี้ และมีที่สำหรับอุปกรณ์เดินป่าของกลุ่ม"
+      ]
+     },
+     {
+      "h": "ทริปหนึ่งวันสำหรับกลุ่ม",
+      "p": [
+       "ผู้เดินทางสี่ถึงเจ็ดคนใช้รถคันเดียวและคนขับคนเดียวร่วมกันได้ ในวันอย่างกาญจนบุรี อยุธยา หรือตลาดน้ำ คนขับอยู่กับคุณ จุดแวะและเวลาจึงเป็นไปตามกลุ่มของคุณ"
+      ]
+     },
+     {
+      "h": "ทริปกอล์ฟ",
+      "p": [
+       "Fortuner เป็นตัวเลือกที่ใช้กันทั่วไปสำหรับถุงกอล์ฟพร้อมผู้โดยสาร บอกเราว่ามีผู้เล่นและถุงกี่ใบ เพื่อให้คนขับยืนยันพื้นที่"
+      ]
+     },
+     {
+      "h": "รับส่งสนามบินสำหรับกลุ่ม",
+      "p": [
+       "สำหรับกลุ่มที่มาถึงสุวรรณภูมิหรือดอนเมืองพร้อมกัน SUV หนึ่งคันง่ายกว่ารถเก๋งสองคัน หากมีกระเป๋าเดินทางจำนวนมากนอกเหนือจากผู้โดยสารเจ็ดคน ให้พิจารณารถตู้ VIP แทน"
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Fortuner, MPV แท็กซี่ไพรเวท หรือรถตู้ VIP?",
+     "p": [
+      "หมวดแท็กซี่ไพรเวทมี MPV 7 ที่นั่งและเป็นตัวเลือกที่ง่ายสำหรับครอบครัว ส่วน Fortuner เป็น SUV ตัวสูงกว่า เหมาะกับกลุ่ม ถุงกอล์ฟ และทางขึ้นเขา หากกลุ่มของคุณมีแปดถึงสิบคน หรือมีสัมภาระมากนอกเหนือจากรถที่นั่งเต็ม รถตู้ VIP 10 ที่นั่งมีขนาดที่เหมาะสม"
+     ]
+    }
    }
   },
   {
    "slug": "luxury-vip-van",
    "idx": 4,
    "en": {
-    "h1": "Luxury VIP van with a private driver in Thailand: 10 seats",
-    "title": "Luxury VIP Van with Driver: 10 Seats, Captain Chairs",
-    "meta": "Luxury VIP van with a private driver in Thailand: 10 seats, captain chairs and ambient light for groups. Choose the van in the booking form and book in chat.",
+    "h1": "Luxury VIP van with a private driver in Bangkok and Thailand: 10 seats",
+    "title": "10-Seat VIP Van with Driver in Bangkok and Thailand",
+    "meta": "Luxury VIP van with a private driver in Bangkok and Thailand: up to 10 seats, captain chairs and ambient light for groups. Choose the van in the booking form.",
     "lead": "The Luxury VIP Van seats up to 10 travellers in captain chairs with ambient light. It is the vehicle for large groups, families travelling together and anyone who wants space for people and luggage, and you can select it in the booking form below, with the price agreed in chat before the trip.",
     "cmp": [
      "Van · 10 seats",
@@ -924,15 +1719,81 @@
       "Yes. It works for day trips with larger groups, such as Ayutthaya, Kanchanaburi or Khao Yai."
      ],
      [
+      "Is the van suitable for children and older passengers?",
+      "Many families choose it for exactly that. Mention children or reduced mobility when you book so the driver can plan the pickup."
+     ],
+     [
+      "Does the van come with a driver?",
+      "Yes. Every booking includes the driver, and you receive the driver's name, the car and the plate number in advance."
+     ],
+     [
+      "Can the van be booked for several days?",
+      "Ask in chat. Multi-day bookings with a driver are planned together with the route and overnight stops."
+     ],
+     [
+      "Is the van available 24 hours?",
+      "Yes. The service runs 24/7, so night and early-morning transfers can be booked."
+     ],
+     [
+      "How early does the driver arrive?",
+      "The driver is on standby 30 minutes before the agreed pickup time."
+     ],
+     [
       "How do I book this car?",
       "Choose Luxury VIP Van in the booking form on this page, or send the date, route and group size on WhatsApp, LINE or by phone."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "How many people fit in the VIP van?",
+      "Up to 10 travellers, in captain chairs with ambient light."
+     ],
+     [
+      "Who is it for?",
+      "Large groups, families travelling together, groups with many suitcases and celebrations."
+     ],
+     [
+      "How do I book it?",
+      "Select Luxury VIP Van in the booking form with the passenger and bag counts; the driver confirms the vehicle in chat."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Large-group airport transfers",
+      "p": [
+       "For a party of five to ten arriving together at Suvarnabhumi or Don Mueang, one van with one driver keeps the group together. Send the flight number and the bag count, and the pickup time follows your landing."
+      ]
+     },
+     {
+      "h": "Family trips with several generations",
+      "p": [
+       "Children, parents and grandparents can travel in the same vehicle on a day trip to Ayutthaya, Kanchanaburi or Khao Yai. Captain chairs give each passenger their own seat."
+      ]
+     },
+     {
+      "h": "Celebrations and company outings",
+      "p": [
+       "Birthdays, wedding parties and team trips use the van because the ride becomes part of the day. Tell us the occasion when you book so the driver can plan the pickup and the stops."
+      ]
+     },
+     {
+      "h": "Groups with a lot of luggage",
+      "p": [
+       "Several suitcases, sports gear or camera equipment are easier in a van than split across two cars. Tell us the number and size of the bags, and the driver confirms the space."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Van or Fortuner?",
+     "p": [
+      "The Toyota Fortuner seats seven and suits golf bags and hill roads. The VIP van seats up to ten and is the choice when the group is bigger or the luggage is heavy. In very narrow lanes and old districts the van may stop at the nearest practical point, so share your hotel name and a map pin."
+     ]
+    }
    },
    "ru": {
-    "h1": "Luxury VIP-минивэн с личным водителем в Таиланде: 10 мест",
-    "title": "Luxury VIP-минивэн с водителем: 10 мест, кресла-капитаны",
-    "meta": "Luxury VIP-минивэн с личным водителем в Таиланде: 10 мест, кресла-капитаны и подсветка для компаний. Выберите его в форме бронирования.",
+    "h1": "Luxury VIP-минивэн с личным водителем в Бангкоке и по Таиланду: 10 мест",
+    "title": "VIP-минивэн на 10 мест с водителем в Бангкоке",
+    "meta": "Luxury VIP-минивэн с личным водителем в Бангкоке и по Таиланду: до 10 мест, кресла-капитаны и подсветка для компаний. Выберите его в форме бронирования.",
     "lead": "В Luxury VIP-минивэне до 10 пассажиров едут в креслах-капитанах с подсветкой салона. Это машина для больших компаний, семей, которые путешествуют вместе, и тех, кому нужно место для людей и багажа. Выбрать её можно в форме бронирования ниже, а цена согласуется в чате до поездки.",
     "cmp": [
      "Минивэн · 10 мест",
@@ -994,15 +1855,81 @@
       "Да. Он подходит для однодневных поездок с большими компаниями, например в Аюттхаю, Канчанабури или Кхао Яй."
      ],
      [
+      "Подходит ли минивэн для детей и пассажиров старшего возраста?",
+      "Многие семьи выбирают его именно для этого. Сообщите о детях или ограниченной подвижности при бронировании, чтобы водитель продумал подачу."
+     ],
+     [
+      "Включён ли водитель при заказе минивэна?",
+      "Да. В каждое бронирование входит водитель, а его имя, марку машины и номер вы получаете заранее."
+     ],
+     [
+      "Можно ли заказать минивэн на несколько дней?",
+      "Напишите в чате. Бронирования с водителем на несколько дней планируются вместе с маршрутом и ночёвками."
+     ],
+     [
+      "Работает ли минивэн круглосуточно?",
+      "Да. Сервис работает круглосуточно, поэтому можно заказать ночные и раннеутренние трансферы."
+     ],
+     [
+      "За сколько приедет водитель?",
+      "Водитель будет на месте за 30 минут до согласованного времени подачи."
+     ],
+     [
       "Как забронировать эту машину?",
       "Выберите Luxury VIP-минивэн в форме бронирования на этой странице или отправьте дату, маршрут и число людей в WhatsApp, LINE или по телефону."
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "Сколько человек помещается в VIP-минивэне?",
+      "До 10 пассажиров в креслах-капитанах с подсветкой салона."
+     ],
+     [
+      "Для кого он подходит?",
+      "Для больших компаний, семей, которые путешествуют вместе, компаний с большим количеством чемоданов и для праздников."
+     ],
+     [
+      "Как его забронировать?",
+      "Выберите Luxury VIP-минивэн в форме бронирования, указав число пассажиров и багажа; водитель подтвердит машину в чате."
+     ]
+    ],
+    "uses": [
+     {
+      "h": "Трансферы из аэропорта для больших компаний",
+      "p": [
+       "Если пять-десять человек прилетают вместе в Суварнабхуми или Донмыанг, один минивэн с одним водителем не разделяет компанию. Пришлите номер рейса и число сумок, и время подачи будет зависеть от вашей посадки."
+      ]
+     },
+     {
+      "h": "Семейные поездки нескольких поколений",
+      "p": [
+       "Дети, родители и бабушки с дедушками могут ехать в одной машине в поездке на день в Аюттхаю, Канчанабури или Кхао Яй. Кресла-капитаны дают каждому пассажиру своё место."
+      ]
+     },
+     {
+      "h": "Праздники и поездки коллективом",
+      "p": [
+       "На дни рождения, свадебные вечеринки и поездки команды берут минивэн, потому что дорога становится частью дня. Сообщите о поводе при бронировании, чтобы водитель продумал подачу и остановки."
+      ]
+     },
+     {
+      "h": "Компании с большим багажом",
+      "p": [
+       "Несколько чемоданов, спортивное или фотографическое оборудование проще везти в минивэне, чем делить на две машины. Сообщите число и размер сумок, и водитель подтвердит место."
+      ]
+     }
+    ],
+    "vs": {
+     "h": "Минивэн или Fortuner?",
+     "p": [
+      "В Toyota Fortuner семь мест, он подходит для гольф-сумок и горных дорог. В VIP-минивэне до десяти мест, и его выбирают, когда компания больше или багаж тяжёлый. На очень узких улочках и в старых районах минивэн может остановиться в ближайшем удобном месте, поэтому пришлите название отеля и точку на карте."
+     ]
+    }
    },
    "th": {
-    "h1": "รถตู้ VIP แบบหรูพร้อมคนขับส่วนตัวในประเทศไทย: 10 ที่นั่ง",
-    "title": "รถตู้ VIP แบบหรูพร้อมคนขับ: 10 ที่นั่ง เบาะกัปตัน",
-    "meta": "รถตู้ VIP แบบหรูพร้อมคนขับส่วนตัวในประเทศไทย 10 ที่นั่ง เบาะกัปตัน ไฟบรรยากาศ สำหรับกลุ่มใหญ่ เลือกรถตู้ในแบบฟอร์มจองแล้วจองผ่านแชท",
+    "h1": "รถตู้ VIP แบบหรูพร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย: 10 ที่นั่ง",
+    "title": "รถตู้ VIP แบบหรู 10 ที่นั่งพร้อมคนขับในกรุงเทพฯ และทั่วไทย",
+    "meta": "รถตู้ VIP แบบหรูพร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย สูงสุด 10 ที่นั่ง เบาะกัปตัน ไฟบรรยากาศ สำหรับกลุ่ม เลือกรถตู้ในแบบฟอร์มจอง",
     "lead": "รถตู้ VIP แบบหรูนั่งได้สูงสุด 10 คน บนเบาะกัปตันพร้อมไฟบรรยากาศ เป็นรถสำหรับกลุ่มใหญ่ ครอบครัวที่เดินทางด้วยกัน และผู้ที่ต้องการพื้นที่สำหรับทั้งคนและสัมภาระ คุณเลือกรถคันนี้ได้ในแบบฟอร์มจองด้านล่าง โดยตกลงราคากันในแชทก่อนเดินทาง",
     "cmp": [
      "รถตู้ · 10 ที่นั่ง",
@@ -1064,18 +1991,84 @@
       "ได้ เหมาะกับทริปหนึ่งวันสำหรับกลุ่มใหญ่ เช่น อยุธยา กาญจนบุรี หรือเขาใหญ่"
      ],
      [
+      "รถตู้เหมาะกับเด็กและผู้โดยสารสูงวัยไหม?",
+      "ครอบครัวหลายครอบครัวเลือกรถตู้ด้วยเหตุผลนี้ แจ้งเรื่องเด็กหรือผู้ที่เคลื่อนไหวลำบากตอนจอง เพื่อให้คนขับวางแผนการรับ"
+     ],
+     [
+      "รถตู้มีคนขับให้ไหม?",
+      "มี ทุกการจองรวมคนขับ และคุณจะได้รับชื่อคนขับ รถ และเลขทะเบียนล่วงหน้า"
+     ],
+     [
+      "จองรถตู้หลายวันได้ไหม?",
+      "สอบถามในแชท การจองพร้อมคนขับหลายวันจะวางแผนพร้อมกับเส้นทางและจุดพักค้างคืน"
+     ],
+     [
+      "รถตู้ให้บริการ 24 ชั่วโมงไหม?",
+      "ให้บริการ บริการเปิด 24 ชั่วโมง จึงจองรับส่งช่วงกลางคืนและเช้ามืดได้"
+     ],
+     [
+      "คนขับจะมาถึงก่อนเวลาเท่าไร?",
+      "คนขับจะสแตนบายก่อนเวลารับที่ตกลงไว้ 30 นาที"
+     ],
+     [
       "จองรถคันนี้ได้อย่างไร?",
       "เลือก รถตู้ VIP แบบหรู ในแบบฟอร์มจองบนหน้านี้ หรือส่งวันที่ เส้นทาง และจำนวนผู้เดินทางทาง WhatsApp, LINE หรือโทรศัพท์"
      ]
-    ]
+    ],
+    "quick": [
+     [
+      "รถตู้ VIP นั่งได้กี่คน?",
+      "สูงสุด 10 คน บนเบาะกัปตันพร้อมไฟบรรยากาศ"
+     ],
+     [
+      "เหมาะกับใคร?",
+      "กลุ่มใหญ่ ครอบครัวที่เดินทางด้วยกัน กลุ่มที่มีกระเป๋าเดินทางหลายใบ และงานเฉลิมฉลอง"
+     ],
+     [
+      "จองอย่างไร?",
+      "เลือก รถตู้ VIP แบบหรู ในแบบฟอร์มจองพร้อมจำนวนผู้โดยสารและกระเป๋า คนขับจะยืนยันรถในแชท"
+     ]
+    ],
+    "uses": [
+     {
+      "h": "รับส่งสนามบินสำหรับกลุ่มใหญ่",
+      "p": [
+       "สำหรับกลุ่มห้าถึงสิบคนที่มาถึงสุวรรณภูมิหรือดอนเมืองพร้อมกัน รถตู้หนึ่งคันพร้อมคนขับคนเดียวช่วยให้กลุ่มอยู่ด้วยกัน ส่งหมายเลขเที่ยวบินและจำนวนกระเป๋า เวลารับจะเป็นไปตามเวลาที่เครื่องลง"
+      ]
+     },
+     {
+      "h": "ทริปครอบครัวหลายรุ่น",
+      "p": [
+       "เด็ก พ่อแม่ และปู่ย่าตายายเดินทางในรถคันเดียวกันได้ในทริปหนึ่งวันไปอยุธยา กาญจนบุรี หรือเขาใหญ่ เบาะกัปตันให้ผู้โดยสารแต่ละคนมีที่นั่งของตัวเอง"
+      ]
+     },
+     {
+      "h": "งานเฉลิมฉลองและทริปบริษัท",
+      "p": [
+       "งานวันเกิด งานแต่งงาน และทริปทีมใช้รถตู้ เพราะการเดินทางกลายเป็นส่วนหนึ่งของวัน บอกเราว่าเป็นโอกาสอะไรตอนจอง เพื่อให้คนขับวางแผนการรับและจุดแวะ"
+      ]
+     },
+     {
+      "h": "กลุ่มที่มีสัมภาระมาก",
+      "p": [
+       "กระเป๋าเดินทางหลายใบ อุปกรณ์กีฬา หรืออุปกรณ์กล้อง จัดใส่รถตู้ง่ายกว่าแยกไปสองคัน บอกจำนวนและขนาดของกระเป๋า แล้วคนขับจะยืนยันพื้นที่"
+      ]
+     }
+    ],
+    "vs": {
+     "h": "รถตู้หรือ Fortuner?",
+     "p": [
+      "Toyota Fortuner มี 7 ที่นั่ง เหมาะกับถุงกอล์ฟและทางขึ้นเขา รถตู้ VIP นั่งได้สูงสุด 10 คน และเป็นตัวเลือกเมื่อกลุ่มใหญ่กว่าหรือมีสัมภาระมาก ในซอยแคบมากและย่านเมืองเก่า รถตู้อาจจอดที่จุดใกล้ที่สุดที่ทำได้ จึงควรแจ้งชื่อโรงแรมและส่งหมุดแผนที่"
+     ]
+    }
    }
   }
  ],
  "hub": {
   "en": {
-   "h1": "Cars and vans with a private driver in Thailand: how to choose",
-   "title": "Cars with a Private Driver in Thailand: How to Choose",
-   "meta": "Sedans, a 7-seat SUV, an MPV and a 10-seat VIP van with a private driver in Thailand. Compare seats and uses, then pick your car and book in chat.",
+   "h1": "Cars and vans with a private driver in Bangkok and Thailand: how to choose",
+   "title": "Cars with a Driver in Bangkok: Sedan, SUV, 10-Seat Van",
+   "meta": "Compare the cars and vans with a private driver in Bangkok and Thailand: sedans, a 7-seat MPV and SUV, and a 10-seat VIP van. Choose by group size and luggage.",
    "lead": "The service runs five choices: a Private Taxi (sedan or 7-seat MPV), the Toyota Altis and Camry sedans, the 7-seat Toyota Fortuner SUV and a 10-seat Luxury VIP van. Choose by group size and luggage first, then by the kind of road, and book the car you want in chat.",
    "howTitle": "How to choose the right car",
    "how": [
@@ -1106,13 +2099,70 @@
     [
      "Can I change the car after I book?",
      "Tell us in the same chat as early as you can, and the driver confirms whether another vehicle is available for your date."
+    ],
+    [
+     "How many people can travel in one vehicle?",
+     "Up to 10 in the Luxury VIP Van, 7 in the Fortuner or the 7-seat Private Taxi MPV, and one to three comfortably in a sedan."
+    ],
+    [
+     "Can I request a male or female driver?",
+     "Yes, on request. Mention your preference when you book."
+    ],
+    [
+     "Are the cars available 24 hours a day?",
+     "Yes. The service is based in Bangkok and runs 24/7."
+    ],
+    [
+     "Do I get the driver's details before the trip?",
+     "Yes. The driver's name, the car and the plate number are sent in advance."
+    ],
+    [
+     "Which car is best for Khao Yai?",
+     "The Toyota Fortuner, a high 7-seat SUV suited to groups and the mountain roads. A sedan also works for one to three travellers."
+    ],
+    [
+     "How do I book a car?",
+     "Choose the car in the booking form, or send the date, route and group size on WhatsApp, LINE or by phone."
     ]
+   ],
+   "groupTitle": "Which car for how many people?",
+   "groupHead": [
+    "Group size",
+    "Best choice",
+    "Why"
+   ],
+   "group": [
+    [
+     "1 to 3 travellers",
+     "Toyota Altis, Toyota Camry or a 4-seat Private Taxi",
+     "A sedan is enough with normal luggage; choose the Camry for long roads."
+    ],
+    [
+     "4 to 7 travellers",
+     "7-seat Private Taxi MPV or Toyota Fortuner",
+     "One vehicle keeps the group together; the Fortuner suits golf bags and hill roads."
+    ],
+    [
+     "8 to 10 travellers",
+     "Luxury VIP Van",
+     "The only vehicle with up to 10 seats; captain chairs and space for luggage."
+    ],
+    [
+     "Many suitcases or golf bags",
+     "Toyota Fortuner or the VIP van",
+     "Tell us the bag count so the driver confirms the space."
+    ]
+   ],
+   "airportTitle": "Choosing a car for an airport transfer",
+   "airport": [
+    "From Suvarnabhumi, Don Mueang or U-Tapao, most solo travellers and couples choose a sedan, families choose the 7-seat MPV or the Fortuner, and groups with many bags choose the VIP van.",
+    "Send your flight number when you book, and the driver follows your landing. The driver is on standby 30 minutes before the pickup, and the name, the car and the plate are sent to you in advance."
    ]
   },
   "ru": {
-   "h1": "Машины и минивэны с личным водителем в Таиланде: как выбрать",
-   "title": "Машины с личным водителем в Таиланде: как выбрать",
-   "meta": "Седаны, 7-местный внедорожник и минивэн, 10-местный VIP-минивэн с личным водителем в Таиланде. Сравните места и задачи, выберите машину и бронируйте.",
+   "h1": "Машины и минивэны с личным водителем в Бангкоке и по Таиланду: как выбрать",
+   "title": "Машины с водителем в Бангкоке: седан, SUV, VIP-минивэн",
+   "meta": "Сравните машины с личным водителем в Бангкоке и по Таиланду: седаны, 7-местные минивэн и внедорожник, 10-местный VIP-минивэн. Выбор по компании и багажу.",
    "lead": "В сервисе пять вариантов: Private Taxi (седан или 7-местный минивэн), седаны Toyota Altis и Camry, 7-местный внедорожник Toyota Fortuner и 10-местный Luxury VIP-минивэн. Сначала выбирайте по размеру компании и багажу, затем по типу дороги, а нужную машину бронируйте в чате.",
    "howTitle": "Как выбрать подходящую машину",
    "how": [
@@ -1143,13 +2193,70 @@
     [
      "Можно ли сменить машину после бронирования?",
      "Напишите об этом в тот же чат как можно раньше, и водитель подтвердит, есть ли другая машина на вашу дату."
+    ],
+    [
+     "Сколько человек может ехать в одной машине?",
+     "До 10 в Luxury VIP-минивэне, 7 в Fortuner или 7-местном минивэне Private Taxi и от одного до трёх с комфортом в седане."
+    ],
+    [
+     "Можно ли попросить водителя-мужчину или женщину?",
+     "Да, по запросу. Сообщите о своём предпочтении при бронировании."
+    ],
+    [
+     "Работают ли машины круглосуточно?",
+     "Да. Сервис базируется в Бангкоке и работает круглосуточно."
+    ],
+    [
+     "Получу ли я данные водителя до поездки?",
+     "Да. Имя водителя, марка машины и номер приходят заранее."
+    ],
+    [
+     "Какая машина лучше всего для Кхао Яя?",
+     "Toyota Fortuner — высокий 7-местный внедорожник для компаний и горных дорог. Для одного-трёх путешественников подойдёт и седан."
+    ],
+    [
+     "Как забронировать машину?",
+     "Выберите машину в форме бронирования или отправьте дату, маршрут и число людей в WhatsApp, LINE или по телефону."
     ]
+   ],
+   "groupTitle": "Какая машина для скольких человек?",
+   "groupHead": [
+    "Размер компании",
+    "Лучший выбор",
+    "Почему"
+   ],
+   "group": [
+    [
+     "От 1 до 3 человек",
+     "Toyota Altis, Toyota Camry или 4-местный Private Taxi",
+     "Седана достаточно при обычном багаже; для длинных дорог выбирайте Camry."
+    ],
+    [
+     "От 4 до 7 человек",
+     "7-местный минивэн Private Taxi или Toyota Fortuner",
+     "Одна машина не разделяет компанию; Fortuner подходит для гольф-сумок и горных дорог."
+    ],
+    [
+     "От 8 до 10 человек",
+     "Luxury VIP-минивэн",
+     "Единственная машина до 10 мест; кресла-капитаны и место для багажа."
+    ],
+    [
+     "Много чемоданов или гольф-сумок",
+     "Toyota Fortuner или VIP-минивэн",
+     "Сообщите число сумок, чтобы водитель подтвердил место."
+    ]
+   ],
+   "airportTitle": "Как выбрать машину для трансфера из аэропорта",
+   "airport": [
+    "Из Суварнабхуми, Донмыанга или У-Тапао большинство одиночных путешественников и пар выбирают седан, семьи — 7-местный минивэн или Fortuner, а компании с большим багажом — VIP-минивэн.",
+    "Пришлите номер рейса при бронировании, и водитель будет следить за вашей посадкой. Водитель будет на месте за 30 минут до подачи, а имя, машина и номер приходят к вам заранее."
    ]
   },
   "th": {
-   "h1": "รถและรถตู้พร้อมคนขับส่วนตัวในประเทศไทย: เลือกอย่างไร",
-   "title": "รถพร้อมคนขับส่วนตัวในประเทศไทย: เลือกอย่างไร",
-   "meta": "รถเก๋ง SUV 7 ที่นั่ง MPV และรถตู้ VIP 10 ที่นั่งพร้อมคนขับส่วนตัวในประเทศไทย เทียบที่นั่งและการใช้งาน แล้วเลือกรถและจองผ่านแชท",
+   "h1": "รถและรถตู้พร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย: เลือกอย่างไร",
+   "title": "รถพร้อมคนขับในกรุงเทพฯ: รถเก๋ง SUV รถตู้ 10 ที่นั่ง",
+   "meta": "เปรียบเทียบรถและรถตู้พร้อมคนขับส่วนตัวในกรุงเทพฯ และทั่วไทย รถเก๋ง MPV และ SUV 7 ที่นั่ง และรถตู้ VIP 10 ที่นั่ง เลือกตามขนาดกลุ่มและสัมภาระ",
    "lead": "บริการมีให้เลือกห้าแบบ: แท็กซี่ไพรเวท (รถเก๋งหรือ MPV 7 ที่นั่ง) รถเก๋ง Toyota Altis และ Camry, SUV 7 ที่นั่ง Toyota Fortuner และรถตู้ VIP แบบหรู 10 ที่นั่ง เลือกตามขนาดกลุ่มและสัมภาระก่อน แล้วค่อยดูประเภทถนน จากนั้นจองรถที่ต้องการผ่านแชท",
    "howTitle": "เลือกรถที่เหมาะสมอย่างไร",
    "how": [
@@ -1180,7 +2287,64 @@
     [
      "เปลี่ยนรถหลังจองได้ไหม?",
      "แจ้งเราในแชทเดิมโดยเร็วที่สุด แล้วคนขับจะยืนยันว่ามีรถคันอื่นว่างในวันที่คุณต้องการหรือไม่"
+    ],
+    [
+     "รถหนึ่งคันบรรทุกได้กี่คน?",
+     "สูงสุด 10 คนในรถตู้ VIP แบบหรู 7 คนใน Fortuner หรือ MPV 7 ที่นั่งของแท็กซี่ไพรเวท และหนึ่งถึงสามคนอย่างสบายในรถเก๋ง"
+    ],
+    [
+     "ขอคนขับชายหรือหญิงได้ไหม?",
+     "ได้ ตามคำขอ แจ้งความต้องการของคุณตอนจอง"
+    ],
+    [
+     "รถให้บริการ 24 ชั่วโมงไหม?",
+     "ให้บริการ บริการตั้งอยู่ในกรุงเทพฯ และเปิด 24 ชั่วโมง"
+    ],
+    [
+     "จะได้รับรายละเอียดคนขับก่อนเดินทางไหม?",
+     "ได้ ชื่อคนขับ รถ และเลขทะเบียนจะส่งให้ล่วงหน้า"
+    ],
+    [
+     "รถคันไหนดีที่สุดสำหรับเขาใหญ่?",
+     "Toyota Fortuner เป็น SUV 7 ที่นั่งตัวสูง เหมาะกับกลุ่มและทางภูเขา รถเก๋งก็ใช้ได้สำหรับผู้เดินทางหนึ่งถึงสามคน"
+    ],
+    [
+     "จองรถอย่างไร?",
+     "เลือกรถในแบบฟอร์มจอง หรือส่งวันที่ เส้นทาง และจำนวนผู้เดินทางทาง WhatsApp, LINE หรือโทรศัพท์"
     ]
+   ],
+   "groupTitle": "เลือกรถคันไหนสำหรับกี่คน?",
+   "groupHead": [
+    "ขนาดกลุ่ม",
+    "ตัวเลือกที่ดีที่สุด",
+    "เหตุผล"
+   ],
+   "group": [
+    [
+     "ผู้เดินทาง 1 ถึง 3 คน",
+     "Toyota Altis, Toyota Camry หรือแท็กซี่ไพรเวท 4 ที่นั่ง",
+     "รถเก๋งก็เพียงพอเมื่อมีสัมภาระปกติ เลือก Camry สำหรับเส้นทางไกล"
+    ],
+    [
+     "ผู้เดินทาง 4 ถึง 7 คน",
+     "MPV 7 ที่นั่งของแท็กซี่ไพรเวท หรือ Toyota Fortuner",
+     "รถคันเดียวช่วยให้กลุ่มอยู่ด้วยกัน Fortuner เหมาะกับถุงกอล์ฟและทางขึ้นเขา"
+    ],
+    [
+     "ผู้เดินทาง 8 ถึง 10 คน",
+     "รถตู้ VIP แบบหรู",
+     "เป็นรถเพียงคันเดียวที่นั่งได้สูงสุด 10 คน มีเบาะกัปตันและพื้นที่สำหรับสัมภาระ"
+    ],
+    [
+     "กระเป๋าเดินทางหรือถุงกอล์ฟจำนวนมาก",
+     "Toyota Fortuner หรือรถตู้ VIP",
+     "บอกจำนวนกระเป๋า เพื่อให้คนขับยืนยันพื้นที่"
+    ]
+   ],
+   "airportTitle": "เลือกรถสำหรับรับส่งสนามบิน",
+   "airport": [
+    "จากสุวรรณภูมิ ดอนเมือง หรืออู่ตะเภา ผู้เดินทางคนเดียวและคู่รักส่วนใหญ่เลือกรถเก๋ง ครอบครัวเลือก MPV 7 ที่นั่งหรือ Fortuner และกลุ่มที่มีกระเป๋ามากเลือกรถตู้ VIP",
+    "ส่งหมายเลขเที่ยวบินตอนจอง แล้วคนขับจะติดตามเวลาที่เครื่องลง คนขับสแตนบายก่อนเวลารับ 30 นาที และส่งชื่อ รถ และเลขทะเบียนให้คุณล่วงหน้า"
    ]
   }
  }
