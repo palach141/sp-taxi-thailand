@@ -576,3 +576,19 @@ details p{margin:0 0 18px}
 .bbanner .btn--ghost{color:#fff}
 .posts .pc__meta{display:flex!important;flex-wrap:wrap;gap:6px 14px}
 .posts .pc__meta span{display:inline!important}
+
+.rbanner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin:30px 0;padding:18px 20px;background:#fff;border:1px solid #e3d8c0;border-left:4px solid var(--gold);border-radius:14px}
+.rbanner b{display:block;font:700 1.15rem var(--serif);color:var(--ink)}
+.rbanner p{margin:4px 0 0!important;color:var(--mut);max-width:48ch;font-size:.97rem}
+.rbanner__btns{display:flex;flex-wrap:wrap;gap:10px}
+.rbanner .btn{padding:11px 18px;font-size:.95rem}
+@media (max-width:640px){.rbanner{padding:16px}.rbanner__btns{width:100%}.rbanner__btns .btn{flex:1 1 140px;justify-content:center}}
+
+/* car pages */
+.car__a{display:block;color:inherit;text-decoration:none;height:100%}
+.car__a:hover .car__body h3{color:var(--gold3)}
+.car__more{display:inline-block;margin-top:12px;font-weight:700;font-size:.9rem;color:var(--gold3)}
+.car:hover{border-color:var(--gold2)}
+.carphoto{margin:26px 0 0;max-width:560px}
+.carphoto img{width:100%;height:auto;border-radius:var(--r);background:#fff}
+.qf--car{margin:22px 0}

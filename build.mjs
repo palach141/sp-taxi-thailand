@@ -59,10 +59,33 @@ const EXTRA_META = {
   'u-tapao-airport-to-pattaya': { from: 'utapao', to: 'pattaya', km: 45, hours: 0.75, photo: 'pattaya', formFrom: 5, formTo: 'pattaya' },
   'u-tapao-airport-to-bangkok': { from: 'utapao', to: 'bkkcity', km: 190, hours: 2.5, photo: 'bangkok', formFrom: 5, formTo: 'bkk' },
   'suvarnabhumi-airport-to-ayutthaya': { from: 'suvarnabhumi', to: 'ayutthaya', km: 90, hours: 1.5, photo: 'ayutthaya', formFrom: 0, formTo: 'ayutthaya' },
+  'bangkok-to-damnoen-saduak': { from: 'bkkcity', to: 'damnoen', km: 100, hours: 1.5, photo: 'damnoen', formFrom: 2, formTo: 'damnoen' },
+  'bangkok-to-chiang-mai': { from: 'bkkcity', to: 'chiangmai', km: 700, hours: 9, photo: 'khaoyai', formFrom: 2, formTo: 'chiangmai' },
+  'bangkok-to-lopburi': { from: 'bkkcity', to: 'lopburi', km: 150, hours: 2.5, photo: 'ayutthaya', formFrom: 2, formTo: 'other' },
+  'don-mueang-airport-to-sukhumvit': { from: 'dmk', to: 'sukhumvit', km: 30, hours: 1, photo: 'bangkok', formFrom: 1, formTo: 'bkk' },
+  'don-mueang-airport-to-silom-sathorn': { from: 'dmk', to: 'silom', km: 30, hours: 1, photo: 'night', formFrom: 1, formTo: 'bkk' },
+  'don-mueang-airport-to-siam-pratunam': { from: 'dmk', to: 'siam', km: 25, hours: 1, photo: 'bangkok', formFrom: 1, formTo: 'bkk' },
   'pattaya-to-don-mueang-airport': { from: 'pattaya', to: 'dmk', km: 160, hours: 2.5, photo: 'pattaya', formFrom: 3, formTo: 'air' },
 };
-const EXTRA = ['data/routes-extra.json', 'data/routes-extra-2.json'].flatMap((f) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).routes : [])).filter((r) => EXTRA_META[r.slug]);
+const EXTRA = ['data/routes-extra.json', 'data/routes-extra-2.json', 'data/routes-extra-3.json'].flatMap((f) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).routes : [])).filter((r) => EXTRA_META[r.slug]);
 const ALLR = [...ROUTES, ...EXTRA];
+// car pages: data/cars.json = { cars:[{slug, idx (index in t.fleet), en, ru, th}], hub:{en,ru,th} }
+const CARS = existsSync('data/cars.json') ? JSON.parse(readFileSync('data/cars.json', 'utf8')) : { cars: [], hub: {} };
+const CAR_SEATS = [7, 4, 4, 7, 10], CAR_BODY = ['Sedan or MPV', 'Sedan', 'Sedan', 'SUV', 'Van'];
+const CAR_ROUTES = {
+  'private-taxi': ['suvarnabhumi-airport-to-bangkok', 'suvarnabhumi-airport-to-pattaya', 'don-mueang-airport-to-bangkok', 'bangkok-to-ayutthaya'],
+  'toyota-altis': ['suvarnabhumi-airport-to-sukhumvit', 'bangkok-to-suvarnabhumi-airport', 'bangkok-to-ayutthaya', 'suvarnabhumi-airport-to-siam-pratunam'],
+  'toyota-camry': ['bangkok-to-hua-hin', 'bangkok-to-pattaya', 'suvarnabhumi-airport-to-hua-hin', 'bangkok-to-chiang-mai'],
+  'toyota-fortuner': ['bangkok-to-khao-yai', 'bangkok-to-kanchanaburi', 'bangkok-to-koh-chang', 'bangkok-to-damnoen-saduak'],
+  'luxury-vip-van': ['suvarnabhumi-airport-to-pattaya', 'bangkok-to-hua-hin', 'bangkok-to-kanchanaburi', 'bangkok-to-koh-samet'],
+};
+const CAR_GUIDES = {
+  'private-taxi': ['suvarnabhumi-airport-arrival-guide', 'getting-around-thailand-transport-compared'],
+  'toyota-altis': ['bangkok-traffic-and-timing-your-journeys', 'bangkok-in-one-day-with-driver'],
+  'toyota-camry': ['thailand-expressways-and-motorways-explained', 'bangkok-to-hua-hin-stops'],
+  'toyota-fortuner': ['khao-yai-national-park-guide', 'kanchanaburi-day-trip-by-car'],
+  'luxury-vip-van': ['day-trips-from-bangkok-compared', 'travelling-thailand-with-kids-by-car'],
+};
 // blog: facts here, texts in data/blog-*.json
 const BLOG_META = {
   'suvarnabhumi-to-pattaya-options': { photo: 'pattaya', related: ['suvarnabhumi-airport-to-pattaya', 'bangkok-to-pattaya', 'pattaya-to-suvarnabhumi-airport'], date: '2026-12-09' },
@@ -91,16 +114,36 @@ const BLOG_META = {
   'ayutthaya-historical-park-temple-guide': { photo: 'ayutthaya', related: ['bangkok-to-ayutthaya', 'bangkok-to-kanchanaburi'], date: '2026-12-25' },
   'getting-around-thailand-transport-compared': { photo: 'bangkok', related: ['suvarnabhumi-airport-to-bangkok', 'bangkok-to-pattaya', 'bangkok-to-hua-hin'], date: '2026-12-25' },
   'day-trips-from-bangkok-compared': { photo: 'damnoen', related: ['bangkok-to-ayutthaya', 'bangkok-to-kanchanaburi', 'bangkok-to-khao-yai'], date: '2026-12-25' },
+  'bangkok-to-pattaya-how-to-get-there': { photo: 'pattaya', related: ['bangkok-to-pattaya', 'suvarnabhumi-airport-to-pattaya', 'pattaya-to-suvarnabhumi-airport'], date: '2026-12-26' },
+  'bangkok-layover-guide': { photo: 'palace', related: ['suvarnabhumi-airport-to-bangkok', 'bangkok-to-suvarnabhumi-airport', 'don-mueang-airport-to-bangkok'], date: '2026-12-26' },
+  'damnoen-saduak-amphawa-maeklong-markets-guide': { photo: 'damnoen', related: ['bangkok-to-damnoen-saduak', 'bangkok-to-kanchanaburi'], date: '2026-12-26' },
+  'thailand-7-day-road-trip-itinerary-from-bangkok': { photo: 'kanchanaburi', related: ['bangkok-to-ayutthaya', 'bangkok-to-hua-hin', 'bangkok-to-khao-yai'], date: '2026-12-26' },
+  'grand-palace-bangkok-visiting-guide': { photo: 'palace', related: ['suvarnabhumi-airport-to-khao-san-old-city', 'suvarnabhumi-airport-to-chao-phraya-riverside'], date: '2026-12-26' },
+  'lopburi-monkey-temple-day-trip-guide': { photo: 'ayutthaya', related: ['bangkok-to-lopburi', 'bangkok-to-ayutthaya'], date: '2026-12-26' },
+  'bangkok-to-hua-hin-train-bus-taxi-private-car': { photo: 'huahin', related: ['bangkok-to-hua-hin', 'hua-hin-to-bangkok', 'suvarnabhumi-airport-to-hua-hin'], date: '2026-12-26' },
+  'bangkok-to-cambodia-border-aranyaprathet-poipet-guide': { photo: 'rayong', related: ['suvarnabhumi-airport-to-bangkok'], date: '2026-12-26' },
+  'don-mueang-airport-arrival-guide': { photo: 'airport', related: ['don-mueang-airport-to-bangkok', 'don-mueang-airport-to-sukhumvit', 'don-mueang-airport-to-silom-sathorn', 'don-mueang-airport-to-siam-pratunam'], date: '2026-12-26' },
+  'bangkok-to-chiang-mai-by-car-route-and-stops': { photo: 'khaoyai', related: ['bangkok-to-chiang-mai', 'bangkok-to-lopburi', 'bangkok-to-ayutthaya'], date: '2026-12-26' },
 };
 const BLOG_CAT = {
-  airports: ['suvarnabhumi-airport-arrival-guide', 'thailand-entry-requirements-and-arrival-card', 'suvarnabhumi-vs-don-mueang', 'bangkok-late-night-arrival', 'suvarnabhumi-to-pattaya-options'],
-  roads: ['thailand-expressways-and-motorways-explained', 'bangkok-traffic-and-timing-your-journeys', 'getting-around-thailand-transport-compared', 'private-driver-vs-taxi-thailand'],
-  places: ['ayutthaya-day-trip-by-car', 'ayutthaya-historical-park-temple-guide', 'bangkok-to-hua-hin-stops', 'hua-hin-and-cha-am-sights-guide', 'khao-yai-weekend-by-car', 'khao-yai-national-park-guide', 'pattaya-sights-by-car', 'kanchanaburi-day-trip-by-car', 'floating-and-railway-markets-morning', 'bangkok-to-koh-chang-by-car', 'bangkok-to-koh-samet-by-car'],
-  plan: ['thailand-seasons-road-trips', 'thai-holidays-and-festivals-travel-planning', 'travelling-thailand-with-kids-by-car', 'temple-dress-code-and-etiquette-thailand', 'day-trips-from-bangkok-compared', 'bangkok-in-one-day-with-driver'],
+  airports: ['don-mueang-airport-arrival-guide', 'bangkok-layover-guide', 'suvarnabhumi-airport-arrival-guide', 'thailand-entry-requirements-and-arrival-card', 'suvarnabhumi-vs-don-mueang', 'bangkok-late-night-arrival', 'suvarnabhumi-to-pattaya-options'],
+  roads: ['bangkok-to-pattaya-how-to-get-there', 'bangkok-to-hua-hin-train-bus-taxi-private-car', 'bangkok-to-chiang-mai-by-car-route-and-stops', 'thailand-expressways-and-motorways-explained', 'bangkok-traffic-and-timing-your-journeys', 'getting-around-thailand-transport-compared', 'private-driver-vs-taxi-thailand'],
+  places: ['damnoen-saduak-amphawa-maeklong-markets-guide', 'lopburi-monkey-temple-day-trip-guide', 'grand-palace-bangkok-visiting-guide', 'bangkok-to-cambodia-border-aranyaprathet-poipet-guide', 'ayutthaya-day-trip-by-car', 'ayutthaya-historical-park-temple-guide', 'bangkok-to-hua-hin-stops', 'hua-hin-and-cha-am-sights-guide', 'khao-yai-weekend-by-car', 'khao-yai-national-park-guide', 'pattaya-sights-by-car', 'kanchanaburi-day-trip-by-car', 'floating-and-railway-markets-morning', 'bangkok-to-koh-chang-by-car', 'bangkok-to-koh-samet-by-car'],
+  plan: ['thailand-7-day-road-trip-itinerary-from-bangkok', 'thailand-seasons-road-trips', 'thai-holidays-and-festivals-travel-planning', 'travelling-thailand-with-kids-by-car', 'temple-dress-code-and-etiquette-thailand', 'day-trips-from-bangkok-compared', 'bangkok-in-one-day-with-driver'],
 };
 const catOf = (slug) => Object.keys(BLOG_CAT).find((k) => BLOG_CAT[k].includes(slug)) || 'plan';
 // topical "read next" lists (the day-trips guide is the hub and links to every destination guide)
 const NEXT = {
+  'bangkok-to-pattaya-how-to-get-there': ['pattaya-sights-by-car', 'suvarnabhumi-to-pattaya-options', 'getting-around-thailand-transport-compared', 'thailand-expressways-and-motorways-explained'],
+  'bangkok-layover-guide': ['suvarnabhumi-airport-arrival-guide', 'thailand-entry-requirements-and-arrival-card', 'bangkok-traffic-and-timing-your-journeys', 'grand-palace-bangkok-visiting-guide'],
+  'damnoen-saduak-amphawa-maeklong-markets-guide': ['floating-and-railway-markets-morning', 'kanchanaburi-day-trip-by-car', 'day-trips-from-bangkok-compared', 'thailand-seasons-road-trips'],
+  'thailand-7-day-road-trip-itinerary-from-bangkok': ['day-trips-from-bangkok-compared', 'thailand-seasons-road-trips', 'travelling-thailand-with-kids-by-car', 'thailand-expressways-and-motorways-explained'],
+  'grand-palace-bangkok-visiting-guide': ['temple-dress-code-and-etiquette-thailand', 'bangkok-in-one-day-with-driver', 'bangkok-layover-guide', 'thai-holidays-and-festivals-travel-planning'],
+  'lopburi-monkey-temple-day-trip-guide': ['ayutthaya-historical-park-temple-guide', 'day-trips-from-bangkok-compared', 'ayutthaya-day-trip-by-car', 'bangkok-to-chiang-mai-by-car-route-and-stops'],
+  'bangkok-to-hua-hin-train-bus-taxi-private-car': ['hua-hin-and-cha-am-sights-guide', 'bangkok-to-hua-hin-stops', 'getting-around-thailand-transport-compared', 'thailand-expressways-and-motorways-explained'],
+  'bangkok-to-cambodia-border-aranyaprathet-poipet-guide': ['thailand-entry-requirements-and-arrival-card', 'thailand-expressways-and-motorways-explained', 'getting-around-thailand-transport-compared', 'thai-holidays-and-festivals-travel-planning'],
+  'don-mueang-airport-arrival-guide': ['suvarnabhumi-vs-don-mueang', 'suvarnabhumi-airport-arrival-guide', 'bangkok-traffic-and-timing-your-journeys', 'thailand-entry-requirements-and-arrival-card'],
+  'bangkok-to-chiang-mai-by-car-route-and-stops': ['thailand-expressways-and-motorways-explained', 'lopburi-monkey-temple-day-trip-guide', 'ayutthaya-historical-park-temple-guide', 'thailand-seasons-road-trips'],
   'suvarnabhumi-to-pattaya-options': ['suvarnabhumi-airport-arrival-guide', 'thailand-expressways-and-motorways-explained', 'pattaya-sights-by-car', 'getting-around-thailand-transport-compared'],
   'ayutthaya-day-trip-by-car': ['ayutthaya-historical-park-temple-guide', 'temple-dress-code-and-etiquette-thailand', 'day-trips-from-bangkok-compared', 'bangkok-traffic-and-timing-your-journeys'],
   'private-driver-vs-taxi-thailand': ['getting-around-thailand-transport-compared', 'suvarnabhumi-airport-arrival-guide', 'bangkok-traffic-and-timing-your-journeys', 'thailand-expressways-and-motorways-explained'],
@@ -126,7 +169,7 @@ const NEXT = {
   'hua-hin-and-cha-am-sights-guide': ['bangkok-to-hua-hin-stops', 'thailand-seasons-road-trips', 'travelling-thailand-with-kids-by-car', 'day-trips-from-bangkok-compared'],
   'ayutthaya-historical-park-temple-guide': ['ayutthaya-day-trip-by-car', 'temple-dress-code-and-etiquette-thailand', 'thailand-seasons-road-trips', 'bangkok-traffic-and-timing-your-journeys'],
   'getting-around-thailand-transport-compared': ['private-driver-vs-taxi-thailand', 'suvarnabhumi-airport-arrival-guide', 'bangkok-traffic-and-timing-your-journeys', 'day-trips-from-bangkok-compared'],
-  'day-trips-from-bangkok-compared': ['ayutthaya-historical-park-temple-guide', 'kanchanaburi-day-trip-by-car', 'floating-and-railway-markets-morning', 'pattaya-sights-by-car', 'hua-hin-and-cha-am-sights-guide', 'khao-yai-national-park-guide', 'bangkok-to-koh-samet-by-car', 'bangkok-to-koh-chang-by-car'],
+  'day-trips-from-bangkok-compared': ['ayutthaya-historical-park-temple-guide', 'kanchanaburi-day-trip-by-car', 'floating-and-railway-markets-morning', 'pattaya-sights-by-car', 'hua-hin-and-cha-am-sights-guide', 'khao-yai-national-park-guide', 'bangkok-to-koh-samet-by-car', 'bangkok-to-koh-chang-by-car', 'lopburi-monkey-temple-day-trip-guide', 'damnoen-saduak-amphawa-maeklong-markets-guide'],
 };
 // phrases that link to the guide on that topic (first match per guide, at most 5 links per article)
 const AUTOLINK = [
@@ -140,6 +183,12 @@ const AUTOLINK = [
   [/\b(Hua Hin and Cha-am|Cha-am)\b/, 'hua-hin-and-cha-am-sights-guide'],
   [/\b(day trips from Bangkok)\b/i, 'day-trips-from-bangkok-compared'],
   [/\b(rainy season|monsoon)\b/i, 'thailand-seasons-road-trips'],
+  [/\b(Lopburi)\b/, 'lopburi-monkey-temple-day-trip-guide'],
+  [/\b(Grand Palace)\b/, 'grand-palace-bangkok-visiting-guide'],
+  [/\b(Damnoen Saduak|Amphawa|Maeklong)\b/, 'damnoen-saduak-amphawa-maeklong-markets-guide'],
+  [/\b(layover|stopover)\b/i, 'bangkok-layover-guide'],
+  [/\b(Chiang Mai)\b/, 'bangkok-to-chiang-mai-by-car-route-and-stops'],
+  [/\b(Aranyaprathet|Poipet|Cambodian border)\b/, 'bangkok-to-cambodia-border-aranyaprathet-poipet-guide'],
   [/\b(Koh Samet)\b/, 'bangkok-to-koh-samet-by-car'],
   [/\b(Koh Chang)\b/, 'bangkok-to-koh-chang-by-car'],
   [/\b(Kanchanaburi)\b/, 'kanchanaburi-day-trip-by-car'],
@@ -254,16 +303,16 @@ const ctaRow = (t, book, light = true) => `<div class="cta-row">
         <a class="btn btn--ghost${light ? ' btn--light' : ''}" href="tel:+${PHONE}">${I.phone}<span>${PHONE_H}</span></a>
       </div>`;
 
-function bookForm(lang, sel, fromSel) {
+function bookForm(lang, sel, fromSel, carSel) {
   const t = T[lang];
   const order = ['pattaya', 'huahin', 'khaoyai'];
   const opts = order.map(place).concat(MAP.places.filter((p) => !['bangkok', 'suvarnabhumi', ...order].includes(p.id)));
   return `<form class="form" id="bf" autocomplete="on">
       <label class="f2">${t.form.from}<select name="from">${t.form.pick.map((x, i) => `<option value="${i}"${i === fromSel ? ' selected' : ''}>${x}</option>`).join('')}</select></label>
-      <label class="f2">${t.form.to}<select name="to">${opts.map((p) => `<option value="${p.id}"${p.id === sel ? ' selected' : ''}>${p.name[lang]}</option>`).join('')}<option value="bkk"${sel === 'bkk' ? ' selected' : ''}>${t.form.pick[2]}</option><option value="air"${sel === 'air' ? ' selected' : ''}>${t.form.pick[0]}</option><option value="other">${t.form.other}</option></select></label>
+      <label class="f2">${t.form.to}<select name="to">${opts.map((p) => `<option value="${p.id}"${p.id === sel ? ' selected' : ''}>${p.name[lang]}</option>`).join('')}<option value="bkk"${sel === 'bkk' ? ' selected' : ''}>${t.form.pick[2]}</option><option value="air"${sel === 'air' ? ' selected' : ''}>${t.form.pick[0]}</option><option value="other"${sel === 'other' ? ' selected' : ''}>${t.form.other}</option></select></label>
       <label>${t.form.date}<input type="date" name="date" required></label>
       <label>${t.form.time}<input type="time" name="time" required></label>
-      <label class="f2">${t.form.car}<select name="car">${t.fleet.map((r, i) => `<option value="${i}">${r.name}</option>`).join('')}</select></label>
+      <label class="f2">${t.form.car}<select name="car">${t.fleet.map((r, i) => `<option value="${i}"${i === carSel ? ' selected' : ''}>${r.name}</option>`).join('')}</select></label>
       <label>${t.form.pax}<select name="pax">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => `<option${n === 2 ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
       <label>${t.form.bags}<select name="bags">${[0, 1, 2, 3, 4, 5, 6, 8, 10].map((n) => `<option${n === 2 ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
       <label class="f2">${t.form.note}<input type="text" name="note" maxlength="140" placeholder="TG 123"></label>
@@ -271,7 +320,7 @@ function bookForm(lang, sel, fromSel) {
     </form>`;
 }
 
-const bookSection = (lang, sel, fromSel) => { const t = T[lang]; return `<section id="book" class="sec book">
+const bookSection = (lang, sel, fromSel, carSel) => { const t = T[lang]; return `<section id="book" class="sec book">
   <div class="wrap book__in">
     <div>
       <p class="kicker">${t.form.kicker}</p>
@@ -279,11 +328,11 @@ const bookSection = (lang, sel, fromSel) => { const t = T[lang]; return `<sectio
       <p>${t.form.lead}</p>
       <ul class="inc">${t.form.inc.map((x) => `<li>${x}</li>`).join('')}</ul>
     </div>
-    ${bookForm(lang, sel, fromSel)}
+    ${bookForm(lang, sel, fromSel, carSel)}
   </div>
 </section>`; };
 
-const fleetList = (t, base) => `<ul class="fleet">${t.fleet.map((f) => `<li class="car"><img src="${base}img/${f.img}.webp" alt="${esc(f.name)}" loading="lazy" decoding="async" width="720" height="405"><div class="car__body"><h3>${f.name}</h3><p class="car__seats">${f.seats}</p><p>${f.text}</p></div></li>`).join('')}</ul>`;
+const fleetList = (t, base, carHome = '') => `<ul class="fleet">${t.fleet.map((f, i) => { const cr = CARS.cars.find((x) => x.idx === i); const a = carHome && cr ? [`<a class="car__a" href="${carHome}${cr.slug}/">`, '</a>'] : ['', '']; return `<li class="car">${a[0]}<img src="${base}img/${f.img}.webp" alt="${esc(f.name)}" loading="lazy" decoding="async" width="720" height="405"><div class="car__body"><h3>${f.name}</h3><p class="car__seats">${f.seats}</p><p>${f.text}</p>${a[0] ? `<span class="car__more">${t.car.more} →</span>` : ''}</div>${a[1]}</li>`; }).join('')}</ul>`;
 
 const routeLinks = (lang, home, skip) => { const t = T[lang]; const me = EXTRA_META[skip]; const near = (r) => { const m = EXTRA_META[r.slug]; return me && m && (m.from === me.from || m.to === me.to || m.from === me.to || m.to === me.from) ? 0 : 1; };
   return ALLR.length ? `<ul class="rlinks">${ALLR.filter((r) => r.slug !== skip).map((r, i) => [r, near(r), i]).sort((a, b) => a[1] - b[1] || a[2] - b[2]).slice(0, 12).map(([r]) => r).map((r) => { const x = rmeta(r, lang); return `<li><a href="${home}${r.slug}/"><b>${x.from} → ${x.to}</b><span>≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)}</span>${I.arrow}</a></li>`; }).join('')}</ul>` : ''; };
@@ -326,7 +375,7 @@ ${strip && REVIEW.tp ? `<aside class="tpstrip">
       <div class="fcols__wide"><h2 class="flabel">${t.ft.c3}</h2><ul>${postsIn(lang).slice(0, 7).map((p) => `<li><a href="${home}blog/${p.slug}/">${p[lang].metaTitle}</a></li>`).join('')}<li><a class="fmore" href="${home}blog/">${t.b.all} →</a></li></ul></div>
       <div><h2 class="flabel">${t.ft.c4}</h2><ul>
         <li><a href="${home}#about">${t.nav[0]}</a></li>
-        <li><a href="${home}#cars">${t.nav[1]}</a></li>
+        <li><a href="${home}cars/">${t.nav[1]}</a></li>
         <li><a href="${home}#book">${t.form.kicker}</a></li>
         <li><a href="${home}#map">${t.nav[3]}</a></li>
         <li><a href="${home}guests/">${t.ft.gallery}</a></li>
@@ -448,7 +497,7 @@ ${destSection(lang, base, home)}
   <div class="wrap">
     <p class="kicker">${t.fleetKicker}</p>
     <h2>${t.fleetTitle}</h2>
-    ${fleetList(t, base)}
+    ${fleetList(t, base, home + 'cars/')}
   </div>
 </section>
 
@@ -601,7 +650,7 @@ ${bookSection(lang, x.formTo, x.formFrom)}
   <div class="wrap">
     <p class="kicker">${t.fleetKicker}</p>
     <h2>${t.r.carsTitle}</h2>
-    ${fleetList(t, base)}
+    ${fleetList(t, base, home + 'cars/')}
   </div>
 </section>
 
@@ -626,6 +675,132 @@ ${bookSection(lang, x.formTo, x.formFrom)}
     ${routeLinks(lang, home, route.slug)}
   </div>
 </section>
+
+${tail({ lang, base, home, book, payload: formPayload(t) })}`;
+}
+
+
+// ---------- car pages: /cars/<slug>/ and hub /cars/
+const carRoutesList = (lang, home, slugs) => `<ul class="rlinks">${slugs.map((sl) => ALLR.find((r) => r.slug === sl)).filter(Boolean).map((r) => { const x = rmeta(r, lang), t = T[lang]; return `<li><a href="${home}${r.slug}/"><b>${x.from} → ${x.to}</b><span>≈ ${x.km} ${t.km} · ≈ ${dur(x.hours, lang)}</span>${I.arrow}</a></li>`; }).join('')}</ul>`;
+const carCmpTable = (lang, cur, hrefBase) => { const t = T[lang], hub = CARS.hub[lang];
+  return tableHtml({ head: hub.cmpHead, rows: CARS.cars.map((cr) => { const f = t.fleet[cr.idx], c = cr[lang]; const nm = `<a href="${hrefBase}${cr.slug}/">${cr.slug === cur ? `<strong>${f.name}</strong>` : f.name}</a>`; return [nm, ...c.cmp.slice(0, 1), c.cmp[1], c.cmp[2]]; }) }); };
+function carPage(lang, path, car) {
+  const t = T[lang], c = car[lang], f = t.fleet[car.idx], k = t.car;
+  const base = path ? '../../../' : '../../', home = '../../';
+  const url = SITE + path + 'cars/' + car.slug + '/';
+  const alts = LANGS.map(([l, lp]) => [l, SITE + lp + 'cars/' + car.slug + '/']);
+  const lines = t.waText.split('\n'); lines.push(`${t.form.car}: ${f.name}`);
+  const book = wa(lines.join('\n'));
+  const ogFile = `img/og/car-${car.slug}.jpg`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    bizNode(t),
+    { '@type': 'Service', '@id': url + '#service', name: c.h1, description: c.meta, serviceType: 'Private driver with car', provider: { '@id': BIZ }, url, image: `${SITE}img/${f.img}.webp`,
+      areaServed: { '@type': 'Country', name: 'Thailand' }, availableChannel: { '@type': 'ServiceChannel', serviceUrl: 'https://wa.me/' + PHONE, servicePhone: '+' + PHONE }, isRelatedTo: { '@id': url + '#car' } },
+    { '@type': 'Car', '@id': url + '#car', name: f.name, image: `${SITE}img/${f.img}.webp`, vehicleSeatingCapacity: CAR_SEATS[car.idx], bodyType: CAR_BODY[car.idx], ...(car.idx ? { brand: { '@type': 'Brand', name: 'Toyota' } } : {}) },
+    { '@type': 'WebPage', '@id': url + '#page', url, name: c.title, description: c.meta, inLanguage: lang, isPartOf: { '@id': SITE + '#website' }, about: { '@id': url + '#service' } },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.r.home, item: SITE + path }, { '@type': 'ListItem', position: 2, name: k.crumb, item: SITE + path + 'cars/' }, { '@type': 'ListItem', position: 3, name: f.name, item: url }] },
+    faqNode(url, lang, c.faq)] };
+  const guides = lang === 'en' ? (CAR_GUIDES[car.slug] || []).map((sl) => POSTS.find((q) => q.slug === sl)).filter(Boolean) : [];
+  return `${head({ lang, url, alts, base, title: c.title, desc: c.meta, ld, og: existsSync(ogFile) ? ogFile : 'img/og.jpg' })}
+${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'cars/' + car.slug + '/']), book })}
+
+<main id="main">
+<section class="hero hero--route">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="${home}">${t.r.home}</a><span aria-hidden="true">›</span><a href="../">${k.crumb}</a><span aria-hidden="true">›</span><span>${f.name}</span></nav>
+    <p class="kicker">${k.kicker}</p>
+    <h1>${c.h1}</h1>
+    <p class="lead">${c.lead}</p>
+    <dl class="qf qf--car">${c.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
+    ${ctaRow(t, book)}
+    <figure class="carphoto"><img src="${base}img/${f.img}.webp" width="720" height="405" alt="${esc(f.name)} — ${esc(f.seats)}" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap rcols">
+    <div><h2>${k.fitT}</h2><ul class="rlist">${c.fit.map((x) => `<li>${x}</li>`).join('')}</ul></div>
+    <div><h2>${k.thinkT}</h2><ul class="rlist rlist--tips">${c.think.map((x) => `<li>${x}</li>`).join('')}</ul></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap post">
+    <h2>${k.goodT}</h2>
+    ${c.good.map((x) => `<p>${x}</p>`).join('')}
+    <h2>${k.cmpT}</h2>
+    ${carCmpTable(lang, car.slug, '../')}
+  </div>
+</section>
+
+<section class="sec dist">
+  <div class="wrap">
+    <h2>${k.routesT}</h2>
+    ${carRoutesList(lang, home, CAR_ROUTES[car.slug] || [])}
+    ${guides.length ? `<h2 style="margin-top:34px">${k.guidesT}</h2>${postCards(lang, base, home + 'blog/', guides)}` : ''}
+  </div>
+</section>
+
+<section class="sec faq">
+  <div class="wrap faq__in">
+    <h2>${k.faqT}</h2>
+    <div>${c.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
+  </div>
+</section>
+
+${bookSection(lang, undefined, undefined, car.idx)}
+
+${tail({ lang, base, home, book, payload: formPayload(t) })}`;
+}
+
+function carsIndex(lang, path) {
+  const t = T[lang], h = CARS.hub[lang], k = t.car;
+  const base = path ? '../../' : '../', home = '../', book = wa(t.waText);
+  const url = SITE + path + 'cars/';
+  const alts = LANGS.map(([l, lp]) => [l, SITE + lp + 'cars/']);
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    bizNode(t),
+    { '@type': 'CollectionPage', '@id': url + '#page', url, name: h.title, description: h.meta, inLanguage: lang, isPartOf: { '@id': SITE + '#website' },
+      mainEntity: { '@type': 'ItemList', itemListElement: CARS.cars.map((cr, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + path + 'cars/' + cr.slug + '/', name: t.fleet[cr.idx].name })) } },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.r.home, item: SITE + path }, { '@type': 'ListItem', position: 2, name: k.crumb, item: url }] },
+    faqNode(url, lang, h.faq)] };
+  return `${head({ lang, url, alts, base, title: h.title, desc: h.meta, ld, og: 'img/og.jpg' })}
+${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + 'cars/']), book })}
+
+<main id="main">
+<section class="hero hero--route">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="${home}">${t.r.home}</a><span aria-hidden="true">›</span><span>${k.crumb}</span></nav>
+    <p class="kicker">${k.kicker}</p>
+    <h1>${h.h1}</h1>
+    <p class="lead">${h.lead}</p>
+    ${ctaRow(t, book)}
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    ${fleetList(t, base, './')}
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap post">
+    <h2>${h.howTitle}</h2>
+    <ul>${h.how.map((x) => `<li>${x}</li>`).join('')}</ul>
+    <h2>${h.cmpTitle}</h2>
+    ${carCmpTable(lang, '', './')}
+  </div>
+</section>
+
+<section class="sec faq">
+  <div class="wrap faq__in">
+    <h2>${t.faqTitle}</h2>
+    <div>${h.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
+  </div>
+</section>
+
+${bookSection(lang)}
 
 ${tail({ lang, base, home, book, payload: formPayload(t) })}`;
 }
@@ -820,7 +995,9 @@ function blogPost(lang, path, post) {
   const ogFile = `img/og/blog-${post.slug}-${lang}.jpg`;
   const related = m.related.map((s) => ALLR.find((r) => r.slug === s)).filter(Boolean);
   const nextPosts = lang === 'en' ? (NEXT[post.slug] || []).map((s) => POSTS.find((q) => q.slug === s)).filter((q) => q && q[lang]) : POSTS.filter((q) => q[lang] && q.slug !== post.slug).slice(0, 4);
-  const secs = linkSections(c.sections, post.slug, home, lang), mid = Math.floor(secs.length / 2);
+  const secs = linkSections(c.sections, post.slug, home, lang), mid = Math.floor(secs.length / 2), longPost = secs.length > 6;
+  const reqBanner = (k) => `<aside class="rbanner" aria-label="${t.b.reqT}"><div><b>${t.b.reqT}</b><p>${t.b.reqV[k % t.b.reqV.length]}</p></div><div class="rbanner__btns"><a class="btn btn--gold" href="#book"><span>${t.b.reqT}</span></a><a class="btn btn--wa" href="${book}" target="_blank" rel="noopener">${I.wa}<span>WhatsApp</span></a></div></aside>`;
+  const bannerAfter = (n) => (longPost ? (n % 4 === 3 ? reqBanner(Math.floor(n / 4) + 1) : '') : n === mid ? bookBanner(t, book) : '');
   const ld = { '@context': 'https://schema.org', '@graph': [bizNode(t),
     { '@type': 'BlogPosting', '@id': url + '#post', headline: c.title, description: c.meta, inLanguage: lang, datePublished: m.date, dateModified: m.date,
       image: `${SITE}img/route-${ph}-1400.webp`, author: { '@type': 'Organization', name: 'Somwang On Tour', url: SITE + path + 'about/' }, publisher: { '@id': BIZ }, mainEntityOfPage: url, articleSection: t.b.cats[catOf(post.slug)], ...(NEXT[post.slug] ? { relatedLink: NEXT[post.slug].map((s) => `${SITE}${path}blog/${s}/`) } : {}), ...(c.sources ? { citation: c.sources.map((x) => x.url) } : {}) },
@@ -845,8 +1022,9 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + (post[
   <div class="wrap post">
     ${c.facts ? `<dl class="qf">${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>` : ''}
     <aside class="tk"><h2>${t.b.key}</h2><ul>${c.takeaways.map((x) => `<li>${x}</li>`).join('')}</ul></aside>
+    ${reqBanner(0)}
     ${c.sections.length > 5 ? `<nav class="toc" id="contents" aria-label="${t.b.toc}"><details><summary>${t.b.toc}</summary><ol>${c.sections.map((x, n) => `<li><a href="#s${n + 1}">${x.h}</a>${x.subsections && x.subsections.length ? `<ul>${x.subsections.map((y, k) => `<li><a href="#s${n + 1}-${k + 1}">${y.h}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ol></details></nav><a class="totop" href="#contents">↑ ${t.b.toc}</a>` : ''}
-    ${secs.map((x, n) => `<h2 id="s${n + 1}">${x.h}</h2>${blockHtml(x)}${(x.subsections || []).map((y, k) => `<h3 id="s${n + 1}-${k + 1}">${y.h}</h3>${blockHtml(y)}`).join('')}${n === mid ? bookBanner(t, book) : ''}`).join('\n    ')}
+    ${secs.map((x, n) => `<h2 id="s${n + 1}">${x.h}</h2>${blockHtml(x)}${(x.subsections || []).map((y, k) => `<h3 id="s${n + 1}-${k + 1}">${y.h}</h3>${blockHtml(y)}`).join('')}${bannerAfter(n)}`).join('\n    ')}
     ${c.scenarios ? `<h2>${t.b.scen}</h2><div class="scen">${c.scenarios.map((x) => `<div><h3>${x.who}</h3><p>${x.plan}</p></div>`).join('')}</div>` : ''}
     ${c.plan ? `<h2>${t.b.plan}</h2><ol class="pl">${c.plan.map((x) => `<li><b>${x.when}</b><p>${x.do}</p></li>`).join('')}</ol>` : ''}
     <div class="post__cta"><p>${t.b.cta}</p>${ctaRow(t, book, false)}</div>
@@ -876,7 +1054,8 @@ ${nextPosts.length ? `<section class="sec rnext">
   </div>
 </section>
 
-` : ''}${tail({ lang, base, home, book, payload: formPayload(t) })}`;
+` : ''}${bookSection(lang)}
+${tail({ lang, base, home, book, payload: formPayload(t) })}`;
 }
 
 // ---------- 404 (served from any depth → root-absolute paths)
@@ -922,6 +1101,10 @@ const llms = `# Somwang On Tour — Mr. Som (private driver in Bangkok, Thailand
 - Car with a private driver by the day
 - Day trips and tours (Ayutthaya, Kanchanaburi, floating markets, Khao Yai and more)
 
+## Cars (each has its own page)
+${CARS.cars.map((cr) => `- [${cr.en.h1}](${SITE}cars/${cr.slug}/): ${cr.en.lead}`).join('\n')}
+- All cars compared: ${SITE}cars/
+
 ## Service standards
 ${en.chips.map((c) => `- ${c}`).join('\n')}
 - Driver's name, car model and plate number are sent before the trip
@@ -949,7 +1132,7 @@ const bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-Se
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\n${bots.map((b) => `User-agent: ${b}\nAllow: /`).join('\n\n')}\n\nSitemap: ${SITE}sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);
 const smUrl = (suffix, langs = LANGS) => langs.map(([, p]) => `<url><loc>${SITE + p + suffix}</loc><lastmod>${today}</lastmod>${langs.map(([l2, p2]) => `<xhtml:link rel="alternate" hreflang="${l2}" href="${SITE + p2 + suffix}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE + suffix}"/></url>`).join('\n');
-writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ALLR.map((r) => smUrl(r.slug + '/')), smUrl('about/'), smUrl('review/'), ...(GUESTS.length ? [smUrl('guests/')] : []), ...(POSTS.length ? [smUrl('blog/'), ...POSTS.map((p) => smUrl('blog/' + p.slug + '/', LANGS.filter(([l]) => p[l])))] : [])].join('\n')}\n</urlset>\n`);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[smUrl(''), ...ALLR.map((r) => smUrl(r.slug + '/')), smUrl('about/'), smUrl('review/'), ...(CARS.cars.length ? [smUrl('cars/'), ...CARS.cars.map((cr) => smUrl('cars/' + cr.slug + '/'))] : []), ...(GUESTS.length ? [smUrl('guests/')] : []), ...(POSTS.length ? [smUrl('blog/'), ...POSTS.map((p) => smUrl('blog/' + p.slug + '/', LANGS.filter(([l]) => p[l])))] : [])].join('\n')}\n</urlset>\n`);
 writeFileSync('.nojekyll', '');
 writeFileSync('404.html', notFound());
 
@@ -965,6 +1148,11 @@ for (const [lang, path] of LANGS) {
     mkdirSync(path + 'blog', { recursive: true });
     writeFileSync(path + 'blog/index.html', blogIndex(lang, path));
     for (const p of postsIn(lang)) { mkdirSync(path + 'blog/' + p.slug, { recursive: true }); writeFileSync(path + 'blog/' + p.slug + '/index.html', blogPost(lang, path, p)); }
+  }
+  if (CARS.cars.length && CARS.cars.every((cr) => cr[lang]) && CARS.hub[lang]) {
+    mkdirSync(path + 'cars', { recursive: true });
+    writeFileSync(path + 'cars/index.html', carsIndex(lang, path));
+    for (const cr of CARS.cars) { mkdirSync(path + 'cars/' + cr.slug, { recursive: true }); writeFileSync(path + 'cars/' + cr.slug + '/index.html', carPage(lang, path, cr)); }
   }
   for (const r of ALLR) {
     mkdirSync(path + r.slug, { recursive: true });

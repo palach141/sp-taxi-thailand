@@ -273,7 +273,8 @@
       "siam": "Siam & Pratunam",
       "khaosan": "Khao San & Old City",
       "riverside": "Chao Phraya riverside",
-      "utapao": "U-Tapao Airport"
+      "utapao": "U-Tapao Airport",
+      "lopburi": "Lopburi"
     },
     "aboutQuoteBy": "Guests from Russia",
     "min": "min",
@@ -308,7 +309,13 @@
         "roads": "Roads & transport",
         "places": "Destinations",
         "plan": "Trip planning"
-      }
+      },
+      "reqT": "Leave a request",
+      "reqV": [
+        "Send the date, route and group size. Mr. Som replies within minutes.",
+        "Tell us where you are going and when; the car and the timing are confirmed in chat.",
+        "Not sure about the route or the timing? Send a request, it commits you to nothing."
+      ]
     },
     "g": {
       "title": "Guests of Mr. Som",
@@ -406,6 +413,21 @@
       "copied": "Link copied",
       "about": "About the author",
       "more": "More"
+    },
+    "car": {
+      "kicker": "Cars",
+      "crumb": "Cars",
+      "more": "View details and book",
+      "fitT": "Who this car is for",
+      "thinkT": "When to choose another car",
+      "goodT": "Good to know",
+      "cmpT": "Compare all cars",
+      "routesT": "Routes where this car is a common choice",
+      "guidesT": "Guides to read next",
+      "faqT": "Questions about this car",
+      "all": "All cars",
+      "pickT": "Book this car",
+      "pickP": "The booking form below already has this car selected. Add the date, route and group size, and the message opens in WhatsApp."
     }
   },
   "ru": {
@@ -682,7 +704,8 @@
       "siam": "Сиам и Пратунам",
       "khaosan": "Каосан и старый город",
       "riverside": "набережная Чаупхрая",
-      "utapao": "аэропорт У-Тапао"
+      "utapao": "аэропорт У-Тапао",
+      "lopburi": "Лопбури"
     },
     "aboutQuoteBy": "Гости из России",
     "min": "мин",
@@ -717,7 +740,13 @@
         "roads": "Дороги и транспорт",
         "places": "Направления",
         "plan": "Планирование поездки"
-      }
+      },
+      "reqT": "Оставить заявку",
+      "reqV": [
+        "Напишите дату, маршрут и число людей. Мистер Сом отвечает в течение нескольких минут.",
+        "Скажите, куда и когда вы едете: машину и время подтвердим в чате.",
+        "Не уверены в маршруте или времени? Оставьте заявку, она ни к чему не обязывает."
+      ]
     },
     "g": {
       "title": "Гости мистера Сома",
@@ -815,6 +844,21 @@
       "copied": "Ссылка скопирована",
       "about": "Об авторе",
       "more": "Подробнее"
+    },
+    "car": {
+      "kicker": "Машины",
+      "crumb": "Машины",
+      "more": "Подробнее и заказ",
+      "fitT": "Кому подходит эта машина",
+      "thinkT": "Когда лучше выбрать другую машину",
+      "goodT": "Что важно знать",
+      "cmpT": "Сравнение всех машин",
+      "routesT": "Маршруты, где эту машину выбирают чаще",
+      "guidesT": "Что почитать дальше",
+      "faqT": "Вопросы об этой машине",
+      "all": "Все машины",
+      "pickT": "Заказать эту машину",
+      "pickP": "В форме ниже эта машина уже выбрана. Добавьте дату, маршрут и число людей, и сообщение откроется в WhatsApp."
     }
   },
   "th": {
@@ -1091,7 +1135,8 @@
       "siam": "สยามและประตูน้ำ",
       "khaosan": "ข้าวสารและเมืองเก่า",
       "riverside": "ริมแม่น้ำเจ้าพระยา",
-      "utapao": "สนามบินอู่ตะเภา"
+      "utapao": "สนามบินอู่ตะเภา",
+      "lopburi": "ลพบุรี"
     },
     "aboutQuoteBy": "ลูกค้าจากรัสเซีย",
     "min": "นาที",
@@ -1126,7 +1171,13 @@
         "roads": "ถนนและการเดินทาง",
         "places": "จุดหมายปลายทาง",
         "plan": "วางแผนทริป"
-      }
+      },
+      "reqT": "ส่งคำขอจอง",
+      "reqV": [
+        "ส่งวันที่ เส้นทาง และจำนวนคน Mr. Som จะตอบกลับภายในไม่กี่นาที",
+        "บอกปลายทางและวันเดินทาง แล้วเรายืนยันรถและเวลาทางแชท",
+        "ยังไม่แน่ใจเรื่องเส้นทางหรือเวลา ส่งคำขอได้เลย ไม่มีข้อผูกมัด"
+      ]
     },
     "g": {
       "title": "ลูกค้าของ Mr. Som",
@@ -1224,6 +1275,21 @@
       "copied": "คัดลอกแล้ว",
       "about": "เกี่ยวกับผู้เขียน",
       "more": "อ่านเพิ่มเติม"
+    },
+    "car": {
+      "kicker": "รถ",
+      "crumb": "รถ",
+      "more": "ดูรายละเอียดและจอง",
+      "fitT": "รถคันนี้เหมาะกับใคร",
+      "thinkT": "เมื่อควรเลือกรถคันอื่น",
+      "goodT": "ควรรู้",
+      "cmpT": "เปรียบเทียบรถทั้งหมด",
+      "routesT": "เส้นทางที่นิยมเลือกรถคันนี้",
+      "guidesT": "บทความที่ควรอ่านต่อ",
+      "faqT": "คำถามเกี่ยวกับรถคันนี้",
+      "all": "รถทั้งหมด",
+      "pickT": "จองรถคันนี้",
+      "pickP": "แบบฟอร์มด้านล่างเลือกรถคันนี้ไว้ให้แล้ว เพิ่มวันที่ เส้นทาง และจำนวนคน แล้วข้อความจะเปิดใน WhatsApp"
     }
   }
 }

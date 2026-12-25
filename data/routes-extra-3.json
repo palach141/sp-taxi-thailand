@@ -1,0 +1,580 @@
+{
+ "routes": [
+  {
+   "slug": "bangkok-to-damnoen-saduak",
+   "en": {
+    "h1": "Private car from Bangkok to Damnoen Saduak Floating Market",
+    "title": "Bangkok to Damnoen Saduak Floating Market by Car",
+    "meta": "Bangkok to Damnoen Saduak is about 100 km, roughly 1.5 hours by car. Private driver, flexible stops, price fixed and agreed in chat.",
+    "intro": "Damnoen Saduak is a canal market in Ratchaburi province, south-west of Bangkok, where vendors sell from small boats along narrow waterways. It is about 100 km and roughly 1.5 hours from the city by car. Mr. Som's team picks you up at your hotel, drives you there and back, and can add Maeklong or Amphawa on the same day. The price is fixed and agreed in chat before the trip.",
+    "highlights": [
+     "The market is busiest in the morning, so most visitors leave Bangkok early and arrive before the large tour groups.",
+     "The drive heads south-west out of Bangkok on the main highways towards Samut Sakhon and Samut Songkhram; the time depends mostly on how soon you clear the city.",
+     "The railway market at Maeklong and the evening riverside market at Amphawa are nearby, so one car can combine two stops in a single day if you plan the order.",
+     "The driver is on standby 30 minutes before pickup. A sedan suits one to three travellers; a 7-seat SUV/MPV or VIP van suits families and groups."
+    ],
+    "tips": [
+     "Wear shoes that can get wet or slip off easily and bring sun protection; the boat part of the visit has little shade.",
+     "Ask about the day you travel: markets work on different rhythms, so tell us if you want Damnoen Saduak, Maeklong, Amphawa or two of the three.",
+     "Allow more time on Friday evenings and long weekends, when roads out of Bangkok slow down."
+    ],
+    "faq": [
+     [
+      "How far is Damnoen Saduak from Bangkok?",
+      "About 100 km, normally around 1.5 hours by car. The road out of Bangkok decides most of the variation."
+     ],
+     [
+      "Can the same trip include the Maeklong railway market?",
+      "Yes. Maeklong is about 80 km from Bangkok and is in the same direction, so many travellers combine the two. Ask for both stops when booking."
+     ],
+     [
+      "Is it a good trip for children?",
+      "It can be, but there is heat and a boat ride, so a morning start works best. Our blog guide to the three markets explains how each visit works."
+     ]
+    ]
+   },
+   "ru": {
+    "h1": "Частная машина из Бангкока на плавучий рынок Дамноен Садуак",
+    "title": "Бангкок — Дамноен Садуак: поездка на машине",
+    "meta": "От Бангкока до Дамноен Садуака около 100 км, примерно 1,5 часа на машине. Личный водитель, гибкие остановки, цена фиксируется в чате.",
+    "intro": "Дамноен Садуак — рынок на каналах в провинции Ратчабури, к юго-западу от Бангкока: торговцы продают товар прямо из маленьких лодок вдоль узких водных путей. От города до него около 100 км и примерно 1,5 часа на машине. Команда мистера Сома заберёт вас из отеля, отвезёт туда и обратно и при желании добавит в тот же день Маеклонг или Ампхаву. Цена фиксируется и согласуется с вами в чате до поездки.",
+    "highlights": [
+     "Рынок оживлённее всего утром, поэтому большинство гостей выезжают из Бангкока рано и приезжают до больших туристических групп.",
+     "Дорога идёт на юго-запад от Бангкока по главным магистралям в сторону Самутсакхона и Самутсонгкхрама; время в пути зависит в основном от того, как быстро вы выберетесь из города.",
+     "Железнодорожный рынок в Маеклонге и вечерний рынок на берегу реки в Ампхаве совсем рядом, поэтому одной машиной можно объединить две остановки за один день, если заранее продумать порядок.",
+     "Водитель ждёт на месте за 30 минут до встречи. Седан подходит для одного-трёх человек, а 7-местный SUV/минивэн или VIP-вэн — для семей и компаний."
+    ],
+    "tips": [
+     "Наденьте обувь, которая не страшится воды и легко снимается, и возьмите защиту от солнца: на лодке почти нет тени.",
+     "Скажите, в какой день вы едете: у рынков разный ритм работы. Сообщите, нужен ли вам Дамноен Садуак, Маеклонг, Ампхава или два из трёх.",
+     "Заложите больше времени на вечер пятницы и длинные выходные: тогда дороги из Бангкока движутся медленнее."
+    ],
+    "faq": [
+     [
+      "Как далеко от Бангкока до Дамноен Садуака?",
+      "Около 100 км, обычно примерно 1,5 часа на машине. Большая часть разницы во времени складывается на выезде из Бангкока."
+     ],
+     [
+      "Можно ли в одну поездку включить железнодорожный рынок Маеклонг?",
+      "Да. Маеклонг находится примерно в 80 км от Бангкока и в том же направлении, поэтому многие совмещают два места. Назовите обе остановки при заказе."
+     ],
+     [
+      "Подходит ли эта поездка детям?",
+      "Может подойти, но там жарко и есть прогулка на лодке, поэтому лучше выезжать утром. В нашем блоге есть путеводитель по трём рынкам, где объясняется, как проходит каждый визит."
+     ]
+    ]
+   },
+   "th": {
+    "h1": "รถส่วนตัวจากกรุงเทพฯ ไปตลาดน้ำดำเนินสะดวก",
+    "title": "รถส่วนตัวจากกรุงเทพฯ ไปตลาดน้ำดำเนินสะดวก คนขับส่วนตัว",
+    "meta": "จากกรุงเทพฯ ไปดำเนินสะดวก ระยะทางราว 100 กม. ใช้เวลาประมาณ 1.5 ชั่วโมง คนขับส่วนตัว แวะได้ตามสะดวก ราคาตายตัวตกลงกันทางแชท",
+    "intro": "ตลาดน้ำดำเนินสะดวกเป็นตลาดริมคลองในจังหวัดราชบุรี ทางตะวันตกเฉียงใต้ของกรุงเทพฯ พ่อค้าแม่ค้าพายเรือเล็กขายของตามลำคลองแคบ ๆ ระยะทางจากกรุงเทพฯ ประมาณ 100 กม. ใช้เวลาราว 1.5 ชั่วโมงด้วยรถยนต์ ทีมงาน Mr. Som จะรับคุณที่โรงแรม ไปส่งและพากลับ และเพิ่มแม่กลองหรืออัมพวาในวันเดียวกันได้ ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+    "highlights": [
+     "ตลาดคึกคักที่สุดช่วงเช้า นักท่องเที่ยวส่วนใหญ่จึงออกจากกรุงเทพฯ แต่เช้าและไปถึงก่อนกรุ๊ปทัวร์ขนาดใหญ่",
+     "รถมุ่งหน้าไปทางตะวันตกเฉียงใต้ของกรุงเทพฯ ตามทางหลวงสายหลักผ่านสมุทรสาครและสมุทรสงคราม เวลาที่ใช้ขึ้นอยู่กับว่าออกจากตัวเมืองได้เร็วแค่ไหน",
+     "ตลาดร่มหุบแม่กลองและตลาดริมน้ำอัมพวายามเย็นอยู่ใกล้กัน รถคันเดียวจึงรวมสองจุดในวันเดียวได้ หากวางลำดับไว้ล่วงหน้า",
+     "คนขับจะรออยู่ก่อนเวลารับ 30 นาที ซีดานเหมาะกับผู้โดยสาร 1-3 คน ส่วนครอบครัวและกลุ่มใหญ่เลือกรถ SUV/MPV 7 ที่นั่ง หรือรถตู้ VIP ได้"
+    ],
+    "tips": [
+     "สวมรองเท้าที่เปียกได้หรือถอดง่าย และเตรียมของกันแดด ช่วงนั่งเรือมีร่มเงาน้อย",
+     "แจ้งวันที่เดินทางมาด้วย เพราะแต่ละตลาดมีจังหวะต่างกัน บอกเราได้เลยว่าอยากไปดำเนินสะดวก แม่กลอง อัมพวา หรือสองในสามแห่ง",
+     "เผื่อเวลาเพิ่มในเย็นวันศุกร์และวันหยุดยาว เพราะถนนออกจากกรุงเทพฯ จะช้าลง"
+    ],
+    "faq": [
+     [
+      "จากกรุงเทพฯ ไปตลาดน้ำดำเนินสะดวกไกลแค่ไหน",
+      "ประมาณ 100 กม. โดยปกติใช้เวลาราว 1.5 ชั่วโมงด้วยรถยนต์ ความแตกต่างของเวลาส่วนใหญ่มาจากถนนช่วงออกจากกรุงเทพฯ"
+     ],
+     [
+      "ทริปเดียวกันแวะตลาดร่มหุบแม่กลองได้ไหม",
+      "ได้ แม่กลองห่างจากกรุงเทพฯ ประมาณ 80 กม. และอยู่ทางเดียวกัน นักท่องเที่ยวหลายคนจึงรวมสองแห่งเข้าด้วยกัน แจ้งทั้งสองจุดตอนจองได้เลย"
+     ],
+     [
+      "เหมาะกับเด็กไหม",
+      "เหมาะได้ แต่อากาศร้อนและมีการนั่งเรือ จึงควรออกแต่เช้า คู่มือในบล็อกของเราเรื่องตลาดทั้งสามแห่งอธิบายว่าแต่ละที่เที่ยวอย่างไร"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "bangkok-to-chiang-mai",
+   "en": {
+    "h1": "Private driver from Bangkok to Chiang Mai",
+    "title": "Bangkok to Chiang Mai Private Driver",
+    "meta": "Bangkok to Chiang Mai is about 700 km, roughly 9 hours by car. Private driver, optional overnight stops, price fixed and agreed in chat.",
+    "intro": "Chiang Mai is the main city of northern Thailand, about 700 km from Bangkok and roughly 9 hours by car without long stops. Mr. Som's team can drive the whole way in one day or split it over two with an overnight stop at a historic town on the route. The price is fixed and agreed in chat before the trip.",
+    "highlights": [
+     "The route follows the main highways north through Ayutthaya, Nakhon Sawan, Tak and Lampang, so most of the journey is on large roads.",
+     "Because of the distance, many travellers plan an overnight stop at Sukhothai or Phitsanulok and arrive in Chiang Mai the next afternoon.",
+     "Chiang Mai has its own airport and a long-distance railway line, so for a single traveller with little luggage those can be quicker than a drive; a car fits groups, families and anyone who wants stops on the way.",
+     "The driver is on standby 30 minutes before pickup. A 7-seat SUV/MPV or VIP van is the usual choice for a long trip with luggage."
+    ],
+    "tips": [
+     "Tell us whether you want a direct day, or a two-day trip with stops such as Ayutthaya, Sukhothai or Lampang; the plan changes the pickup time.",
+     "In the north, the burning and haze season can reduce visibility in the dry months, and heavy rain can slow the road in the wet months; ask about the time of year you travel.",
+     "Share the hotel name in Chiang Mai, because the old city, Nimman and the riverside are on different sides of town."
+    ],
+    "faq": [
+     [
+      "How long is the drive from Bangkok to Chiang Mai?",
+      "About 700 km, usually around 9 hours of driving, and longer with meal and rest stops. A two-day plan is easier on everyone."
+     ],
+     [
+      "Is a car better than flying or the train?",
+      "For one traveller with light luggage, a flight is usually quicker and a sleeper train is a different experience. A car suits groups, families, children and travellers who want stops on the way."
+     ],
+     [
+      "Can the driver wait in Chiang Mai and bring us back?",
+      "Ask in chat when booking. The one-way and the return, including a driver for several days, are planned together."
+     ]
+    ]
+   },
+   "ru": {
+    "h1": "Личный водитель из Бангкока в Чиангмай",
+    "title": "Бангкок — Чиангмай: личный водитель",
+    "meta": "От Бангкока до Чиангмая около 700 км, примерно 9 часов на машине. Личный водитель, ночёвка по желанию, цена фиксируется в чате.",
+    "intro": "Чиангмай — главный город севера Таиланда, он находится примерно в 700 км от Бангкока, а дорога занимает около 9 часов без длинных остановок. Команда мистера Сома может проехать весь путь за один день или разделить его на два с ночёвкой в историческом городе по пути. Цена фиксируется и согласуется с вами в чате до поездки.",
+    "highlights": [
+     "Маршрут идёт на север по главным магистралям через Аюттхаю, Накхонсаван, Так и Лампанг, поэтому большая часть пути проходит по крупным дорогам.",
+     "Из-за расстояния многие планируют ночёвку в Сукхотае или Пхитсанулоке и приезжают в Чиангмай на следующий день после обеда.",
+     "В Чиангмае есть свой аэропорт и дальняя железнодорожная линия, поэтому для одного путешественника с небольшим багажом они могут оказаться быстрее; машина подходит группам, семьям и всем, кто хочет делать остановки по дороге.",
+     "Водитель ждёт на месте за 30 минут до встречи. 7-местный SUV/минивэн или VIP-вэн — обычный выбор для долгой поездки с багажом."
+    ],
+    "tips": [
+     "Скажите, нужен ли вам прямой рейс за один день или поездка на два дня с остановками, например в Аюттхае, Сукхотае или Лампанге: от плана зависит время встречи.",
+     "На севере в сухие месяцы сезон выжигания и дымка могут ухудшать видимость, а в сезон дождей сильные ливни замедляют движение; уточните, как обстоят дела в месяц вашей поездки.",
+     "Пришлите название отеля в Чиангмае: старый город, Нимман и район у реки находятся в разных частях города."
+    ],
+    "faq": [
+     [
+      "Сколько ехать из Бангкока в Чиангмай?",
+      "Около 700 км, обычно примерно 9 часов в пути, а с остановками на еду и отдых дольше. План на два дня комфортнее для всех."
+     ],
+     [
+      "Машина лучше, чем самолёт или поезд?",
+      "Для одного путешественника с небольшим багажом самолёт обычно быстрее, а спальный поезд — это отдельное впечатление. Машина подходит группам, семьям, поездкам с детьми и тем, кто хочет остановки по дороге."
+     ],
+     [
+      "Может ли водитель подождать в Чиангмае и привезти нас обратно?",
+      "Спросите в чате при заказе. Поездку в одну сторону и обратно, включая водителя на несколько дней, планируют вместе."
+     ]
+    ]
+   },
+   "th": {
+    "h1": "คนขับส่วนตัวจากกรุงเทพฯ ไปเชียงใหม่",
+    "title": "รถส่วนตัวจากกรุงเทพฯ ไปเชียงใหม่ คนขับส่วนตัว",
+    "meta": "จากกรุงเทพฯ ไปเชียงใหม่ ระยะทางราว 700 กม. ใช้เวลาประมาณ 9 ชั่วโมง คนขับส่วนตัว พักค้างคืนระหว่างทางได้ ราคาตายตัวตกลงกันทางแชท",
+    "intro": "เชียงใหม่เป็นเมืองหลักของภาคเหนือ ห่างจากกรุงเทพฯ ประมาณ 700 กม. ใช้เวลาราว 9 ชั่วโมงด้วยรถยนต์หากไม่แวะนาน ทีมงาน Mr. Som ขับให้ตลอดทางในวันเดียว หรือแบ่งเป็นสองวันโดยพักค้างคืนที่เมืองประวัติศาสตร์ระหว่างทางก็ได้ ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+    "highlights": [
+     "เส้นทางไปตามทางหลวงสายหลักขึ้นเหนือ ผ่านอยุธยา นครสวรรค์ ตาก และลำปาง การเดินทางส่วนใหญ่จึงอยู่บนถนนสายใหญ่",
+     "เพราะระยะทางไกล นักท่องเที่ยวหลายคนจึงวางแผนพักค้างคืนที่สุโขทัยหรือพิษณุโลก แล้วถึงเชียงใหม่ในบ่ายวันถัดไป",
+     "เชียงใหม่มีสนามบินและทางรถไฟสายไกลเป็นของตัวเอง สำหรับผู้เดินทางคนเดียวที่มีสัมภาระน้อยอาจเร็วกว่าการขับรถ ส่วนรถส่วนตัวเหมาะกับกลุ่ม ครอบครัว และผู้ที่อยากแวะระหว่างทาง",
+     "คนขับจะรออยู่ก่อนเวลารับ 30 นาที รถ SUV/MPV 7 ที่นั่ง หรือรถตู้ VIP เป็นตัวเลือกปกติสำหรับทริปไกลที่มีสัมภาระ"
+    ],
+    "tips": [
+     "บอกเราว่าต้องการไปตรงในวันเดียว หรือเดินทางสองวันพร้อมแวะอยุธยา สุโขทัย หรือลำปาง แผนที่เลือกมีผลต่อเวลารับ",
+     "ทางเหนือมีช่วงเผาและหมอกควันที่อาจทำให้ทัศนวิสัยลดลงในหน้าแล้ง และฝนหนักอาจทำให้ถนนช้าลงในหน้าฝน ควรสอบถามเรื่องช่วงเวลาที่คุณเดินทาง",
+     "ส่งชื่อโรงแรมในเชียงใหม่มาด้วย เพราะเมืองเก่า นิมมาน และริมแม่น้ำอยู่คนละฝั่งของเมือง"
+    ],
+    "faq": [
+     [
+      "จากกรุงเทพฯ ไปเชียงใหม่ใช้เวลาขับนานแค่ไหน",
+      "ประมาณ 700 กม. โดยปกติขับราว 9 ชั่วโมง และนานกว่านั้นเมื่อรวมเวลาพักกินข้าวและพักรถ แผนสองวันสบายกว่าสำหรับทุกคน"
+     ],
+     [
+      "นั่งรถส่วนตัวดีกว่าบินหรือนั่งรถไฟไหม",
+      "สำหรับผู้เดินทางคนเดียวที่มีสัมภาระน้อย เครื่องบินมักเร็วกว่า ส่วนรถไฟนอนเป็นประสบการณ์อีกแบบ รถส่วนตัวเหมาะกับกลุ่ม ครอบครัว มีเด็ก และผู้ที่อยากแวะระหว่างทาง"
+     ],
+     [
+      "คนขับรออยู่ที่เชียงใหม่แล้วพากลับกรุงเทพฯ ได้ไหม",
+      "สอบถามในแชทตอนจอง เที่ยวไปและเที่ยวกลับ รวมถึงคนขับหลายวัน วางแผนพร้อมกันได้"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "bangkok-to-lopburi",
+   "en": {
+    "h1": "Private driver from Bangkok to Lopburi",
+    "title": "Bangkok to Lopburi Monkey Temple Day Trip",
+    "meta": "Bangkok to Lopburi is about 150 km, roughly 2.5 hours by car. Private driver, flexible stops, price fixed and agreed in chat.",
+    "intro": "Lopburi is a historic town north of Bangkok known for its Khmer temples and the macaques that live around them. It is about 150 km and roughly 2.5 hours by car, so it works as a day trip on its own or as a stop on the way north. Mr. Som's team drives you there and back, and the price is fixed and agreed in chat before the trip.",
+    "highlights": [
+     "The road runs north past Ayutthaya on the main highway, so Lopburi and Ayutthaya can be combined in one longer day if you leave early.",
+     "The best-known stops are Phra Prang Sam Yot and the shrine of San Phra Kan, where the monkeys gather; they take food and small items, so a driver who knows the walking order helps.",
+     "Distances differ a little by source; we give around 150 km and 2.5 hours as a planning figure.",
+     "The driver is on standby 30 minutes before pickup. A sedan suits one to three travellers, and a 7-seat SUV/MPV or VIP van suits families and groups."
+    ],
+    "tips": [
+     "Keep glasses, phones, bags and food away from the monkeys; ask your driver to carry anything you do not need in the town.",
+     "Midday heat is strong; start early and finish the walking part before the hottest hours.",
+     "Ask about days when a museum or palace is closed before you plan the order; closing days differ by site."
+    ],
+    "faq": [
+     [
+      "How far is Lopburi from Bangkok?",
+      "About 150 km, normally around 2.5 hours by car. Figures vary a little by source and by route."
+     ],
+     [
+      "Are the monkeys dangerous?",
+      "They are used to people and may grab food, bags or glasses. Keep your belongings secure, do not show food, and follow the local advice posted at the sites."
+     ],
+     [
+      "Can I visit Lopburi and Ayutthaya on the same day?",
+      "Yes, with an early start. Ayutthaya is on the way, so the same driver can plan the order and the timing."
+     ]
+    ]
+   },
+   "ru": {
+    "h1": "Личный водитель из Бангкока в Лопбури",
+    "title": "Бангкок — Лопбури: поездка к обезьянам на день",
+    "meta": "От Бангкока до Лопбури около 150 км, примерно 2,5 часа на машине. Личный водитель, гибкие остановки, цена фиксируется в чате.",
+    "intro": "Лопбури — исторический город к северу от Бангкока, известный кхмерскими храмами и макаками, которые живут рядом с ними. До него около 150 км и примерно 2,5 часа на машине, поэтому это может быть самостоятельная поездка на день или остановка по дороге на север. Команда мистера Сома отвезёт вас туда и обратно, а цена фиксируется и согласуется с вами в чате до поездки.",
+    "highlights": [
+     "Дорога идёт на север мимо Аюттхаи по главной магистрали, поэтому Лопбури и Аюттхаю можно объединить в один длинный день, если выехать рано.",
+     "Самые известные места — Пхра Пранг Сам Йот и святилище Сан Пхра Кан, где собираются обезьяны; они забирают еду и мелкие вещи, поэтому полезен водитель, который знает удобный порядок обхода.",
+     "Расстояния в разных источниках немного отличаются; около 150 км и 2,5 часа мы приводим как ориентир для планирования.",
+     "Водитель ждёт на месте за 30 минут до встречи. Седан подходит для одного-трёх человек, а 7-местный SUV/минивэн или VIP-вэн — для семей и компаний."
+    ],
+    "tips": [
+     "Держите очки, телефоны, сумки и еду подальше от обезьян; попросите водителя оставить в машине всё, что не понадобится в городе.",
+     "В середине дня сильная жара; выезжайте рано и закончите пешую часть до самых жарких часов.",
+     "Прежде чем планировать порядок осмотра, уточните, в какие дни закрыт музей или дворец: выходные дни у разных мест отличаются."
+    ],
+    "faq": [
+     [
+      "Как далеко от Бангкока до Лопбури?",
+      "Около 150 км, обычно примерно 2,5 часа на машине. Цифры немного различаются в зависимости от источника и маршрута."
+     ],
+     [
+      "Опасны ли обезьяны?",
+      "Они привыкли к людям и могут схватить еду, сумки или очки. Держите вещи при себе, не показывайте еду и следуйте местным рекомендациям, вывешенным на объектах."
+     ],
+     [
+      "Можно ли посетить Лопбури и Аюттхаю в один день?",
+      "Да, если выехать рано. Аюттхая находится по пути, поэтому один и тот же водитель продумает порядок и время."
+     ]
+    ]
+   },
+   "th": {
+    "h1": "คนขับส่วนตัวจากกรุงเทพฯ ไปลพบุรี",
+    "title": "กรุงเทพฯ ไปลพบุรี ทริปวันเดียวชมลิง คนขับส่วนตัว",
+    "meta": "จากกรุงเทพฯ ไปลพบุรี ระยะทางราว 150 กม. ใช้เวลาประมาณ 2.5 ชั่วโมง คนขับส่วนตัว แวะได้ตามสะดวก ราคาตายตัวตกลงกันทางแชท",
+    "intro": "ลพบุรีเป็นเมืองประวัติศาสตร์ทางเหนือของกรุงเทพฯ มีชื่อเสียงจากปราสาทขอมและลิงแสมที่อาศัยอยู่รอบ ๆ ระยะทางประมาณ 150 กม. ใช้เวลาราว 2.5 ชั่วโมงด้วยรถยนต์ จึงไปเที่ยววันเดียวหรือแวะระหว่างทางขึ้นเหนือก็ได้ ทีมงาน Mr. Som ขับไปส่งและพากลับ ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+    "highlights": [
+     "ถนนมุ่งขึ้นเหนือผ่านอยุธยาตามทางหลวงสายหลัก หากออกแต่เช้า ลพบุรีและอยุธยาจึงรวมในวันเดียวที่ยาวขึ้นได้",
+     "จุดที่รู้จักกันดีคือพระปรางค์สามยอดและศาลพระกาฬที่ลิงมารวมตัวกัน ลิงชอบคว้าอาหารและของชิ้นเล็ก คนขับที่รู้ลำดับการเดินจึงช่วยได้มาก",
+     "ระยะทางต่างกันเล็กน้อยตามแหล่งข้อมูล เราใช้ประมาณ 150 กม. และ 2.5 ชั่วโมงเป็นตัวเลขสำหรับวางแผน",
+     "คนขับจะรออยู่ก่อนเวลารับ 30 นาที ซีดานเหมาะกับผู้โดยสาร 1-3 คน ส่วนครอบครัวและกลุ่มใหญ่เลือกรถ SUV/MPV 7 ที่นั่ง หรือรถตู้ VIP ได้"
+    ],
+    "tips": [
+     "เก็บแว่นตา โทรศัพท์ กระเป๋า และอาหารให้พ้นมือลิง ฝากของที่ไม่จำเป็นในเมืองไว้กับคนขับได้",
+     "แดดตอนเที่ยงแรง ควรออกแต่เช้าและเดินชมให้เสร็จก่อนช่วงที่ร้อนที่สุด",
+     "สอบถามวันปิดของพิพิธภัณฑ์หรือพระราชวังก่อนวางลำดับการเที่ยว เพราะวันปิดต่างกันตามแต่ละแห่ง"
+    ],
+    "faq": [
+     [
+      "จากกรุงเทพฯ ไปลพบุรีไกลแค่ไหน",
+      "ประมาณ 150 กม. โดยปกติใช้เวลาราว 2.5 ชั่วโมงด้วยรถยนต์ ตัวเลขต่างกันเล็กน้อยตามแหล่งข้อมูลและเส้นทาง"
+     ],
+     [
+      "ลิงอันตรายไหม",
+      "ลิงชินกับคน และอาจคว้าอาหาร กระเป๋า หรือแว่นตา เก็บของให้มิดชิด อย่าโชว์อาหาร และทำตามคำแนะนำที่ติดไว้ตามสถานที่"
+     ],
+     [
+      "เที่ยวลพบุรีกับอยุธยาในวันเดียวกันได้ไหม",
+      "ได้ หากออกแต่เช้า อยุธยาอยู่ระหว่างทาง คนขับคนเดียวกันจึงวางลำดับและเวลาให้ได้"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "don-mueang-airport-to-sukhumvit",
+   "en": {
+    "h1": "Private transfer from Don Mueang Airport to Sukhumvit",
+    "title": "Don Mueang Airport to Sukhumvit Private Transfer",
+    "meta": "Don Mueang (DMK) to Sukhumvit is about 30 km, roughly 1 hour by car. Private driver to your hotel, price fixed and agreed in chat.",
+    "intro": "Don Mueang Airport (DMK) is on the northern side of Bangkok, and Sukhumvit stretches east of the centre, so the ride crosses the city. It is about 30 km and roughly 1 hour by car, depending on your soi. Mr. Som's team meets you at the terminal and drives you to your hotel door, with the price fixed and agreed in chat before the trip.",
+    "highlights": [
+     "The car heads south from the airport and then east towards Asok, Nana, Phrom Phong or Thong Lo; the expressways help in light traffic, and the surface roads decide the rest.",
+     "Sukhumvit is long, so your soi (side street) sets the time more than the main road does.",
+     "Many Don Mueang flights are domestic or regional, so send your flight number to help the driver follow your landing time.",
+     "The driver is on standby 30 minutes before pickup. A sedan suits one to three travellers, and a 7-seat SUV/MPV or VIP van suits groups with luggage."
+    ],
+    "tips": [
+     "Tell us which terminal you arrive at, because the meeting point depends on it.",
+     "Weekday mornings and evenings are the slowest times between Don Mueang and Sukhumvit; a late arrival is usually quicker.",
+     "Send the soi number or a map pin for your hotel; many hotels are in small lanes."
+    ],
+    "faq": [
+     [
+      "How far is Sukhumvit from Don Mueang Airport?",
+      "About 30 km, usually around 1 hour. The exact time depends on the part of Sukhumvit and the traffic on the way south."
+     ],
+     [
+      "Is Suvarnabhumi closer to Sukhumvit?",
+      "Usually yes, because Suvarnabhumi is on the eastern side. Choose the airport that suits your flight; we drive from either."
+     ],
+     [
+      "Can I book the ride back to Don Mueang as well?",
+      "Yes. Ask for both directions in the same chat so the pickup times are agreed together."
+     ]
+    ]
+   },
+   "ru": {
+    "h1": "Частный трансфер из аэропорта Донмыанг в Сукхумвит",
+    "title": "Донмыанг — Сукхумвит: частный трансфер",
+    "meta": "От Донмыанга (DMK) до Сукхумвита около 30 км, примерно 1 час на машине. Личный водитель до отеля, цена фиксируется в чате заранее.",
+    "intro": "Аэропорт Донмыанг (DMK) находится в северной части Бангкока, а Сукхумвит тянется к востоку от центра, поэтому дорога пересекает весь город. Это около 30 км и примерно 1 час на машине в зависимости от вашего соя (сой — боковая улица). Команда мистера Сома встретит вас в терминале и довезёт до дверей отеля, а цена фиксируется и согласуется с вами в чате до поездки.",
+    "highlights": [
+     "Машина едет от аэропорта на юг, а затем на восток в сторону Асока, Наны, Пром Пхонга или Тонг Ло; скоростные магистрали помогают при небольшом движении, а остальное решают обычные дороги.",
+     "Сукхумвит очень длинный, поэтому время в пути сильнее зависит от вашего соя, чем от главной дороги.",
+     "Многие рейсы Донмыанга внутренние или региональные, поэтому пришлите номер рейса: так водителю проще следить за временем вашей посадки.",
+     "Водитель ждёт на месте за 30 минут до встречи. Седан подходит для одного-трёх человек, а 7-местный SUV/минивэн или VIP-вэн — для компаний с багажом."
+    ],
+    "tips": [
+     "Сообщите, в какой терминал вы прилетаете: от этого зависит место встречи.",
+     "Утро и вечер в будни — самое медленное время между Донмыангом и Сукхумвитом; поздний прилёт обычно проходит быстрее.",
+     "Пришлите номер соя или метку отеля на карте: многие отели стоят в небольших переулках."
+    ],
+    "faq": [
+     [
+      "Как далеко от аэропорта Донмыанг до Сукхумвита?",
+      "Около 30 км, обычно примерно 1 час. Точное время зависит от части Сукхумвита и от движения на пути на юг."
+     ],
+     [
+      "Суварнабхуми ближе к Сукхумвиту?",
+      "Обычно да, потому что Суварнабхуми находится в восточной части города. Выбирайте аэропорт, который подходит для вашего рейса: мы встречаем в любом из них."
+     ],
+     [
+      "Можно ли заказать поездку обратно в Донмыанг тоже?",
+      "Да. Попросите оба направления в одном чате, чтобы время встречи согласовать сразу."
+     ]
+    ]
+   },
+   "th": {
+    "h1": "รถรับส่งส่วนตัวจากสนามบินดอนเมือง ไปสุขุมวิท",
+    "title": "รถรับส่งสนามบินดอนเมือง ไปสุขุมวิท คนขับส่วนตัว",
+    "meta": "จากดอนเมือง (DMK) ไปสุขุมวิท ระยะทางราว 30 กม. ใช้เวลาประมาณ 1 ชั่วโมง คนขับส่วนตัวไปส่งถึงโรงแรม ราคาตายตัวตกลงกันทางแชท",
+    "intro": "สนามบินดอนเมือง (DMK) อยู่ทางฝั่งเหนือของกรุงเทพฯ ส่วนสุขุมวิทยาวไปทางตะวันออกของใจกลางเมือง การเดินทางจึงต้องข้ามเมือง ระยะทางประมาณ 30 กม. ใช้เวลาราว 1 ชั่วโมงขึ้นอยู่กับซอยของคุณ ทีมงาน Mr. Som จะรับคุณที่อาคารผู้โดยสารแล้วไปส่งถึงหน้าโรงแรม ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+    "highlights": [
+     "รถมุ่งลงใต้จากสนามบินแล้วเลี้ยวไปทางตะวันออกสู่อโศก นานา พร้อมพงษ์ หรือทองหล่อ ทางด่วนช่วยได้เมื่อรถไม่มาก ส่วนถนนในเมืองเป็นตัวกำหนดเวลาที่เหลือ",
+     "สุขุมวิทเป็นถนนยาว ซอยของคุณจึงกำหนดเวลาได้มากกว่าถนนสายหลัก",
+     "เที่ยวบินที่ดอนเมืองหลายเที่ยวเป็นเที่ยวบินในประเทศหรือภูมิภาค การส่งเลขที่เที่ยวบินช่วยให้คนขับติดตามเวลาลงเครื่องของคุณได้",
+     "คนขับจะรออยู่ก่อนเวลารับ 30 นาที ซีดานเหมาะกับผู้โดยสาร 1-3 คน ส่วนกลุ่มที่มีสัมภาระเลือกรถ SUV/MPV 7 ที่นั่ง หรือรถตู้ VIP ได้"
+    ],
+    "tips": [
+     "แจ้งเราว่าคุณมาถึงอาคารผู้โดยสารใด เพราะจุดนัดพบขึ้นอยู่กับอาคารนั้น",
+     "เช้าและเย็นวันธรรมดาเป็นช่วงที่ช้าที่สุดระหว่างดอนเมืองกับสุขุมวิท การลงเครื่องดึกมักเร็วกว่า",
+     "ส่งเลขซอยหรือปักหมุดแผนที่โรงแรมมาด้วย โรงแรมหลายแห่งอยู่ในซอยเล็ก"
+    ],
+    "faq": [
+     [
+      "จากสนามบินดอนเมืองไปสุขุมวิทไกลแค่ไหน",
+      "ประมาณ 30 กม. โดยปกติใช้เวลาราว 1 ชั่วโมง เวลาที่แน่นอนขึ้นอยู่กับย่านของสุขุมวิทและการจราจรระหว่างทางลงใต้"
+     ],
+     [
+      "สุวรรณภูมิใกล้สุขุมวิทกว่าไหม",
+      "โดยปกติใช่ เพราะสุวรรณภูมิอยู่ทางฝั่งตะวันออก เลือกสนามบินที่เหมาะกับเที่ยวบินของคุณ เราไปรับได้ทั้งสองแห่ง"
+     ],
+     [
+      "จองรถกลับไปดอนเมืองด้วยได้ไหม",
+      "ได้ ขอทั้งสองเที่ยวในแชทเดียวกัน เพื่อให้ตกลงเวลารับพร้อมกัน"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "don-mueang-airport-to-silom-sathorn",
+   "en": {
+    "h1": "Private transfer from Don Mueang Airport to Silom and Sathorn",
+    "title": "Don Mueang Airport to Silom & Sathorn Transfer",
+    "meta": "Don Mueang (DMK) to Silom and Sathorn is about 30 km, roughly 1 hour by car. Private driver to your hotel, price fixed in chat.",
+    "intro": "Silom and Sathorn are Bangkok's business district, set south of the centre around Lumphini Park. From Don Mueang Airport (DMK) it is about 30 km and roughly 1 hour by car, running almost the full north-to-south length of the city. Mr. Som's team meets you at the terminal and drives you to your hotel, and the price is fixed and agreed in chat before the trip.",
+    "highlights": [
+     "The car crosses the city from north to south, so the last part runs through the busiest business streets around Silom and Sathorn.",
+     "Weekday office hours slow the final stretch, while evenings and weekends are lighter in the offices but busier around restaurants and Lumphini Park.",
+     "Sala Daeng, Chong Nonsi and Surasak are the nearest rail stations if you plan to continue by BTS or MRT.",
+     "The driver is on standby 30 minutes before pickup. Sedans fit one to three travellers; a 7-seat SUV/MPV or VIP van suits families and groups."
+    ],
+    "tips": [
+     "Tell us whether your hotel is on Silom, Sathorn or in a side soi; entrances on one-way streets change the approach.",
+     "If you land on a weekday afternoon, allow extra time for the south side of the city.",
+     "Send your terminal and flight number so the driver can meet you at the right door."
+    ],
+    "faq": [
+     [
+      "How long does it take from Don Mueang to Silom?",
+      "About 30 km, normally around 1 hour. Rush hours can add time, especially on the way into the business district."
+     ],
+     [
+      "Is Silom closer to Suvarnabhumi or Don Mueang?",
+      "Both airports are a similar ride, but the roads differ. Pick the airport that fits your flight and we meet you there."
+     ],
+     [
+      "Can the driver wait if my flight is delayed?",
+      "Send your flight number when booking and we follow the pickup time with you in chat."
+     ]
+    ]
+   },
+   "ru": {
+    "h1": "Частный трансфер из аэропорта Донмыанг в Силом и Сатхорн",
+    "title": "Донмыанг — Силом и Сатхорн: трансфер",
+    "meta": "От Донмыанга (DMK) до Силома и Сатхорна около 30 км, примерно 1 час на машине. Личный водитель до отеля, цена фиксируется в чате.",
+    "intro": "Силом и Сатхорн — деловой район Бангкока, расположенный к югу от центра вокруг парка Лумпини. От аэропорта Донмыанг (DMK) это около 30 км и примерно 1 час на машине: путь проходит почти через весь город с севера на юг. Команда мистера Сома встретит вас в терминале и довезёт до отеля, а цена фиксируется и согласуется с вами в чате до поездки.",
+    "highlights": [
+     "Машина пересекает город с севера на юг, поэтому последний отрезок проходит по самым оживлённым деловым улицам вокруг Силома и Сатхорна.",
+     "В рабочие часы по будням последний отрезок движется медленнее, а вечером и в выходные в офисных кварталах свободнее, но оживлённее у ресторанов и парка Лумпини.",
+     "Сала Дэнг, Чонг Нонси и Сурасак — ближайшие станции, если вы собираетесь ехать дальше на BTS (надземное метро) или MRT (метро).",
+     "Водитель ждёт на месте за 30 минут до встречи. Седан подходит для одного-трёх человек, а 7-местный SUV/минивэн или VIP-вэн — для семей и компаний."
+    ],
+    "tips": [
+     "Скажите, где находится ваш отель: на Силоме, на Сатхорне или в боковом сое (сой — боковая улица); въезды на улицах с односторонним движением меняют подъезд.",
+     "Если вы прилетаете в будний день после обеда, заложите дополнительное время на южную часть города.",
+     "Пришлите терминал и номер рейса, чтобы водитель встретил вас у нужного выхода."
+    ],
+    "faq": [
+     [
+      "Сколько ехать от Донмыанга до Силома?",
+      "Около 30 км, обычно примерно 1 час. В часы пик время может увеличиться, особенно на въезде в деловой район."
+     ],
+     [
+      "Силом ближе к Суварнабхуми или к Донмыангу?",
+      "От обоих аэропортов поездка занимает примерно одинаково, но дороги разные. Выберите аэропорт под свой рейс, и мы встретим вас там."
+     ],
+     [
+      "Подождёт ли водитель, если мой рейс задержится?",
+      "Пришлите номер рейса при заказе, и мы вместе с вами в чате будем следить за временем встречи."
+     ]
+    ]
+   },
+   "th": {
+    "h1": "รถรับส่งส่วนตัวจากสนามบินดอนเมือง ไปสีลมและสาทร",
+    "title": "รถรับส่งสนามบินดอนเมือง ไปสีลม สาทร คนขับส่วนตัว",
+    "meta": "จากดอนเมือง (DMK) ไปสีลมและสาทร ระยะทางราว 30 กม. ใช้เวลาประมาณ 1 ชั่วโมง คนขับส่วนตัวไปส่งถึงโรงแรม ราคาตายตัวตกลงกันทางแชท",
+    "intro": "สีลมและสาทรเป็นย่านธุรกิจของกรุงเทพฯ อยู่ทางใต้ของใจกลางเมืองรอบสวนลุมพินี จากสนามบินดอนเมือง (DMK) ระยะทางประมาณ 30 กม. ใช้เวลาราว 1 ชั่วโมงด้วยรถยนต์ ซึ่งแทบจะตลอดความยาวของเมืองจากเหนือลงใต้ ทีมงาน Mr. Som จะรับคุณที่อาคารผู้โดยสารแล้วไปส่งถึงโรงแรม ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+    "highlights": [
+     "รถข้ามเมืองจากเหนือลงใต้ ช่วงสุดท้ายจึงผ่านถนนธุรกิจที่คึกคักที่สุดรอบสีลมและสาทร",
+     "ชั่วโมงทำงานวันธรรมดาทำให้ช่วงสุดท้ายช้าลง ส่วนเย็นและวันหยุดสุดสัปดาห์ออฟฟิศเงียบกว่า แต่แถวร้านอาหารและสวนลุมพินีจะคึกคักขึ้น",
+     "ศาลาแดง ช่องนนทรี และสุรศักดิ์เป็นสถานีรถไฟฟ้าที่ใกล้ที่สุด หากคุณวางแผนเดินทางต่อด้วยรถไฟฟ้า BTS หรือรถไฟฟ้า MRT",
+     "คนขับจะรออยู่ก่อนเวลารับ 30 นาที ซีดานรับผู้โดยสารได้ 1-3 คน ส่วนครอบครัวและกลุ่มใหญ่เลือกรถ SUV/MPV 7 ที่นั่ง หรือรถตู้ VIP ได้"
+    ],
+    "tips": [
+     "แจ้งเราว่าโรงแรมของคุณอยู่บนถนนสีลม ถนนสาทร หรือในซอยแยก เพราะทางเข้าบนถนนวันเวย์ทำให้เส้นทางเข้าเปลี่ยนไป",
+     "หากลงเครื่องช่วงบ่ายวันธรรมดา ควรเผื่อเวลาเพิ่มสำหรับฝั่งใต้ของเมือง",
+     "ส่งอาคารผู้โดยสารและเลขที่เที่ยวบินมาด้วย เพื่อให้คนขับไปรอที่ประตูที่ถูกต้อง"
+    ],
+    "faq": [
+     [
+      "จากดอนเมืองไปสีลมใช้เวลานานแค่ไหน",
+      "ประมาณ 30 กม. โดยปกติใช้เวลาราว 1 ชั่วโมง ชั่วโมงเร่งด่วนอาจใช้เวลาเพิ่ม โดยเฉพาะช่วงเข้าย่านธุรกิจ"
+     ],
+     [
+      "สีลมใกล้สุวรรณภูมิหรือดอนเมืองกว่ากัน",
+      "สองสนามบินใช้เวลาเดินทางใกล้เคียงกัน แต่ถนนต่างกัน เลือกสนามบินที่เหมาะกับเที่ยวบินของคุณ แล้วเราจะไปรับที่นั่น"
+     ],
+     [
+      "หากเที่ยวบินล่าช้า คนขับรอได้ไหม",
+      "ส่งเลขที่เที่ยวบินตอนจอง แล้วเราจะติดตามเวลารับร่วมกับคุณทางแชท"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "don-mueang-airport-to-siam-pratunam",
+   "en": {
+    "h1": "Private transfer from Don Mueang Airport to Siam and Pratunam",
+    "title": "Don Mueang Airport to Siam & Pratunam Transfer",
+    "meta": "Don Mueang (DMK) to Siam and Pratunam is about 25 km, roughly 1 hour by car. Private driver to your hotel, price fixed in chat.",
+    "intro": "Siam and Pratunam are Bangkok's central shopping districts, closer to Don Mueang than the south of the city. From Don Mueang Airport (DMK) it is about 25 km and roughly 1 hour by car in normal traffic. Mr. Som's team meets you at the terminal and drives you to your hotel, and the price is fixed and agreed in chat before the trip.",
+    "highlights": [
+     "The route runs south from the airport through the Chatuchak and Victory Monument area before reaching Pratunam and Siam Square.",
+     "This is one of the shorter rides from Don Mueang into the centre, but the roads around the malls and Ratchaprasong can be slow at peak times.",
+     "Chit Lom, Siam and National Stadium BTS stations are close, which helps if you plan to explore by rail.",
+     "The driver is on standby 30 minutes before pickup. A sedan suits one to three travellers, and a 7-seat SUV/MPV or VIP van suits groups with luggage."
+    ],
+    "tips": [
+     "Say which side of the main crossing your hotel is on, because one-way streets around Pratunam change the approach.",
+     "Weekends and evenings are busy around the large malls; a morning or late-night arrival will be calmer.",
+     "Tell us your terminal when you book; Don Mueang has more than one."
+    ],
+    "faq": [
+     [
+      "How far is Siam from Don Mueang Airport?",
+      "About 25 km, usually around 1 hour. The central roads can slow the last stretch."
+     ],
+     [
+      "Is Pratunam close to Siam?",
+      "Yes, they are neighbouring districts, so the same transfer works for hotels in both."
+     ],
+     [
+      "Can the driver drop me directly at the hotel lobby?",
+      "Yes. Share the hotel name and a pin, and the driver will aim for the entrance."
+     ]
+    ]
+   },
+   "ru": {
+    "h1": "Частный трансфер из аэропорта Донмыанг в Сиам и Пратунам",
+    "title": "Донмыанг — Сиам и Пратунам: трансфер",
+    "meta": "От Донмыанга (DMK) до Сиама и Пратунама около 25 км, примерно 1 час на машине. Личный водитель до отеля, цена фиксируется в чате.",
+    "intro": "Сиам и Пратунам — центральные торговые районы Бангкока, расположенные ближе к Донмыангу, чем юг города. От аэропорта Донмыанг (DMK) это около 25 км и примерно 1 час на машине при обычном движении. Команда мистера Сома встретит вас в терминале и довезёт до отеля, а цена фиксируется и согласуется с вами в чате до поездки.",
+    "highlights": [
+     "Маршрут идёт от аэропорта на юг через район Чатучак и Монумента Победы, а затем выходит к Пратунаму и площади Сиам.",
+     "Это одна из самых коротких поездок из Донмыанга в центр, но дороги вокруг торговых центров и Ратчапрасонга в часы пик могут быть медленными.",
+     "Станции BTS (надземное метро) Чит Лом, Сиам и Нэшнл Стэдиум находятся рядом, что удобно, если вы планируете осматривать город на метро.",
+     "Водитель ждёт на месте за 30 минут до встречи. Седан подходит для одного-трёх человек, а 7-местный SUV/минивэн или VIP-вэн — для компаний с багажом."
+    ],
+    "tips": [
+     "Скажите, по какую сторону от главного перекрёстка находится ваш отель: улицы с односторонним движением вокруг Пратунама меняют подъезд.",
+     "В выходные и по вечерам возле больших торговых центров людно; утренний или поздний ночной прилёт будет спокойнее.",
+     "Сообщите терминал при заказе: в Донмыанге их больше одного."
+    ],
+    "faq": [
+     [
+      "Как далеко от аэропорта Донмыанг до Сиама?",
+      "Около 25 км, обычно примерно 1 час. Центральные дороги могут замедлить последний отрезок."
+     ],
+     [
+      "Пратунам близко к Сиаму?",
+      "Да, это соседние районы, поэтому один и тот же трансфер подходит для отелей в обоих."
+     ],
+     [
+      "Может ли водитель высадить меня прямо у холла отеля?",
+      "Да. Пришлите название отеля и метку на карте, и водитель постарается подъехать ко входу."
+     ]
+    ]
+   },
+   "th": {
+    "h1": "รถรับส่งส่วนตัวจากสนามบินดอนเมือง ไปสยามและประตูน้ำ",
+    "title": "รถรับส่งสนามบินดอนเมือง ไปสยาม ประตูน้ำ คนขับส่วนตัว",
+    "meta": "จากดอนเมือง (DMK) ไปสยามและประตูน้ำ ระยะทางราว 25 กม. ใช้เวลาประมาณ 1 ชั่วโมง คนขับส่วนตัวไปส่งถึงโรงแรม ราคาตายตัวตกลงกันทางแชท",
+    "intro": "สยามและประตูน้ำเป็นย่านช้อปปิ้งใจกลางกรุงเทพฯ อยู่ใกล้ดอนเมืองกว่าฝั่งใต้ของเมือง จากสนามบินดอนเมือง (DMK) ระยะทางประมาณ 25 กม. ใช้เวลาราว 1 ชั่วโมงด้วยรถยนต์ในสภาพการจราจรปกติ ทีมงาน Mr. Som จะรับคุณที่อาคารผู้โดยสารแล้วไปส่งถึงโรงแรม ราคาตายตัวและตกลงกันทางแชทก่อนเดินทาง",
+    "highlights": [
+     "เส้นทางมุ่งลงใต้จากสนามบินผ่านย่านจตุจักรและอนุสาวรีย์ชัยสมรภูมิ ก่อนถึงประตูน้ำและสยามสแควร์",
+     "นี่เป็นหนึ่งในเส้นทางที่สั้นกว่าจากดอนเมืองเข้าใจกลางเมือง แต่ถนนรอบห้างและราชประสงค์อาจช้าในช่วงเร่งด่วน",
+     "สถานีรถไฟฟ้า BTS ชิดลม สยาม และสนามกีฬาแห่งชาติอยู่ใกล้ ช่วยได้หากคุณวางแผนเที่ยวด้วยรถไฟ",
+     "คนขับจะรออยู่ก่อนเวลารับ 30 นาที ซีดานเหมาะกับผู้โดยสาร 1-3 คน ส่วนกลุ่มที่มีสัมภาระเลือกรถ SUV/MPV 7 ที่นั่ง หรือรถตู้ VIP ได้"
+    ],
+    "tips": [
+     "บอกเราว่าโรงแรมอยู่ฝั่งไหนของสี่แยกหลัก เพราะถนนวันเวย์รอบประตูน้ำทำให้เส้นทางเข้าเปลี่ยนไป",
+     "สุดสัปดาห์และช่วงเย็นแถวห้างใหญ่คึกคัก การลงเครื่องช่วงเช้าหรือดึกจะสงบกว่า",
+     "แจ้งอาคารผู้โดยสารตอนจอง เพราะดอนเมืองมีมากกว่าหนึ่งอาคาร"
+    ],
+    "faq": [
+     [
+      "จากสนามบินดอนเมืองไปสยามไกลแค่ไหน",
+      "ประมาณ 25 กม. โดยปกติใช้เวลาราว 1 ชั่วโมง ถนนใจกลางเมืองอาจทำให้ช่วงสุดท้ายช้าลง"
+     ],
+     [
+      "ประตูน้ำอยู่ใกล้สยามไหม",
+      "ใกล้ ทั้งสองย่านอยู่ติดกัน เที่ยวรถเดียวกันจึงใช้ได้กับโรงแรมทั้งสองย่าน"
+     ],
+     [
+      "คนขับไปส่งถึงล็อบบี้โรงแรมได้ไหม",
+      "ได้ ส่งชื่อโรงแรมและหมุดแผนที่มา คนขับจะพาไปถึงทางเข้า"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1157 @@
+{
+ "posts": [
+  {
+   "slug": "bangkok-layover-guide",
+   "en": {
+    "title": "Bangkok layover: what is possible in 6, 8 and 10 hours, and how to get back in time",
+    "metaTitle": "Bangkok layover tour: 6, 8 and 10 hours and the way back",
+    "meta": "A Bangkok layover tour is tight at 6 hours, workable at 8 and comfortable at 10. Entry rules, bags, transfers, timing and plans for each length.",
+    "lead": "A Bangkok layover tour is realistic from about 8 hours on a single through-ticket, tight at 6 hours and comfortable from 10, because the airport side of the trip (entry queue, bags, check-in or security on the way back) consumes most of the first hours. The sources read for this guide disagree on the floor: AirAsia's Don Mueang guide gives 5 to 6 hours as the minimum for leaving the airport, one layover site calls 8 hours tight and 10 comfortable, and a Wikivoyage page advises at least 4 hours just to change between separate tickets. Leaving the transit zone means entering Thailand, so your passport's entry status and the Thailand Digital Arrival Card matter before any sightseeing does. Everything below was read on 26 December 2026; entry rules in particular changed during 2026 and must be checked again before you travel.",
+    "facts": [
+     [
+      "Pages read on",
+      "26 December 2026 (entry rules and airport services: check again before you travel)"
+     ],
+     [
+      "Rule-of-thumb floor for leaving the airport",
+      "About 6 hours is tight, 8 hours is workable, 10 hours is comfortable (sources differ; see the comparison tables)"
+     ],
+     [
+      "Separate tickets",
+      "Wikivoyage advises at least 4 hours just to re-enter, collect bags and check in again at Suvarnabhumi"
+     ],
+     [
+      "Arrival card",
+      "Thailand Digital Arrival Card, submitted online within the 3 days before arrival; transit without passing immigration is exempt per TAT"
+     ],
+     [
+      "Airport to Old City, public transport",
+      "Airport Rail Link about 27 minutes to Phaya Thai, then BTS, MRT or boat; roughly 1 to 1.5 hours one way as a sum of published pieces"
+     ]
+    ],
+    "takeaways": [
+     "Staying inside the transit zone needs no Thai entry; walking out through immigration does, so decide this first and check the rules for your passport.",
+     "A through-ticket with bags checked to the final city is the only layover where 8 hours becomes a real sightseeing window; separate tickets add a bag collection and re-check-in that sources put at 4 hours before any sightseeing.",
+     "Immigration at Suvarnabhumi is the biggest unknown: published ranges run from about 30 minutes to nearly 2 hours, and the return needs its own reserve.",
+     "One cluster per layover works; two clusters across the river and across the city usually does not.",
+     "Traffic, rain and a heavy afternoon can each take an hour, so choose rail and river over road when the clock is short, and keep a fixed turn-around time.",
+     "If the buffer is thin, staying airside, or sleeping in an airside room, is a legitimate and often better plan than a half-finished city trip."
+    ],
+    "sections": [
+     {
+      "h": "Can you leave the airport on a Bangkok layover?",
+      "p": [
+       "Yes, if your passport allows you to enter Thailand and your onward ticket gives you enough hours. A layover has two very different modes. If you stay in the international transit zone, you never meet Thai immigration and no entry rules apply. If you walk out through passport control, you are entering the country for a few hours, with the same entry conditions as any other visitor.",
+       "The Tourism Authority of Thailand's news page on the Digital Arrival Card describes the dividing line in the same way for the arrival card: passengers changing planes without going through immigration control are exempt, and passengers who do pass through it are not. That wording is the closest official statement to a transit rule that the pages read for this guide gave. No page read here described a separate short-stay permit for layover visitors, so the practical reading is that a layover trip into the city is an ordinary entry.",
+       "Two further conditions decide whether the trip makes sense: whether your bags are checked through to the final city, and whether the next airline accepts the plan, which is a question for the airline's own transit policy, not an airport page."
+      ],
+      "subsections": [
+       {
+        "h": "Which Thai entry rules are in flux and what did each source say?",
+        "p": [
+         "Thai entry rules for visa-exempt visitors were revised during 2026, and the pages read for this guide describe the change with different numbers. The Cabinet approved a package on 19 May 2026, and the government's own page dated 21 May 2026 describes it. Press and legal summaries then reported an effective date in September 2026. By 26 December 2026 the change should be in force, but the official Ministry of Foreign Affairs visa-exemption page and the e-Visa portal both redirected to maintenance notices when opened for this guide, so the official country lists could not be read directly.",
+         "The practical point for a layover is narrow. A stay of a few hours is far shorter than any exemption period, so the length of stay is not the issue. What matters is whether your nationality may enter without a visa at all, or needs a visa or visa on arrival, because the 2026 package shrank some lists. The table shows what each source said, and the traveller should plan for the stricter reading until the official list has been checked."
+        ],
+        "table": {
+         "head": [
+          "Source (date read 26 Dec 2026)",
+          "What it says about the exemption schemes",
+          "How far to trust it for planning"
+         ],
+         "rows": [
+          [
+           "thailand.go.th, page dated 21 May 2026",
+           "60-day scheme revoked for all 93 countries and territories; 30-day list cut from 57 to 54; a new 15-day scheme for 3; visa on arrival cut from 31 to 4; changes start 15 days after Royal Gazette publication",
+           "Official government site, but pre-dates the effective date and gives no list"
+          ],
+          [
+           "Nation Thailand, 21 May 2026",
+           "Same counts as the government page; adds other categories (90-day and 14-day bilateral schemes); no mention of the arrival card",
+           "Press report of the Cabinet decision"
+          ],
+          [
+           "Tilleke article, 4 June 2026",
+           "Maximum visa-exempt stay would fall from 60 to 30 days; 15-day scheme named for Seychelles, Maldives and Mauritius; visa on arrival would remain for four countries",
+           "Law-firm summary, written before the rules took effect"
+          ],
+          [
+           "Bernama via New Straits Times, 4 September 2026",
+           "Effective 15 September 2026; 30-day exemption for 60 countries and territories, 15 days for two, visa on arrival for three; entry before midnight on 14 September keeps the old stay",
+           "Press report; its counts differ from the Cabinet page"
+          ],
+          [
+           "Wikivoyage, Thailand page",
+           "Still lists 60-day stays for a long list of countries and says to check thaievisa.go.th",
+           "Out of date on this point; useful only for the portal name"
+          ],
+          [
+           "Ministry of Foreign Affairs and e-Visa portal",
+           "Both redirected to maintenance pages when opened",
+           "Cannot be used until reachable; check them yourself"
+          ]
+         ]
+        }
+       },
+       {
+        "h": "How should a layover passenger use the visa-exemption lists?",
+        "p": [
+         "Use the lists only to decide yes or no for your passport, not to read off a stay length. Open the Ministry of Foreign Affairs visa page or the Thai e-Visa portal and look up your nationality under the scheme that applies after the September 2026 change. If you are on a list that requires a visa or visa on arrival, a layover trip into the city is probably not worth the paperwork, and the transit zone is the safer plan.",
+         "Wikivoyage's Thailand page adds that proof of onward travel is sometimes checked strictly, which a layover passenger satisfies automatically, and that border officials have discretion. It also says e-gates opened to travellers from listed countries from 21 September 2026, with the arrival card still required."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Do you need the Thailand Digital Arrival Card for a layover?",
+      "p": [
+       "Only if you pass through immigration. The TAT news item says the card replaced the paper arrival form from 1 May 2025, applies to foreign passport holders arriving by air, land or sea, and exempts two groups: people passing through or changing planes in Thailand without going through immigration control, and people entering with a border pass. A traveller who never leaves the transit zone therefore does not need it, while one who walks out to the city does.",
+       "The window for submitting is the three days before arrival, with the arrival day included. TAT says submissions can be made up to three days before the arrival date and can be updated before travel. Fill the card in before landing, and keep the confirmation where it can be shown without mobile data."
+      ],
+      "subsections": [
+       {
+        "h": "Why do the arrival-card sources not agree about transit passengers?",
+        "p": [
+         "The official wording and a travel wiki point in different directions. TAT says exemption applies to transit without passing through immigration control. Wikivoyage's Thailand page says that foreigners entering or transiting Thailand need to fill in the card within 72 hours of arrival, and that it can be completed on arrival but queues may be long. The two statements are consistent only if the wiki's word transiting is read loosely as passing through immigration during a transit.",
+         "For planning, treat TAT as the better source and keep the card ready before landing. TAT also says that people without internet access who could not submit in advance can get help at designated points at immigration checkpoints, but it describes that as meant only for exceptional cases. A layover with a fixed return time is the wrong place to depend on an exception."
+        ],
+        "table": {
+         "head": [
+          "Source",
+          "Who needs the card",
+          "Timing and fallback"
+         ],
+         "rows": [
+          [
+           "TAT news, April 2025 launch notice",
+           "Foreign passport holders entering Thailand; exempt: passing through or changing planes without immigration control, and border-pass holders",
+           "Up to three days before arrival; help points at checkpoints for exceptional cases; individual or group submission"
+          ],
+          [
+           "Wikivoyage, Thailand page",
+           "States that foreigners entering or transiting need it",
+           "Within 72 hours of arrival; may be completed on arrival but queues can be long"
+          ],
+          [
+           "Official portal tdac.immigration.go.th",
+           "Returned an empty page to the fetch tool on 26 December 2026",
+           "Not verifiable here; open it yourself in a browser"
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "h": "What is the difference between airside and landside at Suvarnabhumi?",
+      "p": [
+       "Airside is the part of the terminal after passport control and security on the departure side, and the transit corridors for connecting passengers. Landside is everything before that: arrivals hall, public departure hall, train station, taxi ranks. A layover that stays in transit remains airside. A layover that goes to the city must cross to landside through Thai immigration and comes back through the departure hall.",
+       "Wikivoyage's Suvarnabhumi page describes the single main terminal by floor. Departures are on the fourth floor, shops and services on the third, arrivals on the second, and the Airport Rail Link station and a convenience store are in the basement. The first floor holds the rest area, bus ticket counters, and the covered taxi rank. The airport's own transport page agrees on the floors that matter for leaving: it puts the Airport Rail Link at level B1, the taxi queue on level 1 between gates 4 and 7, a ride-hailing pick-up on level 1 at gate 4, and the airport shuttle to Don Mueang on level 2 at gate 3.",
+       "Walking distances are long. Wikivoyage mentions travelators in the corridors, and the airport's page on the Midfield Satellite 1 building says the driverless people mover between that building and the main terminal takes about three minutes including the wait. Satellite 1 has 28 contact gates, and its people-mover station is on the basement level of the main terminal. If your return flight leaves from the satellite, add the people-mover trip and the walk on top of the security queue. No source read for this guide gave a walking time to the satellite gates, so check the gate on your boarding pass before deciding how long to stay out."
+      ]
+     },
+     {
+      "h": "How does a connection work at Suvarnabhumi on one ticket versus two tickets?",
+      "p": [
+       "The ticket structure decides everything. Wikivoyage's Suvarnabhumi page distinguishes three cases. With one ticket and an international onward flight, you stay in the transit area and do not pass immigration. With one ticket and a domestic onward flight, you use a transit immigration step and then security, with liquid rules applying. With separate tickets, you must clear immigration, collect your bags, go through customs and go up to the fourth floor to check in again, and the page advises planning at least 4 hours; it calls 2 hours risky because immigration can take up to 2 hours and domestic check-in closes 30 minutes before departure.",
+       "The same structure matters for a layover trip even on one ticket. If the airline checked your bags to the final city, they stay in the system and you carry only hand luggage into the city. If the bags carry a tag for Bangkok, or you hold two unrelated bookings, you collect and re-check them, and the time for that comes out of the sightseeing window. Ask the airline, before the first flight, whether the bags are tagged to the final destination."
+      ],
+      "table": {
+       "head": [
+        "Ticket situation at Suvarnabhumi",
+        "What happens (per Wikivoyage)",
+        "Consequence for a city trip"
+       ],
+       "rows": [
+        [
+         "One ticket, international onward flight",
+         "Stay in the transit area, no Thai immigration",
+         "A city trip means leaving the transit flow and re-entering through departures; confirm with the airline that your bags and onward boarding pass are fine"
+        ],
+        [
+         "One ticket, domestic onward flight",
+         "Quick transit immigration, then security",
+         "Same as above, plus domestic check-in cut-off rules"
+        ],
+        [
+         "Separate tickets",
+         "Clear immigration, collect bags, customs, check in again on the fourth floor",
+         "Minimum of about 4 hours just to change flights; a city trip needs a much longer layover and a margin for the bag step"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How does a connection or a city trip work at Don Mueang?",
+      "p": [
+       "Don Mueang splits by terminal. The AOT airport page lists an international terminal and a domestic terminal, and AirAsia's layover guide says the first handles international flights while the second handles domestic departures. International arrivals start at immigration in Terminal 1. Passengers coming from a domestic flight and continuing abroad arrive in Terminal 2 and walk to Terminal 1, which AirAsia describes as 5 to 10 minutes along an indoor walkway on the departures level, with outdoor shuttle buses also running. Wikipedia describes a glass-enclosed elevated walkway linking the terminals with an adjacent airport hotel.",
+       "AirAsia's guide separates six combinations. On one ticket, a domestic connection is a walk between gates, an international-to-domestic connection uses a transfer desk, and an international-to-international through-ticket follows transit signs with no immigration or bag claim. On separate tickets, every combination means immigration, bag collection, a new check-in and security again. These are one airline's rules for its own network, so another carrier at the same airport may treat the same itinerary differently.",
+       "The minimums in the table below are rules of thumb from one airline's blog, not official AOT figures, and the page contradicts itself slightly: one table gives 5 to 6 hours as the minimum for leaving the airport and a conditions list says at least 6. The same page lists traffic between Don Mueang and the city as 60 to 150 minutes or more each way."
+      ],
+      "table": {
+       "head": [
+        "Connection type at Don Mueang (AirAsia guide)",
+        "Safe minimum the page gives",
+        "Extra buffer the page suggests"
+       ],
+       "rows": [
+        [
+         "Domestic to domestic, same ticket",
+         "60 to 90 minutes",
+         "30 to 60 minutes"
+        ],
+        [
+         "Domestic to domestic, separate tickets",
+         "2 to 3 hours",
+         "60 to 90 minutes"
+        ],
+        [
+         "International to domestic, same ticket (Fly-Thru)",
+         "75 to 90 minutes",
+         "60 to 90 minutes"
+        ],
+        [
+         "International to domestic, separate tickets",
+         "4 to 5 hours",
+         "60 to 120 minutes"
+        ],
+        [
+         "International to international, through ticket",
+         "75 to 90 minutes",
+         "45 to 60 minutes"
+        ],
+        [
+         "International to international, separate tickets",
+         "4 to 5 hours",
+         "60 to 120 minutes"
+        ],
+        [
+         "Leaving the airport for a Bangkok visit",
+         "5 to 6 hours",
+         "2 to 3 hours"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What do official Don Mueang pages say about the departure procedure?",
+        "p": [
+         "The AOT departure-procedure page lists the steps in order: check-in at a staffed counter, self-service kiosk or through the Sawasdee by AOT app; passport control for international passengers, where you receive an exit stamp; security screening with identity check and liquids rules; and boarding. It says to be at the boarding gate at least 45 minutes before scheduled departure. It also notes the carry-on size limit and that certain groups, such as families with infants and passengers with disabilities, can use special security lanes.",
+         "The page gives no transit-specific procedure, check-in cut-off or waiting-time figure, so those come from the airline. The AOT Don Mueang homepage adds a general suggestion to arrive at least two hours before departure, which is advice for ordinary departures, not a rule for returning layover passengers."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Can you change airports between Suvarnabhumi and Don Mueang during a layover?",
+      "p": [
+       "It is possible, but it is a layover in itself, and the sources only agree on the basic facts. Both AOT airport pages describe an airport shuttle bus between the two airports for connecting passengers. The Suvarnabhumi page gives the pick-up as level 2, gate 3, with service every 30 minutes, and says it requires a flight ticket or proof of onward travel plus a passport or national ID. The Don Mueang page gives the pick-up on level 1 of the international terminal at gate 6. Both describe service as spanning most of the day and night, so a connection that falls in the small hours needs another plan.",
+       "The journey time is where the sources split. Wikivoyage says the shuttle takes about an hour with no stops on the expressway but that a transfer should be planned at 2 to 3 hours because the highway is often congested. Wikipedia's Don Mueang article says about 1 to 1.5 hours by rail or bus. A separate-ticket change between airports also brings the full re-entry sequence: immigration, bag collection, check-in at the second airport, and security.",
+       "Summing the published pieces (entry and bags, a road leg of up to 3 hours in poor traffic, and the second airport's departure buffer) suggests a layover of at least 6 to 8 hours for a separate-ticket change. That is a sum, not a published minimum."
+      ],
+      "table": {
+       "head": [
+        "Question",
+        "AOT pages",
+        "Wikivoyage",
+        "Wikipedia (Don Mueang)"
+       ],
+       "rows": [
+        [
+         "Who may use the shuttle",
+         "Passengers connecting between the two airports; ticket or proof of onward travel and passport or ID shown at Suvarnabhumi",
+         "Boarding pass is supposed to be shown, though enforcement is described as inconsistent",
+         "Mentions direct buses by an airport shuttle, noted as uncited"
+        ],
+        [
+         "How often",
+         "Every 30 minutes (Suvarnabhumi transport page)",
+         "Hourly early in the day, every 20 to 40 minutes later, then hourly late",
+         "Not stated"
+        ],
+        [
+         "Pick-up point",
+         "Suvarnabhumi level 2, gate 3; Don Mueang international terminal level 1, gate 6",
+         "Gate 3 at Suvarnabhumi",
+         "Not stated"
+        ],
+        [
+         "Journey time",
+         "Not stated",
+         "About 1 hour on the expressway; allow 2 to 3 hours for congestion",
+         "About 1 to 1.5 hours by rail or bus"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Where can you leave bags during a Bangkok layover, and what do official pages confirm?",
+      "p": [
+       "At Suvarnabhumi, an AOT promotion page names a left-baggage operator, Bellugg, with service counters on levels 2 and 4 of the terminal. The page asks customers to make a reservation at least one hour in advance and groups bags into three size categories (small, medium, large). It says storage is counted per item per 24-hour period and tells customers whose storage runs longer to contact the counters. It does not state opening hours, a list of items not accepted or any rule about taking out only part of the bags. Wikivoyage's page agrees on levels 2 and 4 and adds that valuables are not accepted.",
+       "At Don Mueang, the AOT page that came up in the search for left baggage turned out to be a page about luggage weighing scales on the third floor of both terminals, not a storage service. The only mention of a storage counter at Don Mueang read for this guide was in AirAsia's layover guide, which says AOT left-luggage counters exist; no AOT page confirming the location was found. For Don Mueang the claim is therefore unverified from official pages, and the reader should check the AOT Don Mueang page or the call centre before depending on it.",
+       "A through-checked bag changes this question: it stays with the airline and needs no storage. For bags that were not checked through, the sequence is: arrive, clear immigration, collect, drop off, and only then leave; that time comes out of the sightseeing window."
+      ],
+      "table": {
+       "head": [
+        "Airport",
+        "What official AOT pages show",
+        "What is not confirmed"
+       ],
+       "rows": [
+        [
+         "Suvarnabhumi (BKK)",
+         "Bellugg counters on levels 2 and 4; reservation at least one hour ahead; three size categories",
+         "Opening hours, items not accepted, whether a bag may be accessed during storage"
+        ],
+        [
+         "Don Mueang (DMK)",
+         "A luggage-weighing service on level 3 of both terminals; no storage page found",
+         "Whether and where a storage counter exists; AirAsia's guide mentions one, third-party"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How much of a layover do immigration, bags and check-in use up?",
+      "p": [
+       "The airport side of a city trip has four parts, and each has a range rather than a number. Arrival immigration is the largest and least predictable: Wikivoyage says it can take 30 minutes or, on bad days, nearly 2 hours, and LayoverIndex says over 2 hours at peak times such as December and January mornings when several wide-body flights land together. No source gave a time for collecting and storing bags, which is itself a finding. The third part is the return: Thai exit passport control and security. The fourth is the airline's own cut-off for check-in or gate closing.",
+       "For a reserve at the end, the sources give several different instructions. LayoverIndex says to be back at departures 3 hours before an international flight. AirAsia's guide advises arriving 2.5 to 3 hours before an international flight and 90 minutes for a domestic one. AOT's Suvarnabhumi pages advise at least 2 hours before departure in general, and its Don Mueang departure page says to be at the gate at least 45 minutes before. A traveller with an onward boarding pass in hand and no bags to check can reasonably set the reserve nearer the shorter end, but the longer end is the safe choice when the bags still need to be dropped.",
+       "The rule of thumb used below: take the layover length, subtract an arrival queue of about 1 hour, a return reserve of 2 hours (no bag drop) or 3 hours (bag drop), and the travel time both ways. The table applies it at 6, 8 and 10 hours; it is a labelled estimate, not a guarantee."
+      ],
+      "table": {
+       "head": [
+        "Layover length",
+        "Entry queue (assumed 1 h; range 0.5 to 2 h)",
+        "Return reserve (2 to 3 h)",
+        "Travel both ways (assumed 2 to 3 h)",
+        "Left for the city (estimate)"
+       ],
+       "rows": [
+        [
+         "6 hours",
+         "1 h",
+         "2 to 3 h",
+         "2 to 3 h",
+         "Roughly zero to 1 hour; a bad queue makes it negative"
+        ],
+        [
+         "8 hours",
+         "1 h",
+         "2 to 3 h",
+         "2 to 3 h",
+         "Roughly 1 to 3 hours"
+        ],
+        [
+         "10 hours",
+         "1 h",
+         "2 to 3 h",
+         "2 to 3 h",
+         "Roughly 3 to 5 hours"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do the layover guides compare on the minimum time to leave?",
+        "p": [
+         "Four guides were read for the minimum. They do not agree; the table gives each source's wording and the reasoning it showed. Choose the stricter reading when the passport, the ticket type or the day of the week raises uncertainty."
+        ],
+        "table": {
+         "head": [
+          "Source",
+          "Minimum or comfortable layover to leave",
+          "Reasoning given"
+         ],
+         "rows": [
+          [
+           "AirAsia, Don Mueang layover guide",
+           "5 to 6 hours as a safe minimum (the same page also says at least 6)",
+           "Entry permission, luggage storage, traffic time and a buffer of 2 to 3 hours"
+          ],
+          [
+           "LayoverIndex, Bangkok page",
+           "8 hours is tight; 10 hours or more is comfortable; 5 hours or less: stay airside",
+           "Immigration up to 90 minutes each way; return 3 hours before an international flight; about 2.5 hours in the city on a good day"
+          ],
+          [
+           "Sleeping in Airports, sightseeing page",
+           "Over 6 hours: a city trip is possible; under 5 hours: stay at the airport",
+           "Suggests Grand Palace and Wat Pho at about an hour each, plus Khao San Road at about two; gave no immigration time"
+          ],
+          [
+           "Wikivoyage, Suvarnabhumi page",
+           "At least 4 hours to change between separate tickets; 2 hours risky",
+           "Immigration up to 2 hours; domestic check-in closes 30 minutes before departure"
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "h": "How long does it take to get from each airport to the Old City?",
+      "p": [
+       "From Suvarnabhumi, the rail link is the only option whose time does not depend on the road. Wikipedia describes the Airport Rail Link as an elevated line of eight stations and about 28.6 km, running from the airport to Phaya Thai, with about 27 minutes for the full trip; Wikivoyage gives 26 to 27 minutes to Phaya Thai and about 22 minutes to Makkasan. Phaya Thai connects to the BTS Sukhumvit line and Makkasan to the MRT Blue Line through Phetchaburi. Only the stopping service runs, the express having been suspended since September 2014, and there is no city check-in. Wikipedia notes that the operator is scheduled to change in February 2027, so check the line's current notices.",
+       "A taxi is the door-to-door alternative: the AOT page puts the queue on level 1 between gates 4 and 7 and says taxis run 24 hours, with a ride-hailing pick-up at gate 4. Wikivoyage gives 45 to 60 minutes and warns about touts in the arrivals hall; LayoverIndex gives 40 to 90 minutes and calls it unpredictable for a timed return. For a layover with a fixed return time, a road leg that can double in length is the main risk, so rail is the first choice and the road the fallback. As a sum of the published pieces, the rail link (about 27 minutes), a BTS or MRT interchange and a river boat of about 30 minutes put the Old City roughly 1 to 1.5 hours from the terminal, with walking between modes on top.",
+       "From Don Mueang the picture is different. Wikipedia says the SRT Dark Red Line and intercity trains serve Don Mueang railway station, with the line reaching central Bangkok at Krung Thep Aphiwat Central Terminal, and the SRT operator's own page lists Don Mueang among the stations of that line. Wikivoyage's page still says the commuter train ends at Bang Sue, which looks out of date, so check the current line before relying on it. The AOT pages list four airport bus routes, A1 to A4, from international terminal gate 6 and the domestic terminal, going to the Mo Chit and Chatuchak area, to Victory Monument, to Pratunam and Ratchaprasong, and to Democracy Monument, Khao San Road and Sanam Luang. AirAsia's guide lists city traffic from Don Mueang at 60 to 150 minutes or more each way."
+      ],
+      "table": {
+       "head": [
+        "Airport and mode",
+        "What official pages say",
+        "What other sources add",
+        "What it means for timing"
+       ],
+       "rows": [
+        [
+         "BKK, Airport Rail Link",
+         "Station at level B1; the AOT transport page lists it among the options",
+         "About 27 minutes to Phaya Thai; about 22 to Makkasan; interchanges with BTS Sukhumvit and MRT Blue; stopping service only",
+         "Predictable; add interchange walks and a train wait of a few minutes"
+        ],
+        [
+         "BKK, taxi or ride-hailing",
+         "Level 1 queue between gates 4 and 7; ride-hailing at gate 4 outer curb; 24-hour service",
+         "45 to 60 minutes (Wikivoyage); 40 to 90 minutes (LayoverIndex)",
+         "Road time varies; fine for the outward leg in light traffic, risky for a timed return"
+        ],
+        [
+         "BKK, express bus S1",
+         "AOT lists it from the first-floor terminal gates toward Khao San Road or Sanam Luang; sources differ on gate and destination",
+         "Wikivoyage: allow at least an hour",
+         "Slow but direct to the Old City edge; schedule-dependent, so check"
+        ],
+        [
+         "DMK, airport bus A1 to A4",
+         "Pick-up at international terminal gate 6 and the domestic terminal; routes to the Chatuchak area, Victory Monument, Pratunam, and the Democracy Monument, Khao San and Sanam Luang area",
+         "Wikivoyage: A1 to the BTS station about 20 minutes in good traffic",
+         "Road time again; the A4 route is the one that goes toward the Old City"
+        ],
+        [
+         "DMK, SRT Red Line",
+         "The operator lists a Don Mueang station on the line toward Krung Thep Aphiwat",
+         "Wikipedia confirms the link; Wikivoyage describes an older arrangement",
+         "Rail time unaffected by traffic; confirm the walk from the terminal and the onward link"
+        ],
+        [
+         "DMK, taxi",
+         "Routes via the elevated tollway or Phaholyothin Road named",
+         "AirAsia: city traffic 60 to 150 minutes or more each way",
+         "Longer and more variable than from BKK"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why do the sources disagree about the S1 bus?",
+        "p": [
+         "The S1 bus is an example of how much airport transport information goes stale. Wikivoyage describes it as the express bus to Khao San Road. The AOT page on the public transport centre lists it as leaving from the passenger terminal at first-floor exit 8 and going to Sanam Luang, while the AOT transport guide places it at first-floor gate 7 and names Khao San Road as its destination. The gate, the destination and the operating pattern can all change, and the page that matters on the day is the one on the AOT site or at the information counter. If the bus is the plan, treat it as a link to the Old City rather than to a particular temple, and walk or take a boat from there."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What fits in a 6-hour Bangkok layover?",
+      "p": [
+       "For most travellers the honest answer is that very little fits, and staying at the airport is the sound plan. After an hour for entry and 2 to 3 hours for the return, the road or rail legs consume the rest. The estimate table gives zero to one hour for the city, and a slow immigration hall turns that negative. Sleeping in Airports says a city trip becomes possible above 6 hours and that below 5 hours it is better to stay; LayoverIndex says 5 hours is for the airport. Wikivoyage's separate-ticket rule of at least 4 hours does not even leave room for the city trip.",
+       "If the six hours are airside and you do not leave, the airport has several uses. Wikivoyage lists transit rooms for day use in blocks of several hours, one of them on the fourth floor after security with no Thai immigration needed, another in the basement as sleeping cubicles, and a day-use option in the hotel connected to the terminal; it also mentions lounges for departing international passengers that can be booked in advance and benches in the basement that are popular for resting. The AOT Satellite 1 page lists quiet facilities such as meditation rooms, baby care and charging benches. These are the options to use when the layover ends up shorter than planned because of a late arrival.",
+       "A six-hour city trip is sensible in only one situation: one ticket, bags checked through, light immigration, and a single stop near a rail or ferry point with a firm turn-back time. At Don Mueang, AirAsia's guide suggests the IT Square area by taxi for about 4 to 6 hours and the Chatuchak area at 6 hours or more; Wikivoyage describes Chatuchak as a weekend market, so a weekday visit differs. Neither involves a temple circuit."
+      ],
+      "list": [
+       "Fits: one short outing near a rail or ferry point, a meal, a short walk, then straight back.",
+       "Does not fit: the Grand Palace together with Wat Pho and Wat Arun; any plan with a changeover on a boat and a rail interchange in each direction; any plan that depends on a slow immigration hall being quick."
+      ]
+     },
+     {
+      "h": "What fits in an 8-hour Bangkok layover?",
+      "p": [
+       "Eight hours is the length at which one cluster of sights becomes possible, and the sources describe it in the same terms: LayoverIndex calls it tight and workable only if immigration cooperates, with about 2.5 hours in the city on a good day. The arithmetic in the estimate table gives 1 to 3 hours. The realistic plan is therefore one cluster, chosen so that no leg depends on a long walk or a missed connection.",
+       "The three clusters that fit most easily are all in the Old City or just beside it. The first is the Wat Pho temple on its own, or Wat Pho with the short river crossing to Wat Arun. Sleeping in Airports puts Wat Pho at about an hour and says it is a ten-minute walk from the Grand Palace; Wikivoyage says the temple pairs with the palace and that the heat and glare tire visitors. The second is a short visit to the Grand Palace grounds, where Sleeping in Airports allows an hour for a brief tour while Wikivoyage says the visit takes at least a full morning, so an 8-hour plan should limit the palace to the main courtyard and the temple of the Emerald Buddha and accept that the throne halls are out of reach. The third is a walk through Chinatown, ending with an early meal before the return.",
+       "The return should be fixed before the outing begins: a clock time at which you are back on the platform, and a way back that does not depend on a road. If the outing ends on the river, the return is boat plus BTS plus the Airport Rail Link; if it ends in Chinatown, the MRT Blue Line to Phetchaburi connects to the rail link at Makkasan. That combination comes from the Wikivoyage and Wikipedia descriptions, so check it against a current network map."
+      ],
+      "table": {
+       "head": [
+        "8-hour option",
+        "What it covers",
+        "Approximate time on the ground (estimate)",
+        "Main risk"
+       ],
+       "rows": [
+        [
+         "Wat Pho and Wat Arun crossing",
+         "Reclining Buddha temple, the river crossing and a view of the tall prang",
+         "About 2 hours including the crossing",
+         "Pier closures and crowding; dress code"
+        ],
+        [
+         "Grand Palace courtyard focus",
+         "The main grounds and the temple of the Emerald Buddha only",
+         "About 2 hours; the full visit is longer",
+         "Queue, security checks and the sense of rushing in a ceremonial place"
+        ],
+        [
+         "Chinatown walk and early meal",
+         "Yaowarat Road, side lanes, Wat Traimit if time allows",
+         "About 2 hours",
+         "Shops thin out late in the day; evening food scene starts after the return deadline"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What fits in a 10-hour Bangkok layover?",
+      "p": [
+       "Ten hours is where the sources stop hedging. LayoverIndex calls 10 hours or more comfortable for a city trip, and the estimate table gives roughly 3 to 5 hours in the city after the entry queue, the return reserve and the road or rail legs. That is enough for a temple morning and a meal, but not for the whole Rattanakosin area plus Chinatown.",
+       "A sequence that works well is geographic. Start with the river, because the boats and piers are the part with the most slack. A Chao Phraya express boat from Sathorn pier, reached from the Saphan Taksin BTS station, takes about 30 minutes to Tha Chang according to Wikivoyage, which is the pier for the Grand Palace. Wat Pho is a short walk away, and the crossing to Wat Arun is by ferry from the Tha Tien area. A riverside meal near the piers closes the morning, and the return is the reverse: boat to Sathorn, BTS to the rail link, and the airport.",
+       "Alternatively, spend the 10 hours on a two-part Old City and Chinatown plan: temples in the first half, then a boat or the MRT to the Yaowarat area for the meal and the lanes. Wikivoyage says that Rachawongse pier serves central Yaowarat, that the MRT Wat Mangkon station is on Charoen Krung Road, and that most shops close in the late afternoon while the main road keeps its evening scene. A 10-hour layover that begins in the morning has the daylight for temples and the early evening for food; one that begins in the late afternoon has little of the first and the evening of the second. The arrival time in the day matters as much as the length."
+      ],
+      "list": [
+       "Morning arrival, evening departure: temples first, river second, Chinatown meal last, return with a 3-hour reserve.",
+       "Evening arrival, morning departure: the temples are closed during the night, so the plan becomes a night layover (see the night section) rather than a sightseeing day.",
+       "Midday arrival: pick one cluster, not two, and use the hotter hours for the indoor or river part."
+      ]
+     },
+     {
+      "h": "What do the Grand Palace, Wat Pho and Wat Arun involve on a short visit?",
+      "p": [
+       "The three stops are close together on the river but differ in size. The Grand Palace is described by Wikipedia as a walled area of about 218,400 square metres on Rattanakosin Island, with the temple of the Emerald Buddha, outer, middle and inner courts, and about eight million visitors a year. Most of the middle court is closed to the public apart from the Amarin Winitchai throne hall, and the palace remains a working venue for royal ceremonies. The official palace website lists the grounds, the temple of the Emerald Buddha, the Phra Mondop and the Phra Siratana Chedi, and several museums, and says that ticket sales end shortly before closing. Visitors should be respectful: it is both a heritage site and a royal place.",
+       "Wat Pho lies just south of the Grand Palace. Wikipedia gives the Reclining Buddha as about 46 metres long and 15 metres high, with mother-of-pearl panels on the soles of its feet, and says the complex holds more than 1,000 Buddha images, four large chedis and a school of traditional Thai medicine and massage. Wikivoyage recommends using the main entrance on Chetuphon Road rather than the north entrance on Thai Wang Road where tour buses unload. Wat Arun stands on the Thonburi side of the river. Wikipedia says the main prang was restored between 2013 and 2017 and gives figures between about 66.8 and 86 metres for the prang's height, noting that sources differ, and Wikivoyage describes the cross-river ferry as frequent.",
+       "On time, the sources differ more than on any other point. Wikivoyage says the Grand Palace needs at least a full morning and Wat Pho can be paired with it for a full day; Sleeping in Airports gives about an hour for a brief tour of each and a ten-minute walk between them. The honest planning figure is the longer one for a satisfied visit and the shorter one for a rushed look. For a layover, choose one of the three as the main stop and treat the others as a view from the river."
+      ],
+      "table": {
+       "head": [
+        "Stop",
+        "What each source says",
+        "Planning reading for a layover"
+       ],
+       "rows": [
+        [
+         "Grand Palace",
+         "Wikivoyage: at least a full morning, early start, weekdays better because some halls close for ceremonies on weekends. Sleeping in Airports: about an hour for a brief tour. Wikipedia: large walled area, most of the middle court closed",
+         "Allow 2 hours for the main courtyard and the Emerald Buddha temple; the full complex does not fit an 8-hour layover"
+        ],
+        [
+         "Wat Pho",
+         "Wikipedia: Reclining Buddha about 46 m long; Wikivoyage: use the Chetuphon Road entrance, pair with the palace, heat and glare tire visitors. Sleeping in Airports: about an hour",
+         "About 1 to 1.5 hours; a better single stop than the palace when time is short"
+        ],
+        [
+         "Wat Arun",
+         "Wikipedia: Thonburi bank, prang about 66.8 to 86 m depending on source, restored 2013 to 2017; Wikivoyage: ferry from the Tha Tien area",
+         "About an hour including the crossing; seen well from the river if the clock is tight"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which pier do you use for Wat Pho and Wat Arun?",
+        "p": [
+         "The three sources that mention the piers do not agree on the name, and a closure can change it. Wikivoyage's Rattanakosin page names Tha Chang for the Grand Palace and Tha Tien for Wat Pho and the Wat Arun ferries. Wikivoyage's main Bangkok page says Tha Tien was closed for upgrades and advises getting off the boat at the Wat Arun pier and taking a ferry across. Wikipedia's Wat Arun page says ferries cross from the Maharaj pier on the opposite bank. The three statements can all be true at different times or from different directions, and the boat pier named on the day is the one to use."
+        ]
+       },
+       {
+        "h": "What dress is required, and which sources describe it?",
+        "p": [
+         "Wikivoyage says the Grand Palace expects women to cover upper arms and legs to the thigh and men to wear long trousers and at least a t-shirt, and that shorts, flip-flops and sleeveless tops risk refusal at temples generally; Sleeping in Airports lists bare shoulders, skirts, sandals and shorts as not allowed at the palace. Wikipedia says only that a strict dress code is posted. The official palace page read for this guide did not describe a dress code. The conservative reading is covered shoulders and knees, closed shoes, and a light layer to carry. That is the single largest packing issue on a layover, because hot-weather clothing from the origin city often fails the test.",
+         "Wikivoyage also reports a common scam in which a person near the palace says it is closed and offers an alternative tour. The pages say opening hours and closures do change for ceremonies, so check the official palace website beforehand and confirm at the ticket window, not with a stranger."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do the river, Chinatown, a market stop and a riverside meal fit into a layover?",
+      "p": [
+       "Old City by boat is the part of a layover where the river does the work of the road. Wikivoyage lists the orange-flag boat as the usual tourist line along the main stretch and warns that the yellow-flag express skips the Khao San, Grand Palace and Wat Pho stops. The sources list the lines differently, as the table shows. Weekday and weekend patterns differ, and Wikipedia says weekday service runs later than weekend service, so a weekend layover has less late boat time. Schedules are the kind that change by day, direction and season, and the operator's current page is the place to check before relying on a late return by boat.",
+       "Chinatown works as a walk, not a list. Wikipedia describes Yaowarat Road as about 1.5 km long, one-way, built between 1892 and 1900, and known for gold shops and a food street at night. Wikivoyage adds Sampheng Lane, a narrow pedestrian shopping lane, Trok Issaranuphap, Wat Mangkon Kamalawat, Wat Traimit with its golden Buddha and a covered market that works in rain. It places the MRT Wat Mangkon station on Charoen Krung Road and says boats call at Rachawongse pier. The evening food scene is Chinatown's main draw, and the layover rule is that it favours a plan whose onward flight leaves late in the evening.",
+       "Markets need an honest caveat. Wikivoyage names the Chatuchak market as a weekend market, reached from the MRT Kamphaeng Phet station, and says weekdays are better for Chinatown because many shops close at the weekend; the two advice lines point at different days. For a riverside meal the pages read for this guide give no venue list, so the practical rule is to eat near the pier you will leave from, early, before the return deadline, rather than to cross town for a table."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "Boat lines described",
+        "Piers and notes"
+       ],
+       "rows": [
+        [
+         "Wikivoyage, Bangkok page",
+         "Orange flag for the main stretch; no-flag weekday rush hours; yellow skips the Grand Palace and Wat Pho; blue tourist boat less frequent and ends earlier in the day",
+         "Sathorn pier reached by BTS Saphan Taksin; Tha Chang about 30 minutes; Tha Tien noted as closed for upgrades"
+        ],
+        [
+         "Wikipedia, Chao Phraya Express Boat",
+         "Orange, yellow, green-yellow, red (air-conditioned catamarans), blue tourist; the no-flag service listed as out of service",
+         "Named piers: Tha Chang (N9), Tha Tien (N8), Rachawongse (N5), Phra Arthit (N13); weekdays run later than weekends"
+        ],
+        [
+         "Chao Phraya Express Boat company site",
+         "Weekday lines orange, yellow, green-yellow and red listed; tourist line not mentioned on the page read",
+         "Terminal piers named; mid-route piers not listed on that page"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How does Bangkok traffic change a layover plan?",
+      "p": [
+       "Traffic decides whether a layover plan is a plan or a hope. Wikivoyage says Bangkok traffic is notorious, that taxis often crawl, and that express boats on the river and the canals can be faster than the road; AirAsia's guide puts the road trip between Don Mueang and the city at 60 to 150 minutes or more each way, and LayoverIndex gives 40 to 90 minutes from Suvarnabhumi by taxi. The blog's separate Bangkok traffic guide covers the pattern by hour and by route; the layover rule here is shorter: use rail and river for the return, and treat the road as a fallback with its own reserve.",
+       "Wikivoyage says to allow extra time for rush hour and to avoid buses when in a hurry. A sensible layover rule is to begin the return before the evening build-up. For a departure the next morning, the return can be at night, but the rail link and boats are then closed or thinning.",
+       "A private car is not always the answer. Rail and river are better when the plan is a single Old City cluster and the return deadline is fixed, because they are not affected by traffic. A private driver is useful when luggage is heavy, when the group is larger than a taxi takes, or when the start or the end falls in the hours that the rail link does not cover; Somwang On Tour is based in Bangkok, works around the clock and agrees the price in chat before the trip, and the flight number can be sent when booking."
+      ],
+      "table": {
+       "head": [
+        "Mode",
+        "What the sources say about reliability",
+        "Use it for"
+       ],
+       "rows": [
+        [
+         "Airport Rail Link and BTS or MRT",
+         "Not affected by road traffic; interchanges add walking and waiting; train frequency is about 10 to 13 minutes",
+         "The return leg when the deadline is fixed"
+        ],
+        [
+         "River boat",
+         "Avoids road congestion on weekdays; weekend and evening service thins out",
+         "The Old City middle leg, outbound or return"
+        ],
+        [
+         "Taxi or car",
+         "45 to 60 minutes (Wikivoyage) to 90 minutes or more (AirAsia, Don Mueang)",
+         "The outward leg in light traffic, or a fallback with its own reserve"
+        ],
+        [
+         "Motorbike taxi",
+         "Wikivoyage: usually fastest in jams but with serious accident risk",
+         "Not advised for a layover with luggage or a deadline"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do rain and heat change a Bangkok layover plan?",
+      "p": [
+       "The climate pages put the main variables in a few lines. Wikipedia says the city has a tropical savanna climate with a hot season, a rainy season starting around mid-May and lasting to October, and a cooler, drier season from about October to February, with September the wettest month. Wikivoyage describes the cool season days at about 32 degrees, the hot season highs near 35 with heat indices up to 48, and heavy afternoon downpours and flooding in the wet season, singling out September and October as the most extreme.",
+       "For a layover, the effect is on the plan, not the decision. In the wet season an afternoon downpour makes the road slower, the boat piers wetter and the walking miserable, so the covered options become important. Wikivoyage says Chinatown's new market is covered and suits rain, and Wikipedia says the express boat has air-conditioned catamarans on the red line. In the hot season the middle of the day is the hardest time for the palace and the temples, so the outdoor part belongs at the start or end of the visit and the indoor part in the middle. Drinking water, a hat and a light covered layer for the temples are the standard answer.",
+       "Flooding is rarer than rain but matters for timing. Wikipedia describes the city as low-lying, with drains that are inadequate in heavy rain, and says major floods occurred in 1995 and 2011. If the layover falls in the wet season, keep a covered fallback in mind and make the rail link the return."
+      ],
+      "table": {
+       "head": [
+        "Season",
+        "Wikipedia",
+        "Wikivoyage",
+        "Layover implication"
+       ],
+       "rows": [
+        [
+         "Cool, drier (about October or November to February)",
+         "Northeast monsoon, cool and drier from about October to February",
+         "Days about 32 degrees, nights about 23",
+         "Best comfort for walking; early start still helps"
+        ],
+        [
+         "Hot (March to May)",
+         "Average highs reach about 36 degrees in April",
+         "Highs near 35, heat indices up to 48 in March and April",
+         "Outdoor stops early or late; indoor stop in the middle"
+        ],
+        [
+         "Rainy (mid-May to October)",
+         "Rainy season from about mid-May to October; September wettest",
+         "Heavy afternoon downpours and flooding; September and October most extreme",
+         "Cover a fallback; allow extra return time; rail over road"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What changes on a night layover in Bangkok?",
+      "p": [
+       "Most of the sights in this guide are daytime places, so a night layover is a different problem. The Airport Rail Link runs daily from early morning until around midnight, per Wikipedia and Wikivoyage, and the airport shuttle between the two airports spans most of the day and night but leaves a gap, so a layover that begins after midnight has to rely on the taxi rank, which the AOT page says operates 24 hours. The blog's late-night arrival guide deals with that situation in detail.",
+       "If the night is long, the airport offers rest options. Wikivoyage lists the airside Miracle Transit Hotel with day rooms in blocks of 6 to 12 hours, sleeping cubicles in the basement, and day-use rooms in the hotel connected to the terminal; Wikipedia says that hotel opened as a Novotel in 2006 and was rebranded Hyatt Regency in February 2025. Wikivoyage also notes that basement benches are used for sleeping and that the air conditioning can be strong. These are the options for an overnight wait that does not involve passport control."
+      ]
+     },
+     {
+      "h": "What should you know about mobility, children and heavy luggage on a layover?",
+      "p": [
+       "The terminals are large, and the pages say so. Wikivoyage mentions long walking distances and travelators in the Suvarnabhumi corridors, and the AOT page on Satellite 1 says the building follows universal-design principles and lists a baby care room. AOT's Don Mueang departure page says that families with infants and children, pregnant women, passengers over 70 and passengers with disabilities can use special security lanes. Wikivoyage's Don Mueang page says the Airport Rail Link has no luggage racks but has lifts and escalators.",
+       "Out in the city the demands rise: a river pier with a step onto the boat, temple grounds where shoes come off, and long walks in the sun. None of the pages read gave a statement on strollers or on wheelchair access to the piers or Wat Arun, so ask the venue or the boat operator before the day. The official palace page read for this guide stated no separate rule for children, so the adult dress code is the safe assumption.",
+       "For a family with a pushchair, an older traveller, or a group with heavy hand luggage, a Chinatown meal near an MRT station or a single temple reached by car may be the more sensible plan than a boat-and-temple circuit. When a car is the plan, Somwang On Tour offers sedans, 7-seat SUV or MPV cars and vans for up to 10 passengers, with a male or female driver on request, and the driver's name, car and plate are sent in advance."
+      ]
+     },
+     {
+      "h": "Do weekdays, weekends and holidays change what fits into a layover?",
+      "p": [
+       "In some cases they matter as much as the length of the layover. Wikivoyage says that some throne halls and the weapons museum at the Grand Palace are open only on weekdays, that the palace can alter its opening for ceremonies, and that weekdays are better for Chinatown because many shops close at weekends. It describes Chatuchak as a weekend market. Wikipedia's boat page shows that weekday service runs later than weekend service. A layover that lands on a Saturday therefore has a different plan from one that lands on a Tuesday.",
+       "Holidays add closures and crowds. Wikivoyage says Chinese New Year closes Yaowarat Road to traffic and packs the temples, and that the Vegetarian Festival in about September or October draws crowds to Wat Mangkon and the Talat Noi area. The blog has a separate guide to Thai holidays and festivals; check the date against it and against the palace website, since closures for ceremonies are announced by the palace."
+      ]
+     },
+     {
+      "h": "Which layover plan suits which length and ticket type?",
+      "p": [
+       "The table combines the earlier pieces by layover length and ticket type; its numbers are the labelled estimates from above. When two rows could apply, choose the shorter plan."
+      ],
+      "table": {
+       "head": [
+        "Layover length",
+        "One ticket, bags checked through",
+        "Separate tickets or bags to re-check",
+        "Plan to pick"
+       ],
+       "rows": [
+        [
+         "Under 4 hours",
+         "Stay airside; use quiet areas, lounge or food",
+         "Not enough time even to change, per Wikivoyage's 4-hour minimum",
+         "Stay at the airport; if separate tickets, ask the airline about options early"
+        ],
+        [
+         "4 to 6 hours",
+         "Stay airside, or a very short nearby outing at Don Mueang only if immigration is light",
+         "Change flights only; no city",
+         "Stay airside; sleep or rest if the layover is overnight"
+        ],
+        [
+         "6 to 8 hours",
+         "One short stop on the river edge, with the return planned by rail",
+         "City trip is too risky",
+         "Single stop, return clock set before leaving"
+        ],
+        [
+         "8 to 10 hours",
+         "One cluster: Wat Pho and Wat Arun, or the palace courtyard, or Chinatown with an early meal",
+         "Possible only with the longer end of this range and a bag-storage plan",
+         "One temple cluster plus a meal, return by rail with a 2 to 3 hour reserve"
+        ],
+        [
+         "10 to 12 hours",
+         "Temple morning, river leg, riverside meal; or the Old City then Chinatown",
+         "Possible with a 3-hour reserve and bag storage",
+         "Temple, boat, meal, then back"
+        ],
+        [
+         "12 hours or more",
+         "Two clusters or a slower pace; nights become hotel decisions",
+         "A city trip with storage and a planned meal",
+         "Pace for comfort, not for coverage"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What mistakes cause missed flights on a Bangkok layover?",
+      "p": [
+       "Each mistake below follows from the sources read for this guide, and each has a fix that does not depend on luck."
+      ],
+      "table": {
+       "head": [
+        "Mistake",
+        "Why it hurts",
+        "Fix"
+       ],
+       "rows": [
+        [
+         "Treating separate tickets as a through-ticket",
+         "Bags must be collected and re-checked, with immigration and customs in between; Wikivoyage advises at least 4 hours just for that",
+         "Ask whether the tickets are linked, and plan the whole day around the stricter case"
+        ],
+        [
+         "Assuming bags are checked through",
+         "A tag for Bangkok means a bag collection and a queue before any sightseeing",
+         "Check the bag tag at the first check-in, or ask the airline"
+        ],
+        [
+         "Counting from landing instead of from leaving immigration",
+         "The entry queue ranges from 30 minutes to almost 2 hours",
+         "Start the clock at the exit of immigration, and set the return deadline at the start"
+        ],
+        [
+         "Skipping the arrival card",
+         "TAT says it is completed online before arrival and lists help points at checkpoints as exceptional",
+         "Submit the card in the 3 days before arrival if you will pass immigration"
+        ],
+        [
+         "Using an outdated visa-exemption list",
+         "The 2026 change shrank some lists; old guides still say 60 days",
+         "Check the official list for your passport on the Ministry of Foreign Affairs or e-Visa site"
+        ],
+        [
+         "Leaving the return to a taxi at the evening peak",
+         "Road time can double in traffic",
+         "Return by rail, with a taxi only as a fallback"
+        ],
+        [
+         "Believing a stranger who says the palace is closed",
+         "A common scam leads to a different, paid tour",
+         "Check the official palace site and the ticket window"
+        ],
+        [
+         "Relying on the late boat",
+         "Weekend and evening boat service is shorter",
+         "Check the operator's current page and plan the rail return"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What should you do if your flight is delayed or the plan slips, and whom do you contact?",
+      "p": [
+       "Delay has three versions. If the inbound flight lands late on a through-ticket, the airline that sold the through ticket is the one to ask about the connection, and the layover simply shrinks, so cancel the city trip before it starts if the entry queue and return reserve no longer fit. If the tickets are separate, a late inbound flight is the traveller's risk, and the airline desk and the next carrier are the contacts. If the plan slips in the city, the rule is the fixed return time: when the clock reaches it, go to the station even if the last stop is incomplete.",
+       "If the flight is missed, go to the airline's desk or transfer desk at once, not the immigration queue. What the airline owes depends on the ticket and carrier, and no airport page read here set it out. Keep the boarding pass and booking details to hand. For a late arrival at night, a pre-booked ride is simpler, and with Somwang On Tour the flight number can be sent when booking, by WhatsApp, LINE or phone.",
+       "The AOT pages list the following contacts. They are for airport questions, not for airline matters, which are answered by the airline."
+      ],
+      "table": {
+       "head": [
+        "Question",
+        "Who to contact",
+        "Where the contact comes from"
+       ],
+       "rows": [
+        [
+         "General airport questions",
+         "AOT Call Center 1722 or AOT Chat",
+         "Footer of the AOT Suvarnabhumi and Don Mueang pages"
+        ],
+        [
+         "Airport contact form",
+         "contact-us.airportthai.co.th with the airport code BKK or DMK",
+         "AOT Suvarnabhumi and Don Mueang pages"
+        ],
+        [
+         "Immigration police at Suvarnabhumi",
+         "0-2134-0320",
+         "AOT Suvarnabhumi page"
+        ],
+        [
+         "Passenger control, customs, Suvarnabhumi",
+         "0-2134-0378 or 0-2134-0384",
+         "AOT Suvarnabhumi page"
+        ],
+        [
+         "Airport shuttle counter at Suvarnabhumi",
+         "08 6327 8503",
+         "AOT shuttle-bus page"
+        ],
+        [
+         "Missed or changed flight, bag tags",
+         "The airline's desk at the airport or its call centre",
+         "Not an AOT matter"
+        ],
+        [
+         "Entry rules and arrival card",
+         "The Thai Immigration Bureau, the Ministry of Foreign Affairs, or the TDAC portal",
+         "tdac.immigration.go.th; mfa.go.th (both partly unreachable on 26 Dec 2026)"
+        ]
+       ]
+      }
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "A solo traveller with an 8-hour layover, one ticket and bags checked through",
+      "plan": "Confirm the bag tag and passport entry status before leaving home, and submit the arrival card in the three days before landing. After immigration, take the Airport Rail Link toward Phaya Thai and pick one cluster, such as Wat Pho and the river crossing to Wat Arun. Set the return clock at the start, with a reserve of about 2 hours at the departure hall. If immigration takes more than 90 minutes, skip the city and eat at the airport."
+     },
+     {
+      "who": "A couple with a 10-hour layover that ends with an evening flight",
+      "plan": "A morning arrival gives time for the temples before the heat peaks. Take rail to the river, a boat to the palace pier, visit one temple properly, and have a riverside meal near the pier before the afternoon traffic builds. The return is boat, BTS and the rail link, with a 3-hour reserve if bags still need to be dropped. Carry covered clothes for the palace in hand luggage."
+     },
+     {
+      "who": "A family with two small children and 7 hours between flights",
+      "plan": "Seven hours leaves little after the return reserve, and the sources describe long terminal walks and heat and glare at the temples. The Satellite 1 building has a baby care room and quiet rooms, and Don Mueang lists special security lanes for families. A short outing makes sense only if the bags are checked through and the entry queue is short; otherwise a transit room or lounge airside is the calmer plan. If the family goes out, choose one stop reached by car and set the return time before leaving."
+     },
+     {
+      "who": "A traveller landing at Don Mueang on one booking and leaving from Suvarnabhumi on another, 9 hours apart",
+      "plan": "This is a self-transfer with a road leg of 1 to 3 hours depending on traffic, plus immigration, bag collection and a fresh check-in. The AOT shuttle serves connecting passengers, but the journey time is the risk, and the time goes on the airport change, not on a city trip. If the layover is longer than 9 hours, a day room near the second airport is a better use than the Old City. Ask both airlines about check-in cut-offs."
+     },
+     {
+      "who": "A traveller with a 12-hour layover that begins late in the evening",
+      "plan": "Temples and the palace are daytime places, so a night layover is a rest decision. The rail link stops near midnight, so a taxi or pre-arranged ride is the way out, and a short Chinatown food stop is possible if the arrival is early in the evening. For a longer wait, an airside transit room avoids passport control entirely. Leave a full departure reserve for the next morning."
+     },
+     {
+      "who": "An older traveller with limited mobility and a 9-hour layover",
+      "plan": "The rail link has lifts and escalators, which suits the first leg, and the terminals offer special security lanes. The river piers, the temple grounds and the heat are the difficult parts, and no source read here described wheelchair access at the piers or Wat Arun, so call before the day. A single short stop reached by car, with a seated meal, is the realistic plan, with an early return and a long reserve."
+     }
+    ],
+    "limits": [
+     "Entry rules changed during 2026 and the official Ministry of Foreign Affairs visa-exemption page, the Thai e-Visa portal and Thai embassy pages redirected to maintenance notices on 26 December 2026; the exemption list for your passport must be checked on those sites yourself.",
+     "The official Digital Arrival Card portal (tdac.immigration.go.th) returned an empty page to the automated reader, and the Thai Immigration Bureau and Thai Airways pages refused automated access; the arrival-card rules above come from TAT and a travel wiki, and airline check-in cut-offs must be read on the airline's own page for your flight.",
+     "AOT airport pages load their content dynamically, so the Passenger Guide and facilities pages could not be read in full; left-luggage details come from one AOT promotion page, and Don Mueang storage is not confirmed from an official page.",
+     "All time estimates for immigration, road and rail legs are ranges from guides and wikis, combined into rules of thumb; none is an official guarantee, and no source gave a time for bag collection or for the walk to a satellite gate.",
+     "Opening days, hours, ticket rules and closures of the Grand Palace, Wat Pho, Wat Arun and the markets are not listed here; check the official palace website and the temples' own pages for the day you will be there.",
+     "Boat, rail link and shuttle schedules vary by weekday and season and are described only as patterns; the Airport Rail Link operator is scheduled to change in 2027 per Wikipedia, so check the operator's current page.",
+     "This guide does not cover the rights to rebooking or compensation after a missed connection, which depend on the airline and the ticket."
+    ],
+    "plan": [
+     {
+      "when": "Before booking the ticket",
+      "do": "Check that the two flights are on one ticket or two, whether the bags are checked through, and whether your passport may enter Thailand without a visa under the 2026 lists. If the layover is under 8 hours, decide now to stay airside."
+     },
+     {
+      "when": "In the 3 days before arrival",
+      "do": "Submit the Thailand Digital Arrival Card on the official portal if you will pass through immigration, and keep the confirmation where it can be shown offline. Pack covered clothes in hand luggage."
+     },
+     {
+      "when": "On the first flight",
+      "do": "Look up the exact arrival time, the day of the week and the weather. Decide on one cluster, and set the clock time at which you will be back at the station for the return."
+     },
+     {
+      "when": "After landing",
+      "do": "Clear immigration, note the time you left it, and reserve any bag storage before going out. Use rail for the first leg, and check boat and shuttle information on the day."
+     },
+     {
+      "when": "At the return deadline",
+      "do": "Start back at the set time even if the last stop is unfinished. Use rail first, a taxi only as a fallback, and leave 2 to 3 hours for exit passport control, security and the gate."
+     }
+    ],
+    "faq": [
+     [
+      "How long should a Bangkok layover be to leave the airport?",
+      "The sources suggest 6 hours is tight, 8 hours is workable and 10 hours is comfortable. AirAsia's Don Mueang guide gives 5 to 6 hours as a minimum, LayoverIndex calls 8 hours tight, and Wikivoyage says at least 4 hours just to change between separate tickets. These are rules of thumb, not official figures."
+     ],
+     [
+      "Can I leave Suvarnabhumi on a layover without a visa?",
+      "That depends on your passport. Leaving the transit area means entering Thailand through immigration, with the same entry conditions as any visitor. Thai visa-exemption lists changed in 2026, so check the Ministry of Foreign Affairs or e-Visa site for your nationality before you rely on an exemption."
+     ],
+     [
+      "Do I need the Thailand Digital Arrival Card for a layover?",
+      "If you stay in the transit zone and never pass immigration, TAT says you are exempt. If you pass through immigration to leave the airport, you need it, submitted online in the three days before arrival, arrival day included."
+     ],
+     [
+      "What is the difference between airside and landside?",
+      "Airside is the secure area after passport control and security on departure, plus the transit corridors. Landside is the public area before that, including arrivals, the train station, taxi ranks and the check-in hall. A city trip crosses to landside and back."
+     ],
+     [
+      "What happens to my bags on a layover?",
+      "If your bags are checked through to the final city, they stay with the airline. If they carry a Bangkok tag or the tickets are separate, you collect and re-check them. At Suvarnabhumi, an AOT page names a left-baggage operator with counters on levels 2 and 4, with reservation at least an hour ahead."
+     ],
+     [
+      "Is there left luggage at Don Mueang?",
+      "AirAsia's guide says AOT left-luggage counters exist, but the AOT page found in the search was about luggage scales, not storage. This is unverified from an official page, so check the AOT Don Mueang pages or call 1722."
+     ],
+     [
+      "How long does immigration take at Suvarnabhumi?",
+      "Wikivoyage gives about 30 minutes up to nearly 2 hours, and LayoverIndex says over 2 hours at peak times such as December and January mornings. Plan with the long end for a tight layover."
+     ],
+     [
+      "How far is the Old City from Suvarnabhumi?",
+      "The Airport Rail Link takes about 27 minutes to Phaya Thai, then BTS, MRT or a boat completes the trip, so roughly 1 to 1.5 hours one way is a sensible sum. A taxi is given as 45 to 60 minutes in good traffic and up to 90 minutes in bad."
+     ],
+     [
+      "Can I visit the Grand Palace in a 6-hour layover?",
+      "It is unlikely. Wikivoyage says the palace needs at least a full morning, and the 6-hour arithmetic leaves little or no time in the city. At 8 hours a short visit to the main courtyard is possible; at 10 hours it fits with a river leg."
+     ],
+     [
+      "What should I wear for the temples on a layover?",
+      "Cover shoulders and knees and wear closed shoes. Wikivoyage lists the palace dress code in detail, and Sleeping in Airports lists bare shoulders, skirts, sandals and shorts as not allowed. Carry the clothes in hand luggage."
+     ],
+     [
+      "Can I change between Suvarnabhumi and Don Mueang?",
+      "Yes, there is an AOT shuttle for connecting passengers, but the journey is about an hour in good traffic and up to 2 to 3 hours in congestion. On separate tickets you also need immigration, bags and a new check-in, so the layover should be long."
+     ],
+     [
+      "What if I have a night layover?",
+      "The Airport Rail Link stops around midnight, taxis run 24 hours, and the temples are daytime places. Airside transit rooms avoid passport control, and Yaowarat Road offers an evening food scene if you arrive early enough."
+     ],
+     [
+      "Are layover tours worth it?",
+      "Sleeping in Airports says a tour desk at the airport offers transit tours of 4 to 12 hours, but no tour terms were read for this guide. A tour does not remove the entry queue or the return reserve, so the same time arithmetic applies."
+     ],
+     [
+      "Who do I contact if I might miss my connection?",
+      "Contact the airline first, since it owns the ticket and the rebooking. For airport questions, AOT's call centre is 1722. Immigration police and customs numbers for Suvarnabhumi are listed on the AOT page and in the contacts table above."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Wikivoyage, Bangkok",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok",
+      "note": "Airport links, rail, boat, traffic, scams, heat and rain"
+     },
+     {
+      "name": "Wikivoyage, Suvarnabhumi Airport",
+      "url": "https://en.wikivoyage.org/wiki/Suvarnabhumi_Airport",
+      "note": "Floors, transit rules, separate tickets, left luggage, transit rooms, shuttle"
+     },
+     {
+      "name": "Wikivoyage, Don Mueang Airport",
+      "url": "https://en.wikivoyage.org/wiki/Don_Mueang_Airport",
+      "note": "Don Mueang buses, trains, transfer to Suvarnabhumi"
+     },
+     {
+      "name": "Wikivoyage, Thailand",
+      "url": "https://en.wikivoyage.org/wiki/Thailand",
+      "note": "Visa, arrival card, onward travel; partly out of date"
+     },
+     {
+      "name": "Wikivoyage, Bangkok/Rattanakosin",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok/Rattanakosin",
+      "note": "Grand Palace, Wat Pho, Wat Arun, piers, scams"
+     },
+     {
+      "name": "Wikivoyage, Bangkok/Chinatown",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok/Chinatown",
+      "note": "Yaowarat, Sampheng, Wat Traimit, markets, MRT and pier"
+     },
+     {
+      "name": "Airports of Thailand, corporate website",
+      "url": "https://www.airportthai.co.th/en/",
+      "note": "Links to airport sites and call centre"
+     },
+     {
+      "name": "Airports of Thailand, Suvarnabhumi Airport",
+      "url": "https://suvarnabhumi.airportthai.co.th/",
+      "note": "Site structure, contacts, immigration police and customs numbers"
+     },
+     {
+      "name": "Airports of Thailand, Suvarnabhumi ways to transport",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK?lang=en",
+      "note": "Rail link, taxi, shuttle floors and gates"
+     },
+     {
+      "name": "Airports of Thailand, Suvarnabhumi shuttle buses",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/way-to-airport/detail/shuttle_bus_services_around_Suvarnabhumi_airport",
+      "note": "Internal shuttle lines and counter contact"
+     },
+     {
+      "name": "Airports of Thailand, Suvarnabhumi public buses",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/way-to-airport/detail/754",
+      "note": "Public bus and minibus routes; S1 listing"
+     },
+     {
+      "name": "Airports of Thailand, Satellite 1",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/way-to-airport/detail/suvarnabhumi_airport_SAT-1",
+      "note": "People mover, facilities, gates"
+     },
+     {
+      "name": "Airports of Thailand, Suvarnabhumi left baggage promotion",
+      "url": "https://suvarnabhumi.airportthai.co.th/explore/promotion/detail/410",
+      "note": "Left-baggage counters on levels 2 and 4, reservation"
+     },
+     {
+      "name": "Airports of Thailand, Don Mueang",
+      "url": "https://donmueang.airportthai.co.th/",
+      "note": "Terminals, buses A1 to A4, airport shuttle"
+     },
+     {
+      "name": "Airports of Thailand, Don Mueang luggage weighing page",
+      "url": "https://donmueang.airportthai.co.th/service/facility/detail/786",
+      "note": "Shows that the page found for left baggage is about scales"
+     },
+     {
+      "name": "Airports of Thailand, Don Mueang departure procedure",
+      "url": "https://donmueang.airportthai.co.th/service/airport-guide/detail/DepartureProcedure_DMK",
+      "note": "Departure steps, gate guidance, special lanes"
+     },
+     {
+      "name": "Airports of Thailand, how to reach Don Mueang",
+      "url": "https://donmueang.airportthai.co.th/service/way-to-airport/detail/95",
+      "note": "Bus, taxi routes, shuttle"
+     },
+     {
+      "name": "Thai Government, Cabinet approves revision of visa exemption and VoA schemes",
+      "url": "https://www.thailand.go.th/event-detail/thai-cabinet-approves-revision-of-thailands-visa-exemption-and-voa-schemes",
+      "note": "Cabinet decision of 19 May 2026"
+     },
+     {
+      "name": "Nation Thailand, visa exemption revision",
+      "url": "https://www.nationthailand.com/news/tourism/40066494",
+      "note": "Counts of countries per scheme, 21 May 2026"
+     },
+     {
+      "name": "Tilleke, Thailand tightens visa policies for visitors",
+      "url": "https://www.tilleke.com/insights/thailand-tightens-visa-policies-for-visitors",
+      "note": "Legal summary, 4 June 2026"
+     },
+     {
+      "name": "New Straits Times (Bernama), end of the 60-day exemption scheme",
+      "url": "https://www.nst.com.my/amp/world/region/2026/09/1525294/thailand-scraps-60-day-visa-free-entry-reinstates-30-day-scheme",
+      "note": "Effective date reported as 15 September 2026"
+     },
+     {
+      "name": "Tourism Authority of Thailand news, Digital Arrival Card",
+      "url": "https://www.tatnews.org/2025/04/thailand-digital-arrival-card-system-set-to-launch-on-1-may-2025/",
+      "note": "Who must submit, exemptions, timing, help points"
+     },
+     {
+      "name": "Royal Grand Palace website",
+      "url": "https://www.royalgrandpalace.th/en/home",
+      "note": "Palace areas and visitor information"
+     },
+     {
+      "name": "Chao Phraya Express Boat, company site",
+      "url": "https://www.chaophrayaexpressboat.com/en/home/",
+      "note": "Lines listed for weekday service"
+     },
+     {
+      "name": "Wikipedia, Suvarnabhumi Airport",
+      "url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+      "note": "Distance, Satellite 1, hotel history"
+     },
+     {
+      "name": "Wikipedia, Don Mueang International Airport",
+      "url": "https://en.wikipedia.org/wiki/Don_Mueang_International_Airport",
+      "note": "Terminals, rail link, walkway, transfer time"
+     },
+     {
+      "name": "Wikipedia, Airport Rail Link (Bangkok)",
+      "url": "https://en.wikipedia.org/wiki/Airport_Rail_Link_(Bangkok)",
+      "note": "Stations, journey time, interchanges, operator change"
+     },
+     {
+      "name": "SRT Electrified Train, Red Line",
+      "url": "https://www.srtet.co.th/",
+      "note": "Don Mueang station on the Red Line"
+     },
+     {
+      "name": "Wikipedia, Bangkok",
+      "url": "https://en.wikipedia.org/wiki/Bangkok",
+      "note": "Climate, flooding, transport"
+     },
+     {
+      "name": "Wikipedia, Wat Pho",
+      "url": "https://en.wikipedia.org/wiki/Wat_Pho",
+      "note": "Reclining Buddha, complex, massage school"
+     },
+     {
+      "name": "Wikipedia, Wat Arun",
+      "url": "https://en.wikipedia.org/wiki/Wat_Arun",
+      "note": "Location, height range, restoration, pier"
+     },
+     {
+      "name": "Wikipedia, Grand Palace",
+      "url": "https://en.wikipedia.org/wiki/Grand_Palace",
+      "note": "Area, courts, visitor numbers, dress note"
+     },
+     {
+      "name": "Wikipedia, Yaowarat Road",
+      "url": "https://en.wikipedia.org/wiki/Yaowarat_Road",
+      "note": "Length, history, food street, MRT"
+     },
+     {
+      "name": "Wikipedia, Wat Traimit",
+      "url": "https://en.wikipedia.org/wiki/Wat_Traimit",
+      "note": "Golden Buddha story and museum"
+     },
+     {
+      "name": "Wikipedia, Chao Phraya Express Boat",
+      "url": "https://en.wikipedia.org/wiki/Chao_Phraya_Express_Boat",
+      "note": "Flag lines, piers, weekday and weekend patterns"
+     },
+     {
+      "name": "AirAsia, Don Mueang Airport layover guide",
+      "url": "https://www.airasia.com/blog/thailand/bangkok/don-mueang-airport-layover-connecting-flights-guide/",
+      "note": "Connection types, minimums, traffic ranges"
+     },
+     {
+      "name": "LayoverIndex, Bangkok layover guide",
+      "url": "https://layoverindex.com/bkk/layover/",
+      "note": "Minimum layover, immigration ranges, return buffer"
+     },
+     {
+      "name": "Sleeping in Airports, Bangkok layover sightseeing",
+      "url": "https://www.sleepinginairports.net/sightseeing/bangkok-airport-layover-sightseeing.htm",
+      "note": "Minimum visit times, dress, transit tours"
+     }
+    ]
+   }
+  }
+ ]
+}
