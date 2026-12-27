@@ -1,0 +1,1489 @@
+{
+ "posts": [
+  {
+   "slug": "thailand-sim-esim-and-apps-for-your-first-day",
+   "en": {
+    "title": "Thailand SIM and eSIM on arrival: tourist SIM rules, coverage, apps and plugs for your first day",
+    "metaTitle": "Thailand SIM, eSIM and Apps for Your First Day",
+    "meta": "Thailand tourist SIM or eSIM: passport registration, AIS and True-dtac, coverage, Grab, LINE, offline maps and plugs. Pages checked 28 Dec 2026.",
+    "lead": "Most visitors to Thailand are well served by a registered tourist SIM or an eSIM from AIS or True-dtac, because a SIM sold to a foreigner must be registered against a passport and day-one tasks such as maps, ride-hailing and LINE need data. True-dtac's terms cap a tourist SIM at 60 days and three SIMs per person per brand, and counters at the main airports sell and register them, though sources disagree on their night hours. Coverage is strong in cities and weak inside some national parks, so maps, the hotel address in Thai and a driver's number should be saved offline before leaving the hotel. Thailand uses 230 V at 50 Hz with A, B, C and O sockets, and 1155 is the Tourist Police line. Everything here was read on 28 December 2026 and operator packages must be checked before travel.",
+    "facts": [
+     [
+      "Tourist SIM validity cap",
+      "60 days at most per True-dtac terms; a top-up cannot extend it after expiry"
+     ],
+     [
+      "Registration",
+      "Valid passport; three SIMs per person per brand (True-dtac terms)"
+     ],
+     [
+      "Emergency numbers",
+      "191 police, 1669 ambulance, 199 fire, 1155 Tourist Police"
+     ],
+     [
+      "Mains electricity",
+      "230 V, 50 Hz; plug types A, B, C and O"
+     ],
+     [
+      "Pages read on",
+      "28 December 2026; check operator pages before travel"
+     ]
+    ],
+    "takeaways": [
+     "A tourist SIM or eSIM must be registered with a valid passport, and True-dtac's terms allow at most three SIMs per person per brand and 60 days of validity.",
+     "AIS and True-dtac sell at airport counters, but sources disagree on whether those counters are open all night, so a late arrival needs a fallback.",
+     "An eSIM needs an eSIM-capable, carrier-unlocked phone, and on an iPhone only one line carries mobile data at a time.",
+     "Coverage is strong in Bangkok and resort towns and weak inside parts of Khao Yai, Khao Sok and Kaeng Krachan according to commercial guides, so download offline maps first.",
+     "Grab, Bolt, LINE, WhatsApp, Google Maps and an offline translator cover the first day, and the hotel address should be saved in Thai script with the hotel phone number.",
+     "If data fails, go back to the operator counter, use airport Wi-Fi, and keep 1155 and the driver's number written down."
+    ],
+    "sections": [
+     {
+      "h": "Do I need a Thai SIM or eSIM when I land, and what are the alternatives?",
+      "p": [
+       "No law says a visitor must buy a Thai SIM, and a phone that is already set up for roaming will usually connect to a Thai network once airplane mode is switched off. What changes the answer is how many day-one tasks depend on data: a ride-hailing booking, a map that has to find a side street, a message to a driver waiting at the arrival hall, a translation of a sign. Without data each has a slower fallback, listed in the section on what to do when data fails.",
+       "There are four realistic ways to be connected on arrival. Which one fits depends on the phone (unlocked or locked, eSIM-capable or not), on how long the stay is, and on whether the traveller wants to keep a home number reachable. None of the four is right for everyone, and this page quotes no amounts. Operators change their packages often, so every product name below is a pointer to the operator page, not a promise."
+      ],
+      "table": {
+       "head": [
+        "Option",
+        "How it works",
+        "Main strengths",
+        "Main limits"
+       ],
+       "rows": [
+        [
+         "Home SIM with roaming",
+         "Phone attaches to a Thai network under an agreement with the home operator.",
+         "Nothing to buy or register; the home number keeps working for calls and codes.",
+         "Terms are set by the home plan and vary widely; unplanned usage is the usual complaint, so the plan has to be read before departure."
+        ],
+        [
+         "Tourist physical SIM",
+         "Bought at an airport counter or a shop, registered with the passport, inserted into the phone.",
+         "Local number; counter staff can help with settings; works on any unlocked phone with a SIM tray.",
+         "Passport registration takes time; needs a spare SIM slot or a swap of the home SIM; home SIM must be stored safely."
+        ],
+        [
+         "Tourist eSIM",
+         "A digital profile from an operator or reseller, installed by QR code or an app, usually with identity verification.",
+         "Can be installed before the flight on some products; home SIM stays in the phone for calls and bank codes.",
+         "Phone must support eSIM and be unlocked; setup needs a working connection (airport Wi-Fi is the usual bridge); rules differ by seller."
+        ],
+        [
+         "Wi-Fi only",
+         "Use hotel, airport and cafe networks; keep airplane mode on in between.",
+         "No registration and no profile to manage.",
+         "No data while moving; a driver cannot reach the traveller; maps and ride-hailing fail between buildings."
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which companies run the mobile networks in Thailand, and what did the True-dtac merger change?",
+      "p": [
+       "Three names matter to a visitor: AIS, True and dtac. Wikipedia's article on telecommunications in Thailand reports that the country had about 99.4 million mobile subscriptions at the end of 2021, a penetration of roughly 150 percent of the population, and that most of the market is prepaid. It gives first-quarter 2025 subscriber counts of about 45.7 million for AIS and 48.8 million for True. A state-owned operator, National Telecom, holds a small share, and the article says virtual operators had largely ceased operating by July 2025.",
+       "True and dtac announced a merger in November 2021; the merged company kept the True Corporation name and was founded on 1 March 2023, according to the same article. In practice this is why the True-dtac tourist SIM page is a single page on true.th, and why the dtac pages tell the reader to buy through the True online store. The dtac prepaid page read for this guide is hosted on true.th and names True Corporation in its footer. Customers who see the dtac name at an airport counter or on an older SIM pack are dealing with the same corporate group, though the two brands are still named separately in the registration rules (the per-person SIM limit is counted per brand in True's terms).",
+       "The Thaiger's SIM guide describes AIS as the largest network with the widest reach beyond Bangkok, and True as a strong urban network with fast speeds along major transport routes. Those are an editorial verdict and not an NBTC measurement, and the guide also notes that the merged group gives no separate coverage details for dtac. The coverage sections further down put the available claims side by side."
+      ],
+      "table": {
+       "head": [
+        "Fact",
+        "What the source says",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Operators a visitor will see",
+         "AIS, True, dtac (part of True group since 2023); National Telecom is small",
+         "Wikipedia, Telecommunications in Thailand"
+        ],
+        [
+         "Market type",
+         "Mostly prepaid; penetration around 150 percent at end of 2021",
+         "Wikipedia, Telecommunications in Thailand"
+        ],
+        [
+         "Regulator",
+         "National Broadcasting and Telecommunications Commission (NBTC), established December 2010",
+         "Wikipedia, Telecommunications in Thailand"
+        ],
+        [
+         "5G bands listed",
+         "AIS and True list 700 MHz, 2600 MHz and 26 GHz; True also lists 1500 MHz",
+         "Wikipedia, Telecommunications in Thailand"
+        ],
+        [
+         "Early 2025 connections",
+         "99.5 million cellular connections, about 139 percent of the population",
+         "DataReportal, Digital 2025: Thailand"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What does the NBTC tourist SIM rule require: passport, selfie and a limit per person?",
+      "p": [
+       "Every source that explains the rules agrees on the core: a SIM sold to a foreign visitor must be registered against a valid passport, in line with regulations from the National Broadcasting and Telecommunications Commission. The True-dtac terms for the tourist SIM say so directly, and the dtac registration page lists the passport, the SIM card and the SIM package as the items to bring when registering at a service centre, an authorised retailer or an airport shop. The Wikivoyage article on Thailand adds that prepaid SIMs sold at convenience stores also take passport details, and that store registration usually works only during the day.",
+       "What the sources do not agree on is the detail around the passport. The table below sets them next to each other. The disagreements are small, but they are the ones that decide whether a traveller is turned away at a counter for a missing document or finds that a fourth SIM cannot be added."
+      ],
+      "table": {
+       "head": [
+        "Rule or detail",
+        "True-dtac terms and help",
+        "Independent guides",
+        "What to plan for"
+       ],
+       "rows": [
+        [
+         "Passport required",
+         "Yes; number must be registered with a valid passport under NBTC rules",
+         "Yes (Thaiger, Little Big Red Dot, visiearth, Wikivoyage)",
+         "Carry the original passport, not a photo, in hand luggage."
+        ],
+        [
+         "Selfie or face check",
+         "Help page describes a self-registration flow that scans the passport and ends with face verification",
+         "Thaiger describes retailers photocopying the passport and biometric registration in the national database",
+         "Expect either a counter registration or an app registration with a selfie."
+        ],
+        [
+         "Maximum SIMs per person",
+         "Three per brand",
+         "Little Big Red Dot: three per operator; Thaiger: five per operator",
+         "Treat three per brand as the safe figure; it is in the operator's own terms."
+        ],
+        [
+         "Maximum validity",
+         "Follows the packaging and must not exceed 60 days",
+         "Little Big Red Dot and Thaiger repeat the 60-day limit",
+         "Longer stays need identity re-verification at a shop or by calling the operator."
+        ],
+        [
+         "Top-up and validity",
+         "A top-up cannot extend a SIM past expiry",
+         "Wikivoyage describes top-ups extending validity for ordinary prepaid SIMs",
+         "Ordinary prepaid and tourist SIMs follow different rules; read the pack."
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How long has the passport rule been in place?",
+        "p": [
+         "The idea of a special tourist SIM dates back at least to 2016, when the NBTC published an initiative on tourist SIM cards. The NBTC's own PDF returned an access error when this guide was prepared, so its contents are not reported here. Reporting by 12go dated 23 November 2017 described a later NBTC clarification: new SIM cards would need an ID scan, tourists would have their passports scanned, fingerprint scanning would apply only to Thai nationals, and a plan to match tourists' faces to passport photos had been shelved for the time being because of equipment limits.",
+         "That history explains why older guides talk about photocopies and form-filling while newer operator pages describe a self-service flow with a selfie. The 2017 article is a snapshot, not a current rule, and it mentions no limit on the number of SIMs, so the per-person limit cited today comes from the operator terms."
+        ]
+       },
+       {
+        "h": "What happens when a tourist SIM expires?",
+        "p": [
+         "The True terms say that after expiry the customer must re-identify with a passport, either at a True or dtac shop or through the call centre; the page gives 1242 for True and 1678 for dtac. A top-up alone does not revive the SIM.",
+         "For a stay shorter than the package, this matters little. For a traveller who plans a long stay or who returns within the same trip, it is worth asking at the counter, before agreeing, what the expiry and re-verification route is for that exact product."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What do AIS, True and dtac sell to visitors, as far as their own pages show?",
+      "p": [
+       "The True-dtac tourist page lists two physical-SIM families and says its tabs cover both a Tourist eSIM and a Tourist SIM. The first is the Thailand Tourist INFINITE SIM, offered in three package lengths of 8, 15 and 30 days. The second is a Data-Only Tourist SIM with a 10-day period: voice is disabled, incoming calls and SMS are supported, and outgoing calls work only to certain emergency and call-centre numbers. The page says the SIM is for use within Thailand and that prepaid international roaming is not included.",
+       "The page names sales channels: True and dtac service centres nationwide, with 24-hour locations at airports; the True-dtac online store; and partner websites that it names (Airalo, eTravelSim and MobiMatter). It does not list compatible eSIM devices and says only that the Infinite SIM works with every phone model. The True terms add that non-stop internet on some packages falls under a fair-usage policy that the page does not spell out, that the SIM is for handsets only, and that routers, SIM boxes and similar fixed devices are prohibited.",
+       "AIS has a tourist page under International at ais.th, titled SIM and Plans for Tourist. When this guide fetched it, the response contained only site navigation, plus a help link about registering a SIM in line with NBTC rules; the product details did not load. The AIS consumer menu also links to a 5G coverage page and a connectivity page. So the AIS side of this comparison rests on third-party guides (Thaiger, visiearth and esim-now) and the reader must open the AIS page to see what is on offer today."
+      ],
+      "table": {
+       "head": [
+        "Item",
+        "True-dtac (own pages)",
+        "AIS (own pages)",
+        "What is not stated"
+       ],
+       "rows": [
+        [
+         "Tourist SIM product families",
+         "Infinite SIM (8, 15, 30 days) and a data-only SIM (10 days)",
+         "Tourist page exists; details did not load for this guide",
+         "How packages change over time"
+        ],
+        [
+         "eSIM for tourists",
+         "Tab for Tourist eSIM; compatible devices not listed",
+         "Third-party guides say AIS sells eSIMs",
+         "Which phones qualify"
+        ],
+        [
+         "Where to buy",
+         "Service centres, 24-hour airport locations, online store, named partner sites",
+         "Online store link and shop channels in the menu",
+         "Exact airport counter positions on official pages"
+        ],
+        [
+         "Registration",
+         "Passport, face verification in the self-service flow",
+         "Help link on registering a SIM per NBTC rules",
+         "Opening hours of registration desks"
+        ],
+        [
+         "Hotspot or tethering",
+         "Not mentioned; SIM is for handsets, routers prohibited",
+         "Not seen",
+         "Whether a phone hotspot counts as a prohibited use"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Does a tourist SIM allow using the phone as a hotspot?",
+        "p": [
+         "The True terms do not mention hotspots or tethering directly. They do say the SIM is for mobile handsets only and that routers, SIM boxes and other non-handset or fixed devices are strictly prohibited. A phone sharing its connection with a laptop is still a handset using the SIM, but the pages do not say whether any package restricts it, so the answer is to ask at the counter or read the package terms.",
+         "The Android help page on sharing mobile data lists Wi-Fi hotspot, Bluetooth and USB tethering and notes that some carriers limit tethering."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Where are the SIM counters at Suvarnabhumi and Don Mueang, and are they open at night?",
+      "p": [
+       "Official airport pages do not answer this. The Suvarnabhumi Airport site (suvarnabhumi.airportthai.co.th) lists passenger service pages, a transportation section and facility pages, but when read for this guide it did not mention SIM counters or Wi-Fi in what loaded. The Airports of Thailand home page links to the six airport sites and to a digital technology section, again with no SIM details. The airport domain at suvarnabhumiairport.com showed a domain-for-sale notice, so it should not be treated as an official source.",
+       "What exists instead is a spread of operator and third-party statements, and they differ. The True-dtac tourist page says 24-hour locations at airports. The dtac registration page lists dtac shops at Suvarnabhumi, Don Mueang, Phuket, Samui, Chiang Mai and Krabi airports. The Thaiger guide puts AIS at Suvarnabhumi between gates 6 and 7, and also lists AIS counters at Don Mueang, Phuket and Samui. The visiearth guide says AIS counters at Suvarnabhumi are open round the clock while True and dtac counters run about 6 a.m. to 10 p.m. at major airports. Wikivoyage says Bangkok airport counters register passports around the clock with English service."
+      ],
+      "table": {
+       "head": [
+        "Claim",
+        "Source",
+        "Reading"
+       ],
+       "rows": [
+        [
+         "24-hour locations at airports",
+         "True-dtac tourist SIM page",
+         "Operator statement; no list of which counters"
+        ],
+        [
+         "Airport shops at six named airports",
+         "dtac registration page",
+         "Names Suvarnabhumi, Don Mueang, Phuket, Samui, Chiang Mai and Krabi"
+        ],
+        [
+         "AIS counter between gates 6 and 7 at Suvarnabhumi",
+         "Thaiger",
+         "Editorial guide; position not confirmed on AIS page"
+        ],
+        [
+         "AIS 24 hours; True and dtac roughly 6 a.m. to 10 p.m.",
+         "visiearth",
+         "Contradicts the True-dtac 24-hour statement"
+        ],
+        [
+         "Airport counters register passports around the clock",
+         "Wikivoyage Thailand",
+         "Community-edited; undated"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How should a late arrival plan around the counters?",
+        "p": [
+         "Because the sources split on night hours, a flight that lands after midnight should not assume a particular counter is open. The safe order is: connect to airport Wi-Fi first, send the pickup message, then check the operator's current airport hours online; if the counter turns out to be closed, the tourist SIM can be bought the next day in the city. The arrival-hall layout, immigration times and the late-night arrival routine are covered by other guides on this blog; this page only concerns the connectivity part.",
+         "No source read for this guide gives a queue time or a registration duration that can be called reliable: Thaiger says activation usually takes 5 to 15 minutes, and the Wikivoyage entry gives none."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How does a tourist eSIM work, and which phones can use one?",
+      "p": [
+       "An eSIM is a digital SIM profile that lets a phone use a carrier plan without a physical card. Apple's support page says it requires an iPhone XS, XS Max, XR or later, that iPhone 13 models and later can hold two eSIMs at the same time, and that other supported models can use one physical SIM plus one eSIM. Both lines can make and receive calls and texts, but only one line can use cellular data at a time. A traveller can therefore keep the home number on one line and put a local eSIM on the other, then choose which line carries data.",
+       "The same Apple page states that to use two carriers the phone must be unlocked by its carrier, or both plans must come from the same carrier. This is the most common reason an eSIM install fails on a phone bought on contract. The page also notes that with iOS 26 or later, downloading a travel eSIM may open a customised setup flow. Android phones vary by maker; the Google help page fetched for this guide covered tethering, not eSIM, so it is not used for eSIM claims and the reader should check the phone maker's documentation.",
+       "For Thai eSIMs, the True-dtac tourist page shows a Tourist eSIM tab and lists third-party partners, but does not list compatible devices. visiearth says AIS and True Move H offer eSIMs and that setup is online with a passport upload. The same guide argues physical SIMs are more practical for visitors because activation is faster and troubleshooting is easier."
+      ],
+      "table": {
+       "head": [
+        "Step",
+        "What usually happens",
+        "Where it can fail"
+       ],
+       "rows": [
+        [
+         "Check the phone",
+         "Confirm eSIM support and that the phone is not locked to one carrier",
+         "Locked phones refuse a second carrier profile"
+        ],
+        [
+         "Buy the profile",
+         "Operator site, operator app or a partner site",
+         "Terms differ by seller; read the identity-verification line"
+        ],
+        [
+         "Verify identity",
+         "Passport scan and a selfie in the self-service flow described by True",
+         "Poor light, glare on the passport photo page, name mismatch"
+        ],
+        [
+         "Install",
+         "QR code or in-app install on a working connection",
+         "No connection at the airport; install before departure if the seller allows it"
+        ],
+        [
+         "Set the data line",
+         "Choose the eSIM for mobile data, home SIM for calls",
+         "Data roaming switch on the wrong line causes surprise use of the home plan"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Is a physical tourist SIM or an eSIM the better pick for the first day?",
+      "p": [
+       "Plainly: for a traveller who has an unlocked eSIM phone and is comfortable with settings, an eSIM can be installed before leaving home and the phone is connected on landing, subject to the seller's activation rule. For a traveller whose phone is locked, old, or has no eSIM, a physical SIM from an operator counter is the practical choice, and it is the only choice that comes with a person who can fix a wrong setting. For a short stay of a few days in Bangkok with good hotel Wi-Fi, neither may be needed.",
+       "Single-slot phones need the home SIM removed, and that card must be kept somewhere it will not be lost; a small case or a labelled pocket in the passport wallet works."
+      ],
+      "table": {
+       "head": [
+        "Situation",
+        "Leans toward",
+        "Reason from the sources"
+       ],
+       "rows": [
+        [
+         "Unlocked recent phone, want home number kept",
+         "eSIM as second line",
+         "Apple page: two lines can both call and text, one carries data"
+        ],
+        [
+         "Locked or older phone",
+         "Physical SIM or Wi-Fi only",
+         "Apple page: two carriers need an unlocked phone"
+        ],
+        [
+         "Landing late, no airport Wi-Fi tolerance",
+         "eSIM installed beforehand, if the seller allows",
+         "A counter may be closed; sources disagree on night hours"
+        ],
+        [
+         "Wants staff help with settings",
+         "Physical SIM at an operator counter",
+         "Counters register passports and have English service per Wikivoyage and visiearth"
+        ],
+        [
+         "Stay under a few days, hotel Wi-Fi",
+         "Possibly neither",
+         "Airport and hotel networks cover the first hours"
+        ],
+        [
+         "Need a laptop hotspot",
+         "Ask first, test at the counter",
+         "True terms silent on hotspot; prohibit routers and fixed devices"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How good is 4G and 5G coverage in Bangkok, on the main roads and on the islands?",
+      "p": [
+       "No official coverage statistic could be fetched for this guide: the AIS 5G coverage page contains a banner and a link to a separate map, and the True-dtac tourist page says only that speeds depend on coverage, active users, device and environmental factors. The numbers below therefore come from commercial and editorial guides, and the table marks which is which. Wikivoyage states that coverage is very good throughout the country, including resort islands, and that AIS generally has the widest reach in remote countryside.",
+       "The esim-now guide, written by an eSIM seller, gives AIS about 98 percent 4G population coverage and True about 97 percent, and says 5G is concentrated in central Bangkok and a few provincial capitals. The visiearth guide says all three operators run 4G covering over 95 percent of the population. The Thaiger says 5G is concentrated in cities such as Bangkok, Chiang Mai and Phuket and that rural areas, national parks and smaller islands generally have 4G. These are consistent in shape: dense cities have strong 4G and some 5G, rural areas have 4G with gaps, and the places with real dead zones are forested hills, small islands and border strips.",
+       "Regarding main roads, none of the sources offers a systematic survey of coverage along highways. The esim-now guide mentions covered main roads at Doi Inthanon and spotty mountain roads around Pai and Mae Hong Son; the Thaiger says True has fast speeds on major transport routes. For the usual road trips out of Bangkok the sensible assumption is that a signal exists most of the way, with short gaps in hills. That is an assumption, not a measurement. A route such as Bangkok to Pattaya, roughly 150 km and about 2 hours by car, runs through built-up districts for most of its length, while a trip to Khao Yai, roughly 200 km and about 2.5 hours, ends in a park whose interior one guide lists as a weak zone."
+      ],
+      "table": {
+       "head": [
+        "Place",
+        "esim-now (eSIM seller)",
+        "visiearth",
+        "Thaiger",
+        "Reading"
+       ],
+       "rows": [
+        [
+         "Bangkok",
+         "Excellent 4G, widespread 5G along BTS and MRT corridors, Sukhumvit and Silom",
+         "Solid 4G; 5G in major cities",
+         "5G concentrated in Bangkok",
+         "Plan for strong data in the central city"
+        ],
+        [
+         "Chiang Mai",
+         "Excellent 4G, 5G in centre; mountains to north and west weaker",
+         "Solid 4G, 5G",
+         "5G in Chiang Mai",
+         "Hills weaken signal"
+        ],
+        [
+         "Phuket",
+         "Excellent island-wide",
+         "Solid 4G, 5G",
+         "5G in Phuket",
+         "Carrier matters little"
+        ],
+        [
+         "Krabi and Ao Nang",
+         "Very good 4G, limited 5G; Railay weaker due to cliffs",
+         "Krabi Town solid 4G",
+         "Not stated",
+         "Cliffs and bays create gaps"
+        ],
+        [
+         "Koh Samui and Koh Phangan",
+         "Good 4G; AIS better on south coast of Samui and in Phangan interior",
+         "4G in populated areas, weaker inland",
+         "Smaller islands generally 4G",
+         "Pick AIS if inland islands matter"
+        ],
+        [
+         "Koh Lipe and Koh Kood",
+         "Moderate; Lipe can be 3G only",
+         "Not stated",
+         "Not stated",
+         "Treat as patchy"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Will the phone work inside national parks, on mountain roads and near borders?",
+      "p": [
+       "Not reliably, and this is the area where the sources are least consistent. Commercial guides do not give a single picture. The esim-now guide rates Doi Inthanon moderate, with main roads covered and trails varying, and recommends AIS. The visiearth guide lists the interior of Khao Yai National Park and the floating rafthouses on Khao Sok's lake among the spots with little or no coverage, while esim-now says Khao Sok has signal at the entrance and at the floating bungalows on Cheow Lan Lake but none deep in the jungle, and calls Kaeng Krachan largely uncovered inside. Those are commercial pages; the Department of National Parks was not found to publish a coverage survey.",
+       "There is one official-adjacent example of the opposite trend. A True press post dated 24 February 2026 reports that 5G was launched at Maya Bay on Phi Phi Leh in Krabi, authorised by the Department of National Parks, Wildlife and Plant Conservation and coordinated with the park. Base stations connect by microwave link rather than fibre, to avoid excavation, and the signal covers the Loh Samah Bay pier, the park office and the beachfront. The same post says cell-broadcast emergency alerts were integrated. It is a single site, and it does not mean other parks have been upgraded.",
+       "A second True post, dated 12 September 2025, concerns Phu Makua and says mobile signals were suspended in border areas to keep them from extending into Cambodia and to reduce unauthorised use. This is operator-reported and relates to a military-supported area, but it is a reminder that near the Cambodia border a phone may behave differently from the rest of the country. The border situation changes, and travellers heading that way should check the current government advice; the border crossing itself has its own guide on this blog."
+      ],
+      "table": {
+       "head": [
+        "Park or area",
+        "What the guides say",
+        "Confidence"
+       ],
+       "rows": [
+        [
+         "Khao Yai National Park",
+         "visiearth lists the interior as little or no coverage",
+         "Single commercial source"
+        ],
+        [
+         "Khao Sok",
+         "esim-now: signal at entrance and floating bungalows, none deep in jungle; visiearth: rafthouses on the lake have little",
+         "Two sources that partly disagree"
+        ],
+        [
+         "Doi Inthanon",
+         "esim-now: moderate, main roads covered, trails vary",
+         "Single commercial source"
+        ],
+        [
+         "Kaeng Krachan",
+         "esim-now: interior largely uncovered",
+         "Single commercial source"
+        ],
+        [
+         "Maya Bay, Phi Phi Leh",
+         "True press post: 5G launched, covers pier, park office and beachfront (24 Feb 2026)",
+         "Operator press release, one site"
+        ],
+        [
+         "Border areas near Cambodia",
+         "True post: signals suspended in some border areas (12 Sep 2025)",
+         "Operator press release, military-supported area"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What should be downloaded before entering a park?",
+        "p": [
+         "Anything that has to work without a signal should be prepared at the hotel: an offline map of the park and its approach roads, the booking confirmations, the driver's number written down, and the park's own entry details. Google's help page says navigation works offline only if the whole route is inside the downloaded area, and that offline driving loses traffic information and alternate routes. Offline walking, cycling and transit directions are unavailable."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which Wi-Fi can I use at the airport, the hotel and cafes, and what is the catch?",
+      "p": [
+       "Airport Wi-Fi is the bridge that gets an eSIM installed or a first message sent. The Nation reported that Airports of Thailand has a network called AOT Sawasdee Highspeed WiFi by NT at six airports (Suvarnabhumi, Don Mueang, Chiang Mai, Mae Fah Luang Chiang Rai, Hat Yai and Phuket) for up to three hours. The steps given are: connect to the network, then download the Sawasdee by AOT app within 10 minutes from the airport Wi-Fi menu, then register with an email address and enter it again to verify. The date of the article could not be read from the page, so the steps must be checked in the airport's own channels.",
+       "The visiearth guide describes a different picture: Suvarnabhumi Wi-Fi without registration, and Don Mueang needing SMS verification. The two descriptions may reflect different years or different networks, and that is why the table below keeps them apart. A traveller without a working SIM should not count on receiving an SMS code on the first day, because the home SIM may not be reachable; an email-based sign-in avoids the problem."
+      ],
+      "table": {
+       "head": [
+        "Place",
+        "What a source says",
+        "Source and date notes"
+       ],
+       "rows": [
+        [
+         "Suvarnabhumi, Don Mueang and four more AOT airports",
+         "AOT Sawasdee Highspeed WiFi by NT; up to three hours; app download within 10 minutes; email sign-in",
+         "The Nation; article date not readable"
+        ],
+        [
+         "Suvarnabhumi",
+         "Wi-Fi without registration",
+         "visiearth; undated"
+        ],
+        [
+         "Don Mueang",
+         "Wi-Fi requires SMS verification",
+         "visiearth; undated"
+        ],
+        [
+         "Bangkok shopping malls",
+         "Wi-Fi after SMS or email registration",
+         "visiearth"
+        ],
+        [
+         "Cafe chains",
+         "Wi-Fi for customers; many accept foreign numbers, some need a Thai number",
+         "visiearth"
+        ],
+        [
+         "Hotels",
+         "Newer or renovated properties often faster; older guesthouses may share a thin connection",
+         "visiearth"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which phone apps matter on day one for rides, maps and messaging?",
+      "p": [
+       "A short list does the work. A map app that can be used offline, a ride-hailing app with a local presence, a messaging app that the driver or hotel actually uses, an offline translator, and the official Tourist Police app are enough for the first 24 hours. Everything else can wait until the traveller is settled. The table gives the role of each and the note from the sources that matters most.",
+       "Install and sign in at home. Sign-in codes sent by SMS to a foreign number may not arrive on a local SIM, and an app that is waiting for a verification SMS at a baggage belt is a common failure that is avoidable by logging in before departure. The Tourist Police app pages differ on whether a Thai SIM is needed, a point covered in the emergency section."
+      ],
+      "table": {
+       "head": [
+        "App",
+        "Role on day one",
+        "Offline?",
+        "Note from the sources"
+       ],
+       "rows": [
+        [
+         "Google Maps",
+         "Find the hotel, check the route, follow the car",
+         "Offline maps for a downloaded area; no live traffic and no walking or transit directions offline",
+         "Google's help page; some regions cannot be downloaded"
+        ],
+        [
+         "Grab",
+         "Ride-hailing, including at the airport",
+         "No",
+         "Operating in Thailand since 2013 per Wikipedia"
+        ],
+        [
+         "Bolt",
+         "Second ride-hailing option",
+         "No",
+         "Launched in Bangkok in 2020; nationwide by 2025 per its press release"
+        ],
+        [
+         "LINE",
+         "The messaging app most used by Thais and many hotels",
+         "No",
+         "56 million monthly users in Thailand in early 2025 per DataReportal"
+        ],
+        [
+         "WhatsApp",
+         "Messaging with operators and some hotels",
+         "No",
+         "Wikivoyage: not widely used by Thais, many hotels offer it"
+        ],
+        [
+         "Google Translate",
+         "Read signs and menus; show a typed message",
+         "Languages can be downloaded; camera offline only for some",
+         "Google's help page"
+        ],
+        [
+         "Thailand Tourist Police",
+         "SOS and live chat with interpreters",
+         "Needs data",
+         "Government and TAT pages"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do Grab and Bolt work for a visitor, and what is the airport pickup procedure?",
+      "p": [
+       "Grab entered Thailand in October 2013 as GrabTaxi, according to Wikipedia, and added motorcycle rides in Bangkok in 2015. The same article records that motorcycle services were suspended in 2016, that a transport official sought a ban in 2017, and that in 2021 the government approved a draft rule allowing vehicles with up to seven seats, registered as personal cars, to operate as taxis.",
+       "Bolt launched in Bangkok in 2020 and, according to a press release dated 28 August 2025, now offers nationwide service in every province. That release also describes Family Profile, a feature in which one account holder can manage rides for up to nine other people, set limits and track live rides. It does not describe Bolt's driver verification, so claims about that are not repeated here.",
+       "At Suvarnabhumi, the airport's own transport page says the Grab pickup point is at the Passenger Terminal, Level 1, Gate 4 (listed as Entrance 4), in the main terminal arrival zone, open 24 hours. The service listed includes Grab Taxi, Grab Car and Just Grab, and the page says the taxis are certified by the Department of Land Transport. A passenger can request a ride from anywhere in the airport but must meet the driver at the designated point. Grab's own blog describes the sequence: book, take the luggage and trolley to the designated pickup point and join the queue, then give the four-digit PIN in the app to the driver. The blog covers Suvarnabhumi only and does not mention Don Mueang."
+      ],
+      "table": {
+       "head": [
+        "Step",
+        "Grab (airport blog and airport page)",
+        "What the page does not say"
+       ],
+       "rows": [
+        [
+         "Book",
+         "Request a ride in the app from anywhere in the airport",
+         "Time to match a driver at peak hours"
+        ],
+        [
+         "Walk to the point",
+         "Follow floor arrows to Level 1, Gate 4",
+         "Walking time from each baggage belt"
+        ],
+        [
+         "Queue",
+         "Join the queue at the designated point",
+         "Queue length"
+        ],
+        [
+         "Verify",
+         "Give the four-digit PIN to the driver",
+         "What to do if the PIN is not shown"
+        ],
+        [
+         "Don Mueang",
+         "Not covered by the blog",
+         "Check the app and the airport's own page"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Should I use LINE or WhatsApp to message people in Thailand?",
+      "p": [
+       "Both, if the traveller can. LINE is the Thai default: DataReportal puts it at 56 million monthly active users in Thailand in early 2025, about 78 percent of the population, and Wikipedia lists Thailand as one of the markets where LINE is popular. Wikivoyage says WhatsApp is not widely used by Thais but that many accommodations offer it. A driver, hotel or tour operator may reply faster on the one they check first, and the booking confirmation will say which.",
+       "Calls over either app need data, which is another reason to settle the SIM question first."
+      ],
+      "table": {
+       "head": [
+        "Question",
+        "LINE",
+        "WhatsApp"
+       ],
+       "rows": [
+        [
+         "Popularity in Thailand",
+         "56 million monthly users early 2025 (DataReportal)",
+         "Not widely used by Thais (Wikivoyage)"
+        ],
+        [
+         "Who uses it",
+         "LINE MAN, the Thai multi-service app, needs a LINE account to log in (Wikipedia)",
+         "Offered by many accommodations (Wikivoyage)"
+        ],
+        [
+         "Location sharing in a chat",
+         "Plus icon, then Location, then pick and Share (LINE Help)",
+         "Attach, Location, then live location with a chosen time (WhatsApp Help outline)"
+        ],
+        [
+         "Phone number needed to sign up",
+         "Yes, verification at install",
+         "Yes, verification at install"
+        ],
+        [
+         "Second device",
+         "One main phone; a computer is secondary only",
+         "Not covered in the sources read"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do I save the hotel address in Thai and show it to a driver?",
+      "p": [
+       "The most reliable address is the one written in Thai on the hotel's own listing, because that is what a driver or a navigation app can match. The Thai addressing article explains that Thai addresses run from the smallest unit to the largest: the house or plot number and village group, then the road, then the subdistrict and district, then the province and a five-digit postal code. In Bangkok the subdistrict and district are called khwaeng and khet; elsewhere they are tambon and amphoe. Road naming is the least standardised part, and rural addresses often omit the road altogether.",
+       "A saved card on the phone should therefore hold four things, each as an image or as text that can be enlarged: the hotel name in Thai script as it appears on the hotel's signage or Thai-language page, the full address in Thai, the same address in Latin letters, and the hotel's phone number. The phone number matters because a driver who cannot find the entrance can call the front desk, and a hotel that is down a long soi may have a separate entrance that only staff can explain. A screenshot of the map pin goes beside the card. The OpenStreetMap guidance for Thailand puts Thai-script names in the name field as they appear on official signs, which is a useful hint that the sign itself is the reference, and a photo of the hotel sign is a fair last resort.",
+       "Wikivoyage's Thai phrasebook gives the words that appear on such a card and a short phrase for the driver: the word for road is ถนน (thanon), the word for side street is ซอย (soi), hotel is โรงแรม (rong-raem), and a polite request to be taken somewhere is ไป ____ นะครับ or นะคะ (pai ____ ná khráp or khâ), with khráp used by men and khâ by women. Showing the screen is usually enough, and the phrases are for the moment when the driver asks whether to turn left or right: left is เลี้ยวซ้าย, right is เลี้ยวขวา, and stop here is จอด ที่นี่."
+      ],
+      "table": {
+       "head": [
+        "Field on the card",
+        "Why it is there",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Hotel name in Thai script",
+         "Matches the sign and Thai map listings",
+         "OpenStreetMap naming guidance"
+        ],
+        [
+         "House number and soi number",
+         "A soi is a side street named after the main road, such as Sukhumvit 4",
+         "Wikipedia, Soi"
+        ],
+        [
+         "Road name (thanon)",
+         "Least standardised element of the address, so spell it as on the sign",
+         "Wikipedia, Thai addressing system"
+        ],
+        [
+         "Khwaeng and khet (Bangkok) or tambon and amphoe",
+         "Disambiguates similarly named streets",
+         "Wikipedia, Thai addressing system"
+        ],
+        [
+         "Province and postal code",
+         "Five digits; the first two identify the province",
+         "Wikipedia, Thai addressing system"
+        ],
+        [
+         "Hotel phone number",
+         "Lets the driver or the traveller reach the front desk",
+         "General practice, not sourced"
+        ],
+        [
+         "Map pin screenshot",
+         "Shows which entrance and which side of the main road",
+         "General practice, not sourced"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why can a soi number mislead a driver?",
+        "p": [
+         "The Wikipedia article on soi explains the trap. Sois are numbered after the main street, for example Sukhumvit 4, with even numbers on the right and odd numbers on the left when walking away from the start of the main road, but the numbers are not evenly spaced and soi 20 may be far from soi 21. A soi can have sub-sois of its own, so Thong Lo Soi 4 is the fourth soi off Thong Lo, which is itself Sukhumvit Soi 55. A soi inserted between two others gets a fraction-style number such as 7/1, and houses continue the main street's numbering, with inserted houses given a slash suffix such as 150/1.",
+         "For a traveller this means the card should name the main road and the soi, and the map pin should be checked against the Thai name. Because numbered sois repeat across different main roads, naming the main road in every message and on the card removes the ambiguity."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Why does Google Maps sometimes mislead drivers in Thailand, and how do offline maps help?",
+      "p": [
+       "Google Maps is the right default for most visitors, but it has a documented failure mode in Thailand, and the sources show it. On 6 October 2025 the Highways Department announced steps after a viral post by a driver who said the app sent him onto the M81 Bang Yai to Kanchanaburi motorway and told him to make a U-turn that the motorway does not allow. Other motorists said an exit near Central Westgate had been closed since 30 September and was not updated. The department asked Google to verify and update all gateways and exits on the M81 and to review time and date restrictions, because the motorway was built but not yet officially open, with a trial period when it was open to the public only on Friday afternoons and closed again on Monday at noon. The Nation did not report whether Google made the changes. The expressway and toll-road guide on this blog covers the roads themselves; the point here is that a road that is newly opened, restricted or closed may be wrong in the app for weeks.",
+       "Names are the second source of confusion. The Wikipedia article on the romanisation of Thai says several systems coexist and that non-standard and inconsistent romanisations are often used for proper nouns, with the Royal Thai General System of Transcription the most seen in public space. Suvarnabhumi is given as an example of a name spelled from its Sanskrit roots. A map that shows one spelling and a sign that shows another is therefore normal, and searching by the Thai-script name usually removes the doubt.",
+       "Offline maps are the practical protection. Google's help page says a downloaded area works for navigation only if the whole route lies within it, traffic and alternate routes are lost offline, and walking, cycling and transit directions are unavailable. Downloaded maps expire and need an update, with an auto-update setting that tries to refresh an area that expires within 15 days when the phone is on Wi-Fi. Some regions cannot be downloaded at all because of contractual limits or address formats, so the download should be done at home and checked for the Thai area needed."
+      ],
+      "table": {
+       "head": [
+        "Quirk",
+        "What the sources show",
+        "What to do"
+       ],
+       "rows": [
+        [
+         "Newly opened or restricted roads",
+         "M81: exits closed, open only on set days, map not updated (Nation, October 2025)",
+         "Compare the route with road signs; ask the driver about closures"
+        ],
+        [
+         "Inconsistent spellings",
+         "Several romanisation systems in use",
+         "Search by Thai-script name; keep the Thai card"
+        ],
+        [
+         "Soi chains",
+         "Numbered sois, sub-sois, fraction numbers",
+         "Name the main road in every message"
+        ],
+        [
+         "Offline limits",
+         "No traffic, no alternates, no walking or transit offline",
+         "Download the area; expect only a basic route"
+        ],
+        [
+         "Region limits for downloads",
+         "Some places cannot be downloaded",
+         "Test the download before leaving home"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How does Google Translate help offline?",
+        "p": [
+         "Google's help page says a language pack can be downloaded over Wi-Fi from the language menu, that a pack without a download icon cannot be downloaded, and that camera translation can work offline for some languages after the download. The page does not say whether Thai is among the languages that support offline camera translation, so that must be checked in the app at home. The practical use is simple: download English and Thai before leaving, and test the camera on a printed Thai menu."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do I share my live location with a driver, and what should I turn off afterwards?",
+      "p": [
+       "Four routes exist, and the one that works is the one both people already have. WhatsApp's help outline describes live location as a chat feature: open the chat, tap Attach, choose Location, choose Share live location, pick how long to share, and send; the page states that live location is end-to-end encrypted and that sharing can be stopped early. The exact list of durations did not load for this guide, so the app menu is the reference. LINE's help page describes sending a location from a chat: tap the plus icon, then Location, select a place, tap Share, and search by name or address if the place is not listed. That page describes a pin and does not describe live tracking, so a LINE user should send the pin, and a driver who wants live movement should be asked to use a different app.",
+       "Google Maps Location Sharing is a separate account-level feature. Google's help page says it is off by default, that the people chosen can see the name, profile picture, real-time location and battery status, and that it needs a Google account, a mobile device, an internet connection and the Use location setting. To stop, go to myaccount.google.com, then People and sharing, then Location Sharing, then Manage, pick the person and tap Stop; the page adds that all sharing can be paused in Android settings. A person who has switched on Location Sharing for a ride and then forgets it keeps being visible, which is the reason to stop it as part of the end of the trip.",
+       "In a ride-hailing app, the booking itself shows the driver and car. Grab's help article on sharing trip status did not load when this guide fetched it, so the steps are not reproduced; Bolt's press release describes live ride tracking only inside Family Profile for the people managed by the account holder. A private driver booked directly, such as one from Somwang On Tour, sends the driver's name, car and plate in advance, with booking by WhatsApp, LINE or phone, so the traveller's task is to send the pickup point and, if asked, one live location when the car is close."
+      ],
+      "table": {
+       "head": [
+        "Method",
+        "What it shares",
+        "How it stops",
+        "Source"
+       ],
+       "rows": [
+        [
+         "WhatsApp live location",
+         "Moving position for a chosen time, encrypted",
+         "Ends when the chosen time ends or by stopping early",
+         "WhatsApp Help outline"
+        ],
+        [
+         "LINE location",
+         "A pin for a place",
+         "A pin is a one-time message",
+         "LINE Help"
+        ],
+        [
+         "Google Maps Location Sharing",
+         "Real-time location, name, photo, battery status",
+         "Stopped in the Google account or pausing in Android",
+         "Google Maps Help"
+        ],
+        [
+         "Ride-hailing trip status",
+         "Driver and trip details inside the app",
+         "Trip ends",
+         "Grab page did not load; Bolt Family Profile only"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which plugs, voltage and adapters does a phone charger need in Thailand?",
+      "p": [
+       "The Wikipedia table of mains electricity by country lists Thailand at 230 V with a 400 V three-phase supply, 50 Hz, with plug types A, B, C and O, and notes that the Thai standard covers household plugs and sockets rated up to 250 V and 16 A. Type O is the Thai mains plug under standard TIS 166-2549, which is why a socket may look unfamiliar. Type F is not listed for Thailand in that table.",
+       "Wikivoyage describes the most common plug as the ungrounded two-bladed North American type, with most outlets ungrounded, and says adapters for two-bladed outlets are widely available, including at 7-Eleven. It warns that appliances rated only for 120 V need a transformer or they will be destroyed, and that shower water heaters usually include a residual-current device that should be tested with its button. Wikivoyage gives the voltage as 220 V, while Wikipedia gives 230 V; the advice is the same for either figure.",
+       "Phones, power banks and most laptop chargers print an input range on the label, commonly 100 to 240 V, and with such a label only a plug adapter is needed. That label check is general advice, not a point from the sources, and the traveller should read it for each charger, not assume it. Hair dryers and other heating appliances are the items most likely to be rated for 120 V only. Carry the adapter in the day bag, not in a checked suitcase, because the first need for it is often the phone in the car or at the airport."
+      ],
+      "table": {
+       "head": [
+        "Item",
+        "Wikipedia (mains by country)",
+        "Wikivoyage",
+        "Plan for"
+       ],
+       "rows": [
+        [
+         "Voltage",
+         "230 V (230/400 V)",
+         "220 V",
+         "Treat as 220 to 230 V"
+        ],
+        [
+         "Frequency",
+         "50 Hz",
+         "50 Hz",
+         "Same"
+        ],
+        [
+         "Plug types",
+         "A, B, C and O",
+         "Most common is the ungrounded two-bladed North American type",
+         "Bring an adapter that takes flat and round two-pin plugs"
+        ],
+        [
+         "Grounding",
+         "Not stated",
+         "Most outlets ungrounded",
+         "Do not rely on a grounded socket"
+        ],
+        [
+         "120 V-only devices",
+         "Not stated",
+         "Need a transformer or will be destroyed",
+         "Check the label"
+        ],
+        [
+         "Where to buy adapters",
+         "Not stated",
+         "Widely available, including 7-Eleven",
+         "Buy locally if needed"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What do I do if mobile data fails on the first day?",
+      "p": [
+       "Most failures have a short list of causes and a short list of fixes. The table below is organised by what the traveller sees. A plain rule helps: change one thing at a time.",
+       "If nothing works within a few minutes at an airport, go back to a counter, because the counter is the only place with staff who can see the SIM in the system. The True terms give two support routes after a SIM is expired or registration is needed: a True or dtac shop and the call centre, with the numbers 1242 for True and 1678 for dtac. Calling from a phone that has no data is possible only if voice works on that SIM; the data-only tourist SIM explicitly cannot place outgoing calls to ordinary numbers, so a traveller with that product needs another phone, hotel telephone or Wi-Fi calling."
+      ],
+      "table": {
+       "head": [
+        "What the phone shows",
+        "Likely cause",
+        "First fix",
+        "Backup"
+       ],
+       "rows": [
+        [
+         "No signal at all",
+         "Airplane mode on, SIM not seated, SIM not yet registered",
+         "Toggle airplane mode; reseat the SIM; wait a few minutes after registration",
+         "Return to the counter"
+        ],
+        [
+         "Signal but no data",
+         "Mobile data switch off, wrong line for data, APN not applied",
+         "Check mobile data and the data line (dual SIM)",
+         "Restart the phone; ask staff to check the settings"
+        ],
+        [
+         "Data works on Wi-Fi only",
+         "Mobile data for the eSIM not enabled; eSIM line not chosen for data",
+         "Select the eSIM as the data line (Apple's dual-SIM page: one line carries data)",
+         "Remove and reinstall the profile only if the seller allows"
+        ],
+        [
+         "Calls fail on a tourist SIM",
+         "Data-only SIM cannot place ordinary outgoing calls",
+         "Use LINE or WhatsApp calls over data",
+         "Hotel phone or a counter phone"
+        ],
+        [
+         "Messages do not arrive",
+         "Sign-in was done with a foreign number and SMS is not received",
+         "Sign in over Wi-Fi before departure",
+         "Email sign-in where the app allows"
+        ],
+        [
+         "SIM expired",
+         "Validity ended; top-up does not extend a tourist SIM",
+         "Re-identify with a passport at a shop or call 1242 or 1678",
+         "Buy a new SIM; the three-per-brand limit applies"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How can a driver and a traveller still find each other with no data?",
+        "p": [
+         "Agree the meeting point in words before the signal fails: terminal, floor and door number, the vehicle's colour and plate, and a fallback such as the information desk. At Suvarnabhumi the airport's own transport page says the airport call centre is 1722 and the help desk is 0-2132-3888. The traveller may also ask the airport staff or the hotel to place the call. The numbers must be saved before the flight, because a phone without data cannot look them up."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How does roaming from a home SIM work in Thailand, and when is it enough?",
+      "p": [
+       "Roaming means the phone connects to a Thai network under an agreement between the Thai operator and the home operator. Wikipedia's article on international roaming says terms are set by the home plan, that voice, texts and data are metered separately, and that using a foreign network without an add-on plan can lead to heavy unplanned usage. It also says that regional arrangements such as the EU's Roam like at Home rules, in force since 15 June 2017, do not extend to Thailand because they cover the EU, Iceland, Liechtenstein and Norway. Wikivoyage adds that international roaming works where operator agreements exist and that Thai operators sell roaming packages for neighbouring countries.",
+       "A traveller who intends to use roaming should read the home operator's page for Thailand before departure and confirm that an international add-on is active; plans vary by operator and country, so nothing more specific can be stated here.",
+       "Roaming is enough when the stay is short, the home plan includes Thailand, and the phone is only needed for maps and messaging. It is a poor fit when the traveller needs a Thai number for deliveries, a local registration, or a hotspot for work, because a roaming SIM does not give a Thai number. The Thai tourist SIM terms say the SIM does not include prepaid international roaming, which means the Thai SIM is not meant for use in the next country."
+      ],
+      "table": {
+       "head": [
+        "Aspect",
+        "Roaming from the home SIM",
+        "Thai tourist SIM or eSIM"
+       ],
+       "rows": [
+        [
+         "Number",
+         "Home number stays",
+         "A Thai number for the period"
+        ],
+        [
+         "Registration",
+         "None in Thailand",
+         "Passport registration per NBTC rules"
+        ],
+        [
+         "Terms",
+         "Set by the home operator",
+         "Set by the Thai operator's terms"
+        ],
+        [
+         "Onward travel",
+         "Depends on the plan",
+         "True terms: no prepaid international roaming"
+        ],
+        [
+         "Emergency alerts",
+         "Sources do not say whether foreign roaming SIMs receive every alert type",
+         "Compatible phones on supported 4G or 5G networks, per the operator test page"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which emergency numbers, apps and alerts should be set up before leaving the airport?",
+      "p": [
+       "The numbers that appear in more than one source are 191 for police, 1669 for ambulance, 199 for fire and 1155 for the Tourist Police, with the UK government's travel advice agreeing. The Thaiger's emergency guide gives 191 for police and says the Royal Thai Police may not speak English, 1669 for the public ambulance, 199 for fire with English speakers expected, 1155 for the Tourist Police with English-speaking staff, and 1193 for the Highway Police. It also says not to rely on 911 or 112. The Thailand.go.th important-numbers page, last updated in July 2023, adds 1197 Traffic Hotline, 1543 Expressway Authority, 1672 TAT Tourism Information Centre and 1722 the Airports of Thailand contact centre. It also lists 1155 against fire, which looks like an error since every other source gives 1155 as the Tourist Police and 199 as fire; the safe course is to save 1155 as the Tourist Police only.",
+       "The Thailand Tourist Police app is the official software tool. The Thailand.go.th page, last updated on 27 December 2024, says it has a 24-hour SOS function with GPS tracking that connects to the Tourist Police call centre, live chat with officers, incident reporting with translation, safety alerts and a locator for high-risk areas and police stations; interpreters are available in English, Chinese, Japanese, Korean and Russian. It is on iOS, Android and Huawei. The UK page says the app is for tourists who do not have a Thai SIM, while the Thai government and TAT pages do not say whether a Thai SIM is needed. So the Thai-SIM question is answered by one source and left open by the other two, and the app should be installed and tested before the flight."
+      ],
+      "table": {
+       "head": [
+        "Number",
+        "Service",
+        "Sources that agree",
+        "Note"
+       ],
+       "rows": [
+        [
+         "191",
+         "Police",
+         "UK travel advice, Thaiger, Thailand.go.th",
+         "Operator may not speak English (Thaiger)"
+        ],
+        [
+         "1155",
+         "Tourist Police",
+         "UK travel advice, Thaiger, Thailand.go.th",
+         "Listed once as fire on Thailand.go.th, likely an error"
+        ],
+        [
+         "1669",
+         "Ambulance, medical emergency",
+         "UK travel advice, Thaiger, Thailand.go.th",
+         "Public ambulance per Thaiger"
+        ],
+        [
+         "199",
+         "Fire and rescue",
+         "UK travel advice, Thaiger",
+         "Not on the Thailand.go.th list"
+        ],
+        [
+         "1193",
+         "Highway Police",
+         "Thaiger, Thailand.go.th",
+         "Road emergencies"
+        ],
+        [
+         "1722",
+         "Airports of Thailand contact centre",
+         "Thailand.go.th; Suvarnabhumi site",
+         "Airport questions"
+        ],
+        [
+         "1672",
+         "TAT Tourism Information Centre",
+         "Thailand.go.th",
+         "Updated July 2023"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Will a foreign phone receive Thai emergency alerts?",
+        "p": [
+         "Thailand uses Cell Broadcast Service for alerts. The Thailand.go.th page says alerts reach phones in high-risk areas on all service providers without pre-registration, in Thai, English, Chinese, Japanese and Russian, with text, images, sound and text-to-speech, and that the system is meant to protect both Thais and visitors. The Nation, on 25 December 2026, says alerts come with on-screen messages, warning sounds and vibrations, need no app, registration or internet connection, and that visitors should keep their phones on and updated, and make sure emergency notifications are enabled. It does not specifically address foreign SIMs or roaming.",
+         "True's page on the May 2025 tests says phones receive the alert if they are on, connected to a 4G or 5G network in the test area, and running Android 11 or later or iOS 18 or later; phones do not receive it in airplane mode, on Wi-Fi only, or on 2G or 3G. That is why this guide recommends leaving emergency alerts switched on in the phone settings and not keeping the phone in airplane mode while travelling by car."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Will an older phone stop working because Thailand is switching off 2G and 3G?",
+      "p": [
+       "It may, and the timetable is not settled. A report by Developing Telecoms dated 29 July 2025 says the NBTC instructed AIS and True to submit detailed plans for shutting down 2G and 3G, with a proposed deadline of the third quarter of 2026, and to provide a roadmap for moving users to 4G and 5G. The stated reason is an anti-fraud strategy against fake base stations that send fraudulent text messages. The NBTC said fewer than 3 million active SIM cards used 2G or 3G, out of a base of 99.5 million.",
+       "The report does not say whether any switch-off has happened, and a search for a 2026 status update found none that could be opened for this guide. A 2G shutdown planned for 31 October 2019 was shelved, so plans have been reversed before. A phone that supports 4G should be unaffected by a 2G and 3G plan, but a basic phone or a very old smartphone may lose service if a network is switched off. The True terms page already describes the SIM as working on devices that support 5G, 4G or 3G on the company's designated frequencies, and the Cell Broadcast page says phones on 2G or 3G do not receive alerts."
+      ],
+      "table": {
+       "head": [
+        "Phone type",
+        "Expected effect",
+        "What to check"
+       ],
+       "rows": [
+        [
+         "Smartphone with 4G or 5G from the last several years",
+         "No effect expected",
+         "Confirm the model supports the Thai bands"
+        ],
+        [
+         "3G-only phone",
+         "Risk if a 3G network is switched off",
+         "NBTC and operator announcements"
+        ],
+        [
+         "2G-only handset",
+         "High risk",
+         "Use a smartphone or a Wi-Fi calling app"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What should I ask at the SIM counter before handing over the passport?",
+      "p": [
+       "Counter staff can answer questions that no web page can, and the list is short. The aim is to leave with a working connection, an understood expiry and a record of what was agreed. Where an answer matters for the rest of the trip, a photo of the printed pack or the confirmation screen is the simplest record."
+      ],
+      "list": [
+       "What is the exact validity period, and does it start at activation or at first use?",
+       "Does the package include calls, or is it data only with calls to certain numbers blocked?",
+       "Can the phone share its connection with a laptop, and is that allowed under the terms?",
+       "Which line should carry data on a dual-SIM or eSIM phone, and can staff set it while the passport is being scanned?",
+       "What is the support route after the counter closes: the call-centre number, an app or a shop?",
+       "Does the SIM need to be registered again if the stay is extended, and where is that done?"
+      ]
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "A first-time visitor with a recent unlocked iPhone, ten days in Bangkok and Pattaya",
+      "plan": "An eSIM as the second line is the natural fit, with the home SIM kept for calls and bank codes. Apple's support page says the data line is chosen in settings and that both lines can call and text. The traveller checks the seller's activation rule, verifies identity with the passport and a selfie, and installs the profile on home Wi-Fi if the seller allows it. LINE and Grab are installed and signed in before departure, and a Google Maps offline area covers Bangkok and the coast road toward Pattaya."
+     },
+     {
+      "who": "An older traveller with a locked phone who prefers not to change settings",
+      "plan": "A physical SIM at an operator counter is simpler, since staff register the passport and can set data on the spot. Apple's page says two carriers need an unlocked phone, so an eSIM may not install at all. The traveller writes the hotel name and address in Thai, the hotel's phone number and the driver's number on paper, and keeps it with the passport. A phone with no data still has the paper card, and the hotel desk can place a call."
+     },
+     {
+      "who": "A family landing after midnight with two adult phones",
+      "plan": "Sources disagree on whether operator counters are open through the night, so the family should not depend on one. The pickup message and a pin are sent over airport Wi-Fi after landing, and the SIM is bought the next day in the city if the counter is shut. A driver booked through Somwang On Tour is on standby 30 minutes before the pickup, and the driver's name, car and plate arrive in advance, so the meeting point is agreed in writing before the flight."
+     },
+     {
+      "who": "A business traveller who needs a Thai number, a hotspot and the home number",
+      "plan": "A physical tourist SIM or eSIM on the second line gives a Thai number, and the home SIM stays active for codes. The True terms do not mention hotspots, prohibit routers and fixed devices, and say a data-only SIM blocks ordinary outgoing calls, so the traveller asks the counter about hotspot use and tests it before leaving. A second charger with a plug adapter goes in the day bag, and the voltage label on the laptop adapter is checked."
+     },
+     {
+      "who": "A day-trip group heading to a national park in the hills",
+      "plan": "Coverage inside parks is patchy according to commercial guides, which report weak or no signal in the interior of Khao Yai, deep in Khao Sok and inside Kaeng Krachan. The group downloads an offline map of the park and approach roads, saves the booking confirmations and agrees the meeting point and return time before leaving the road. One person carries a power bank, and everyone knows the numbers 1155 and 1669."
+     },
+     {
+      "who": "A long-stay visitor who expects to be in Thailand for more than 60 days",
+      "plan": "The True terms say validity follows the packaging and must not exceed 60 days, that a top-up cannot extend it after expiry and that the customer must re-identify with a passport at a shop or through the call centre. The traveller asks at the counter about the re-verification route, records the call-centre numbers 1242 for True and 1678 for dtac, and keeps a record of how many SIMs are registered under the passport, since the limit is three per brand."
+     }
+    ],
+    "limits": [
+     "Operator packages, validity periods and counter positions change often and are not quoted here; the True-dtac tourist SIM page, the dtac registration page and the AIS tourist page at ais.th are the references.",
+     "The AIS tourist page returned only navigation when read, and the NBTC's 2016 tourist SIM PDF returned an access error, so AIS product details and the original NBTC text are not reported; check ais.th and nbtc.go.th.",
+     "Coverage statements come from commercial eSIM and travel guides and from one operator press release each for Maya Bay and Phu Makua; no official coverage survey for national parks or highways was found, so check the operator coverage maps.",
+     "Airport counter positions and night hours come from third-party guides that disagree, and the Suvarnabhumi and Airports of Thailand pages read did not list SIM counters or Wi-Fi details; check suvarnabhumi.airportthai.co.th before arrival.",
+     "The Grab help centre pages did not load, so trip-sharing steps are not given, and the WhatsApp live-location page showed its outline but not its list of durations.",
+     "The status of Thailand's 2G and 3G switch-off after July 2025 was not confirmed, and whether foreign roaming SIMs receive every cell-broadcast alert type was not confirmed.",
+     "The Tourism Authority of Thailand's page on mobile phones and internet blocked automated reading, so TAT guidance on SIM validity is not quoted."
+    ],
+    "plan": [
+     {
+      "when": "At home, one to two weeks before departure",
+      "do": "Check that the phone is carrier-unlocked and supports eSIM, read the True-dtac and AIS tourist pages, install LINE, Grab, Bolt and the Tourist Police app and sign in over home Wi-Fi, download Google Maps offline areas and Google Translate languages, and check the home operator's roaming terms for Thailand."
+     },
+     {
+      "when": "The day before the flight",
+      "do": "Save the hotel name, address, phone number and a map pin as a screenshot in Thai and in Latin letters, write the driver's number on paper, pack a plug adapter and a power bank in the day bag, and carry the original passport in hand luggage."
+     },
+     {
+      "when": "On landing, before immigration",
+      "do": "Switch off airplane mode, connect to airport Wi-Fi, send the pickup message and live location to the driver, and keep emergency alerts enabled in phone settings."
+     },
+     {
+      "when": "At the airport counter or in the car",
+      "do": "Register the SIM with the passport, ask the counter-checklist questions, choose the data line on a dual-SIM phone, and test maps and a message before leaving the counter."
+     },
+     {
+      "when": "At the hotel and during the stay",
+      "do": "Check the data line, connect to hotel Wi-Fi, stop any live location sharing after each trip, and keep the paper note and the 1155 number available in case data fails."
+     }
+    ],
+    "faq": [
+     [
+      "Do I need to register a Thai SIM with my passport?",
+      "Yes for a tourist SIM. True-dtac's terms say the number must be registered with a valid passport under NBTC rules, and the dtac registration page lists the passport, the SIM card and the package as the items to bring. Wikivoyage adds that convenience-store registration usually works only during the day."
+     ],
+     [
+      "How many SIM cards can one traveller register?",
+      "True-dtac's terms say three SIMs per person per brand. The Thaiger gives five per operator, and Little Big Red Dot repeats the three-per-operator figure. The operator's own terms are the safer reference."
+     ],
+     [
+      "How long can a tourist SIM be used?",
+      "The True-dtac terms say validity follows the packaging and must not exceed 60 days, and that a top-up cannot extend a SIM after it expires. After expiry the holder must re-identify with a passport at a shop or through the call centre."
+     ],
+     [
+      "Are the airport SIM counters open all night?",
+      "Sources disagree. The True-dtac page says 24-hour locations at airports, visiearth says AIS is open round the clock but True and dtac run roughly 6 a.m. to 10 p.m., and Wikivoyage says Bangkok airport counters register passports around the clock. Check the operator page before a late flight."
+     ],
+     [
+      "Is an eSIM or a physical SIM better for a first visit?",
+      "An eSIM suits an unlocked, eSIM-capable phone and keeps the home SIM active. A physical SIM suits a locked or older phone and comes with counter staff who can fix settings. visiearth argues physical SIMs are more practical for tourists, which is an opinion and not a rule."
+     ],
+     [
+      "Will my phone work inside a national park?",
+      "Coverage is patchy in some parks. Commercial guides report little or no signal in the interior of Khao Yai and Kaeng Krachan and deep in Khao Sok, while True announced 5G at Maya Bay in February 2026. Download offline maps and agree meeting points before leaving the road."
+     ],
+     [
+      "Which apps should I install before arriving?",
+      "Google Maps with an offline area, Grab and Bolt for rides, LINE and WhatsApp for messaging, Google Translate with Thai downloaded, and the Thailand Tourist Police app. Sign in at home because SMS codes may not reach a foreign number on a local SIM."
+     ],
+     [
+      "Where do I meet a Grab driver at Suvarnabhumi?",
+      "The airport's transport page gives the Grab pickup point as Passenger Terminal Level 1, Gate 4, open 24 hours. Grab's blog says to join the queue at the designated point and give the four-digit PIN from the app to the driver. It does not cover Don Mueang."
+     ],
+     [
+      "Should I use LINE or WhatsApp?",
+      "Install both if possible. DataReportal reports 56 million monthly LINE users in Thailand in early 2025, while Wikivoyage says WhatsApp is not widely used by Thais but is offered by many accommodations."
+     ],
+     [
+      "How do I share my live location with a driver?",
+      "In WhatsApp, open the chat, tap Attach, Location, Share live location, choose a time and send, and WhatsApp's help says it is end-to-end encrypted. LINE's help describes sending a location pin. Google Maps Location Sharing is off by default and is stopped from the Google account."
+     ],
+     [
+      "What plug adapter do I need in Thailand?",
+      "Wikipedia lists plug types A, B, C and O at 230 V and 50 Hz, and Wikivoyage says the most common plug is the ungrounded two-bladed North American type. Check each charger label for its input range, since 120 V-only appliances need a transformer."
+     ],
+     [
+      "What should I do if my mobile data stops working?",
+      "Check airplane mode, the mobile data switch and which line carries data, then return to the operator counter, since staff can see the SIM in their system. Use airport or hotel Wi-Fi in the meantime and keep the driver's number on paper."
+     ],
+     [
+      "Which emergency number should I save?",
+      "Save 1155 for the Tourist Police, 191 for police, 1669 for an ambulance and 199 for fire. The Thailand.go.th numbers page lists 1155 against fire, which looks like an error, so treat 1155 as the Tourist Police line."
+     ],
+     [
+      "Will a foreign phone get Thai emergency alerts?",
+      "Thailand's Cell Broadcast Service sends alerts to compatible phones in an area without an app or registration, according to Thailand.go.th and The Nation. Sources do not confirm every case for foreign roaming SIMs, so keep emergency alerts enabled and avoid airplane mode when travelling."
+     ],
+     [
+      "Could an older phone stop working?",
+      "Possibly. The NBTC asked AIS and True in July 2025 for plans to end 2G and 3G by the third quarter of 2026, and no confirmed switch-off date was found. A phone that supports 4G is not affected by that plan."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "True-dtac — Tourist SIM and eSIM for travellers in Thailand",
+      "url": "https://www.true.th/prepaid/sim/tourist",
+      "note": "Tourist INFINITE SIM and data-only SIM families, sales channels, 60-day cap, three-SIM limit, re-identification routes"
+     },
+     {
+      "name": "True-dtac — Terms for the Tourist INFINITE SIM",
+      "url": "https://www.true.th/promotion/prepaid/terms-tourist-infinite-sim",
+      "note": "Passport registration under NBTC rules, fair-usage policy, handset-only use, no prepaid international roaming"
+     },
+     {
+      "name": "True-dtac — How to register a tourist SIM",
+      "url": "https://www.true.th/betterliv/support/how-to-register-sim-tourist",
+      "note": "Self-registration steps: QR code, SIM barcode, passport scan, face verification; advice to activate on arrival"
+     },
+     {
+      "name": "dtac — Register Tourist SIM card",
+      "url": "https://www.dtac.co.th/en/prepaid/touristsim-register.html",
+      "note": "Items to bring, service centres and airport shops at six airports"
+     },
+     {
+      "name": "dtac — Tourist SIM page (prepaid menu)",
+      "url": "https://www.dtac.co.th/en/prepaid/tourist-sim.html",
+      "note": "dtac presented as part of the True group; links to eSIM and registration; support line 1678"
+     },
+     {
+      "name": "AIS — Consumers home (navigation)",
+      "url": "https://www.ais.th/en/consumers/",
+      "note": "Menu links to Sim for Tourist, 5G coverage and connectivity pages; no product detail loaded"
+     },
+     {
+      "name": "AIS — SIM and Plans for Tourist",
+      "url": "https://www.ais.th/en/consumers/package/international/tourist-plan",
+      "note": "Page exists with a registration help link; product text did not load for this guide"
+     },
+     {
+      "name": "AIS — 5G coverage page",
+      "url": "https://www.ais.th/en/consumers/package/network/5g-coverage",
+      "note": "Banner and link to a separate coverage page; no figures on the page"
+     },
+     {
+      "name": "Wikipedia — Telecommunications in Thailand",
+      "url": "https://en.wikipedia.org/wiki/Telecommunications_in_Thailand",
+      "note": "Operators, True-dtac merger, 5G bands, NBTC, prepaid dominance"
+     },
+     {
+      "name": "Wikivoyage — Thailand (Connect and Cope sections)",
+      "url": "https://en.wikivoyage.org/wiki/Thailand",
+      "note": "Coverage claims, store registration hours, LINE versus WhatsApp, electricity and plugs"
+     },
+     {
+      "name": "Wikivoyage — Thai phrasebook",
+      "url": "https://en.wikivoyage.org/wiki/Thai_phrasebook",
+      "note": "Taxi, direction and address words in Thai script"
+     },
+     {
+      "name": "The Thaiger — Best SIM cards to stay connected in Thailand",
+      "url": "https://thethaiger.com/guides/best-of/best-sim-card-thailand",
+      "note": "Operator comparison, airport counters, registration process, five-SIM figure, 5G concentration"
+     },
+     {
+      "name": "Little Big Red Dot — Thailand tourist SIMs: passport, three-number and 60-day rules",
+      "url": "https://littlebigreddot.com/thailand-tourist-sim-passport-60-day-rule/",
+      "note": "Passport, three-number and 60-day rules as summarised by a travel site (NBTC pages not verified by that site)"
+     },
+     {
+      "name": "12go — Thai telecoms bureau clarifies new rules on SIM card registration",
+      "url": "https://12go.asia/en/post/3825/thai-telecoms-bureau-clarifies-new-rules-on-sim-card-registration",
+      "note": "2017 NBTC clarification: passport scans for tourists, face matching shelved"
+     },
+     {
+      "name": "esim-now — Thailand mobile network coverage guide for travellers",
+      "url": "https://www.esim-now.com/en/guide/thailand-network-coverage",
+      "note": "Coverage by city, island and park; seller-published, cites Opensignal, Ookla and carrier reports"
+     },
+     {
+      "name": "visiearth — Thailand SIM cards and mobile networks",
+      "url": "https://visiearth.pages.dev/th/sim-card-and-connectivity/",
+      "note": "Operator shares, coverage gaps, airport counter hours, Wi-Fi at airports and malls"
+     },
+     {
+      "name": "The Nation — AOT Sawasdee high-speed Wi-Fi at six airports",
+      "url": "https://www.nationthailand.com/business/tech/40054869",
+      "note": "Network name, six airports, up to three hours, app sign-in steps"
+     },
+     {
+      "name": "Suvarnabhumi Airport — Grab taxi service page",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/transportation/detail/927",
+      "note": "Grab pickup at Passenger Terminal Level 1, Gate 4, open 24 hours"
+     },
+     {
+      "name": "Suvarnabhumi Airport — official site",
+      "url": "https://suvarnabhumi.airportthai.co.th/",
+      "note": "Transportation, car rental via Sawasdee by AOT, contact numbers; no SIM counter or Wi-Fi details loaded"
+     },
+     {
+      "name": "Airports of Thailand — home page",
+      "url": "https://www.airportthai.co.th/en/",
+      "note": "Links to six airport sites; no SIM or Wi-Fi details"
+     },
+     {
+      "name": "Grab Thailand — airport PIN blog",
+      "url": "https://www.grab.com/th/en/blog/grabairportpin/",
+      "note": "Queue at the designated point and give a four-digit PIN at Suvarnabhumi"
+     },
+     {
+      "name": "Grab Thailand — home page",
+      "url": "https://www.grab.com/th/en/",
+      "note": "Rides category, safety initiatives"
+     },
+     {
+      "name": "Wikipedia — Grab (company)",
+      "url": "https://en.wikipedia.org/wiki/Grab_(company)",
+      "note": "Entry to Thailand in 2013, regulatory history to 2021"
+     },
+     {
+      "name": "Thai PR Net — Bolt five-year anniversary release (28 August 2025)",
+      "url": "https://www.thaipr.net/?p=3635897",
+      "note": "Bolt launched in Bangkok in 2020, nationwide service, Family Profile"
+     },
+     {
+      "name": "Wikipedia — Line (software)",
+      "url": "https://en.wikipedia.org/wiki/Line_(software)",
+      "note": "LINE popularity, LINE MAN, one main device rule"
+     },
+     {
+      "name": "DataReportal — Digital 2025: Thailand",
+      "url": "https://datareportal.com/reports/digital-2025-thailand",
+      "note": "LINE users, cellular connections, median mobile speed in January 2025"
+     },
+     {
+      "name": "Google Maps Help — Download offline maps",
+      "url": "https://support.google.com/maps/answer/6291838?hl=en",
+      "note": "What works offline, expiry, regional limits"
+     },
+     {
+      "name": "Google Translate Help — Translate offline",
+      "url": "https://support.google.com/translate/answer/6142473?hl=en",
+      "note": "Downloading language packs, offline camera support limits"
+     },
+     {
+      "name": "Google Maps Help — Location Sharing",
+      "url": "https://support.google.com/maps/answer/7326816?hl=en",
+      "note": "Location Sharing is off by default, what is shared, how to stop"
+     },
+     {
+      "name": "WhatsApp Help — How to use live location",
+      "url": "https://faq.whatsapp.com/480865177351335/?cms_platform=android",
+      "note": "Outline of live location steps and end-to-end encryption; page text was truncated when read"
+     },
+     {
+      "name": "LINE Help — Sending content other than text in chats",
+      "url": "https://help.line.me/line/?contentId=10002545",
+      "note": "Steps to send a location in a chat"
+     },
+     {
+      "name": "The Nation — Highways Department asks Google Maps to update routes",
+      "url": "https://www.nationthailand.com/news/general/40056408",
+      "note": "M81 incident announced 6 October 2025, closed exit and restricted operating days"
+     },
+     {
+      "name": "Wikipedia — Romanization of Thai",
+      "url": "https://en.wikipedia.org/wiki/Romanization_of_Thai",
+      "note": "Coexisting romanisation systems and inconsistent spellings"
+     },
+     {
+      "name": "Wikipedia — Thai addressing system",
+      "url": "https://en.wikipedia.org/wiki/Thai_addressing_system",
+      "note": "Structure of a Thai address, khwaeng and khet, postal code"
+     },
+     {
+      "name": "Wikipedia — Soi",
+      "url": "https://en.wikipedia.org/wiki/Soi",
+      "note": "Soi numbering, sub-sois and fraction numbers"
+     },
+     {
+      "name": "OpenStreetMap Wiki — Thailand naming and addressing",
+      "url": "https://wiki.openstreetmap.org/wiki/Thailand/Naming_and_Addressing",
+      "note": "Thai-script names follow signs; RTGS; Arabic numerals"
+     },
+     {
+      "name": "Wikipedia — Mains electricity by country",
+      "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+      "note": "Thailand 230/400 V, 50 Hz, plug types A, B, C and O"
+     },
+     {
+      "name": "Apple Support — About eSIM on iPhone",
+      "url": "https://support.apple.com/en-us/109317",
+      "note": "eSIM support, dual-SIM data rule, carrier lock, travel eSIM"
+     },
+     {
+      "name": "Android Help — Share your phone's mobile data",
+      "url": "https://support.google.com/android/answer/9059108?hl=en",
+      "note": "Hotspot and tethering methods and carrier limits"
+     },
+     {
+      "name": "Wikipedia — International roaming",
+      "url": "https://en.wikipedia.org/wiki/International_roaming",
+      "note": "How roaming works, billing structure, regional arrangements"
+     },
+     {
+      "name": "UK Government — Thailand travel advice, getting help",
+      "url": "https://gov.uk/foreign-travel-advice/thailand/getting-help",
+      "note": "Emergency numbers; Tourist Police app for visitors without a Thai SIM"
+     },
+     {
+      "name": "Thailand.go.th — Important phone numbers during your stay",
+      "url": "https://thailand.go.th/guide-book-detail/009_152",
+      "note": "Numbers list updated July 2023; 1155 listed against fire"
+     },
+     {
+      "name": "The Thaiger — Guide to Thailand's emergency services",
+      "url": "https://thethaiger.com/guides/the-heedful-travellers-guide-to-thailands-emergency-services",
+      "note": "191, 1669, 199, 1155, 1193 and English-language notes"
+     },
+     {
+      "name": "Thailand.go.th — Stay connected and safe with the Thailand Tourist Police app",
+      "url": "https://thailand.go.th/issue-focus-detail/stay-connected-and-safe-in-thailand-with-the-thailand-tourist-police-app",
+      "note": "App features, interpreter languages, platforms (updated 27 December 2024)"
+     },
+     {
+      "name": "TAT News — Stay connected and safe with the Thailand Tourist Police app",
+      "url": "https://www.tatnews.org/2024/12/stay-connected-and-safe-in-thailand-with-the-thailand-tourist-police-app/",
+      "note": "App availability on iOS, Android and Huawei; hotline 1155"
+     },
+     {
+      "name": "Thailand.go.th — Cell Broadcast Service",
+      "url": "https://thailand.go.th/guide-book-detail/stay-alert-stay-safe-cell-broadcast-service---the-emergency-alert-system-reducing-risks-and-losses",
+      "note": "Alert languages and formats, no registration, includes tourists"
+     },
+     {
+      "name": "The Nation — Thailand's Cell Broadcast system brings emergency alerts to phones (25 December 2026)",
+      "url": "https://www.nationthailand.com/news/general/40075061",
+      "note": "No app or internet needed, settings and phone-update advice"
+     },
+     {
+      "name": "True — Cell Broadcast test notice (29 April 2025)",
+      "url": "https://www.true.th/blog/en/cell-broadcast-14/",
+      "note": "Phone conditions for receiving alerts: 4G or 5G, Android 11 or iOS 18 or later"
+     },
+     {
+      "name": "True — Phu Makua base stations (12 September 2025)",
+      "url": "https://www.true.th/blog/wp-json/wp/v2/posts/27158",
+      "note": "Border-area signals suspended; military-supported base stations"
+     },
+     {
+      "name": "True — 5G at Maya Bay (24 February 2026)",
+      "url": "https://www.true.th/blog/wp-json/wp/v2/posts/29700",
+      "note": "5G launched in a national park with DNP authorisation"
+     },
+     {
+      "name": "Developing Telecoms — NBTC wants AIS and True to provide roadmap for 2G and 3G shutdown (29 July 2025)",
+      "url": "https://www.developingtelecoms.com/telecom-business/telecom-regulation/18844-nbtc-wants-ais-and-true-to-provide-roadmap-for-2g-3g-shutdown.html",
+      "note": "Third-quarter 2026 proposed deadline, fewer than 3 million active 2G and 3G SIMs"
+     }
+    ]
+   }
+  }
+ ]
+}
