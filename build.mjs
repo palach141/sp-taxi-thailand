@@ -1050,7 +1050,7 @@ function blogPost(lang, path, post) {
   const bannerAfter = (n) => (longPost ? (n % 4 === 3 ? reqBanner(Math.floor(n / 4) + 1) : '') : n === mid ? bookBanner(t, book) : '');
   const ld = { '@context': 'https://schema.org', '@graph': [bizNode(t),
     { '@type': 'BlogPosting', '@id': url + '#post', headline: c.title, description: c.meta, inLanguage: lang, datePublished: m.date, dateModified: m.date,
-      image: `${SITE}img/route-${ph}-1400.webp`, author: { '@type': 'Organization', name: 'Somwang On Tour', url: SITE + path + 'about/' }, publisher: { '@id': BIZ }, mainEntityOfPage: url, articleSection: t.b.cats[catOf(post.slug)], ...(NEXT[post.slug] ? { relatedLink: NEXT[post.slug].filter((s) => POSTS.find((q) => q.slug === s)?.[lang]).map((s) => `${SITE}${path}blog/${s}/`) } : {}), ...(c.sources ? { citation: c.sources.map((x) => x.url) } : {}) },
+      image: `${SITE}img/route-${ph}-1400.webp`, author: { '@type': 'Organization', name: 'Somwang On Tour', url: SITE + path + 'about/' }, publisher: { '@id': BIZ }, mainEntityOfPage: url, articleSection: t.b.cats[catOf(post.slug)], ...(NEXT[post.slug] ? { relatedLink: NEXT[post.slug].filter((s) => POSTS.find((q) => q.slug === s)?.[lang]).map((s) => `${SITE}${path}blog/${s}/`) } : {}) },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.r.home, item: SITE + path }, { '@type': 'ListItem', position: 2, name: t.b.nav, item: SITE + path + 'blog/' }, { '@type': 'ListItem', position: 3, name: c.title, item: url }] },
     faqNode(url, lang, c.faq)] };
   return `${head({ lang, url, alts, base, title: `${c.metaTitle} | Somwang On Tour`.length > 65 ? c.metaTitle : `${c.metaTitle} | Somwang On Tour`, desc: c.meta, ld, og: existsSync(ogFile) ? ogFile : 'img/og.jpg' })}
@@ -1083,8 +1083,7 @@ ${header({ lang, base, home, alts: LANGS.map(([l, lp]) => [l, base + lp + (post[
     ${c.limits ? `<h2>${t.b.limits}</h2><ul>${c.limits.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}
     <h2>${t.b.faq}</h2>
     <div class="faq">${c.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
-    <aside class="author"><a href="${home}about/"><img src="${base}img/som-480.webp" alt="Mr. Som" width="64" height="65" loading="lazy" decoding="async"></a><div><small>${t.au.about}</small><a class="author__n" href="${home}about/">Somwang On Tour</a><p>${t.au.role}. ${c.sources ? t.b.author.split('. ').slice(1).join('. ') : ''}</p></div></aside>
-    ${c.sources ? `<h2>${t.b.sources}</h2><ol class="src">${c.sources.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener nofollow">${x.name}</a> — ${x.note}</li>`).join('')}</ol><p class="checked">${t.b.checked} <time datetime="${m.date}">${fmtDate(m.date, lang)}</time>.</p>` : ''}
+    <aside class="author"><a href="${home}about/"><img src="${base}img/som-480.webp" alt="Mr. Som" width="64" height="65" loading="lazy" decoding="async"></a><div><small>${t.au.about}</small><a class="author__n" href="${home}about/">Somwang On Tour</a><p>${t.au.role}.</p></div></aside>
   </div>
 </section>
 </article>
