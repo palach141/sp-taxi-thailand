@@ -1,0 +1,1299 @@
+{
+ "posts": [
+  {
+   "slug": "bangkok-bts-mrt-and-airport-rail-link-for-visitors-guide",
+   "en": {
+    "title": "Bangkok BTS, MRT and Airport Rail Link for Visitors: Lines, Interchanges, Tickets and Luggage",
+    "metaTitle": "Bangkok BTS, MRT and Airport Rail Link: visitor guide",
+    "meta": "Bangkok rail for visitors: BTS, MRT, Airport Rail Link and Red Lines, where to change trains, which cards work, luggage limits and when a car is easier.",
+    "lead": "A visitor can cross most of central Bangkok by rail, but on four separate networks that still do not share one ticket: the BTS Skytrain, the MRT (Blue, Purple, Yellow and Pink lines), the Airport Rail Link from Suvarnabhumi and the SRT Red Lines that serve Don Mueang. The Airport Rail Link covers 28.6 km in eight stops from Suvarnabhumi to Phaya Thai, where a skywalk leads to the BTS, and sources put the ride at roughly 27 to 30 minutes. The four changes that matter most are Siam (BTS to BTS), Asok to Sukhumvit, Mo Chit to Chatuchak Park and Sala Daeng to Si Lom. Payment rules changed repeatedly in 2026 and a common ticket was targeted for 1 January 2027, so everything about tickets, schedules and operators below is marked for checking; the pages were read on 31 December 2026.",
+    "facts": [
+     [
+      "Networks",
+      "BTS Skytrain (Sukhumvit, Silom, Gold), MRT Blue, Purple, Yellow and Pink, Airport Rail Link, SRT Dark Red and Light Red"
+     ],
+     [
+      "Airport Rail Link",
+      "Suvarnabhumi to Phaya Thai, 8 stations, 28.6 km, about 27 to 30 minutes in the sources"
+     ],
+     [
+      "Main BTS-MRT changes",
+      "Asok to Sukhumvit, Mo Chit to Chatuchak Park, Sala Daeng to Si Lom, Bang Wa, Ha Yaek Lat Phrao"
+     ],
+     [
+      "Ticketing status",
+      "Separate systems per operator; common-ticket target 1 January 2027, check before you travel"
+     ],
+     [
+      "Pages read on",
+      "31 December 2026 (operator sites that blocked access are named under limits)"
+     ]
+    ],
+    "takeaways": [
+     "Treat BTS, MRT, Airport Rail Link and SRT Red Lines as four separate systems: changing between them means leaving one set of gates and entering another.",
+     "The Airport Rail Link is a stopping commuter service only; the Express service has been suspended since 2014 and the Makkasan city check-in is gone.",
+     "Siam is the only place where the two main BTS lines meet; the other changes to the MRT are at Asok, Mo Chit, Sala Daeng, Bang Wa and Ha Yaek Lat Phrao.",
+     "From Don Mueang the rail route is a walkway to the SRT Dark Red Line, then a change to the MRT Blue Line at Bang Sue; there is no direct BTS link.",
+     "Card rules moved quickly in 2026, and sources disagree on whether bank cards open BTS gates, so carry a second way to enter and check the operator page.",
+     "Rail beats a car in the weekday peaks with light bags; a car is easier with several suitcases, a late arrival, a group, small children or limited mobility."
+    ],
+    "sections": [
+     {
+      "h": "Which rail networks does a visitor to Bangkok actually have to choose between?",
+      "p": [
+       "Bangkok's rail is not one system. It is a set of separately owned and operated lines that meet at a few stations, each with its own gates, tickets and customer service. Wikipedia's overview of rail transport in Bangkok lists the operators: Bangkok Mass Transit System (BTSC) runs the Skytrain under a concession from the Bangkok Metropolitan Administration, Bangkok Expressway and Metro (BEM) runs the MRT Blue and Purple lines, subsidiaries of the BTS Group run the Yellow and Pink monorails, Asia Era One runs the Airport Rail Link under a concession from the State Railway of Thailand, and the SRT itself runs the Red Lines through a subsidiary.",
+       "For a visitor the practical consequence is simple. Each time a route crosses from one operator to another you walk out through one set of gates and into the next, and in most cases you also need a ticket or card that the second system accepts. The same article notes that it describes no common ticket across all operators, and the later sections of this guide show how that was changing in late 2026.",
+       "The table below is the working map. It lists what each system is, what a visitor typically uses it for, and where the names can mislead: the BTS is often called the Green Line in English-language news and on government pages, and the SRT Red Line is signed at Don Mueang as the Red Line rather than as an airport train."
+      ],
+      "table": {
+       "head": [
+        "System",
+        "Lines a visitor meets",
+        "Operator (as sources describe it)",
+        "Typical visitor use"
+       ],
+       "rows": [
+        [
+         "BTS Skytrain",
+         "Sukhumvit, Silom, Gold",
+         "BTSC, concession from the Bangkok Metropolitan Administration",
+         "Siam, Sukhumvit hotels and malls, Silom, Victory Monument, Saphan Taksin for river boats"
+        ],
+        [
+         "MRT Blue and Purple",
+         "Blue loop (Tha Phra to Lak Song), Purple (Khlong Bang Phai to Tao Poon)",
+         "BEM, concession from the Mass Rapid Transit Authority (MRTA)",
+         "Chinatown, Hua Lamphong, Chatuchak, Sukhumvit, Silom, Bang Sue"
+        ],
+        [
+         "MRT Yellow and Pink",
+         "Yellow (Lat Phrao to Samrong), Pink (Nonthaburi to Min Buri)",
+         "BTS Group subsidiaries (Eastern and Northern Bangkok Monorail)",
+         "Mostly residential corridors; Hua Mak link to the airport line, Impact Muang Thong Thani branch"
+        ],
+        [
+         "Airport Rail Link",
+         "City Line, Suvarnabhumi to Phaya Thai",
+         "Asia Era One (AERA1 City) until 31 January 2027; SRT Electrified Train from 1 February 2027 according to press reports",
+         "Suvarnabhumi to Makkasan, Phetchaburi and Phaya Thai"
+        ],
+        [
+         "SRT Red Lines",
+         "Dark Red (Bang Sue to Rangsit, via Don Mueang), Light Red (Bang Sue to Taling Chan)",
+         "SRT Electrified Train company",
+         "Don Mueang airport, Taling Chan floating market"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What does the BTS Skytrain cover, and how do the Sukhumvit, Silom and Gold lines fit together?",
+      "p": [
+       "The BTS opened on 5 December 1999 and is elevated for its whole length, which is why it keeps moving when the roads below it do not. Wikipedia counts two main lines plus a short people mover, and gives station totals that disagree by a couple of stations: its text says 62 and its infobox says 64. The Wikipedia overview of Bangkok rail splits them as 47 on Sukhumvit, 14 on Silom and 3 on Gold, which adds up to 64, while Time Out's guide says 62. Treat the exact number as unimportant and use the station codes on the signs."
+      ],
+      "subsections": [
+       {
+        "h": "Where does the Sukhumvit Line run?",
+        "p": [
+         "The Sukhumvit Line has two northern and eastern ends: it runs from Khu Khot in Pathum Thani, south along Phahon Yothin and Phaya Thai roads, through Mo Chit, Victory Monument, Phaya Thai and Siam, then east along Rama I, Phloen Chit and Sukhumvit roads to Kheha in Samut Prakan. Wikipedia gives its length as roughly 53.6 km. The station codes make the geometry readable: stations north of Siam carry an N prefix (Phaya Thai is N2, Mo Chit is N7, Khu Khot is N24), those east of Siam carry E (Asok is E4, Kheha is E23).",
+         "Several useful stations sit on this line for visitors who never leave Sukhumvit: Chit Lom and Siam for the central shopping streets, Asok for the MRT, and the stretch beyond it towards On Nut. The same article records the northern and eastern extensions opened between 2011 and 2020, which is why older printed maps stop well short of today's termini."
+        ]
+       },
+       {
+        "h": "Where does the Silom Line run, and what is the Gold Line?",
+        "p": [
+         "The Silom Line is shorter, about 14.7 km. It starts at National Stadium (code W1), passes through Siam (the central station, code CEN), then follows Silom and Sathon roads through Sala Daeng (S2) and Chong Nonsi to Saphan Taksin (S6) on the river, and on across the Chao Phraya to Wongwian Yai and Bang Wa (S12). Wikivoyage notes that Saphan Taksin is the station to use for Chao Phraya Express boats and, via a boat, for the Khao San Road area.",
+         "The Gold Line is different in kind. Wikipedia describes it as a driverless people mover of about 1.8 km with three stations, Krung Thon Buri, Charoen Nakhon and Khlong San, opened on 16 December 2020. It connects to the Silom Line at Krung Thon Buri, and Charoen Nakhon has an exit to the ICONSIAM shopping centre. It is a feeder, not a route across the city, and the same article records plans to extend it, with the extension dates still tied to the Purple Line southern extension. It is run by BTSC, but sources describe its own ticketing as separate from the main lines, so check the BTS page before riding it."
+        ]
+       },
+       {
+        "h": "How do the station codes help when signs are in two languages?",
+        "p": [
+         "BTS platform signs show the terminal station of the direction and the next stop, in Thai and English, and announcements are bilingual. The letter-and-number codes are the quickest way to double-check yourself: an N or E code means the Sukhumvit Line, an S or W code means the Silom Line, and G means the Gold Line. If you are changing at Siam and see a code you do not expect, you are on the wrong platform level. The MRT uses a similar scheme (BL for Blue, PP for Purple, YL for Yellow, PK for Pink) and the Airport Rail Link uses A1 to A8, with Suvarnabhumi at the A1 end and Phaya Thai at A8 according to the Airport Rail Link's Wikipedia entry and the AOT description."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do the MRT Blue and Purple lines work, and why is the Blue Line a loop?",
+      "p": [
+       "The Blue Line (Chaloem Ratchamongkhon) opened on 3 July 2004 and runs 38 stations over roughly 47 km in a shape that Wikipedia calls a quasi circle. Trains start at the upper platform of Tha Phra, run north on an elevated viaduct to Bang Sue, go underground, turn south along Ratchadaphisek Road, west along Rama IV Road through Hua Lamphong, and cross under the Chao Phraya River back to the lower platform of Tha Phra. From there the line continues west along Phet Kasem Road to Lak Song. Through running between Tha Phra and Lak Song via Bang Sue began on 1 March 2020.",
+       "The Purple Line (Chalong Ratchadham) is a separate line of 16 stations and about 21 km that runs from Khlong Bang Phai in Nonthaburi to Tao Poon, opened on 6 August 2016. It could not connect to the Blue Line at first; the Tao Poon link opened on 11 August 2017. Both lines are operated by BEM for the MRTA."
+      ],
+      "subsections": [
+       {
+        "h": "What goes wrong at Tha Phra, and how do you avoid it?",
+        "p": [
+         "Because the Blue Line is a loop that you can ride in either direction, Thailand Starter Kit singles out Tha Phra as the junction where people most often board the wrong train. Check the destination on the platform sign before you board, not just the colour of the line. If the train seems to stop at Tha Phra and ask you to change, the move between the upper and lower platforms is part of the design, not a fault.",
+         "For a visitor, the useful rule is to think in terms of which station you want to reach rather than which end of the line is nearest: the Blue Line from Sukhumvit reaches Hua Lamphong and Sanam Chai by going south and then west, and reaches Chatuchak Park and Bang Sue by going north. Sources do not give end-to-end journey times for the full loop, so use the journey planner in the operator's app or Google Maps for time estimates."
+        ]
+       },
+       {
+        "h": "What is it like to ride a deep underground line in a flood-prone city?",
+        "p": [
+         "Wikipedia's article on the MRT records that station entrances sit about a metre above ground with built-in floodgates, that stations usually have about four exits, and that platform screen doors and security staff are installed. Phetchaburi, which Wikipedia describes as roughly 20 m deep with an island platform, is a typical deep station: street level, a basement with Exits 1 to 3 and an underground mall, a concourse with ticket machines, then the platforms below.",
+         "The practical lesson is to read the exit sign before climbing. Thailand Starter Kit warns that exit signs list the streets and buildings each exit serves and that the wrong exit can mean a long walk in the heat. That applies doubly at interchange stations, where exit numbers are the only way to find the connecting walkway."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Are the Yellow and Pink monorails useful to a visitor, and what do the sources say about them?",
+      "p": [
+       "The Yellow and Pink lines are monorails marketed as part of the MRT family but run by separate BTS Group subsidiaries, and they are fully automated with no driver on board. Both serve long residential corridors rather than the central sights, so most visitors only meet them through a specific interchange, a hotel or an event venue. The detail that matters is that their ticketing differs from the Blue and Purple lines: Wikipedia lists Rabbit cards and EMV contactless cards for both, and Thailand Starter Kit adds that their single-journey tickets are sold by their own machines.",
+       "Sources do not agree on every detail, and the table shows where. The differences are small for a rider but they illustrate why dates and lengths on a travel page should be treated as approximate."
+      ],
+      "table": {
+       "head": [
+        "Item",
+        "Yellow Line",
+        "Pink Line",
+        "Where sources differ"
+       ],
+       "rows": [
+        [
+         "Route",
+         "Lat Phrao to Samrong, 23 stations",
+         "Nonthaburi Civic Center to Min Buri, 30 stations on the main line, two more on the Muang Thong Thani branch",
+         "Pink station count is 30 on the main line and 32 with the branch, depending on the page"
+        ],
+        [
+         "Opening",
+         "Trial from 3 June 2023, full commercial service 3 July 2023",
+         "Trial from 21 November 2023; Wikipedia's Pink Line page says revenue service began 7 January 2024, the MRT page says fully opened 1 February 2024",
+         "Pink Line opening date varies by Wikipedia article"
+        ],
+        [
+         "Length",
+         "About 28.6 km",
+         "About 34.5, 36.55 or 37.3 km depending on article",
+         "Pink Line article lists two figures"
+        ],
+        [
+         "Interchanges",
+         "BTS Sukhumvit at Samrong; MRT Blue at Lat Phrao; Airport Rail Link at Hua Mak",
+         "MRT Purple at Nonthaburi Civic Center; SRT Dark Red at Lak Si; BTS at Wat Phra Sri Mahathat",
+         "Station names differ slightly across pages"
+        ],
+        [
+         "Entry",
+         "Rabbit card, EMV contactless, tickets from own machines; EMV taps at a separate reader near the counter, per one August 2026 report",
+         "Rabbit card, EMV contactless, single-journey tickets from own machines",
+         "Check operator pages (EBM for Yellow, NBM for Pink)"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which stations on the Yellow and Pink lines connect to the airport routes?",
+        "p": [
+         "Hua Mak (YL11) is where the Yellow Line meets the Airport Rail Link, according to Wikipedia's entries for both lines, and Thailand Starter Kit says that interchange involves a fair amount of walking and uses its Exit 1. Lak Si on the Pink Line connects to the SRT Dark Red Line, which is the line that reaches Don Mueang airport. In neither case do the sources give walking times, so treat these as connections for people with light bags and time, not as the default way to move luggage."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What stations does the Airport Rail Link stop at between Suvarnabhumi and Phaya Thai?",
+      "p": [
+       "The Airport Rail Link (ARL) is an elevated commuter line, except that it starts underground at the airport terminal and runs at ground level on the stretch just before Suvarnabhumi. The thailand.go.th pages and Wikipedia agree on the eight stations in order from the airport: Suvarnabhumi, Lat Krabang, Ban Thap Chang, Hua Mak, Ramkhamhaeng, Makkasan, Ratchaprarop and Phaya Thai. Wikipedia gives the length as about 28.6 km and the line follows the State Railway's Eastern Line corridor for most of its length, but the Eastern Line has no airport station.",
+       "Two stops matter for onward travel. At Makkasan the ARL meets the MRT Blue Line, whose station is called Phetchaburi, and at Phaya Thai it meets the BTS Sukhumvit Line. Hua Mak links to the MRT Yellow Line and Ratchaprarop is the planned link to the MRT Orange Line, which is still under construction. The other stops are ordinary neighbourhood stations; the thailand.go.th page notes that local students and commuters board at them, so the train fills up on weekday mornings and afternoons."
+      ],
+      "table": {
+       "head": [
+        "Order from airport",
+        "Station",
+        "What a visitor should know"
+       ],
+       "rows": [
+        [
+         "1 (A1)",
+         "Suvarnabhumi",
+         "Underground, ticket level B1 and platforms B2 according to Wikipedia; AOT lists the station on Level B1 of the main terminal"
+        ],
+        [
+         "2",
+         "Lat Krabang",
+         "Commuter stop; many local passengers board here, per a March 2024 rail review"
+        ],
+        [
+         "3",
+         "Ban Thap Chang",
+         "Commuter stop"
+        ],
+        [
+         "4",
+         "Hua Mak",
+         "Change to MRT Yellow Line (YL11); also an SRT Eastern Line station"
+        ],
+        [
+         "5",
+         "Ramkhamhaeng",
+         "Commuter stop"
+        ],
+        [
+         "6",
+         "Makkasan",
+         "Skywalk to MRT Phetchaburi; former City Air Terminal; Asok railway halt at ground level"
+        ],
+        [
+         "7",
+         "Ratchaprarop",
+         "Planned MRT Orange Line link"
+        ],
+        [
+         "8 (A8)",
+         "Phaya Thai",
+         "Terminus; skywalk to BTS Phaya Thai (N2); built above the Eastern Line at a level crossing on Phaya Thai Road"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How long does the Airport Rail Link take, and why do sources give different details?",
+      "p": [
+       "The ride from Suvarnabhumi to Phaya Thai is short, but the written sources disagree on almost every secondary detail: ride time, start of service, train frequency and whether there is space for bags. Some of that is simple rounding, and some reflects real change, because the service was reshuffled after the Express trains stopped in 2014 and the operator has changed more than once. The table sets the sources side by side.",
+       "What a traveller should plan for follows from the table. Plan on about half an hour in the train, add time at both ends for walking and ticketing, and do not assume bag racks. Take the AOT page as the better guide to the early-morning start of service because it is the airport's own page, and take the Wikivoyage frequency as indicative only. The operator's own timetable page is the place to confirm both."
+      ],
+      "table": {
+       "head": [
+        "Detail",
+        "What each source says",
+        "What to plan for"
+       ],
+       "rows": [
+        [
+         "Ride time",
+         "Wikipedia: about 27 minutes from Phaya Thai; Thai government tourism page: about 30 minutes or less; Time Out and In Your Pocket: about 30 minutes; a March 2024 review: 28 minutes",
+         "Between roughly 27 and 30 minutes seated; add walking and ticket time"
+        ],
+        [
+         "Start of service",
+         "AOT's airport page lists an early start about half an hour before the one in Time Out and Wikivoyage, which round to 6 am",
+         "Use the AOT page for early flights; confirm on the operator's timetable (check before you travel)"
+        ],
+        [
+         "Frequency",
+         "Wikivoyage: about every ten to thirteen minutes; no timetable on the pages read",
+         "A train every ten to fifteen minutes in the day is a working assumption, not a promise"
+        ],
+        [
+         "Luggage racks",
+         "Wikivoyage: trains have no luggage racks; a March 2024 review of a former Express set converted for City Line use: racks remain; Time Out: dedicated bag space",
+         "Fleet mix differs by train; expect to hold bags near you"
+        ],
+        [
+         "Express service",
+         "Wikipedia: suspended indefinitely since September 2014; thailand.go.th: some trains still show an Express logo",
+         "Treat every train as stopping at all eight stations"
+        ],
+        [
+         "Seats",
+         "Wikivoyage: easy to get a seat if boarding at the airport or at Phaya Thai, crowded at rush hour",
+         "Board at the end stations when carrying bags"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do you get from the Suvarnabhumi arrivals hall to the Airport Rail Link platform?",
+      "p": [
+       "The station is built into the terminal. Wikipedia describes a two-level station with ticketing on B1 and platforms on B2, with four platforms in two island pairs of which only two, serving the City Line towards Phaya Thai, are in use. The B1 ticket level has a counter, ticket machines, exits 1 and 2, shops and a route to the Novotel hotel. The AOT page lists the station on Level B1 of the main terminal and gives no directions from specific gates, and the thailand.go.th descriptions place it in the basement.",
+       "A March 2024 review of the route says to follow signs for City Line, take escalators down to the basement and walk along a slope to the station in the middle of the floor. The review does not give a walking time. The sources do not describe lifts at this station, so someone who cannot use escalators should ask airport staff in the arrivals hall for the lift route instead of looking for signs. AOT's page also lists the ARL operator call centre for questions on the day; confirm the number on the AOT page before you rely on it."
+      ],
+      "subsections": [
+       {
+        "h": "How do you enter and leave the paid area at the airport end?",
+        "p": [
+         "Tickets are sold from machines or at the counter on B1, and Wikipedia states that since 8 November 2025 passengers can tap a contactless Visa, Mastercard, JCB or UnionPay card at the gates. An October 2026 guide also says the line accepts contactless payment at supported gates. Older guides (a March 2024 rail review, Time Out) describe tokens and cash, so treat their wording as out of date. The Rabbit card is not on the list of cards the Rabbit page names, so do not rely on it for this line.",
+         "At the other end, the March 2024 review notes that you exit at Phaya Thai by dropping a token into a machine, which means a token user must keep the token for the whole ride. Anyone using a bank card should tap the same card at entry and exit, a rule Thailand Starter Kit states for the MRT and which is the standard approach for account-based gates."
+        ]
+       },
+       {
+        "h": "What was the Makkasan city air terminal, and why does it still appear on maps?",
+        "p": [
+         "Makkasan was planned as a city air terminal where passengers could check in for flights and then ride the Express train. Wikipedia says Thai Airways check-in counters operated there until September 2014 and that the facility was rarely used because of its inconvenient location and a congested access road. Check-in there ended with the suspension of the Express service, and Wikivoyage confirms that neither the express train nor the City Air Terminal operates. Older web pages and some printed maps still show them, which is the main source of confusion."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What are the changes at Makkasan and Phaya Thai like with luggage?",
+      "p": [
+       "The Airport Rail Link only becomes a route across the city when you change at one of its two main interchanges. Both changes involve a walkway, and the written sources are more cautious about them than the maps suggest. Thailand Starter Kit calls the Makkasan to Phetchaburi change and the Hua Mak change to the Yellow Line a fair amount of walking, and the same article advises a car or airport transfer for heavy suitcases, especially for the Airport Rail Link change. Wikivoyage describes the same two points in more practical terms."
+      ],
+      "subsections": [
+       {
+        "h": "How does the Makkasan to Phetchaburi change work?",
+        "p": [
+         "Wikipedia's pages for the two stations agree that a covered, elevated footpath or skywalk links Makkasan (ARL) to Phetchaburi (MRT Blue Line, code BL21), with escalators and an elevator serving the skywalk. The Makkasan station has levels for arrival (U2), the ticket zone and tourist information (U3) and the platforms (U4), and a drop-off area at ground level with the Asok railway halt. Wikivoyage's advice is to roll bags across the footbridge to Phetchaburi. Phetchaburi itself is deep: roughly 20 m down according to Wikipedia, with concourse and platforms below street level.",
+         "No page read for this guide gives a walking time for the skywalk, so do not take a minute count from a blog as fact. The ticket systems of the two lines are not integrated, as Wikipedia notes, so the change involves leaving the ARL gates and entering the MRT gates. Wikivoyage adds that Phetchaburi is the station for the Saen Saep canal boat at Asok Pier, while Wikipedia lists a canal boat interchange without naming a pier, so check the pier name on a map before relying on it."
+        ]
+       },
+       {
+        "h": "How does the Phaya Thai change to the BTS work?",
+        "p": [
+         "Phaya Thai is a terminus, so you step off and the BTS is a skywalk away. Wikipedia says the skywalk opened with the ARL station on 23 August 2010; a March 2024 review calls it a linkbridge leading directly to BTS Phaya Thai on the Sukhumvit Line, two stops from Siam. Wikivoyage advises, for luggage, to turn back in the arrival direction to find the lifts and escalators and then take the footbridge to the Skytrain.",
+         "Accessibility sources are less comfortable. A wheelchair-travel guide, with no publication date and photographs from 2014 and 2015, says that power wheelchair users should avoid the Phaya Thai station because of the gap between platform and train, and that manual wheelchair users should not transfer from the BTS to the ARL here because it reports no lift from the BTS platform to the mezzanine; its only level-access change to the ARL is MRT Phetchaburi to Makkasan. Because that page is dated by its own signs, verify with the operators before relying on it either way."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Who operates the Airport Rail Link, and what changes on 1 February 2027?",
+      "p": [
+       "The Airport Rail Link is owned by the State Railway of Thailand. Since 2021 it has been run by Asia Era One and branded AERA1 City, according to Wikipedia. The Nation reported on 25 September 2026 that the SRT had extended a temporary agreement with the operator for four months so that service would continue without interruption, with the interim period running from 1 October 2026 to 31 January 2027. A later Nation report dated 15 December 2026 says the SRT board approved SRT Electrified Train (SRTET) to run and maintain the line from 1 February 2027 to 30 September 2027, that Asia Era One's contract ends on 31 January 2027, and that the SRT has promised service without interruption, with a phased handover during January 2027.",
+       "For a visitor the likely effects are on branding, signage, contact numbers and possibly ticketing channels rather than on the route, but the pages read do not discuss ticketing under the new operator. Some pages and maps will probably keep the older brand name for a while after the handover. Because the handover falls right at the edge of the reading date, this is a clear check before you travel item: look for the operator's notices on the SRT and SRTET pages and on AOT's airport page, and expect that the station and train look the same while the name on the call centre line changes."
+      ]
+     },
+     {
+      "h": "How do you reach the rail network from Don Mueang Airport on the SRT Dark Red Line?",
+      "p": [
+       "Don Mueang has no direct link to the BTS or MRT. Its rail connection is the SRT Dark Red Line, a commuter service that runs through Don Mueang railway station, which is directly opposite the airport, and on to the Krung Thep Aphiwat Central Terminal at Bang Sue, where the MRT Blue Line is reached by an underground walkway. Wikivoyage describes the route the same way: a covered overpass from the airport to Don Mueang station, then a commuter service to Bang Sue and a change to the MRT Blue Line. The AOT's Don Mueang page lists buses and taxis but does not mention the train or a skywalk, so the airport's own page will not help you find the station."
+      ],
+      "subsections": [
+       {
+        "h": "How far is the walk from the terminals to Don Mueang station?",
+        "p": [
+         "Sources differ here more than anywhere else in this guide, partly because the walk starts in different places for different terminals. Wikipedia describes a pedestrian bridge directly linking the new station to the airport and puts the station's ticket floor (U2) at the walkway level. The table compares what the readable sources say.",
+         "A February 2023 rail review that walked from the Terminal 1 arrivals hall found the route passes through Terminal 2, up to the second-floor linkway and then along a covered skywalk with a travellator near the end, and noted that a slope was provided only in part of the walkway. The same review found that the escalator to the platform was out of service and that it had to use the lift."
+        ],
+        "table": {
+         "head": [
+          "Source",
+          "Walk from Terminal 1 to the station",
+          "Other detail"
+         ],
+         "rows": [
+          [
+           "AirAsia travel blog",
+           "About 8 to 10 minutes",
+           "Follow signs for the pedestrian bridge; train ride under 20 minutes"
+          ],
+          [
+           "Rail review, February 2023",
+           "About 15 minutes from the arrivals hall",
+           "Route via Terminal 2 and a covered skywalk; slope only in part; ride about 17 minutes"
+          ],
+          [
+           "Nomadic Notes",
+           "No time given",
+           "Level walkway without steps over a major road; follow signs for SRT Red Line, not airport train"
+          ],
+          [
+           "Wikipedia (station page)",
+           "No time given",
+           "Pedestrian bridge from the ticket floor; station about 700 m from the old one"
+          ],
+          [
+           "Wikivoyage",
+           "No time given",
+           "Covered overpass; commuter service every 12 to 20 minutes to Bang Sue"
+          ]
+         ]
+        }
+       },
+       {
+        "h": "How do you pick the right platform and ticket at Don Mueang station?",
+        "p": [
+         "Don Mueang station has eight platforms across four levels, according to Wikipedia: the upper level (U4) has platforms 1 to 4 for the Dark Red Line, the lower level (U3) has platforms 5 to 8 for long-distance Northern and Northeastern trains, and the ticket floor (U2) has exits 1 to 4, a passenger service centre, ticket office, machines and the airport walkway. Nomadic Notes says to choose Commuter rather than Long Distance for Bangkok, and to follow the signs for the SRT Red Line, which are the only signs, since there is no Airport Train signage. For Bang Sue you board a train heading towards Krung Thep Aphiwat, not the one for Rangsit; the 2023 review says the departure board shows the next train's number, destination and platform but no departure times.",
+         "The ride to Krung Thep Aphiwat is seven stops with intermediate stations at Kan Kheha, Lak Si, Thung Song Hong, Bang Khen, Wat Samian Nari and Chatuchak, and sources put it at 17 minutes or just under 20. The same February 2023 review spent almost an hour from arrival hall to terminal including the walk and a wait of 19 minutes after missing a train, which shows that frequency, not the ride, is the main variable. Nomadic Notes puts frequency at 15 to 20 minutes and Wikivoyage at 12 to 20; neither is a timetable, and the SRT's own pages are the place to check."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What is Krung Thep Aphiwat Central Terminal, and why do the signs still say Bang Sue Grand?",
+      "p": [
+       "Krung Thep Aphiwat Central Terminal is the new name for Bang Sue Grand Station, the rail hub where the Dark Red and Light Red lines start. Wikipedia says it opened for commuter service on 2 August 2021 and took over the long-distance trains from Hua Lamphong on 19 January 2023. It describes 26 platforms (the infobox lists 38 tracks, which the layout section does not match) over four floors: underground is the Bang Sue MRT station and parking, the ground floor is the air-conditioned ticketing and waiting concourse, the second floor has 12 tracks including four for the Red Line commuter trains, and the third floor is for high-speed tracks, with four assigned to the AERA1 City and Don Mueang to Suvarnabhumi to U-Tapao line and six reserved for future high-speed rail.",
+       "Nomadic Notes warns that the commuter and MRT signs still say Bang Sue Grand Station, so expect both names in the same building, and that signs for the Airport Rail Link at the station refer to a future line, not to the line from Suvarnabhumi. Follow signs for the Commuter Rail to Rangsit if you want Don Mueang, or the MRT Blue Line, which is the only metro line that connects there. A rail review adds that an SRT shuttle bus toward Hua Lamphong left from near the Red Line's south exit in 2023; whether it still runs is a question for the SRT page."
+      ],
+      "subsections": [
+       {
+        "h": "Where does the Light Red Line go?",
+        "p": [
+         "The Light Red Line runs west from Krung Thep Aphiwat to Taling Chan, with the stops Bang Son, Phra Ram 6, Bang Kruai-EGAT and Bang Bamru in between according to Wikipedia. Wikivoyage describes it as the way to Taling Chan Floating Market. The Wikipedia overview of Bangkok rail gives the Dark Red Line as 10 stations and about 26 km and the Light Red as 4 stations and about 15 km, but the Red Lines article gives a larger operating length for both lines combined and lists a longer set of stations, so counts depend on whether the stations before Krung Thep Aphiwat are included. For a visitor the clean summary is this: Dark Red goes north to Rangsit via Don Mueang, Light Red goes west to Taling Chan, and extensions toward Salaya and Siriraj are described as planned.",
+         "Both lines began public trial operation on 2 August 2021, the day the terminal opened, and full commercial service began in November 2021, according to Wikipedia. The operator is the SRT Electrified Train company."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do you change trains at Siam, Asok, Mo Chit, Sala Daeng and Phaya Thai?",
+      "p": [
+       "Five stations account for most visitor changes. Only one of them, Siam, keeps you inside one ticket system; the others require leaving the paid area. Thailand Starter Kit's BTS guide states the principle plainly: you leave one system and enter another, and each has its own gates. The four subsections give the layout of each change as the sources describe it, and say where they are silent."
+      ],
+      "subsections": [
+       {
+        "h": "How does the platform change at Siam work?",
+        "p": [
+         "Siam (code CEN) has two island platforms on two levels. Wikipedia says you change on the upper level for Khu Khot and National Stadium and on the lower level for Kheha and Bang Wa, which means the change is cross-platform: you step out of one train and the other line's train is on the other side or the other level of the same platform pair. The second floor has ticket sales, vending machines, a passenger and tourist service centre and exits 1 to 6. Covered skywalks link the station to Siam Paragon, Siam Center, Centerpoint Siam Square and CentralWorld, and a walkway leads to the Ratchaprasong junction and Chit Lom.",
+         "Wikipedia calls it the busiest BTS station. Thailand Starter Kit says interchange stations can be packed enough at rush hour that you cannot enter, and that in the evening the first train at Siam may already be full. It adds that you change platforms inside Siam with one ticket, so there is no need to leave the gates."
+        ]
+       },
+       {
+        "h": "How does the Asok to Sukhumvit change work?",
+        "p": [
+         "BTS Asok (E4) and MRT Sukhumvit have different names for what is effectively one junction, a point Wikivoyage flags. Wikipedia's Asok page lists the exits: Exit 1 leads to Sukhumvit Soi 19 and the M floor of Terminal 21, Exit 2 to Sukhumvit Soi 12 and Nana direction, Exit 3 to MRT Sukhumvit, Asok Montri Road, the Siam Society and Srinakharinwirot University, and Exit 4 to Soi 14 and 16, Ratchadaphisek Road and Benjakitti Park. Thailand Starter Kit calls it the easiest change, via Asok Exit 3. The sources do not give a walking time.",
+         "Because the two stations belong to different operators, you tap out of the BTS and into the MRT. At the time of reading, sources conflict on whether the BTS gate takes a bank card, so see the ticket section before assuming the same card will work on both sides."
+        ]
+       },
+       {
+        "h": "How does the Mo Chit to Chatuchak Park change work?",
+        "p": [
+         "Mo Chit BTS (N7) sits above Phahon Yothin Road between Sois 18 and 20 and is directly above MRT Chatuchak Park, which opened in 2004. Wikipedia says passengers transfer at street level outside the paid area. Thailand Starter Kit uses Chatuchak Park exit 3 for the BTS connection. The station is named after the old Mo Chit bus terminal, whose building now houses the BTS depot; the Mo Chit 2 bus terminal is nearby, as is Chatuchak Park and Chatuchak Weekend Market. Wikivoyage's tip is that Kamphaeng Phet, one MRT stop further, drops you inside the market."
+        ]
+       },
+       {
+        "h": "How does the Sala Daeng to Si Lom change work?",
+        "p": [
+         "Sala Daeng (S2) is an elevated Silom Line station in Bang Rak on Si Lom Road, and a skywalk links it to Si Lom station on the MRT Blue Line, according to Wikipedia; the same walkway reaches Sala Daeng intersection and King Chulalongkorn Memorial Hospital. The BTS platforms are on level 3, the ticket level (U2) is below street level, and Exits 1 to 5 are on the ticket level. Thailand Starter Kit uses Si Lom exit 2 for the connection. Patpong and Thaniya are nearby, and Lumphini Park is reached from Si Lom or Lumphini on the Blue Line."
+        ]
+       },
+       {
+        "h": "How does the Phaya Thai change work?",
+        "p": [
+         "The Phaya Thai change is covered earlier because it is also the end of the Airport Rail Link. In short, the ARL and BTS stations are linked by a skywalk, and the two systems have different gates. Siam is a platform change inside one system, Asok, Mo Chit and Sala Daeng link the BTS with the MRT, and Phaya Thai links the BTS with the Airport Rail Link; only Phaya Thai and Sala Daeng are described by the sources as a skywalk, so those two are the ones to plan for stairs and lifts."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which other interchanges between rail lines are worth knowing before you plan a route?",
+      "p": [
+       "Beyond the five main stations, the network has many more places where two lines meet. Most are not first choices for a short visit, but they explain how a route from a hotel on the Pink or Yellow line, or a stay near Hua Lamphong, can be put together. The table lists what the sources confirm, and the right-hand column notes how each change is made. The sources do not give walking times for any of them except one measured distance."
+      ],
+      "table": {
+       "head": [
+        "Interchange",
+        "Lines connected",
+        "What the sources say"
+       ],
+       "rows": [
+        [
+         "Ha Yaek Lat Phrao (BTS) and Phahon Yothin (MRT)",
+         "BTS Sukhumvit and MRT Blue",
+         "A 330 m elevated walkway per Wikipedia; Thailand Starter Kit names Phahon Yothin exit 4"
+        ],
+        [
+         "Bang Wa",
+         "BTS Silom and MRT Blue",
+         "Same-name interchange; Thailand Starter Kit names exits 3 and 4"
+        ],
+        [
+         "Krung Thon Buri",
+         "BTS Silom and Gold Line",
+         "Gold Line feeder to ICONSIAM, run by the same operator"
+        ],
+        [
+         "Samrong",
+         "BTS Sukhumvit and MRT Yellow",
+         "Wikipedia says through transfer gates"
+        ],
+        [
+         "Wat Phra Sri Mahathat",
+         "BTS Sukhumvit and MRT Pink",
+         "Pink Line western section"
+        ],
+        [
+         "Lat Phrao",
+         "MRT Blue and MRT Yellow",
+         "Link between the Blue and Yellow lines per Thailand Starter Kit"
+        ],
+        [
+         "Hua Mak",
+         "Airport Rail Link and MRT Yellow",
+         "Walking involved; also an SRT Eastern Line station"
+        ],
+        [
+         "Tao Poon",
+         "MRT Blue and Purple",
+         "One building; Blue platforms on the third floor and Purple on the fourth"
+        ],
+        [
+         "Nonthaburi Civic Center",
+         "MRT Purple and Pink",
+         "Pedestrian walkway, no paid-area integration, per the Purple Line article"
+        ],
+        [
+         "Bang Sue (MRT) and Krung Thep Aphiwat (SRT)",
+         "MRT Blue and SRT Dark and Light Red",
+         "Underground walkway between the stations"
+        ],
+        [
+         "Hua Lamphong (MRT)",
+         "MRT Blue and the SRT station",
+         "Underground passage since 2004; only ordinary and commuter trains and the Eastern Line still use the old station"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which stations also give access to the river?",
+        "p": [
+         "Three rail stations double as river connections according to the sources: Saphan Taksin (S6) on the BTS Silom Line, from which a covered walkway reaches Sathorn Pier in In Your Pocket's description; Sanam Chai (BL31) on the MRT Blue Line, which Wikipedia says connects to Rajinee Pier on the Chao Phraya; and Phetchaburi for canal boats on the Saen Saep. In Your Pocket advises that canal boats do not always stop, so be ready to board quickly. Boats are a topic of their own; the rail point is that the nearest station can be the quickest way to reach a pier when roads are jammed."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which tickets and cards work on which Bangkok rail line, and where do sources disagree?",
+      "p": [
+       "Ticketing is the most time-sensitive part of this topic and the part where the sources disagree most. This table reflects what the pages read on 31 December 2026 say, with the dates of those pages. Anything described as a target should be confirmed on the operator's own page: BTS for the Skytrain and Gold Line, BEM or MRTA for Blue and Purple, the Yellow and Pink operators for the monorails, the Airport Rail Link operator or AOT for the airport line, and the SRT for the Red Lines.",
+       "A usable way to deal with the disagreement is to carry two ways to enter. A contactless Visa or Mastercard that is accepted on the MRT, and either a Rabbit card or a single-journey BTS ticket for the Skytrain, covers every situation the sources describe. Do not rely on one source's statement that bank cards open BTS gates."
+      ],
+      "table": {
+       "head": [
+        "Line",
+        "What sources say works",
+        "Conflict or caveat"
+       ],
+       "rows": [
+        [
+         "BTS Sukhumvit, Silom",
+         "Single-journey tickets, one-day pass, Rabbit card (Thailand Starter Kit, December 2026); Rabbit Wallet Visa and Mangmoom card also listed on Wikipedia",
+         "Wikivoyage and Time Out say contactless Visa or Mastercard works; Thailand Starter Kit and an October 2026 guide say it does not yet, and new readers were being tested at Siam and Asok in November 2026"
+        ],
+        [
+         "BTS Gold Line",
+         "Tickets sold within the line; Rabbit accepted per Wikipedia",
+         "Separate ticketing from main lines in the sources; check at Krung Thon Buri"
+        ],
+        [
+         "MRT Blue and Purple",
+         "Contactless Visa, Mastercard or UnionPay, Mangmoom EMV card; tokens still in use at the time of reading",
+         "Old stored-value MRT cards stopped working on 1 June 2026; tokens planned to give way to QR tickets from 1 January 2027; debit cards from some Thai banks only per Thailand Starter Kit"
+        ],
+        [
+         "MRT Yellow and Pink",
+         "Rabbit card, EMV contactless, own single-journey tickets",
+         "One August 2026 report says Yellow EMV taps use a separate reader beside the manual gate"
+        ],
+        [
+         "Airport Rail Link",
+         "Contactless Visa, Mastercard, JCB or UnionPay since 8 November 2025 per Wikipedia; tokens",
+         "Time Out and a March 2024 review describe cash and tokens only; Rabbit not listed"
+        ],
+        [
+         "SRT Red Lines",
+         "Commuter tokens; contactless Visa or Mastercard per Wikivoyage; Mangmoom per an August 2026 report",
+         "Check at the machine at Don Mueang; choose Commuter, not Long Distance"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What changed in 2026, and what is the planned common ticket for 1 January 2027?",
+      "p": [
+       "Three changes in 2026 reshaped what a visitor needs to carry, and a fourth was due on the day after the reading date. First, the Nation reported on 27 February 2026 that stored-value MRT and MRT Plus cards would not be accepted at any Blue or Purple Line station after 1 June 2026, with refunds of remaining balances at station ticket offices available until 31 December 2027, and that contactless cards bearing the EMV symbol would be accepted across the Blue, Purple, Yellow and Pink lines. Second, Wikipedia's Airport Rail Link article records contactless bank-card taps from 8 November 2025. Third, the Rabbit card article records a virtual Rabbit card in Samsung Wallet from October 2026 on supported Samsung phones."
+      ],
+      "subsections": [
+       {
+        "h": "What do the sources say about the 1 January 2027 target?",
+        "p": [
+         "The Nation reported on 15 August 2026 that the Transport Ministry aimed to launch a common ticket on electric rail in Bangkok and neighbouring provinces on 1 January 2027, with a central clearing house and with transfers between participating lines meant to count as one continuous journey. A 10 October 2026 Nation report adds that the date was a government target, that talks with the BTS operator about adapting the Rabbit system were still ongoing, that the BTS Green Line was described as the main payment-system challenge, that foreign visitors with compatible Visa cards were expected to be able to tap in, and that buses and boats were planned to join in the fourth quarter of 2027.",
+         "Neither of those pages says the system had started. A 21 December 2026 guide describes BTS readers being tested at Siam and Asok in November and says the BTS had not said whether foreign bank cards would work on them. At the time of reading (31 December 2026) the plan is therefore a target whose status on the day you travel is unknown. Check the MRTA and operator pages for any announcement."
+        ]
+       },
+       {
+        "h": "What is happening to MRT tokens?",
+        "p": [
+         "The Nation (27 February 2026) said single-journey tokens are expected to be replaced by QR ticket scanning from 1 January 2027. A 21 November 2026 report describes QR tickets being run alongside tokens from December 2026 and replacing them entirely on 1 January 2027 if testing goes smoothly. Wikivoyage, which carries no date, already describes single-journey QR codes sold at counters and in the BEM MRT app. The practical advice from those sources is to bring a contactless credit card from any bank, to tap the same card at entry and exit, and to expect a QR option if you have no suitable card."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do tokens, single-journey tickets and one-day passes behave at the gates?",
+      "p": [
+       "Each system has habits that catch first-time riders. These rules are drawn from Thailand Starter Kit's December 2026 guides and can change, so they are marked for checking with the operator.",
+       "On the MRT Blue and Purple lines, a single-journey token is valid only on the day and from the station where it was bought. You tap it to enter and drop it into the slot to leave. A contactless bank card works the same way, and the same card must be used on entry and exit. You can stay in the paid area for up to 180 minutes on one trip, and if you walk in by mistake you can walk back out of the same station within five minutes without being charged. Each person needs their own token or card.",
+       "On the BTS, single-journey tickets are valid only on the day of purchase, and some machines take only coins while touch-screen machines also accept QR payments. The one-day pass is sold at ticket offices rather than machines, and each trip can keep you in the paid area for up to 120 minutes. A Rabbit card has no nationality requirement according to Thailand Starter Kit, whereas In Your Pocket says you need your passport to buy one and an October 2026 guide says foreigners register with a passport, email and phone number. The sources do not agree on whether registration is needed, so ask at the ticket office."
+      ],
+      "table": {
+       "head": [
+        "Rule",
+        "BTS",
+        "MRT Blue and Purple",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Single-journey validity",
+         "Day of purchase",
+         "Day of purchase, same starting station",
+         "Thailand Starter Kit"
+        ],
+        [
+         "Time inside the paid area",
+         "Up to 120 minutes for a one-day pass trip",
+         "Up to 180 minutes",
+         "Thailand Starter Kit"
+        ],
+        [
+         "Wrong-station exit",
+         "Not stated",
+         "Back out of the same station within five minutes",
+         "Thailand Starter Kit"
+        ],
+        [
+         "Card per person",
+         "Not stated",
+         "Each person needs their own token or card",
+         "Thailand Starter Kit"
+        ],
+        [
+         "Where to get a pass or card",
+         "Ticket offices, machines, shops, app top-ups",
+         "Ticket offices, machines, BEM MRT app for QR",
+         "Thailand Starter Kit; Wikivoyage"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What luggage can you take on BTS, MRT, Airport Rail Link and Red Line trains?",
+      "p": [
+       "None of the pages read gives a size or weight limit in centimetres or kilograms, so any exact number quoted elsewhere is not backed by these sources. What they do give is wording and practice. The Yellow Line operator's rules page, which belongs to the same BTS Group family, says not to bring oversized or very heavy items into the system, and Thailand Starter Kit repeats the same restriction for the Blue and Purple lines: items too big or heavy to handle yourself are not allowed. For the Skytrain, the same guide says luggage that bothers other passengers is banned and recommends keeping large bags close or in a corner rather than in the aisle.",
+       "In practice the question is less about a rule than about the route. A rail trip with a large suitcase is a series of escalators, lifts, gates, walkways and platform gaps, and each change adds one. Thailand Starter Kit recommends a car or airport transfer for heavy suitcases, particularly for the Airport Rail Link change, and the AirAsia blog says the Don Mueang train is suited to solo travellers with backpacks and less suitable for families or anyone loaded with heavy luggage. The table shows what each system's sources say."
+      ],
+      "table": {
+       "head": [
+        "System",
+        "What sources say about bags",
+        "What to plan for"
+       ],
+       "rows": [
+        [
+         "BTS",
+         "Some stations have 90 cm wide gates for wheelchairs and large suitcases; keep bags close; wear backpacks on your front when crowded; luggage that bothers others is banned",
+         "Ask station staff at a wide gate; avoid peaks with large bags"
+        ],
+        [
+         "MRT Blue and Purple",
+         "Items too big or heavy to handle yourself are not allowed; each station has lifts or ramps",
+         "Check which exit has the lift before you go up; allow time at the exits of deep stations"
+        ],
+        [
+         "Yellow and Pink",
+         "The Yellow Line operator asks passengers not to bring oversized or very heavy items; the Pink Line rules were not read",
+         "Practical for one carry-on, not for a trunk"
+        ],
+        [
+         "Airport Rail Link",
+         "Wikipedia: bicycles allowed off-peak and on weekends; large bags can be hard to carry during peak; luggage racks disputed between sources",
+         "Board at the airport or Phaya Thai for a seat; keep bags at your feet"
+        ],
+        [
+         "SRT Red Lines",
+         "Not covered in the review of the commuter service; the long walkway and platform lifts dominate",
+         "Choose the airport buses if you cannot manage a long walk"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How accessible are the stations for wheelchairs, strollers and anyone who cannot use stairs?",
+      "p": [
+       "Accessibility differs by system, and the sources read for this guide differ in age and quality, which is why the table below flags each claim's date. The safest summary is that the MRT is the most consistently level-access, the BTS is level-access only at stations with lifts and the lift arrangements have historically been more complicated, and the Airport Rail Link is accessible in principle but has a documented gap problem at its Phaya Thai terminus."
+      ],
+      "table": {
+       "head": [
+        "System",
+        "What sources say",
+        "Date or caveat"
+       ],
+       "rows": [
+        [
+         "MRT Blue and Purple",
+         "Wikipedia: all stations accessible with lifts and ramps, platform screen doors, security staff; a wheelchair-travel guide agrees",
+         "Wikipedia undated; guide has no date and old photographs; Yellow and Pink not covered"
+        ],
+        [
+         "BTS",
+         "Wikipedia: stations are elevated and reached by stairs, escalators and lifts; a wheelchair-travel guide lists specific stations with wheelchair-capable lifts",
+         "Station list undated; do not treat as complete"
+        ],
+        [
+         "BTS lift practice",
+         "The Nation, 2018: in the oldest stations (Mo Chit, Chong Nonsi, Asok, On Nut) lifts were locked and staff escorted passengers after a form; elsewhere lifts were open to all",
+         "Eight years old at the time of reading; practice may have changed"
+        ],
+        [
+         "Airport Rail Link",
+         "Wikivoyage: escalators and lifts available; wheelchair guide: all stations accessible but gap at Phaya Thai, no lift from BTS platform to mezzanine, only level-access change is Phetchaburi to Makkasan",
+         "Guide undated"
+        ],
+        [
+         "Don Mueang station",
+         "A February 2023 review: escalator to platform out of service, lift used; walkway slope provided only in part",
+         "Single review"
+        ],
+        [
+         "Krung Thep Aphiwat",
+         "Wikipedia lists wheelchair accessibility and air-conditioned waiting areas; luggage services and lifts not described",
+         "Page silent on lifts"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What should a traveller with limited mobility do before choosing rail?",
+        "p": [
+         "Ask the operator, not a blog. Thailand Starter Kit's BTS guide does not mention lifts at all, and the Nation's 2018 article shows that BTS lift access once depended on staff escort. A route can be fully level-access on one line and then broken by a single interchange. If any step in the route is unconfirmed, a wheelchair-accessible vehicle or a driver who waits at the kerb is the dependable option. The separate guide on elderly travellers and limited mobility covers wider planning; this page's point is only that the weak links are the lifts at BTS stations and the Phaya Thai change."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What does the operating day look like on Bangkok's rail lines, and when are the peaks?",
+      "p": [
+       "All the lines run every day from early morning until about midnight. The exact start varies by source and line, and this guide deliberately gives no clock times because operators revise them; the useful distinctions are general. The Purple Line starts about half an hour earlier on weekdays than on weekends and public holidays according to Time Out and Thailand Starter Kit, the Gold Line is described by Wikipedia as running from early morning to midnight, and the AOT page lists the Airport Rail Link as starting slightly earlier than most guides. Check the operator's timetable page for the month you travel, and for special days. For example, the MRTA's own homepage carried a notice dated 25 December 2026 that the four MRT lines were extending service for New Year's Eve, and Thailand Starter Kit said on 21 December that the BTS had not yet announced its New Year's Eve hours."
+      ],
+      "subsections": [
+       {
+        "h": "When are the weekday peaks, and how do sources describe them?",
+        "p": [
+         "Thailand Starter Kit gives operator-specific windows for the Blue and Purple lines, and the guides give broader ones for the BTS. The table puts them side by side. All are described as weekday patterns, and none is an official timetable, so take them as the typical morning and late-afternoon surges rather than hard limits.",
+         "Thailand Starter Kit also describes the headway effect: Blue Line trains run at intervals of four minutes or less at peak and seven minutes or less otherwise, and Purple trains at six minutes or less at peak and nine or less otherwise. At rush hour the first train may be full but the next is usually a few minutes behind. Wikipedia's BTS article gives Sukhumvit Line headways of roughly 2.4 to 6 minutes across the day."
+        ],
+        "table": {
+         "head": [
+          "Source",
+          "Morning peak",
+          "Evening peak"
+         ],
+         "rows": [
+          [
+           "Thailand Starter Kit, Blue Line",
+           "About 7 to 9",
+           "About 4:30 to 7:30 pm"
+          ],
+          [
+           "Thailand Starter Kit, Purple Line",
+           "About 6:30 to 8:30",
+           "About 5 to 7:30 pm"
+          ],
+          [
+           "In Your Pocket (road and rail)",
+           "About 7 to 9",
+           "About 5 to 7:30 pm"
+          ],
+          [
+           "Time Out (BTS, weekdays)",
+           "About 7 to 10",
+           "About 5 to 8 pm"
+          ]
+         ]
+        }
+       },
+       {
+        "h": "What changes in the rainy season and on busy evenings?",
+        "p": [
+         "Thailand Starter Kit says rainy-season evenings are especially crowded because many people switch from the road to the BTS to avoid traffic, and that interchange stations at Siam and Asok can fill so much that you cannot enter. Each BTS train is stated to hold up to about 1,000 people. Delay is rarely the main problem according to the same guide; the main problem is boarding. For visitors, that argues for travelling outside the peaks, or for boarding at the first station of a line rather than at a mid-route interchange."
+        ]
+       },
+       {
+        "h": "What happens to rail after the last trains, and who is it a problem for?",
+        "p": [
+         "Because lines wind down around midnight, a flight landing late is the case where a rail plan fails. A traveller who lands near the end of service also has to clear immigration and collect bags, which the sources do not time. AirAsia's blog does not list train operating hours but recommends a metered taxi, Grab or a pre-booked private transfer for late arrivals at Don Mueang. A separate guide on late-night arrivals covers the options; here the rail rule is to check the last departure from your station on the operator's timetable page before you plan a late return."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which rail stations are useful for which districts and sights?",
+      "p": [
+       "Wikivoyage's lists make a good first map because they are written by station rather than by line. The table below is built from Wikivoyage and the station pages and is limited to what those pages state. It is a rail pointer, not a sightseeing plan; the sights themselves are covered by the city's other guides."
+      ],
+      "table": {
+       "head": [
+        "Station",
+        "System",
+        "What it serves, according to the sources"
+       ],
+       "rows": [
+        [
+         "Siam, Chit Lom",
+         "BTS",
+         "Central shopping streets; skywalks to Siam Paragon, Siam Center, Centerpoint and CentralWorld"
+        ],
+        [
+         "Asok",
+         "BTS (MRT Sukhumvit)",
+         "Terminal 21, Sukhumvit Soi 19 and Soi 12, Benjakitti Park"
+        ],
+        [
+         "Victory Monument",
+         "BTS Sukhumvit",
+         "Noted by Wikivoyage on the line towards Chatuchak; A2 airport bus from Don Mueang also stops here"
+        ],
+        [
+         "Sala Daeng",
+         "BTS (MRT Si Lom)",
+         "Silom financial district, Patpong, Thaniya"
+        ],
+        [
+         "Saphan Taksin",
+         "BTS Silom",
+         "Chao Phraya Express boats; Khao San area by boat per Wikivoyage"
+        ],
+        [
+         "Si Lom, Lumphini",
+         "MRT Blue",
+         "Lumphini Park"
+        ],
+        [
+         "Sanam Chai",
+         "MRT Blue",
+         "Wat Pho and the Grand Palace area; connects to Rajinee Pier"
+        ],
+        [
+         "Wat Mangkon",
+         "MRT Blue",
+         "Yaowarat (Chinatown)"
+        ],
+        [
+         "Hua Lamphong",
+         "MRT Blue and railway",
+         "Railway station; ordinary and commuter trains only for northern, north-eastern and southern lines"
+        ],
+        [
+         "Phra Ram 9, Thailand Cultural Centre",
+         "MRT Blue",
+         "Fortune Town IT mall; Rot Fai Ratchada night market"
+        ],
+        [
+         "Mo Chit, Chatuchak Park, Kamphaeng Phet",
+         "BTS and MRT Blue",
+         "Chatuchak Weekend Market; Kamphaeng Phet drops you inside the market"
+        ],
+        [
+         "Charoen Nakhon",
+         "BTS Gold Line",
+         "ICONSIAM"
+        ],
+        [
+         "Taling Chan",
+         "SRT Light Red",
+         "Taling Chan Floating Market per Wikivoyage"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "When does rail beat a car in Bangkok, and when is a car the better choice?",
+      "p": [
+       "The honest answer is that it depends on four things: when you travel, what you carry, how many you are, and how well each leg is covered by stations. Time Out's guide says rail wins when you want to avoid traffic and keep clear of taxi queues at the airport and highway tolls, and that taxis win for door-to-door trips or where a line does not reach your destination. In Your Pocket calls the Airport Rail Link the most reliable airport option at rush hour, and suggests a metered taxi if you have large luggage and your area is not well served by rail."
+      ],
+      "subsections": [
+       {
+        "h": "When is rail clearly the better choice?",
+        "p": [
+         "Rail wins when the trip crosses the dense core during weekday peaks and the stations are near both ends. Siam to Asok, Silom to Chatuchak Park or Sukhumvit to Hua Lamphong are examples where the road is the slow part. It also wins when you travel alone or as a pair with a backpack or one small case and arrive in daylight at Suvarnabhumi, where the Airport Rail Link keeps the first leg off the road, and when you want to see a few stations of the city's elevated line on the way. At Don Mueang, a February 2023 review suggests the airport buses may be faster for Chatuchak and Mo Chit than the train, so rail is not automatic even then."
+        ]
+       },
+       {
+        "h": "When is a car easier than rail?",
+        "p": [
+         "A car is easier when luggage is the main variable, because each interchange multiplies the handling. Sources describe the Makkasan, Phaya Thai and Hua Mak changes as walks, and a wheelchair guide describes the Phaya Thai gap. It is also easier for a group that would otherwise have to split across carriages and gates, for small children and strollers when lifts are uncertain, for late arrivals when service has stopped or is about to, for hotels a long walk from the nearest station, and for itineraries with several stops in different corridors in one day. Somwang On Tour is one example of the private-driver option: a Bangkok-based service available around the clock, with the price agreed in chat before the trip. Buses and taxis are the plainer option when a single leg is short and the hotel is on a main road.",
+         "Where neither fits, the other tools matter: the river boats for the Chao Phraya, a taxi or ride-hailing car for a short hop to a station, and airport buses for Don Mueang. A separate guide covers the comparison of transport modes across the city; a separate guide covers Bangkok traffic itself. This page's single rule is to match the choice to the weakest leg of the trip."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What are the rules and manners inside stations and on trains?",
+      "p": [
+       "The rules read in the sources are consistent across systems and mostly common sense, but several surprise first-time visitors. The EBM Yellow Line page and Thailand Starter Kit agree on the core points: no eating or drinking anywhere in the paid area or on trains, including water, no smoking, no animals except guide dogs (pets and wheeled shoes are barred on the Blue and Purple lines), and no skates or skateboards. Bicycles are listed as not allowed on the Yellow Line page and as needing staff permission in the Blue and Purple guide. Strong-smelling food is discouraged on the Skytrain.",
+       "On platforms, keep belongings behind the yellow line, let passengers exit first, stand to the side of the doors and mind the gap. Do not lean on or hold the platform screen doors, and stop and wait for the next train when the door alarm sounds. Offer priority seats to children, pregnant women, elderly people, disabled passengers and monks. Keep your voice down and your feet off the seats. If you lose something or feel unwell, tell staff, who are posted on the platforms and in ticket halls. These rules are published by the operators and may change; the operator's own page is the final word."
+      ]
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "Two travellers with carry-on bags landing at Suvarnabhumi on a weekday late morning",
+      "plan": "The Airport Rail Link is a reasonable choice for this pair: the station is inside the terminal, the ride is about half an hour, and the road is not involved. Follow the City Line signs down to B1, and carry a contactless bank card plus a second way to enter, because card acceptance on the line was documented as starting in November 2025 but older guides still describe tokens. If the hotel is on Sukhumvit, ride to Phaya Thai and take the skywalk to the BTS for the trip east, expecting a walk and stairs or lifts. If the hotel is near Phetchaburi or Asok, the Makkasan skywalk to the Blue Line is the shorter route. Confirm the schedule on the operator page before leaving."
+     },
+     {
+      "who": "A family of four with two large suitcases and a stroller arriving at Suvarnabhumi in the evening peak",
+      "plan": "This is the case where the sources lean towards a car. Every change on the rail route, at Phaya Thai, Makkasan or Hua Mak, is described as a walk, the Airport Rail Link may be crowded in the peak, and an undated wheelchair guide reports lift gaps at Phaya Thai that could affect a stroller too. If the family still prefers rail, board at Suvarnabhumi so they can get seats, keep bags at their feet, and plan a taxi or a car from Phaya Thai or Makkasan rather than a second train. A pre-booked ride from the arrivals hall removes the transfers entirely."
+     },
+     {
+      "who": "A traveller landing at Don Mueang on a domestic flight, light backpack, daytime",
+      "plan": "The SRT Dark Red Line is workable here. From Terminal 2 the walkway to the station is shorter than from Terminal 1, and sources put the Terminal 1 walk at about 8 to 15 minutes. Buy a Commuter ticket, board towards Krung Thep Aphiwat and change to the MRT Blue Line by the underground walkway at Bang Sue, then change again to the BTS at Mo Chit or Chatuchak Park if heading to Sukhumvit. Compare the A1 and A2 airport buses, which one review found potentially faster to Chatuchak and Mo Chit. The timetable is on the SRT page, so check frequency before leaving the terminal."
+     },
+     {
+      "who": "A traveller with a flight arriving close to midnight at Suvarnabhumi, with a heavy case",
+      "plan": "Rail service on all the lines winds down around midnight, and a landing near that time must be followed by immigration and baggage, which the sources do not time. Look at the Airport Rail Link timetable on the operator or AOT page the day before; if the margin is thin, a road transfer is the safer plan. A pre-booked driver, with the flight number sent when booking and the car and plate shared in advance, is one such option, and the late-night arrival guide covers the others. If you do take the train, do not count on a later connection to the BTS or MRT."
+     },
+     {
+      "who": "A wheelchair user or someone who cannot manage stairs",
+      "plan": "Start with the MRT, which sources describe as accessible at all stations, and treat each BTS station as unconfirmed until the BTS customer relations line or station staff confirm the lift. For the airport, an undated wheelchair guide says the only level-access Airport Rail Link change is Phetchaburi to Makkasan, and that Phaya Thai has a platform gap and no lift from the BTS platform to the mezzanine. Because the sources are old, a call to the operator before travel is worth more than any blog. If any leg is uncertain, plan the whole route by an accessible vehicle."
+     },
+     {
+      "who": "A group of six with luggage heading to Sukhumvit from the airport",
+      "plan": "Six people and luggage means splitting across carriage doors, repeated gate taps and at least one interchange with stairs or a walk. The Airport Rail Link would give back most of the time saved in handling. A seven-seat SUV or a van of up to ten seats takes the group and bags door to door, and the driver waits 30 minutes before pickup. If the group prefers rail for the experience, send the lightest travellers ahead with the tickets and let the others follow, and expect to retap at each system."
+     }
+    ],
+    "limits": [
+     "Several operator pages could not be read for this guide. BEM's MRT site refused automated access, the BTS routes page returned only navigation text, and the Airport Rail Link and SRT sites did not load. Ticket-type details, luggage rules and timetables therefore come from secondary sources and must be checked on the operator pages.",
+     "No page read gives walking times for the Makkasan to Phetchaburi, Phaya Thai, Hua Mak or Ha Yaek Lat Phrao changes, except one measured distance of 330 m at Ha Yaek Lat Phrao; do not treat blog minute counts as official.",
+     "Card acceptance changed several times in 2026, and the common-ticket plan was a government target for 1 January 2027 whose status on the day you travel is unknown; confirm with the operator whose gate you will use.",
+     "Accessibility information for the BTS and the Airport Rail Link comes from an undated guide and a 2018 news article; the Yellow and Pink lines were not described at all.",
+     "Operating hours and headways are deliberately given only as general patterns; the operators publish current timetables and special-day changes.",
+     "Distances, lengths and station counts vary between sources and should be treated as approximate."
+    ],
+    "plan": [
+     {
+      "when": "A week before travel",
+      "do": "Read the BTS, BEM and MRTA pages, the Airport Rail Link operator or AOT page and the SRT page for notices; confirm which cards the gates you will use accept; decide whether your luggage and arrival time suit rail."
+     },
+     {
+      "when": "The day before",
+      "do": "Check the timetable for early or late legs on the operator pages, confirm the Airport Rail Link operator after the handover on 1 February 2027 if relevant, and carry a contactless bank card plus a second way to enter the BTS."
+     },
+     {
+      "when": "On arrival at Suvarnabhumi or Don Mueang",
+      "do": "At Suvarnabhumi follow City Line signs to B1; at Don Mueang follow the SRT Red Line signs to the walkway and choose the Commuter platform for Bangkok."
+     },
+     {
+      "when": "At the first interchange",
+      "do": "Read the exit number before climbing, tap out and into the next system, and use the lift or wide gate if you have bags."
+     },
+     {
+      "when": "Evening return",
+      "do": "Check the last departure from your station on the operator page, avoid Siam and Asok at the weekday peak, and have a car or taxi as the fallback."
+     }
+    ],
+    "faq": [
+     [
+      "How long does the Airport Rail Link take from Suvarnabhumi to the city?",
+      "Sources give about 27 to 30 minutes for the 28.6 km trip from Suvarnabhumi to Phaya Thai, with eight stations in between. Add time to walk to the station, buy a ticket and change trains; the operator publishes the current timetable."
+     ],
+     [
+      "Is the Airport Rail Link express or stopping?",
+      "It is a stopping City Line service only. The Express service has been suspended since 2014, and some trains still show an Express logo, so do not rely on one."
+     ],
+     [
+      "Where do I change from the Airport Rail Link to the BTS and MRT?",
+      "At Phaya Thai a skywalk leads to the BTS Sukhumvit Line, and at Makkasan a covered skywalk leads to MRT Phetchaburi on the Blue Line. Both changes mean tapping out of one system and into another."
+     ],
+     [
+      "Is there a train from Don Mueang Airport to central Bangkok?",
+      "Yes. Walk over the skywalk to Don Mueang station, take the SRT Dark Red commuter line to Krung Thep Aphiwat (Bang Sue), and change to the MRT Blue Line. There is no direct BTS link."
+     ],
+     [
+      "Which stations connect the BTS and MRT?",
+      "Asok to Sukhumvit, Mo Chit to Chatuchak Park, Sala Daeng to Si Lom, Bang Wa and Ha Yaek Lat Phrao to Phahon Yothin. Siam is the BTS interchange between Sukhumvit and Silom lines."
+     ],
+     [
+      "Can I use one card on every line?",
+      "Not with certainty. A contactless Visa or Mastercard worked on the MRT and Airport Rail Link in the sources, and Rabbit cards on the BTS, Yellow and Pink lines. A common ticket was targeted for 1 January 2027, so check the operator pages."
+     ],
+     [
+      "Do BTS gates accept contactless bank cards?",
+      "Sources conflict. Some guides say yes, while Thailand Starter Kit and an October 2026 guide say not yet and mention readers being tested in November 2026. Carry a Rabbit card or buy a single-journey ticket."
+     ],
+     [
+      "What happened to old MRT cards and tokens?",
+      "Stored-value MRT cards stopped working on the Blue and Purple lines on 1 June 2026, and tokens were planned to give way to QR tickets from 1 January 2027. Check BEM for the current status."
+     ],
+     [
+      "Can I take large suitcases on the trains?",
+      "No rule gives a size limit in the sources, but oversized or heavy items are not allowed and luggage that bothers others is banned. Large cases are hard at interchanges and at peak, so a car is easier for heavy luggage."
+     ],
+     [
+      "Are the stations accessible for wheelchairs?",
+      "The MRT is described as accessible at all stations, while BTS access depends on the station and the lift. Phaya Thai on the Airport Rail Link has a reported platform gap. Confirm with the operators before relying on a route."
+     ],
+     [
+      "When is rail busiest?",
+      "Weekday peaks run roughly 7 to 9 in the morning and from late afternoon to about 7:30 in the evening, with some guides widening both windows. Siam and Asok are the stations most often named as crowded."
+     ],
+     [
+      "Is rail faster than a car in rush hour?",
+      "Usually, if both ends are near stations and you carry little. Time Out and In Your Pocket both name rail as the way to avoid peak road traffic, but interchanges and luggage can erase the advantage."
+     ],
+     [
+      "Does rail run all night?",
+      "No. The lines run from early morning to around midnight, and the operators publish timetables and special-day extensions. After the last trains you need a taxi or a pre-booked car."
+     ],
+     [
+      "Who will run the Airport Rail Link after 31 January 2027?",
+      "The Nation reported on 15 December 2026 that SRT Electrified Train would operate it from 1 February 2027, with service to continue without interruption. Check AOT and SRT notices."
+     ],
+     [
+      "What is the Gold Line?",
+      "A short driverless people mover with three stations between Krung Thon Buri and Khlong San, serving ICONSIAM, linked to the BTS Silom Line at Krung Thon Buri."
+     ],
+     [
+      "Can I eat or drink on the train?",
+      "No. Eating and drinking are banned in the paid area and on trains on both the BTS and MRT, including water. Smoking is also banned."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Wikipedia — BTS Skytrain",
+      "url": "https://en.wikipedia.org/wiki/BTS_Skytrain",
+      "note": "Lines, interchanges, operator, opening date, headway ranges, card types"
+     },
+     {
+      "name": "Wikipedia — MRT (Bangkok)",
+      "url": "https://en.wikipedia.org/wiki/MRT_(Bangkok)",
+      "note": "Blue, Purple, Yellow, Pink details, operators, card types, Orange Line status, floodgates"
+     },
+     {
+      "name": "Wikipedia — Airport Rail Link (Bangkok)",
+      "url": "https://en.wikipedia.org/wiki/Airport_Rail_Link_(Bangkok)",
+      "note": "Route, stations, City Line only, SRTET handover, contactless since 8 November 2025, interchanges"
+     },
+     {
+      "name": "Wikivoyage — Bangkok",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok",
+      "note": "Practical tips on ARL luggage, Don Mueang rail, card acceptance, useful MRT stations"
+     },
+     {
+      "name": "BTS Skytrain — official home page",
+      "url": "https://www.bts.co.th/eng/index.html",
+      "note": "Network pages listed; contact centre; ticket details not on page"
+     },
+     {
+      "name": "BTS Skytrain — routes page",
+      "url": "https://www.bts.co.th/eng/routemap.html",
+      "note": "Opened; contained navigation only, no ticket or luggage details"
+     },
+     {
+      "name": "Wikipedia — SRT Red Lines",
+      "url": "https://en.wikipedia.org/wiki/SRT_Red_Lines",
+      "note": "Dark Red and Light Red routes, opening dates, operator"
+     },
+     {
+      "name": "Wikipedia — Bang Sue Grand Station",
+      "url": "https://en.wikipedia.org/wiki/Bang_Sue_Grand_Station",
+      "note": "Krung Thep Aphiwat layout, MRT link, long-distance transfer in January 2023"
+     },
+     {
+      "name": "Wikipedia — Gold Line (Bangkok)",
+      "url": "https://en.wikipedia.org/wiki/Gold_Line_(Bangkok)",
+      "note": "Gold Line route, opening, driverless, ICONSIAM link"
+     },
+     {
+      "name": "Wikipedia — Don Mueang International Airport",
+      "url": "https://en.wikipedia.org/wiki/Don_Mueang_International_Airport",
+      "note": "Rail and bus connections"
+     },
+     {
+      "name": "Airports of Thailand — Suvarnabhumi transport page",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK",
+      "note": "ARL station on Level B1, call centre, other transport"
+     },
+     {
+      "name": "Thailand.go.th — Airport Rail Link event page",
+      "url": "https://www.thailand.go.th/event-detail/001_01_107-2",
+      "note": "ARL stations in order, interchanges, travel time, tips"
+     },
+     {
+      "name": "Thailand.go.th — How to travel from Suvarnabhumi Airport",
+      "url": "https://thailand.go.th/issue-focus-detail/001_01_108",
+      "note": "ARL station, stops, interchange, airport transport overview"
+     },
+     {
+      "name": "Thailand Starter Kit — How to take the MRT in Bangkok",
+      "url": "https://www.thailandstarterkit.com/transportation/how-to-take-the-mrt-in-bangkok/",
+      "note": "Gates, tokens, rules, interchange exits, peaks, luggage, dated 21 December 2026"
+     },
+     {
+      "name": "Eastern Bangkok Monorail — Do's and don'ts of riding the MRT Yellow Line",
+      "url": "https://ebm.co.th/en/suggestion-04",
+      "note": "Rules on food, luggage, priority seats"
+     },
+     {
+      "name": "Wikipedia — Phaya Thai station",
+      "url": "https://en.wikipedia.org/wiki/Phaya_Thai_station",
+      "note": "BTS and ARL stations, skywalk, opening dates"
+     },
+     {
+      "name": "Wikipedia — Makkasan station (Airport Rail Link)",
+      "url": "https://en.wikipedia.org/wiki/Makkasan_station_(Airport_Rail_Link)",
+      "note": "Levels, skywalk to Phetchaburi, former City Air Terminal"
+     },
+     {
+      "name": "Wikipedia — Phetchaburi MRT station",
+      "url": "https://en.wikipedia.org/wiki/Phetchaburi_MRT_station",
+      "note": "Layout, depth, ARL connection"
+     },
+     {
+      "name": "Wikipedia — Siam station",
+      "url": "https://en.wikipedia.org/wiki/Siam_station",
+      "note": "Platform levels, exits, skywalks"
+     },
+     {
+      "name": "Wikipedia — Rail transport in Bangkok",
+      "url": "https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok",
+      "note": "Operators, lines, future lines"
+     },
+     {
+      "name": "Wikipedia — Asok BTS station",
+      "url": "https://en.wikipedia.org/wiki/Asok_BTS_station",
+      "note": "Exits and MRT Sukhumvit link"
+     },
+     {
+      "name": "Wikipedia — Mo Chit BTS station",
+      "url": "https://en.wikipedia.org/wiki/Mo_Chit_BTS_station",
+      "note": "Mo Chit and Chatuchak Park link"
+     },
+     {
+      "name": "Wikipedia — Sala Daeng BTS station",
+      "url": "https://en.wikipedia.org/wiki/Sala_Daeng_BTS_station",
+      "note": "Skywalk to Si Lom, layout"
+     },
+     {
+      "name": "Wikipedia — MRT Pink Line",
+      "url": "https://en.wikipedia.org/wiki/MRT_Pink_Line",
+      "note": "Route, opening, interchanges, operator"
+     },
+     {
+      "name": "Wikipedia — MRT Yellow Line",
+      "url": "https://en.wikipedia.org/wiki/MRT_Yellow_Line",
+      "note": "Route, opening, interchanges, operator"
+     },
+     {
+      "name": "Wikipedia — MRT Blue Line",
+      "url": "https://en.wikipedia.org/wiki/MRT_Blue_Line",
+      "note": "Loop structure, key stations, platform doors"
+     },
+     {
+      "name": "Wikipedia — MRT Purple Line",
+      "url": "https://en.wikipedia.org/wiki/MRT_Purple_Line",
+      "note": "Route, Tao Poon interchange, extension"
+     },
+     {
+      "name": "Wikipedia — Don Mueang railway station",
+      "url": "https://en.wikipedia.org/wiki/Don_Mueang_railway_station",
+      "note": "Layout, levels, walkway to airport"
+     },
+     {
+      "name": "Airports of Thailand — Don Mueang Airport page",
+      "url": "https://donmueang.airportthai.co.th/",
+      "note": "Airport buses and shuttle; no mention of train"
+     },
+     {
+      "name": "AirAsia — Don Mueang airport transport guide",
+      "url": "https://www.airasia.com/blog/thailand/bangkok/don-mueang-airport-dmk-transport-guide/",
+      "note": "Walk time, ride time, luggage suitability"
+     },
+     {
+      "name": "Rail Travel Station — AERA1 City Line review",
+      "url": "https://railtravelstation.com/aera1-city-line-suvarnabhumi-airport-phaya-thai/",
+      "note": "March 2024 review of ride, racks, change at Phaya Thai"
+     },
+     {
+      "name": "Rail Travel Station — SRT Red Line Don Mueang review",
+      "url": "https://railtravelstation.com/srt-red-line-1124-don-mueang-krung-thep-aphiwat/",
+      "note": "February 2023 review of walk and ride"
+     },
+     {
+      "name": "Nomadic Notes — Don Muang airport train",
+      "url": "https://www.nomadicnotes.com/don-muang-airport-train",
+      "note": "Signs, Commuter platform, change at Bang Sue"
+     },
+     {
+      "name": "The Nation — Bangkok's MRT goes cashless",
+      "url": "https://www.nationthailand.com/news/policy/40063062",
+      "note": "MRT old cards end 1 June 2026, EMV contactless"
+     },
+     {
+      "name": "The Nation — Common rail ticket planned for 1 January 2027",
+      "url": "https://www.nationthailand.com/news/40072093",
+      "note": "Common ticket target, BTS issue, October 2026"
+     },
+     {
+      "name": "Deep Arrival — Bangkok MRT tokens end",
+      "url": "https://deeparrival.com/news/bangkok-mrt-tokens-end-january-1-2027-contactless-qr-tickets/",
+      "note": "QR ticket trial and token end plan, 21 November 2026"
+     },
+     {
+      "name": "Thailand Starter Kit — How to take the BTS in Bangkok",
+      "url": "https://www.thailandstarterkit.com/transportation/how-to-take-the-bts-in-bangkok/",
+      "note": "BTS payment, interchange, peaks, rules, dated 21 December 2026"
+     },
+     {
+      "name": "Mass Rapid Transit Authority of Thailand — home page",
+      "url": "https://www.mrta.co.th/en",
+      "note": "Operating lines, notices, New Year's Eve extension notice"
+     },
+     {
+      "name": "Wikipedia — Rabbit Card",
+      "url": "https://en.wikipedia.org/wiki/Rabbit_Card",
+      "note": "Where Rabbit is accepted"
+     },
+     {
+      "name": "The Nation — Airport Rail Link to change operators in February 2027",
+      "url": "https://www.nationthailand.com/news/general/40074680",
+      "note": "SRTET takeover 1 February 2027"
+     },
+     {
+      "name": "The Nation — Airport Rail Link four-month extension",
+      "url": "https://www.nationthailand.com/news/general/40071485",
+      "note": "Interim arrangement from 1 October 2026"
+     },
+     {
+      "name": "The Nation — Bangkok rail fares common ticket plan (August 2026)",
+      "url": "https://www.nationthailand.com/news/40069805",
+      "note": "Central clearing house, transfers, target date"
+     },
+     {
+      "name": "Not Your Typical Tourist — Bangkok MRT shift to EMV",
+      "url": "https://notyourtypicaltourist.com/thailand-2/bangkok-mrt-shift-emv-2026/",
+      "note": "Card use by line, August 2026"
+     },
+     {
+      "name": "WheelchairTravel.org — Wheelchair accessible public transportation in Bangkok",
+      "url": "https://wheelchairtravel.org/bangkok-public-transportation/",
+      "note": "Undated accessibility notes"
+     },
+     {
+      "name": "The Nation — BTS lift issue",
+      "url": "https://www.nationthailand.com/in-focus/30340825",
+      "note": "2018 BTS lift practice"
+     },
+     {
+      "name": "Time Out — Getting around Bangkok",
+      "url": "https://www.timeout.com/bangkok/travel/the-complete-time-out-guide-for-getting-around-bangkok",
+      "note": "Hours, peaks, rail vs taxi"
+     },
+     {
+      "name": "In Your Pocket — Getting around Bangkok",
+      "url": "https://www.inyourpocket.com/thailand/bangkok/articles/getting-around-bangkok",
+      "note": "Frequencies, Rabbit, rush hours"
+     },
+     {
+      "name": "Mile Asia — Airport to Bangkok city centre",
+      "url": "https://mileasia.com/thailand/bkk-airport-to-bangkok-city-center/",
+      "note": "October 2026 payment notes"
+     },
+     {
+      "name": "Wikipedia — Suvarnabhumi Airport",
+      "url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+      "note": "Distance from city, ARL station"
+     },
+     {
+      "name": "Wikipedia — Bangkok railway station (Hua Lamphong)",
+      "url": "https://en.wikipedia.org/wiki/Hua_Lamphong_railway_station",
+      "note": "Status after 2023, MRT link"
+     },
+     {
+      "name": "Wikipedia — BTS Sukhumvit Line",
+      "url": "https://en.wikipedia.org/wiki/BTS_Sukhumvit_Line",
+      "note": "Route, openings, Ha Yaek Lat Phrao walkway"
+     },
+     {
+      "name": "Wikipedia — Suvarnabhumi station",
+      "url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Station",
+      "note": "Levels B1 and B2, platforms"
+     }
+    ]
+   }
+  }
+ ]
+}

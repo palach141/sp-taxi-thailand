@@ -1,0 +1,1326 @@
+{
+ "posts": [
+  {
+   "slug": "wat-pho-wat-arun-and-rattanakosin-old-city-guide",
+   "en": {
+    "title": "Wat Pho, Wat Arun and Bangkok's Old City: layout, boats, closures and day plans",
+    "metaTitle": "Wat Pho, Wat Arun and Old Bangkok: Layout and Day Plans",
+    "meta": "Wat Pho and Wat Arun fit one morning via the Tha Tien ferry; a full old-city day adds Wat Suthat, Loha Prasat and the museums. Closures and timing checked.",
+    "lead": "Wat Pho and Wat Arun fit into one morning, linked by a short cross-river ferry from Tha Tien, and a full day on Rattanakosin Island adds Wat Suthat with the Giant Swing, Loha Prasat, the National Museum and the river at dusk. Wat Pho shares a wall with the Grand Palace, about a ten-minute walk away, and guides give 1.5 to 2 hours for the temple itself and roughly 1 to 1.5 hours for Wat Arun. The two points that change a plan most are royal-ceremony closures, which can shut the Grand Palace and the roads around it at short notice, and the status of Wat Arun's steps, where sources disagree on how far up a visitor can go. This page compares those sources, shows where they differ and gives orders for half-day and full-day routes, as read on 31 December 2026.",
+    "facts": [
+     [
+      "Reclining Buddha at Wat Pho",
+      "46 m long and 15 m high, with 108 bronze bowls in the corridor (Wikipedia)"
+     ],
+     [
+      "Wat Pho to Wat Arun",
+      "Cross-river ferry from Tha Tien, a few minutes, about every ten minutes (Wikivoyage, Travelmyth)"
+     ],
+     [
+      "Climbing Wat Arun's prang",
+      "First or second terrace only; top levels closed per several guides"
+     ],
+     [
+      "National Museum",
+      "Wednesday to Sunday; closed Monday, Tuesday and public holidays"
+     ],
+     [
+      "Date these pages were read",
+      "31 December 2026"
+     ]
+    ],
+    "takeaways": [
+     "Wat Pho and Wat Arun make a morning by themselves, and the Tha Tien ferry between them is the confirmed crossing.",
+     "Sources disagree on walking distances from Sanam Chai MRT Exit 1 to Wat Pho, on the climb at Wat Arun and on the status of the Tha Tien express-boat stop, so plan with margins.",
+     "Wat Pho's massage school ties to inscriptions dated 1831 to 1841 and a school date that sources give as 1955 or 1962.",
+     "The National Museum is shut Monday and Tuesday, and royal ceremonies can close the Grand Palace and the roads around Wat Pho at short notice.",
+     "Heat peaks in March to May, so outdoor stops belong in the early morning, with museums and cloisters in the middle of the day.",
+     "Boats thin out on weekends and stop early in the evening, so a late return from Khao San or the flower market is a road trip."
+    ],
+    "sections": [
+     {
+      "h": "How is Rattanakosin Island laid out, and where does each old-city site sit?",
+      "p": [
+       "Rattanakosin Island is the old royal core of Bangkok, founded in 1782 by King Rama I when the capital moved from Thonburi to the east bank of the Chao Phraya. Wikipedia describes it as sitting on the convex side of a river meander, with the river as the western edge and a ring of canals as the eastern edge. The inner moat, Khlong Khu Mueang Doem, was made by joining two older canals, and the outer moat, Khlong Rop Krung, was formed by merging the Bang Lamphu and Ong Ang canals. Two small connecting channels, the Khlong Lot, link the two rings. Wikipedia calls the area between the inner moat and the river Inner Rattanakosin and the belt between the two moats Outer Rattanakosin.",
+       "That geometry explains the visitor map. The Grand Palace and Wat Pho sit close to the river in the inner zone, with Sanam Luang, the open royal field, north of the palace. Wat Suthat, the Giant Swing and Loha Prasat lie further east, near the outer moat. Khao San Road, Phra Sumen Fort and Santichaiprakan Park are in Banglamphu, on the northern edge. The flower market, Pak Khlong Talat, is at the southern end of the inner moat by Memorial Bridge. Wat Arun is the one major temple on the other bank, in Thonburi.",
+       "Rama I's original defences, according to Wikipedia, were a wall about 7.2 km long enclosing 2,589 rai (about 4.14 square kilometres), with 14 forts and 63 gates. Most of that wall is gone. What a visitor meets today are a handful of forts: Phra Sumen at the river end of the northern canal, Mahakan beside Phan Fa Lilat Bridge, Wichaiprasit on the Thonburi side (inside a naval headquarters), and the later star-shaped Pong Patchamit in Khlong San. Of these, only Phra Sumen and Mahakan are normally part of an old-city walk."
+      ],
+      "subsections": [
+       {
+        "h": "How far apart are the main sites in a straight line?",
+        "p": [
+         "No source opened for this page gives a single table of distances between the sites, so the figures below were calculated from the coordinates printed on each site's Wikipedia page. They are straight-line distances between listed points, rounded, and a walking route is always longer because of canals, walls, one-way systems and crossings. Sanam Luang is a large field, so the distance to its centre point overstates how far its nearest edge is."
+        ],
+        "table": {
+         "head": [
+          "From",
+          "To",
+          "Straight line (approx.)",
+          "What interrupts the walk"
+         ],
+         "rows": [
+          [
+           "Wat Pho",
+           "Wat Suthat and Giant Swing",
+           "about 1.0 km",
+           "Several wide roads and the inner moat line"
+          ],
+          [
+           "Wat Pho",
+           "National Museum",
+           "about 1.2 km",
+           "Sanam Luang ring road, the palace wall"
+          ],
+          [
+           "Wat Pho",
+           "Loha Prasat",
+           "about 1.5 km",
+           "Ratchadamnoen Klang junctions"
+          ],
+          [
+           "Wat Pho",
+           "Phra Sumen Fort",
+           "about 2.0 km",
+           "Palace walls, Sanam Luang, Phra Athit side streets"
+          ],
+          [
+           "Wat Suthat",
+           "Loha Prasat",
+           "about 0.6 km",
+           "Bamrung Mueang Road, which lacks pavements in places"
+          ],
+          [
+           "Loha Prasat",
+           "Mahakan Fort",
+           "about 0.1 km",
+           "One crossing at the Phan Fa Lilat Bridge end"
+          ],
+          [
+           "National Museum",
+           "Phra Sumen Fort",
+           "about 0.8 km",
+           "Na Phra That Road and Maha Rat Road"
+          ],
+          [
+           "Loha Prasat",
+           "Phra Sumen Fort",
+           "about 1.4 km",
+           "Ratchadamnoen Klang, Democracy Monument roundabout"
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "h": "How long does it take to walk between Wat Pho, the Grand Palace and the river piers?",
+      "p": [
+       "The sources agree on the short links and disagree on the medium ones. Wat Pho shares a wall with the Grand Palace, and two independent guides, Bangkok Spirit and Explore Thailand, both put the walk between the palace main entrance and Wat Pho at about ten minutes. From Wat Pho to the Tha Tien pier, the ferry point for Wat Arun, Bangkok Spirit says about five more minutes, and The Thailand Life gives a similar five-minute figure between the pier and the palace corner. Wikivoyage gives 15 to 20 minutes on foot from Khao San Road to the Grand Palace, while Wikipedia says Khao San Road is about 1 km north of the palace.",
+       "The mismatch that matters is the MRT. Sanam Chai station, on the Blue Line and coded BL31, opened on 29 July 2019 under Sanam Chai Road, and Exit 1 serves the Museum of Siam side. Explore Thailand says Exit 1 puts you roughly 50 m and one minute from Wat Pho's front gate. The independent guide wat-pho.org gives about 850 m, and says some guides call it five minutes. Those two cannot both be right for the same gate, so the table below shows how to plan."
+      ],
+      "table": {
+       "head": [
+        "Leg",
+        "What each source says",
+        "What to plan for"
+       ],
+       "rows": [
+        [
+         "Sanam Chai Exit 1 to a Wat Pho gate",
+         "Explore Thailand: about 50 m, one minute. wat-pho.org: about 850 m, with a lift and ramp at Exit 1",
+         "Ten minutes, longer in midday sun or with a slow walker"
+        ],
+        [
+         "Grand Palace entrance to Wat Pho",
+         "Bangkok Spirit and Explore Thailand: about ten minutes, along the outer palace wall",
+         "Ten to fifteen minutes including crossings"
+        ],
+        [
+         "Wat Pho to Tha Tien pier",
+         "Bangkok Spirit: about five minutes",
+         "Five to ten minutes"
+        ],
+        [
+         "Khao San Road to the Grand Palace",
+         "Wikivoyage: 15 to 20 minutes; Wikipedia: about 1 km",
+         "Twenty minutes, more by day in hot months"
+        ],
+        [
+         "Wat Suthat to Loha Prasat",
+         "No source gives a time; the straight line is about 0.6 km",
+         "Ten to fifteen minutes with traffic crossings"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why do walking times in guides feel too optimistic?",
+        "p": [
+         "Guide times assume a fit walker in shade. Wikipedia's climate table puts the mean daily maximum at 34.7 C in March, 35.7 C in April and 35.1 C in May, and adds that the urban heat island raises daytime temperatures by about 2.5 C. The courtyards of Wat Pho and the palace have little overhead cover. Add shoe removal at each hall, ticket queues and photo stops, and a ten-minute link easily becomes twenty. The heat section further down turns this into a day order."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What is inside Wat Pho beyond the Reclining Buddha, and how is the compound arranged?",
+      "p": [
+       "Wat Pho is formally Wat Phra Chetuphon Vimolmangklavas, and Wikipedia ranks it first among the six first-class royal temples. It predates Bangkok. Rama I rebuilt it from 1788 over more than seven years, renamed it in 1801, and Rama III expanded it from 1832 over about sixteen and a half years. The compound is split by Chetuphon Road into two walled halves: the northern half, the phutthawat, holds the buildings visitors see, and the southern half, the sankhawat, holds monks' quarters and a school. Wikipedia counts 16 gates in the wall but says only two are public entrances, one on Chetuphon Road and one near the northwest corner.",
+       "Inside the visitor half, the main elements are these. The Phra Ubosot, the ordination hall, was dedicated in 1791 and carries about 150 stone panels showing scenes from the Ramakien. Around it runs the Phra Rabiang, a double cloister holding about 400 Buddha images out of an original 1,200 collected by Rama I. The east viharn holds an 8 m standing Buddha. The Phra Mondop, the scripture hall, is generally closed to visitors. Small rock gardens, 24 of them according to Wikipedia, and Chinese stone figures fill the gaps between buildings, and the Reclining Buddha has its own long hall in the western courtyard, as Wikivoyage places it."
+      ],
+      "subsections": [
+       {
+        "h": "Which Wat Pho entrance should you use?",
+        "p": [
+         "Wikivoyage advises the south gate on Chetuphon Road rather than the north gate on Thai Wang Road, because tour buses unload at the north gate. The independent site wat-pho.org says the postal address is on Sanam Chai Road but visitors can also enter from Chetuphon Road and near the northwest corner, and tells readers to follow signs and staff. The temple's own contact page gives the address as 2 Sanam Chai Road and says nothing about gates, so the entrance advice here rests on guides, not on the temple. If someone near a gate says the temple is shut or that it opens later, the gate itself is the place to check; both Wikivoyage and wat-pho.org flag this approach as a recurring ploy near the palace area."
+        ]
+       },
+       {
+        "h": "How is the compound split between what is open and what is not?",
+        "p": [
+         "Open to visitors: the northern half with the Reclining Buddha hall, the ubosot, the cloisters, the chedi courtyards, the stone inscription pavilions and the massage pavilions on the eastern edge. Not open, or only on temple business: the southern monastic half and the scripture hall. This matters for planning because visitors sometimes assume the whole walled block can be crossed on foot. Crossing Chetuphon Road from one half to the other is a road crossing, not a path inside the temple."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How big is the Reclining Buddha, and what do the numbers 108 and 46 refer to?",
+      "p": [
+       "Wikipedia gives the image as 46 m long and 15 m high, made under Rama III and completed around 1832. The soles of the feet are 3 m high and 4.5 m long and are inlaid with mother-of-pearl, divided into 108 panels. The number 108 comes back in a corridor of 108 bronze bowls, where visitors drop coins as an act of merit; the same page says the coins help the temple's upkeep. The 108 panels on the feet are a count from the source, and the symbolism attached to the number differs by guide, so treat explanations of it as tradition, not documented fact.",
+       "The building is long and narrow compared with its occupant. The image fills the hall so that a visitor walks along one side, which is why photos look cramped and why Bangkok Spirit advises taking one wide shot from the entrance, then moving in on details. That guide also notes that tour groups collect at the head and feet and that the middle section is quieter for photos. Shoes come off before the hall, and racks are provided, though Bangkok Spirit says many people simply carry them in a bag.",
+       "If you want the hall with space around you, the same guide's timing is the opening of the temple or the late afternoon. Its tour-group peak is late morning into early afternoon. That is a single guide's view, not an official statement, so read it as a pattern: guided groups from the nearby palace tend to arrive after the palace opens."
+      ],
+      "table": {
+       "head": [
+        "Measure",
+        "Figure",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Length of the image",
+         "46 m",
+         "Wikipedia"
+        ],
+        [
+         "Height of the image",
+         "15 m",
+         "Wikipedia"
+        ],
+        [
+         "Soles of the feet",
+         "3 m by 4.5 m, 108 inlaid panels",
+         "Wikipedia"
+        ],
+        [
+         "Bronze bowls in the corridor",
+         "108",
+         "Wikipedia and Bangkok Spirit"
+        ],
+        [
+         "Year made",
+         "1832, under Rama III",
+         "Wikipedia"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Why is Wat Pho linked to Thai massage and medicine, and how do sources date it?",
+      "p": [
+       "Wat Pho was a teaching site long before it had a massage school. Wikipedia calls it Thailand's first public education centre, with knowledge recorded on walls and stone. Under Rama III, the royal physician Phraya Bamroer Rajaphat led the engraving of medical knowledge on cloisters, chedis and pavilions, the temple's own massage-school page says. The UNESCO-registered archive, as described on the archive's own database site, holds 1,431 stone inscriptions made between 1831 and 1841, filed under headings such as medicine, history, literature, Buddhist teaching, astrology and festivals. Wikipedia adds that 60 plaques, 30 front and 30 back, show pressure points and the lines Thai practitioners call sen.",
+       "The school is where the sources split. Wat Pho's own site says the Thai Traditional Medical and Massage School opened inside the temple in 1955 and calls it the first Thai medical school approved by the Ministry of Education. The Thailand Foundation, which belongs to the Ministry of Foreign Affairs, says it opened in 1962. Wikipedia gives 1955 in one place and 1957 in another. UNESCO's list for Nuad Thai, which is the 2019 Representative List entry for traditional Thai massage as a whole, does not name Wat Pho at all, so a claim that UNESCO recognised Wat Pho's massage is not supported by the UNESCO page. What UNESCO recognises is the practice; the stone inscriptions are a separate Memory of the World entry."
+      ],
+      "table": {
+       "head": [
+        "Question",
+        "What each source says",
+        "How to read it"
+       ],
+       "rows": [
+        [
+         "When did the school open?",
+         "Wat Pho site: 1955. Thailand Foundation: 1962. Wikipedia: 1955 and 1957 in different passages",
+         "Treat 1955 as the temple's own date and expect guides to repeat other years"
+        ],
+        [
+         "When were the inscriptions registered with UNESCO?",
+         "Wikipedia: 21 February 2008. Inscription archive site: registered in 2011, after a UNESCO committee meeting on 27 May 2011",
+         "The 2008 date appears to belong to the Asia-Pacific register, not the world register; the archive site's 2011 is the world one"
+        ],
+        [
+         "When was Nuad Thai inscribed?",
+         "UNESCO: 2019, on the Representative List of Intangible Cultural Heritage",
+         "A national massage practice, not a Wat Pho listing"
+        ],
+        [
+         "How many inscriptions?",
+         "Archive site: 1,431 stone inscriptions, 1831 to 1841",
+         "Single source, but it is the registering body's own database"
+        ],
+        [
+         "How many trained therapists?",
+         "Wikipedia: more than 200,000 in 145 countries",
+         "A figure from one source; no official count was opened"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do the massage pavilions work for a visitor?",
+        "p": [
+         "The school runs two open-air pavilions on the east side of the grounds, with brightly coloured roofs and banners in Thai and English, as the Thailand Foundation describes them. The same page counts 20 platforms for body massage with no partitions, and says recipients are given loose trousers and a clean sheet on a firm mattress; therapists, who are students in yellow shirts, ask about health problems first. Sessions come in two lengths, 30 minutes and one hour. Bangkok Spirit says to put your name down on arrival, not at the end of the visit, and quotes a queue of 20 to 40 minutes at peak times, which is why it suggests exploring while you wait.",
+         "The pages opened did not give booking rules, closing days or a course schedule. The school's own page points to watpomassage.com for course details, so that is the place to check before planning around a multi-day course."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How many chedis does Wat Pho have, and how long should the whole visit take?",
+      "p": [
+       "Wikipedia says four great chedis, each 42 m high, honour the first four Chakri kings. Around them stand the small chedis, and here the page disagrees with itself: one passage gives 91 in total, another describes 71 small chedis of about 5 m built under Rama III plus 20 slightly larger ones in groups of five, which sums to 91 only if the two lists are read together. Bangkok Spirit repeats 91. The wall area is also given two ways, 50 rai in one place and 56 rai after Rama III's expansion in another, so counts and areas from this one temple should be quoted as approximate.",
+       "Time is the other number that shifts. Bangkok Spirit's Wat Pho guide recommends 1.5 to 2 hours for sightseeing plus about an hour for a massage, while the same site's Grand Palace comparison page says Wat Pho takes about one hour. Those pages are by the same publisher and still differ, which tells you the answer depends on whether you enter the Reclining Buddha hall at a quiet time and whether you walk the cloisters and chedi courtyards."
+      ],
+      "table": {
+       "head": [
+        "Visit style",
+        "Time to allow",
+        "What it covers"
+       ],
+       "rows": [
+        [
+         "Reclining Buddha and one walk through the courtyards",
+         "About 1 hour",
+         "Bangkok Spirit's shorter figure; assumes no queue at the hall"
+        ],
+        [
+         "Full tour of hall, ubosot, cloisters and chedi courts",
+         "1.5 to 2 hours",
+         "Bangkok Spirit's Wat Pho page"
+        ],
+        [
+         "Full tour plus a massage session",
+         "2.5 to 3.5 hours",
+         "Adds the one-hour session and a queue of 20 to 40 minutes at peak, per the same guide"
+        ],
+        [
+         "Hot months, midday start",
+         "Add 20 to 30 minutes",
+         "Shade stops in the cloisters; a planning allowance, not a source figure"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "When do tour groups arrive, and what does the temple's own site say about closures?",
+        "p": [
+         "Bangkok Spirit puts the tour-group peak at roughly the late-morning to early-afternoon block and calls Wat Pho calmer than the palace, with larger and leafier grounds. The temple's own site shows how closures are announced: it carried a notice that the temple was temporarily shut to visitors on 4 April 2025 for one day, and event notices such as a sermon and candle-lit circumambulation for Visakha Bucha in May 2025. Neither is a standing rule, but both show that a one-day change can appear on the site without press coverage, so the contact page and Facebook page named on watpho.com are the check on the day. The contact page lists the working hours in a single range without saying whether it applies to every day, and the guides' closing times differ by up to an hour, so no closing time is given here."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do you get from Wat Pho to Wat Arun, and what is the status of Tha Tien pier?",
+      "p": [
+       "Wat Arun is on the Thonburi bank, directly across from the Wat Pho side. The usual crossing is the small cross-river ferry from Tha Tien, pier N8, which Wikivoyage's Rattanakosin page says leaves about every ten minutes, and Travelmyth says takes a few minutes. Payment is at the pier. Chao Phraya Express Boat services also exist, but they are different boats from the shuttle ferry, and the right one depends on the flag colour on the bow.",
+       "The status of the express-boat stop at Tha Tien is where sources conflict. Wikivoyage's main Bangkok page states that, as of 2022, the pier next to Wat Pho had been closed for several years for major upgrading works, so express passengers got off at Wat Arun and used the cross-river boat from there. The independent guide wat-pho.org, which mentions an October 2026 timetable change, tells boat users to go via Tha Chang or Wat Arun and then cross to Tha Tien. Wikivoyage's Rattanakosin page, which is undated, lists Tha Tien as a normal stop for orange-flag boats. A headline in Bangkok Post search results says the pier was due to reopen, but that article is behind a paywall and could not be opened, so it is not relied on here. Net result: the shuttle crossing between Wat Arun and Tha Tien is confirmed by several sources, while whether express boats currently stop at Tha Tien is unverified."
+      ],
+      "table": {
+       "head": [
+        "Boat",
+        "What the sources say",
+        "Use it for"
+       ],
+       "rows": [
+        [
+         "Cross-river ferry, Tha Tien to Wat Arun",
+         "Every ten minutes or so (Wikivoyage); a few minutes' crossing (Travelmyth)",
+         "The Wat Pho to Wat Arun hop"
+        ],
+        [
+         "Orange-flag express boat",
+         "Wikivoyage: the useful line for sights; skips some piers",
+         "Long moves along the river, such as Phra Arthit to Tha Chang"
+        ],
+        [
+         "Yellow-flag express boat",
+         "Wikivoyage: skips Khao San Road, the Grand Palace and Wat Pho piers",
+         "Not for sightseeing"
+        ],
+        [
+         "Blue-flag tourist boat",
+         "Wikipedia: Phra Arthit to Asiatic route; Wikivoyage: commentary, about every 30 minutes, stops earlier in the day",
+         "A relaxed run, but earlier last departures"
+        ],
+        [
+         "Pier codes",
+         "Memorial Bridge N6, Rajinee N7, Tha Tien N8, Tha Chang N9, Phra Pin Klao N12, Phra Arthit N13 (Wikipedia)",
+         "Counting stops, since names are hard to read from the boat"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which Chao Phraya boat services run on weekends and evenings?",
+        "p": [
+         "Wikipedia says the express service runs on weekdays from early morning to late evening and, on weekends and holidays, from early morning to a noticeably earlier finish. The operator's own homepage lists the orange, yellow, green-yellow and red flag lines as Monday to Friday only and gives no hours, and wat-pho.org says some lines run only Monday to Friday from 6 October 2026. A guide also says a new express timetable began on 23 November 2026. These statements fit together as a warning: the schedule changed late in 2026 and weekend service is thinner than weekday service. Check the operator's page, chaophrayaexpressboat.com, before relying on boats for a weekend or an evening return. Wikivoyage says boats stop around the early evening, so plan another way home after dark."
+        ]
+       },
+       {
+        "h": "Is there a road route to Wat Arun if the ferry is not an option?",
+        "p": [
+         "Gomayu says the MRT's Itsaraphap station is on the same bank, just under 1 km from the temple, reachable on foot or by tuk-tuk. By car, the route crosses the river by bridge, which is why the straight-line gap of a few hundred metres across the water is a much longer drive. This matters for anyone who cannot manage the pier steps or wants to avoid a boat at midday."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What is Wat Arun, and how tall is its central prang?",
+      "p": [
+       "Wat Arun Ratchawararam is a Theravada temple in Bangkok Yai district on the Thonburi bank. Wikipedia traces it to the Ayutthaya period, when it was Wat Makok; King Taksin renamed it Wat Chaeng when he made Thonburi his capital, and the Emerald Buddha stayed there until it moved to Wat Phra Kaew in 1785. Rama II restored it and planned a 70 m tower; the main prang was finished in 1851, after nine years of work under Rama III. The name refers to the Hindu dawn deity Aruna, personified in the first rays of the sun.",
+       "The central prang is covered in porcelain pieces and sea shells, with a seven-pronged trident at the top. Wikipedia says the porcelain was once ballast in boats from China. Four smaller prangs stand at the corners, the satellite prangs are dedicated to the wind god Phra Phai; four figures of Indra on the three-headed elephant Erawan sit on the second terrace, and the central tower represents Mount Meru. The ordination hall has a Niramitr Buddha image said to be designed by Rama II, with murals from Rama V's reign, and two giant yaksha guardians from the Ramakien stand outside, the white Sahassa Deja and the green Thotsakan."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "Height given for the prang",
+        "Note"
+       ],
+       "rows": [
+        [
+         "Wikipedia",
+         "Between 66.8 m and 86 m",
+         "Says sources differ"
+        ],
+        [
+         "watarun.com (independent guide)",
+         "About 70 m; range 67 to 82 m; Fine Arts Department figure 67.5 m",
+         "Depends on whether finial and base terrace count"
+        ],
+        [
+         "Rama II's plan",
+         "70 m",
+         "Wikipedia; a design intention, not a measurement"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why does Wat Arun look whiter than older photographs?",
+        "p": [
+         "Wikipedia records that the most extensive restoration of the prang ran from 2013 to 2017. Broken tiles were replaced and lime plaster replaced the cement used in earlier repairs. The whitened result drew criticism in 2017, and the Fine Arts Department defended it as faithful to the original look. Watarun.com describes the same work as returning the prang to its pale lime colour. A photograph from before 2013 will therefore show a different tone from what you see now."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Can you still climb Wat Arun's central prang, and how far up do the steps go?",
+      "p": [
+       "You can climb part of it. The sources agree on that, and disagree on how far. Wikipedia's article does not cover climbing at all. Watarun.com says visitors reach the second terrace by two famously steep flights, with narrow steps and a single handrail, and that the topmost levels are closed for conservation. Watarunvisit.com says only the lower terrace is open and that the upper levels have been closed since the 2013 to 2017 restoration. Travelmyth says the steps reach about a third of the way up. Gomayu adds that staff decide daily what is open. The Thailand Life says the central spire can be climbed, but its page is undated and may be describing the situation before the closure.",
+       "So the safe reading is: expect to reach the first or second terrace, not the top, and treat any claim of a full climb as out of date until the gate says otherwise. The descent is the hard part. Watarunvisit.com advises holding the rail and coming down facing the steps, and Gomayu warns that wet steps are slippery and that children need an adult beside them on each step. None of the sources opened is the temple or the Fine Arts Department, so a current closure notice at the ticket counter overrides all of them."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "How far up",
+        "Remark"
+       ],
+       "rows": [
+        [
+         "watarun.com",
+         "Second terrace, two steep flights",
+         "Top levels closed for conservation"
+        ],
+        [
+         "watarunvisit.com",
+         "Lower terrace only",
+         "Upper levels closed since the 2013 to 2017 works"
+        ],
+        [
+         "Travelmyth",
+         "About a third of the way",
+         "Upper stairs closed"
+        ],
+        [
+         "Gomayu",
+         "Partway",
+         "Staff decide daily"
+        ],
+        [
+         "The Thailand Life",
+         "Central spire climbable",
+         "Older, undated; conflicts with the rest"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Who should skip the climb?",
+        "p": [
+         "Gomayu suggests skipping it with weak knees or a fear of heights. The steps are the issue, not the distance, so a visitor who cannot manage steep stairs loses little by viewing the prang from the grounds and the river, which the next section covers. Anyone planning the Wat Arun leg with an elderly relative should read the topic guide on elderly travellers and limited mobility as well, since the pier crossing and the steps are the two hard points."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "When is Wat Arun quieter, and where do you see it at sunset?",
+      "p": [
+       "The sources give two closing times about half an hour apart. The Thailand Life, and the Tourism Authority of Thailand as quoted by Gomayu, give the earlier one; Travelmyth, and the Thai government site as quoted by Gomayu, give the later one. Watarunvisit.com says the temple opens every day of the year and that the ticket counter stops about half an hour before the gate closes. The practical reading is that late afternoon is tight: arrive well before the counter stops and treat the later closing as the outer limit. The temple opens only after sunrise, so the dawn that gives it its name cannot be watched from inside.",
+       "Gomayu and Travelmyth both recommend arriving at the morning opening, when the crowd is thinner and the porcelain catches softer light. Travelmyth adds that costume photo shoots near the entrance can hold other visitors up for several minutes. For sunset, the guides agree that the dark outline of the prang is seen at its clearest from the Tha Tien side of the river or from riverside parks, not from inside the temple. Gomayu says sunset falls close to closing time from mid-October to late December and later for most of the rest of the year, so winter visits can combine both. Wikivoyage lists Nagaraphirom Park as a riverside spot facing Wat Arun, and Wikipedia names the Yodpiman River Walk terrace as another viewpoint looking across to the temple."
+      ],
+      "subsections": [
+       {
+        "h": "What do the sources say about dress at Wat Arun?",
+        "p": [
+         "They agree on shoulders and knees covered and disagree on edge cases. Travelmyth lists sleeveless tops, ripped jeans and tight leggings as problems; Gomayu, citing the Tourism Authority of Thailand, adds sweatpants, pyjamas and fisherman trousers and says shorts are not allowed; The Thailand Life asks men for long trousers and a shirt with sleeves. All say sarongs can be bought or rented near the entrance and shoes come off in buildings with a Buddha image. Because the sources differ, a long light skirt or loose trousers and a covered top is the choice that works under every version. The separate temple-etiquette guide covers behaviour inside the halls."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What are Wat Suthat and the Giant Swing, and why do sources disagree on the swing's last ceremony?",
+      "p": [
+       "Wat Suthat Thepphawararam is a first-class royal temple that Rama I began in 1807 on low ground called Dong Sakae, which had to be filled before building. Rama II carved the wooden doors of the vihara himself, and Rama III finished the complex in 1847 or 1848. Wikipedia says the main image, Phra Si Sakyamuni, came from Sukhothai, is bronze and about 8 m high, and dates to the 14th or 15th century. The ubosot is described as the longest ordination hall in Thailand, and 28 Chinese pagodas on the lower terrace stand for the 28 Buddhas of the Theravada tradition. Behind the main image is a gilded Dvaravati relief about 2.4 m high from the 7th or 8th century. The ashes of King Ananda Mahidol (Rama VIII) were enshrined here in 1950, with a royal merit-making ceremony each 9 June.",
+       "The Giant Swing, Sao Chingcha, stands in front of the temple. Wikipedia gives its height as 21.15 m and says Rama I built it in 1784 in front of the Devasathan shrine. It was moved to its present position in 1920, and the posts were rebuilt in 2005 to 2007 from six teak trunks, the two main ones over 30 m tall, with a royal dedication in September 2007. The timbers of the earlier swing are kept in the National Museum. A sunset alignment, when the sun sets in line with the swing's centre, falls in early March, and Wikipedia gives 6 March for 2025."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "When the swing ceremony ended",
+        "Detail"
+       ],
+       "rows": [
+        [
+         "Wikipedia, Giant Swing",
+         "1935",
+         "Ended after several fatal accidents"
+        ],
+        [
+         "Wikivoyage, Rattanakosin",
+         "1932",
+         "Describes the ceremony as banned in that year"
+        ],
+        [
+         "Thaizer",
+         "The 1940s",
+         "Says injuries and some deaths ended it"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What else is within a short walk of the swing?",
+        "p": [
+         "Wikipedia's Giant Swing page lists the Devasathan Hindu shrine, built in 1784 and described as the most important ancient Hindu site in Thailand; the Tiger God Shrine, built in 1834 under Rama III and busy at Chinese New Year; a Vishnu temple on Unakan Road built in 1982; the Lan Kon Mueang plaza in front of city hall; the morning Trok Mo market, which runs only until about late morning; and Rommaninat Park, about 11 acres on the site of a former prison, with its watchtowers kept. Wikivoyage warns that the Bamrung Mueang shopping road lacks pavements in places, so the road itself becomes the walkway. Wikipedia's Giant Swing page adds that Wat Suthat draws worshippers on holy days such as Visakha Bucha and Magha Bucha, which is a reason to check the calendar before choosing a quiet visit."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How practical is Loha Prasat, and how does it compare with the Golden Mount?",
+      "p": [
+       "Loha Prasat is the metal-spired building of Wat Ratchanatdaram, whose name means temple of the royal niece. Rama III ordered it in 1846 for his granddaughter, but it was left unfinished; work resumed in 1960 under the Fine Arts Department, a Buddha relic was placed at the top in 1995, and it opened to the public in 2007, according to Wikipedia. The structure is about 36 m high with seven storeys in three levels, and 24 spires at the bottom, 12 in the middle and one on top, a total of 37 that stand for the 37 Bodhipakkhiya Dharma. Wikipedia says its design follows older temples in India and Sri Lanka that no longer survive and describes a labyrinth of columns on the ground floor.",
+       "Thaizer says a spiral wooden staircase leads up, each level has cloisters where monks meditated, the open top has views toward the Golden Mount, Democracy Monument and Ratchadamnoen Avenue, and a short flight of stairs reaches the summit shrine. Wikipedia does not mention stairs or viewpoints, so access details here come from one guide. Hours differ between guides, and none of the sources opened is the temple. Wikivoyage mentions a Buddhist market at the rear, which Thaizer and Wikipedia do not confirm."
+      ],
+      "table": {
+       "head": [
+        "Site",
+        "Distance and climb",
+        "What the sources say"
+       ],
+       "rows": [
+        [
+         "Loha Prasat",
+         "Spiral staircase to the top; a few hundred metres from Wat Suthat",
+         "Thaizer: 360-degree view from the open top"
+        ],
+        [
+         "Golden Mount at Wat Saket",
+         "318-step spiral staircase (Wikivoyage)",
+         "Wikipedia: steep artificial hill that began as a collapsed chedi under Rama III; gilded under Rama V; concrete walls added in the 1940s"
+        ],
+        [
+         "Loha Prasat to Mahakan Fort",
+         "About 0.1 km straight line",
+         "Fort is octagonal, 38 m across and 19 m high per Wikipedia; park opened 2018"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "When is the Golden Mount area busy?",
+        "p": [
+         "Wikipedia says a candlelit procession climbs to the chedi each November, with a Loi Krathong fair at the temple; Wikivoyage places the fair in early November. Expect a crowd, stalls and a changed approach on those days. Loha Prasat is across the road from the Golden Mount area and is a quieter stop on a day when the hill is crowded."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What do Phra Sumen Fort, Santichaiprakan Park and Wat Bowonniwet add to an old-city day?",
+      "p": [
+       "Phra Sumen Fort is the northernmost of the surviving forts, where Khlong Rop Krung meets the river at the corner of Phra Sumen and Phra Athit roads. Wikipedia describes an octagonal masonry base 45 m across and 10.5 m high, topped by a roofed heptagonal tower that collapsed between the reigns of Rama V and Rama VII and was rebuilt in 1981 for the city's bicentennial. Wikivoyage says it was built in 1783 and has original cannons and an observation tower, and notes that entry is open; the Wikipedia page does not mention either.",
+       "Santichaiprakan Park wraps around the fort beside the river. Wikipedia says it covers about 3 acres, was created in 1999 and named by King Bhumibol that year, and holds a lamphu tree said to be the last one in Bangkok, which gave Bang Lamphu its name. Evenings bring aerobics, tai chi, dance and juggling. The park also hosts Loy Krathong and Songkran events, and visitors can watch the Royal Barge Procession during the robe-offering ceremony. Dates and hours conflict: Wikipedia's fort page says the park opened in 2000 while its park page says 1999, and the park's evening closing differs by one hour between Wikipedia and Wikivoyage, so no closing time is given here."
+      ],
+      "table": {
+       "head": [
+        "Item",
+        "Source A",
+        "Source B"
+       ],
+       "rows": [
+        [
+         "Park opening year",
+         "Wikipedia, park page: 1999",
+         "Wikipedia, fort page: 2000"
+        ],
+        [
+         "Wat Bowonniwet founded",
+         "Wikipedia: 1824",
+         "Wikivoyage: built 1829"
+        ],
+        [
+         "Fort construction",
+         "Wikivoyage: 1783",
+         "Wikipedia fort page: not stated"
+        ],
+        [
+         "Park evening closing",
+         "Wikipedia: earlier",
+         "Wikivoyage: one hour later"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Is Wat Bowonniwet worth adding?",
+        "p": [
+         "It sits within walking distance of the fort and Khao San. Wikipedia describes it as the centre of the Thammayut order, where Prince Mongkut was the first abbot in 1836, and the resting place of two Chakri kings, Rama VI and Rama IX. Murals include Western-influenced work by the monk artist Khrua In Khong. Wikivoyage says shoes come off and that hot ground in the afternoon is a problem. Wikipedia says the two viharas are closed to the public, flagged as needing clarification, so expect parts of the compound to be off limits."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What does the National Museum hold, and on which days is it shut?",
+      "p": [
+       "The Bangkok National Museum occupies the former Front Palace, the residence of the vice king, at 4 Na Phra That Road between Thammasat University and the National Theatre, facing Sanam Luang. Wikipedia says King Chulalongkorn opened Thailand's first public museum inside the Grand Palace in 1874, moved it to the Front Palace in 1887, and the Fine Arts Department took it over in 1934. It has three permanent exhibitions: Thai history in Siwamokhaphiman Hall (including the Ram Khamhaeng Inscription, listed by UNESCO in 2003), archaeology and art history across the Dvaravati to early Bangkok periods, and decorative arts and ethnology in the former palace buildings. The Buddhaisawan Chapel, built in 1787, holds the Phra Phuttha Sihing image, and the teak Red House was part of the private quarters of Rama I's elder sister.",
+       "Opening days are consistent across sources: Wednesday to Sunday, closed Monday and Tuesday and on public holidays. Wikivoyage, Love Thailand and In Your Pocket all say so. Wikivoyage and In Your Pocket add that volunteer-led English tours are held on Wednesday and Thursday mornings. Love Thailand says to plan 2 to 3 hours. The Fine Arts Department's own page could not be opened, which is a gap for anyone checking holidays. Wikipedia adds that a long renovation had revamped twelve halls by April 2019."
+      ],
+      "table": {
+       "head": [
+        "Museum",
+        "Days per Wikivoyage",
+        "Role in a day"
+       ],
+       "rows": [
+        [
+         "Bangkok National Museum",
+         "Wednesday to Sunday, closed on holidays",
+         "Shaded, indoor midday block of 2 to 3 hours"
+        ],
+        [
+         "Museum of Siam",
+         "Tuesday to Sunday",
+         "Interactive; the building dates from 1922 and opened as a museum on 23 December 2007 (Wikipedia)"
+        ],
+        [
+         "King Prajadhipok Museum",
+         "Tuesday to Sunday and holidays",
+         "Short stop near Loha Prasat"
+        ],
+        [
+         "Corrections Museum",
+         "Weekdays by appointment only",
+         "Not a walk-in stop"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What is Sanam Luang today, and why does it close?",
+      "p": [
+       "Sanam Luang is the open royal field north of the Grand Palace, 74.5 rai or about 119,000 square metres, founded in 1784 under Rama I. Wikipedia says Rama IV named it in 1855, that two rows of tamarind trees were planted under Rama V, and that two more were added around 1967 for a total of 783 trees. The field has hosted royal ceremonies, cremations, kite flying and, until 1982, a weekend market that moved to Chatuchak. The Bangkok Metropolitan Administration operates it. Wikipedia says Rama IX used the field each May for the Royal Ploughing Ceremony and the rain-calling rite.",
+       "It closes more often than most visitors expect. The Thaiger reported that the Phra Nakhon District Office shut the lawn from 25 August to 15 November 2025 for repair of worn grass and parking. It can also be fenced off for state ceremonies, and the Bangkok Metropolitan Administration and the Phra Nakhon District Office announce such closures at short notice, so check their notices before planning a walk across the field."
+      ],
+      "subsections": [
+       {
+        "h": "What should a visitor do with Sanam Luang in a walking plan?",
+        "p": [
+         "Treat it as a shade-poor crossing and a landmark, not a destination. Tamarind rows give some cover around the edge, and the ring road is a barrier: Wikivoyage says buses around the circular road are hard to read and recommends boarding at Tha Chang. If the field is fenced, the walk between the National Museum, Wat Mahathat and the palace side lengthens, so allow extra time and check the district office or Bangkok Metropolitan Administration announcements."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Does Khao San Road belong in an old-city day, and how do you link it to the temples?",
+      "p": [
+       "Khao San Road is a 410 m street in Bang Lamphu whose name means milled rice, after the rice trade that Wikipedia says used it; the road was completed in 1892 under Rama V. The first guesthouse opened around 1982. By day the shops sell clothes, handicrafts, books and fruit, and at night bars, hawkers and touts take over. Works that finished in 2020 added drainage and space for emergency vehicles, and Wikipedia records that an attempt in 2018 to clear street vendors was largely ignored on the first day. Just before Songkran, 13 to 15 April, the street is known for large water fights.",
+       "Its value in an old-city plan is as a food and rest point at the north end, not as another monument. Wikivoyage says Phra Athit Road, with colonial-style mansions and cafes, is the quieter parallel; from Khao San you walk west to the river for Phra Athit pier (N13), a short but confusing route, and the Bangkok Tourist Information Office sits under Phra Pin Klao Bridge on that road. Boats stop in the early evening per Wikivoyage, so dinner on Khao San means a road ride home, not a boat."
+      ],
+      "table": {
+       "head": [
+        "Topic",
+        "What Wikivoyage says",
+        "What it means"
+       ],
+       "rows": [
+        [
+         "Boat service for the area",
+         "Orange-flag or blue-flag boats stop at Phra Athit; yellow-flag boats skip it",
+         "Check the flag before boarding"
+        ],
+        [
+         "Late hours",
+         "Most bars close around 1 a.m.; a nightclub listing conflicts with a 2 a.m. closing",
+         "Plan a road pickup, not a boat, late at night"
+        ],
+        [
+         "Street risks",
+         "Tailor approaches, inflated gem shops, fakes, pickpocketing at night",
+         "Decline offers, keep bags closed"
+        ],
+        [
+         "Flat-rate taxis",
+         "Drivers may quote a flat rate rather than use the meter",
+         "Agree the method before getting in"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How close is Democracy Monument to the walk between Khao San and Loha Prasat?",
+        "p": [
+         "Wikipedia places it on a traffic circle on Ratchadamnoen Avenue roughly halfway between Sanam Luang and the Golden Mount, with wings 24 m high that mark 24 June 1932, and says heavy traffic makes the island almost unreachable on foot at busy times. Wikivoyage advises against crossing the five lanes. Treat it as something to see from the pavement while walking between Khao San and Loha Prasat, which is the ordinary route between the two."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What is Pak Khlong Talat, and when does the flower market make sense?",
+      "p": [
+       "Pak Khlong Talat sits on Chak Phet Road near Memorial Bridge at the southern end of Khlong Khu Mueang Doem; the name means market at the mouth of the canal. Wikipedia says it was a floating market under Rama I, a fish market under Rama V, later a produce market, and shifted toward flowers once wholesale produce moved to Talat Thai on the city outskirts. Most flowers come from Nakhon Pathom, Samut Sakhon and Samut Songkhram, with cool-climate flowers from as far as Chiang Mai or Chiang Rai. In 2016 outdoor vendors were moved indoors. Buyers include florists and people who string jasmine and marigold garlands.",
+       "Behind the market is the Yodpiman River Walk, a riverside complex in a colonial-style building that opened in its present form in early 2016. Its terrace looks across to Santa Cruz Church, Wat Kalayanamitr, Wichai Prasit Fort and Wat Arun, according to Wikipedia. Piers nearby are Memorial Bridge N6, Yodpiman N6/1 and Rajinee N7, and Wikipedia's Rajinee Pier page says the Sanam Chai MRT exit toward the market is entrance 4, while Exit 1 serves the Museum of Siam side."
+      ],
+      "table": {
+       "head": [
+        "Question",
+        "Source A",
+        "Source B"
+       ],
+       "rows": [
+        [
+         "When is it busiest?",
+         "Wikipedia: before dawn, when boats and trucks arrive",
+         "Time Out: around midnight, when deliveries arrive"
+        ],
+        [
+         "Is it open all day?",
+         "Wikipedia: open 24 hours",
+         "Time Out: open 24 hours"
+        ],
+        [
+         "Is the daytime worth it?",
+         "Wikipedia: florists buy early; the market is listed in guidebooks but sees few foreign tourists",
+         "No daytime description in either source"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do you fit a night visit into a stay?",
+        "p": [
+         "If the aim is the delivery rush, the window runs from around midnight to dawn. Wikivoyage says express boats stop in the early evening, so a night visit is a road trip. Wikipedia describes trucks and boats bringing flowers at that hour, so expect heavy loading around the lanes and agree a meeting point at the edge of the market, not inside it; that last point is reasoning, not a sourced rule. A daytime stop is calmer and pairs with Wat Pho and the Yodpiman terrace, but the sources do not describe what the market looks like by day beyond calling it quieter."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which streets can vehicles use around the Grand Palace, Wat Pho and Sanam Luang, and where should you be dropped off?",
+      "p": [
+       "No official page opened gives drop-off bays for the palace-area temples, so this section is built from what the sources show about the streets. Wat Pho's postal address is on Sanam Chai Road, its visitor gates are on Chetuphon Road and near the northwest corner, and wat-pho.org says parking is on Chetuphon Road with no guarantee of a space. Wikivoyage says tour buses unload at the north gate on Thai Wang Road. The National Museum is on Na Phra That Road, and Love Thailand suggests asking a taxi for it by its English name. The ring around Sanam Luang is a circular road, and Wikivoyage says buses on it are hard to read.",
+       "Large state ceremonies in the old city are announced in advance by the police, and they close the streets around the Grand Palace and Sanam Luang to all vehicles except authorised ones. Chetuphon and Sanam Chai, the Wat Pho roads, are among the streets that have been closed on such occasions, and parking restrictions and one-way loops can spread into Bang Lamphu. The exact list changes from event to event, so check the police and Bangkok Metropolitan Administration announcements for your date."
+      ],
+      "table": {
+       "head": [
+        "Site",
+        "Roads named by sources",
+        "Practical drop-off idea (reasoned, not official)"
+       ],
+       "rows": [
+        [
+         "Wat Pho",
+         "Chetuphon Road gate, Sanam Chai Road, Thai Wang Road (bus gate)",
+         "Chetuphon Road side, then walk; agree the pickup elsewhere"
+        ],
+        [
+         "National Museum",
+         "Na Phra That Road",
+         "Ask by its English name; avoid ceremony days"
+        ],
+        [
+         "Wat Suthat and Giant Swing",
+         "Bamrung Mueang Road, Dinso Road",
+         "Drop beside the swing; the road lacks pavements in places"
+        ],
+        [
+         "Loha Prasat",
+         "Ratchadamnoen Klang and Maha Chai roads",
+         "Drop at the junction, walk across to the Golden Mount side"
+        ],
+        [
+         "Khao San and Phra Sumen",
+         "Phra Athit, Phra Sumen, Chakraphong, Chao Fa roads",
+         "Use Phra Athit Road for the river and park side"
+        ],
+        [
+         "Wat Arun",
+         "Thonburi side; Somdet Phra Pinklao Road was among December's procession roads",
+         "Meet on the Thonburi side after the ferry"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why is a different pickup point sensible on a temple day?",
+        "p": [
+         "A walking route that goes Wat Pho, ferry, Wat Arun ends on the other bank, which is a long drive from where the car dropped you. A driver can follow the visitor round to Thonburi, but one-way streets and ceremony closures change the route at short notice. A pre-booked private driver can be re-met on the Thonburi side; Somwang On Tour is Bangkok-based, runs 24/7 and agrees the price in chat before the trip. For a single hop between two temples, an ordinary taxi, the MRT at Sanam Chai or the ferry is the better tool."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which closures and festivals change the old-city sites, and where do you check?",
+      "p": [
+       "Royal and state ceremonies are the main source of closure, and they can come with short notice. The Grand Palace and Wat Phra Kaew have been closed for such ceremonies, and a Tourist Police Bureau advisory carried on thailand.go.th has given closure dates in the past. The Grand Palace's own visitor calendar is the reference for current dates. Wat Pho and Wat Arun are not reported as closed on those occasions by the pages read, but the roads around them may be, so allow extra time and check before you go. Be quiet and respectful if a ceremony is under way nearby.",
+       "Religious and seasonal events shift crowds and access instead. Wat Arun's ordination hall may close for ceremonies, per Watarunvisit.com, and the royal Kathina barge procession to the temple is described by Wikipedia. Visakha Bucha and Magha Bucha bring worshippers to Wat Suthat; the Golden Mount has a November candlelit procession and fair; Chinese New Year fills the Tiger God Shrine; Santichaiprakan Park hosts Loy Krathong; Khao San has Songkran water fights from 13 to 15 April; and the Giant Swing's sunset alignment falls in early March. Dates for movable holidays change each year, so use the official holiday listings. Checked on 31 December 2026."
+      ],
+      "table": {
+       "head": [
+        "Event or closure type",
+        "Where to check",
+        "Effect"
+       ],
+       "rows": [
+        [
+         "Royal ceremonies",
+         "Bureau of the Royal Household and the Grand Palace visitor calendar; tourist police advisories on thailand.go.th",
+         "Palace shut; roads closed, Sanam Luang fenced"
+        ],
+        [
+         "Temple one-day notices",
+         "watpho.com notices and its Facebook page",
+         "Gate closed or reduced access for a day"
+        ],
+        [
+         "National Museum",
+         "Fine Arts Department",
+         "Closed Monday, Tuesday and public holidays per three guides"
+        ],
+        [
+         "Museum of Siam",
+         "Museum's own channels",
+         "Tuesday to Sunday per Wikivoyage; a weekday closure"
+        ],
+        [
+         "Festivals and religious days",
+         "Official Thai holiday lists",
+         "Crowds, stalls, altered approaches"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do you tell a real closure from a street claim?",
+        "p": [
+         "Wikivoyage warns about people who say a temple or the palace is closed for a Buddhist holiday or opens only later, then offer a ride to commission-paying shops. wat-pho.org gives the same advice: check the entrance yourself first. A real closure is posted by the Bureau of the Royal Household, the temple's site or police, not stated by someone on the pavement."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do heat, rain and season change when you should visit each site?",
+      "p": [
+       "Wikipedia's Bangkok climate table gives the hottest mean daily maxima as 35.7 C in April, 35.1 C in May and 34.7 C in March. The rainy season runs from mid-May to October, with September the wettest at 335.9 mm over 18 days with at least 1 mm. The cool season, November to February, has monthly rainfall between 11.6 mm in December and 44.6 mm in November, and humidity of 65.6 percent in December against 79.3 percent in September. These are averages for the whole city, not for the stone courtyards of the old town, where the urban heat island Wikipedia mentions adds about 2.5 C by day.",
+       "For site order, that suggests three different days. In March to May, start at the first opening and finish outdoor stops before the early afternoon, using the cloisters at Wat Pho, the National Museum and the museum under Sanam Chai station (if it is open) as indoor breaks; Bangkok Spirit calls midday in the hot season hard, with little shade in the open courtyards. In June to October, expect afternoon showers and slippery steps at Wat Arun, and keep a covered fallback, such as the museums. In November to February, the cooler season is the easiest time for the longer walks, and from mid-October to late December sunset falls near Wat Arun's closing, per Gomayu."
+      ],
+      "table": {
+       "head": [
+        "Months",
+        "What Wikipedia's climate data show",
+        "Planning consequence"
+       ],
+       "rows": [
+        [
+         "March to May",
+         "Hottest; April mean daily maximum 35.7 C",
+         "Outdoor stops in the early morning, indoor in the middle of the day"
+        ],
+        [
+         "Mid-May to October",
+         "Rainy season; September 335.9 mm",
+         "Carry a cover; steps are slippery; keep museums as backups"
+        ],
+        [
+         "November to February",
+         "Cool season; lowest rainfall in December",
+         "Easiest months for long walking days"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "What are sensible half-day and full-day orders for the old city beyond the Grand Palace?",
+      "p": [
+       "The orders below assume the Grand Palace is handled on its own, per the existing guide, and keep each walking leg under about 1.5 km straight line. Times are planning allowances built from the source figures above, not source quotations. The common logic is to put outdoor, shadeless stops early and place museums or a seated meal in the hot middle, then finish on the river where it cools."
+      ],
+      "table": {
+       "head": [
+        "Plan",
+        "Order",
+        "Rough duration"
+       ],
+       "rows": [
+        [
+         "Half day, morning: the river temples",
+         "Wat Pho at opening, walk to Tha Tien, ferry to Wat Arun, return by ferry",
+         "About 4 to 5 hours with a massage skipped"
+        ],
+        [
+         "Half day, afternoon: the east side",
+         "National Museum (Wednesday to Sunday), walk to Wat Suthat and the Giant Swing, then Loha Prasat",
+         "About 4 hours"
+        ],
+        [
+         "Half day, late: the north end",
+         "Phra Sumen Fort and Santichaiprakan Park at the end of the day, then Phra Athit or Khao San for dinner",
+         "About 2 to 3 hours"
+        ],
+        [
+         "Full day",
+         "Wat Pho at opening, Wat Arun, a seated lunch, the National Museum or Museum of Siam in the heat, Wat Suthat and Loha Prasat later, Phra Sumen at dusk",
+         "About 9 to 10 hours"
+        ],
+        [
+         "Night add-on",
+         "Pak Khlong Talat after midnight by road",
+         "About 1 hour plus travel"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do you adapt the order for a Monday or Tuesday?",
+        "p": [
+         "On a Tuesday, swap the National Museum for the Museum of Siam, which Wikivoyage lists as open Tuesday to Sunday. On a Monday both museums are shut by those listings, so lean on Wat Suthat, Loha Prasat and the river temples, which the sources describe as open daily. On weekends the express boat service finishes earlier, so put the Wat Arun leg in the morning and treat the frequent ferry shuttle as the crossing to rely on."
+        ]
+       }
+      ]
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "First-time visitor with one morning and no palace plan",
+      "plan": "Reach Wat Pho at its morning opening so the Reclining Buddha hall is quieter, and allow 1.5 to 2 hours. Walk about five minutes to Tha Tien and take the cross-river ferry to Wat Arun for roughly an hour. Return the same way and use the shaded cloisters or a seated lunch while the heat builds. The Grand Palace stays on its own plan, since the two temples already fill the morning."
+     },
+     {
+      "who": "Family with young children in the hot months of March to May",
+      "plan": "Split the day into two outdoor stops before the early afternoon and a cool indoor block after. Wat Pho is the easier first stop, since Bangkok Spirit names the cloisters as a shaded pause. Wat Arun's steps are steep and have a single handrail, so children need an adult beside them on every step, or the family can view the prang from the grounds. The National Museum, if it is a Wednesday to Sunday, gives 2 to 3 hours indoors."
+     },
+     {
+      "who": "Older traveller or someone who avoids steep steps",
+      "plan": "Choose sites without climbs: the sources describe stairs at Wat Arun's prang, the 318-step Golden Mount and Loha Prasat's spiral staircase, and none of them states level access for Wat Pho, the National Museum or Wat Suthat, so confirm at the gate. Wat-pho.org says Sanam Chai MRT Exit 1 has a lift and a ramp. A car dropped on the Chetuphon Road side keeps the walk short, and the ferry pier is the other point to check. The topic guide on elderly travellers and limited mobility covers pacing."
+     },
+     {
+      "who": "Photographer who wants Wat Arun at the end of the day",
+      "plan": "Visit the temple in the morning and return to the river bank at the end of the day instead of trying to stay inside until closing. Gomayu and Travelmyth both put the sunset view of the prang on the Tha Tien bank, Wikivoyage names Nagaraphirom Park as a riverside spot facing the temple, and Wikipedia says the Yodpiman River Walk terrace looks across to it. From mid-October to late December sunset falls close to the temple's closing, so a winter visit can combine both. Early March adds the Giant Swing's sunset alignment, which Wikipedia places around 6 March in 2025."
+     },
+     {
+      "who": "Visitor with only a Monday in the old city",
+      "plan": "Build the day around temples that the sources describe as open daily: Wat Pho and Wat Arun in the morning, Wat Suthat and the Giant Swing in the afternoon, and Loha Prasat next. Both the National Museum and the Museum of Siam are closed on Monday by the listings, so there is no indoor museum break. Use the cloisters, a seated lunch and the late afternoon to handle the heat. Finish at Phra Sumen Fort and Santichaiprakan Park, then take dinner on Phra Athit or Khao San."
+     },
+     {
+      "who": "Group of friends adding Khao San in the evening and the flower market after midnight",
+      "plan": "Fit the temples into the morning and early afternoon and keep the evening for Khao San and Phra Athit, where Wikivoyage says boats stop early so the way home is by road. The flower market is busiest around midnight or before dawn, depending on the source, and the express boats have stopped for the day. A pre-booked driver, which Somwang On Tour offers around the clock, can collect from the market edge. Agree the pickup point in advance instead of leaving it to the ceremony or traffic situation."
+     }
+    ],
+    "limits": [
+     "No official Wat Arun or Fine Arts Department page was opened, so the climbing status, closing time and ticket rules rest on guides and Wikipedia. Check at the ticket counter or the Fine Arts Department.",
+     "The Visit plan and Trip to Wat Pho pages linked from watpho.com were not read, and the pages that were read state no dress rules, gate details or ticket information, while the contact page gives a single working-hours range. Call or message the temple for hours, gate and dress.",
+     "The Fine Arts Department page tried for the National Museum returned a not-found error, and the Tourism Authority of Thailand and Lonely Planet pages blocked automated reading, so museum days come from Wikivoyage, Love Thailand and In Your Pocket.",
+     "Whether Chao Phraya express boats currently stop at Tha Tien, and the new timetable mentioned for late 2026, are unverified; the operator's own homepage shows only the line names and weekday service. Check chaophrayaexpressboat.com on the day.",
+     "Status of Sanam Luang, its fencing and the Grand Palace calendar can change after state ceremonies; check the Bureau of the Royal Household, the Bangkok Metropolitan Administration and thailand.go.th for your date.",
+     "Straight-line distances on this page were calculated from Wikipedia coordinates and are approximate; walking routes are longer. No official page gives drop-off bays near the palace, so the drop-off ideas are reasoning, not rules.",
+     "Opening hours and ticket rules are left out on purpose because they change; every closure, holiday and festival date here should be checked against the official page named in the text."
+    ],
+    "plan": [
+     {
+      "when": "Before you travel",
+      "do": "Check the Grand Palace visitor calendar and the Bureau of the Royal Household for ceremonies, the watpho.com notices and Facebook page, the Chao Phraya Express Boat site for the current line schedule, and Fine Arts Department listings for the National Museum. Pick the day with the museum's open weekdays in mind."
+     },
+     {
+      "when": "First hour of the day",
+      "do": "Arrive at Wat Pho at its morning opening, enter by the Chetuphon Road side, remove shoes for the Reclining Buddha hall and walk the long hall along the quieter middle section. Put your name down at the massage pavilion on arrival if you want a session."
+     },
+     {
+      "when": "Mid-morning",
+      "do": "Walk five to ten minutes to Tha Tien and cross to Wat Arun by the shuttle ferry. Cover shoulders and knees, view the prang from the grounds, climb only as far as the gate allows and come down facing the steps."
+     },
+     {
+      "when": "Midday and early afternoon",
+      "do": "Return across the river, stop for a seated lunch, then spend the hottest hours indoors at the National Museum on Wednesday to Sunday or at the Museum of Siam from Tuesday. On Monday, use shaded cloisters and shorter walks."
+     },
+     {
+      "when": "Late afternoon and evening",
+      "do": "Walk to Wat Suthat and the Giant Swing, then Loha Prasat, finishing at Phra Sumen Fort and Santichaiprakan Park near sunset. Take dinner on Phra Athit Road or Khao San, and plan a road return after the boats stop."
+     }
+    ],
+    "faq": [
+     [
+      "How long do Wat Pho and Wat Arun take together?",
+      "Plan about half a day. Bangkok Spirit gives 1.5 to 2 hours for a full Wat Pho tour, and Travelmyth gives about an hour to an hour and a half at Wat Arun plus the river crossing. Add a massage or the climb and the total grows to four or five hours."
+     ],
+     [
+      "How do you get from Wat Pho to Wat Arun?",
+      "Take the small cross-river ferry from Tha Tien, pier N8, which runs about every ten minutes according to Wikivoyage and crosses in a few minutes. Wat Arun is also reachable from Itsaraphap MRT station on the Thonburi bank, just under 1 km away, according to Gomayu."
+     ],
+     [
+      "Is the Tha Tien express-boat stop open?",
+      "Sources conflict. Wikivoyage's Bangkok page says the pier was closed for upgrading as of 2022, and wat-pho.org tells boat users to cross from Tha Chang or Wat Arun. The cross-river ferry is confirmed; check the operator's page for express stops."
+     ],
+     [
+      "Can you climb to the top of Wat Arun?",
+      "No source opened says the top is open. The guides describe access to the first or second terrace by steep stairs, with the upper levels closed for conservation since the 2013 to 2017 restoration. The gate staff decide what is open on the day."
+     ],
+     [
+      "How tall is Wat Arun?",
+      "Wikipedia gives a range of 66.8 m to 86 m. Watarun.com says about 70 m, with the Fine Arts Department figure at 67.5 m. The difference depends on whether the finial and base terrace are counted."
+     ],
+     [
+      "How big is the Reclining Buddha?",
+      "Wikipedia gives 46 m in length and 15 m in height, with soles 3 m high and 4.5 m long divided into 108 panels. The corridor along the hall holds 108 bronze bowls."
+     ],
+     [
+      "Is Wat Pho's massage school the origin of Thai massage?",
+      "The temple has taught medicine and massage through inscriptions since Rama III, and the school opened inside it in 1955 by the temple's own account. UNESCO's 2019 listing covers Nuad Thai as a national practice and does not name Wat Pho."
+     ],
+     [
+      "Which Wat Pho gate should visitors use?",
+      "Wikivoyage recommends the Chetuphon Road side and says tour buses unload at the Thai Wang Road side. Wat-pho.org says visitors can enter from Chetuphon Road and near the northwest corner."
+     ],
+     [
+      "Is the National Museum open on Monday?",
+      "No. Wikivoyage, Love Thailand and In Your Pocket all give Wednesday to Sunday, closed Monday and Tuesday, and Love Thailand adds public holidays. Check the Fine Arts Department for current days."
+     ],
+     [
+      "What closed the Grand Palace in 2026?",
+      "Royal and state ceremonies. The Grand Palace and Wat Phra Kaew close for them, announced in advance by the Bureau of the Royal Household and in Tourist Police Bureau advisories carried on thailand.go.th. Check the Grand Palace's visitor calendar for your date."
+     ],
+     [
+      "Do royal events close the roads around Wat Pho?",
+      "Yes, for specific periods. Police close streets near the Grand Palace and Sanam Luang, including roads such as Chetuphon and Sanam Chai, to all but authorised vehicles during large state ceremonies. Check the police and Bangkok Metropolitan Administration announcements for your date."
+     ],
+     [
+      "Which months are easiest for the old city?",
+      "November to February is the cool season, with the lowest rainfall in December, according to Wikipedia's climate table. March to May is the hottest, with an April mean daily maximum of 35.7 C, and the rainy season from mid-May to October brings slippery steps."
+     ],
+     [
+      "Are the Giant Swing and Wat Suthat close to Wat Pho?",
+      "They are about 1 km away in a straight line, based on Wikipedia coordinates, with roads and the moat line between them. The Giant Swing is 21.15 m high and stands directly in front of Wat Suthat."
+     ],
+     [
+      "Is Loha Prasat worth the climb?",
+      "It has a spiral staircase and an open top level with views toward the Golden Mount and Democracy Monument, according to Thaizer. The Golden Mount has a 318-step staircase, per Wikivoyage. Loha Prasat sits close to the Golden Mount area, so it can be the shorter alternative when the hill is crowded."
+     ],
+     [
+      "When is the Pak Khlong Talat flower market busiest?",
+      "Wikipedia says before dawn, when boats and trucks arrive. Time Out says around midnight. Both say it is open 24 hours."
+     ],
+     [
+      "Can a driver take me between the old-city sites?",
+      "Yes, for the legs that need a car, such as Khao San to the Thonburi side. The drivers at Somwang On Tour can be booked by WhatsApp, LINE or phone, with the price agreed in chat first. For hops of a kilometre or less, walking, the MRT at Sanam Chai or the ferry is the more direct choice."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Wikipedia - Wat Pho",
+      "url": "https://en.wikipedia.org/wiki/Wat_Pho",
+      "note": "Dimensions of the Reclining Buddha, compound layout, gates, chedis, inscriptions, massage school dates"
+     },
+     {
+      "name": "Wikipedia - Wat Arun",
+      "url": "https://en.wikipedia.org/wiki/Wat_Arun",
+      "note": "History, prang height range, 2013 to 2017 restoration, architecture"
+     },
+     {
+      "name": "Wikipedia - Wat Suthat",
+      "url": "https://en.wikipedia.org/wiki/Wat_Suthat",
+      "note": "Construction dates, main image, ubosot, Dvaravati relief"
+     },
+     {
+      "name": "Wikipedia - Giant Swing",
+      "url": "https://en.wikipedia.org/wiki/Giant_Swing",
+      "note": "Height, 2005 to 2007 rebuild, ceremony end date, nearby sites"
+     },
+     {
+      "name": "Wikipedia - Loha Prasat",
+      "url": "https://en.wikipedia.org/wiki/Loha_Prasat",
+      "note": "Spires, height, history, opening year"
+     },
+     {
+      "name": "Wikipedia - Wat Ratchanatdaram",
+      "url": "https://en.wikipedia.org/wiki/Wat_Ratchanatdaram",
+      "note": "Name meaning, history, labyrinth, location"
+     },
+     {
+      "name": "Wikipedia - Sanam Luang",
+      "url": "https://en.wikipedia.org/wiki/Sanam_Luang",
+      "note": "Size, tamarind trees, name, uses"
+     },
+     {
+      "name": "Wikipedia - Phra Sumen Fort",
+      "url": "https://en.wikipedia.org/wiki/Phra_Sumen_Fort",
+      "note": "Fort dimensions, other forts, city wall figures"
+     },
+     {
+      "name": "Wikipedia - Rattanakosin Island",
+      "url": "https://en.wikipedia.org/wiki/Rattanakosin_Island",
+      "note": "Boundaries, canals, inner and outer zones"
+     },
+     {
+      "name": "Wat Pho official site - home",
+      "url": "https://www.watpho.com/en",
+      "note": "Notices of temporary closure and events, site structure"
+     },
+     {
+      "name": "Wat Pho official site - massage school",
+      "url": "https://watpho.com/en/massage-school",
+      "note": "School opening year, courses, Rama III medical engravings"
+     },
+     {
+      "name": "Wat Pho official site - contact",
+      "url": "https://watpho.com/en/contact",
+      "note": "Address, single working-hours range, no gate or dress details"
+     },
+     {
+      "name": "Wikivoyage - Bangkok/Rattanakosin",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok/Rattanakosin",
+      "note": "Layout, piers, ferry frequency, sight days, dress, scams"
+     },
+     {
+      "name": "Wikivoyage - Bangkok/Banglamphu",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok/Banglamphu",
+      "note": "Khao San, Phra Athit pier, Phra Sumen Fort, park, Wat Bowonniwet"
+     },
+     {
+      "name": "Wikivoyage - Bangkok",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok",
+      "note": "Boat flags, Tha Tien closure statement as of 2022, dress"
+     },
+     {
+      "name": "Wikipedia - Pak Khlong Talat",
+      "url": "https://en.wikipedia.org/wiki/Pak_Khlong_Talat",
+      "note": "History, produce, 24-hour trading, Yodpiman River Walk, piers"
+     },
+     {
+      "name": "Wikipedia - Khaosan Road",
+      "url": "https://en.wikipedia.org/wiki/Khaosan_Road",
+      "note": "Length, history, 2020 works, Songkran"
+     },
+     {
+      "name": "Wikipedia - Chao Phraya Express Boat",
+      "url": "https://en.wikipedia.org/wiki/Chao_Phraya_Express_Boat",
+      "note": "Flag lines, pier codes, weekday and weekend service pattern"
+     },
+     {
+      "name": "Chao Phraya Express Boat official site",
+      "url": "https://www.chaophrayaexpressboat.com/en/",
+      "note": "Line names, weekday-only note, no hours or pier list"
+     },
+     {
+      "name": "Wikipedia - National Museum Bangkok",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_Bangkok",
+      "note": "History, buildings, galleries, address"
+     },
+     {
+      "name": "Wikipedia - Wat Saket",
+      "url": "https://en.wikipedia.org/wiki/Wat_Saket",
+      "note": "Golden Mount history, November festival"
+     },
+     {
+      "name": "Wikipedia - Grand Palace",
+      "url": "https://en.wikipedia.org/wiki/Grand_Palace",
+      "note": "Relation to Wat Pho and Sanam Luang, closed areas"
+     },
+     {
+      "name": "Wikipedia - Bangkok",
+      "url": "https://en.wikipedia.org/wiki/Bangkok",
+      "note": "Monthly temperature, rainfall and humidity"
+     },
+     {
+      "name": "Wikipedia - Museum of Siam",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Siam",
+      "note": "Building history, opening 2007, exhibitions"
+     },
+     {
+      "name": "Wikipedia - Wat Ratchabophit",
+      "url": "https://en.wikipedia.org/wiki/Wat_Ratchabophit",
+      "note": "History, chedi, circular courtyard, royal cemetery"
+     },
+     {
+      "name": "Wikipedia - Wat Bowonniwet Vihara",
+      "url": "https://en.wikipedia.org/wiki/Wat_Bowonniwet_Vihara",
+      "note": "Founding date, Thammayut order, murals"
+     },
+     {
+      "name": "Wikipedia - Democracy Monument, Bangkok",
+      "url": "https://en.wikipedia.org/wiki/Democracy_Monument,_Bangkok",
+      "note": "Location on traffic circle, dimensions"
+     },
+     {
+      "name": "Wikipedia - Ratchadamnoen Avenue",
+      "url": "https://en.wikipedia.org/wiki/Ratchadamnoen_Avenue",
+      "note": "Segments and sites along the avenue"
+     },
+     {
+      "name": "Wikipedia - Sanam Chai MRT station",
+      "url": "https://en.wikipedia.org/wiki/Sanam_Chai_MRT_station",
+      "note": "Opening 2019, exits, station museum"
+     },
+     {
+      "name": "Wikipedia - Rajinee Pier",
+      "url": "https://en.wikipedia.org/wiki/Rajinee_Pier",
+      "note": "Pier code N7, neighbouring piers, MRT exit to the flower market"
+     },
+     {
+      "name": "Wikipedia - Santichaiprakan Park",
+      "url": "https://en.wikipedia.org/wiki/Santichaiprakan_Park",
+      "note": "Park size, creation, lamphu tree, events"
+     },
+     {
+      "name": "Thailand Foundation - Feeling Heavenly at Wat Pho after a Thai Massage",
+      "url": "https://thailandfoundation.mfa.go.th/en/content/53131-feeling-heavenly-at-wat-pho-after-a-thai-massage",
+      "note": "School opening year 1962, pavilions, 60 plaques, session lengths"
+     },
+     {
+      "name": "UNESCO ICH - Nuad Thai, traditional Thai massage",
+      "url": "https://ich.unesco.org/en/RL/nuad-thai-traditional-thai-massage-01384",
+      "note": "2019 inscription, practice described, no mention of Wat Pho"
+     },
+     {
+      "name": "Epigraphic Archives of Wat Pho - About",
+      "url": "https://epigraphic-archives-watpho.sac.or.th/en/about.php",
+      "note": "1,431 inscriptions, 1831 to 1841, Memory of the World registration 2011"
+     },
+     {
+      "name": "Travelmyth - Wat Arun",
+      "url": "https://www.travelmyth.com/blog/wat-arun-bangkok",
+      "note": "Climb extent, ferry, time needed, dress, viewpoints"
+     },
+     {
+      "name": "The Thailand Life - Wat Arun",
+      "url": "https://www.thethailandlife.com/wat-arun",
+      "note": "Climb, ferry, dress, time"
+     },
+     {
+      "name": "WatArun.com - Central Prang",
+      "url": "https://watarun.com/attractions/central-prang/",
+      "note": "Prang height, terraces open, restoration"
+     },
+     {
+      "name": "Wat Arun Visit - Tickets and hours",
+      "url": "https://watarunvisit.com/en/khumue/tua-lae-wela/",
+      "note": "Climbing extent, ferry, ceremonies closing parts"
+     },
+     {
+      "name": "Gomayu - Wat Arun Bangkok 2026",
+      "url": "https://www.gomayu.com/blogs/wat-arun-bangkok/",
+      "note": "Climbing, sunset timing, dress, timetable notes"
+     },
+     {
+      "name": "Wat-pho.org - How to get there",
+      "url": "https://wat-pho.org/getting-there/",
+      "note": "MRT Exit 1 distance, gates, boat, parking; independent site"
+     },
+     {
+      "name": "Bangkok Spirit - Grand Palace vs Wat Pho",
+      "url": "https://www.bangkok-spirit.com/guides/grand-palace-vs-wat-pho/",
+      "note": "Walking time, order, crowd timing"
+     },
+     {
+      "name": "Bangkok Spirit - Wat Pho guide",
+      "url": "https://www.bangkok-spirit.com/guides/wat-pho-guide/",
+      "note": "Time needed, massage queue, hall tips"
+     },
+     {
+      "name": "Explore Thailand - Getting to the Grand Palace and Wat Pho by BTS/MRT",
+      "url": "https://www.explore-thailand.org/post/getting-to-the-grand-palace-wat-pho-by-bts-mrt",
+      "note": "Exit 1 distance, walk times"
+     },
+     {
+      "name": "Time Out Bangkok - Flower market",
+      "url": "https://timeout.com/bangkok/things-to-do/bangkok-flower-market-pak-khlong-market",
+      "note": "Busy hours, 24-hour opening"
+     },
+     {
+      "name": "Thaizer - Wat Suthat and Sao Ching Cha",
+      "url": "https://www.thaizer.com/wat-suthat-and-sao-ching-cha-giant-swing-bangkok/",
+      "note": "Main image, swing ceremony end"
+     },
+     {
+      "name": "Thaizer - Loha Prasat",
+      "url": "https://www.thaizer.com/bangkoks-metal-castle-loha-prasat-and-wat-ratchanatdaram/",
+      "note": "Staircase, top level views, nearby sites"
+     },
+     {
+      "name": "The Nation - Grand Palace and Wat Phra Kaew to close from December 12-20",
+      "url": "https://www.nationthailand.com/thailand/bangkok/40074450",
+      "note": "Closure dates, cremation schedule"
+     },
+     {
+      "name": "The Nation - Bangkok to close 16 roads on Dec 15-16",
+      "url": "https://www.nationthailand.com/news/general/40074611",
+      "note": "Road closures, parking bans, one-way loop"
+     },
+     {
+      "name": "The Nation - Grand Palace roads close for procession rehearsal",
+      "url": "https://www.nationthailand.com/news/40074308",
+      "note": "Rehearsal closures on 6 December"
+     },
+     {
+      "name": "The Nation - Grand Palace and Wat Phra Kaew close on 6 December",
+      "url": "https://www.nationthailand.com/news/general/40074203",
+      "note": "6 December closure, ceremony dates"
+     },
+     {
+      "name": "Al Jazeera - Thousands gather for Queen Mother Sirikit's cremation",
+      "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites",
+      "note": "Cremation date and location"
+     },
+     {
+      "name": "Theo Courant - Queen Sirikit Royal Cremation in Bangkok",
+      "url": "https://theo-courant.com/en/queen-sirikit-royal-cremation-bangkok/",
+      "note": "Crematorium public access dates, viewing sites, transport"
+     },
+     {
+      "name": "thailand.go.th - Grand Palace closed until 19 June 2026",
+      "url": "https://thailand.go.th/issue-focus-detail/the-grand-palace-and-temple-of-emerald-buddha-closed-to-visitors-until-19-june-2026",
+      "note": "June 2026 closure, tourist police advisory"
+     },
+     {
+      "name": "The Thaiger - Sanam Luang shut down for facelift",
+      "url": "https://thethaiger.com/news/bangkok/royal-closure-sanam-luang-shut-down-for-big-bangkok-facelift",
+      "note": "Renovation closure August to November 2025"
+     },
+     {
+      "name": "Love Thailand - The Bangkok National Museum",
+      "url": "https://www.lovethailand.org/travel/en/17-Bangkok/858-The-Bangkok-National-Museum.html",
+      "note": "Opening days, time needed, buses"
+     },
+     {
+      "name": "In Your Pocket - Bangkok National Museum",
+      "url": "https://www.inyourpocket.com/thailand/bangkok/venues/bangkok-national-museum",
+      "note": "Opening days, volunteer tours"
+     }
+    ]
+   }
+  }
+ ]
+}

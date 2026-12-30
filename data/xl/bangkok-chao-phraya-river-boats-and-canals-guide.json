@@ -1,0 +1,1301 @@
+{
+ "posts": [
+  {
+   "slug": "bangkok-chao-phraya-river-boats-and-canals-guide",
+   "en": {
+    "title": "Bangkok by river and canal: Chao Phraya boats, ferries, Saen Saep and piers",
+    "metaTitle": "Bangkok river boats and canals: flags, piers, rail links",
+    "meta": "Orange, yellow, green and blue flag boats, cross-river ferries, the Saen Saep canal boat and key piers, with BTS and MRT links and road comparisons.",
+    "lead": "The Chao Phraya Express Boat is a flag-coded river bus that runs along the Bangkok river between Nonthaburi in the north and Wat Rajsingkorn near Asiatique in the south, and the blue-flag tourist boat is the only one of these services that calls at Wat Arun. Sathorn (Central) Pier beside BTS Saphan Taksin is the usual starting point, and Wikivoyage puts the ride from there to Tha Chang, the Grand Palace pier, at roughly half an hour. Short cross-river ferries link Tha Tien (Wat Pho) with Wat Arun and many other pairs of piers, the Saen Saep canal boat crosses the east of the city between the Golden Mount and Wat Sriboonreung, and Bang Kachao sits outside all of these networks and needs its own ferry from Khlong Toei. This guide was written from pages read on 31 December 2026, and where sources disagree it shows both versions.",
+    "facts": [
+     [
+      "River line",
+      "About 21 km and roughly 38 piers between Nonthaburi and Wat Rajsingkorn (Wikipedia)"
+     ],
+     [
+      "Main hub",
+      "Sathorn (Central) Pier, linked to BTS Saphan Taksin (Silom Line)"
+     ],
+     [
+      "Flag lines",
+      "Orange, yellow, green-yellow and red commuter lines plus a blue tourist boat"
+     ],
+     [
+      "Canal boat",
+      "Saen Saep, about 18 km, with a change at Pratunam between the Golden Mount and NIDA lines"
+     ],
+     [
+      "Sources checked",
+      "Pages read on 31 December 2026; timetables and pier status must be checked locally"
+     ]
+    ],
+    "takeaways": [
+     "Read the flag at the stern of the boat before boarding, because the same pier is served by lines that call at different sets of piers.",
+     "Only the blue-flag tourist boat stops at Wat Arun, while the orange and yellow boats do not.",
+     "Sathorn (Central) Pier is the practical starting point because it sits beside BTS Saphan Taksin and is the hub of both the express and the electric boats.",
+     "Cross-river ferries are separate small boats with their own gates, and they are the link between Wat Pho, Wat Arun, Wang Lang and Wat Rakhang.",
+     "The Saen Saep canal boat suits commuters and fit adults, and its boarding style is not described as suitable for families with small children.",
+     "Sources disagree on pier numbers, flag patterns, shuttle-boat status and Tha Tien, so treat every timetable and pier status as something to confirm at the pier."
+    ],
+    "sections": [
+     {
+      "h": "How does boat travel actually work in Bangkok?",
+      "p": [
+       "Bangkok has several separate water networks that are often lumped together as river boats. The Chao Phraya Express Boat is the long-running river bus, which Wikipedia says began in 1971 and which now has about 65 vessels carrying around 40,000 passengers a day. It is run by Chaophrayaexpressboat Co., Ltd., a company in the Supattra group, and the Marine Department and the Bangkok Metropolitan Administration oversee it. Wikipedia counts about 38 piers along roughly 21 km of river, numbered from N33 at Pakkret in the north to S3 at Wat Rajsingkorn in the south.",
+       "Around that river bus sit five other kinds of service. A blue-flag tourist boat runs a shorter hop-on, hop-off stretch with English commentary. Cross-river ferries are small, separate boats that shuttle between facing piers. Shuttle boats serve ICONSIAM, Asiatique and some riverside hotels. The Thai Smile Boat is an electric catamaran service with its own routes. Finally, the Saen Saep canal boat and the Thonburi longtail boats work on narrow waterways rather than on the river itself."
+      ]
+     },
+     {
+      "h": "What do the orange, yellow, green and blue flags on the Chao Phraya boats mean?",
+      "p": [
+       "The flag at the back of the boat tells you which service you are on, and every guide stresses that you should read it before you step aboard. The English page of the operator, Chaophrayaexpressboat, lists four commuter lines (Orange, Yellow, Green Yellow and Red) and describes them mainly by their end points: Orange from Nonthaburi to Rajsingkorn, Yellow from Nonthaburi to Sathorn, Green Yellow from Pakkret to Sathorn and Red from Nonthaburi to Sathorn. That page also mentions air-conditioned catamarans launched in 2020 between Nonthaburi and Sathorn, and it presents the lines as weekday services. It does not mention the blue tourist boat, intermediate stops or cross-river ferries, so the operator page alone will not tell a visitor where to get off.",
+       "Third-party sources fill the gap but do not fully agree. The table shows how six sources describe the same flags. The key difference is whether the orange boat is an all-day service or a rush-hour service, and whether the yellow boat calls at the tourist piers."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "Orange",
+        "Yellow",
+        "Green or green-yellow",
+        "Red",
+        "Blue"
+       ],
+       "rows": [
+        [
+         "Operator English page",
+         "Nonthaburi to Rajsingkorn",
+         "Nonthaburi to Sathorn",
+         "Green Yellow: Pakkret to Sathorn",
+         "Nonthaburi to Sathorn",
+         "Not mentioned"
+        ],
+        [
+         "Wikipedia",
+         "Nonthaburi to Wat Rajsingkorn",
+         "Nonthaburi to Sathorn",
+         "Green-yellow: Pakkret to Sathorn",
+         "Nonthaburi to Sathorn, air-conditioned catamarans",
+         "Tourist service, Phra Arthit to Asiatique"
+        ],
+        [
+         "Wikivoyage (Bangkok page)",
+         "Main tourist areas, quick, not every pier",
+         "Faster but skips Khao San Road, Grand Palace and Wat Pho",
+         "Skips many piers; Pak Kred end is closest to Ko Kret",
+         "Not listed",
+         "Few stops, about every 30 minutes, ends by mid-afternoon on its description"
+        ],
+        [
+         "Thaiest (river boats page)",
+         "Nonthaburi N30 to Wat Rajsingkorn S3; weekday rush-hour windows",
+         "Weekday rush windows plus a daytime pattern on weekdays and weekends",
+         "Pakkret N33 to Sathorn; weekday rush hour only",
+         "Nonthaburi to Sathorn; short weekday morning window",
+         "Daily, about every 30 minutes"
+        ],
+        [
+         "Phuket101",
+         "Stops at most piers, mainly rush hour",
+         "Fewer stops, usually midday, serves main tourist piers",
+         "Long-distance commuter, weekday rush hour only",
+         "Very few stops, weekday rush hour only",
+         "Sightseeing, English announcements, open top deck, day passes"
+        ],
+        [
+         "In Your Pocket",
+         "Most frequent, stops at nearly all main piers",
+         "Faster, skips many stops",
+         "Faster, skips many stops",
+         "Faster, skips many stops",
+         "Runs Sathorn to Phra Arthit, only river service at Wat Arun"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Why do the sources contradict each other on the orange boat?",
+        "p": [
+         "Wikivoyage and In Your Pocket describe orange as the dependable all-day boat for tourists, while Thaiest and Phuket101 describe it as a rush-hour boat with a separate daytime yellow service. One reason is dates. Thaiest's ICONSIAM article states that, after an April 2026 update, the yellow flag replaced orange on weekday daytimes and on weekends. Wikivoyage's Bangkok page, by contrast, carries older wording and even says that yellow skips the Grand Palace and Wat Pho, which is the opposite of what Thaiest and Phuket101 now say about daytime yellow.",
+         "The practical reading is that the colour name alone is no longer a safe predictor of where a boat stops. At the pier, look at the stop list on the board, ask the crew whether the boat calls at your pier, and let a boat go if the answer is no. Phuket101 gives the same advice in plain terms: if the boat does not stop at your pier, let it pass and wait for another flag. This is a check-before-you-travel item, and the operator's own page and the pier notices are the authority."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which trips are better by river or canal, and which by road?",
+      "p": [
+       "The honest answer is that the river wins on a short list of trips and loses on many others. Boats avoid road congestion on the riverside corridor between Sathorn and Rattanakosin, and Wikipedia notes that combining the boats with the BTS and MRT helps commuters avoid peak-hour traffic jams. But boats only stop at piers, piers are sometimes a walk from the final door, and the boat cannot come to your hotel. The table sets river options beside road options for the trips visitors most often ask about.",
+       "Travel times by road in Bangkok depend heavily on the hour, and none of the sources opened for this guide gives road times, so the road column describes the character of the trip rather than minutes. The one sourced river duration is Wikivoyage's figure of about 30 minutes from Saphan Taksin to Tha Chang, which should be treated as approximate."
+      ],
+      "table": {
+       "head": [
+        "Trip",
+        "By river or canal",
+        "By road or rail",
+        "What to plan for"
+       ],
+       "rows": [
+        [
+         "Saphan Taksin BTS to the Grand Palace",
+         "Walk to Sathorn Pier, board at Central, get off at Tha Chang (N9); about half an hour per Wikivoyage",
+         "Taxi or ride-hailing through Charoen Krung and Rattanakosin streets; depends on traffic",
+         "The boat is the better choice at rush hours, the car when carrying luggage"
+        ],
+        [
+         "Grand Palace to Wat Pho",
+         "Tha Chang to Tha Tien by express boat only if the boat calls at both",
+         "Wat Pho is directly south of the Grand Palace per Wikipedia, so this is a walk on the road",
+         "Walk or taxi; the boat adds little"
+        ],
+        [
+         "Wat Pho to Wat Arun",
+         "Cross-river ferry from Tha Tien",
+         "Road route crosses a bridge and is much longer",
+         "Use the ferry"
+        ],
+        [
+         "Khao San Road area to Wat Arun or Chinatown",
+         "Phra Arthit (N13) pier, then boat south; the blue flag stops at Wat Arun",
+         "Road traffic around Rattanakosin",
+         "Boat is usually simpler"
+        ],
+        [
+         "Silom or Sathorn to ICONSIAM",
+         "Shuttle boat from Sathorn Pier or a cross-river ferry from Si Phraya",
+         "BTS to Krung Thon Buri then Gold Line, or a taxi",
+         "Boat for the view, rail for certainty"
+        ],
+        [
+         "Asiatique in the evening",
+         "Shuttle or tourist boat from Sathorn when running",
+         "Taxi or car with parking at the site",
+         "Have a road fallback for the return"
+        ],
+        [
+         "Pratunam to Golden Mount",
+         "Saen Saep canal boat west line",
+         "Road along Phetchaburi and Ratchadamri corridors",
+         "Canal is quick at rush hour but crowded"
+        ],
+        [
+         "Khlong Toei to Bang Kachao",
+         "Local ferry from Wat Khlong Toei Nok Pier",
+         "Driving is possible but traffic often cancels the advantage per one guide",
+         "MRT plus ferry is the usual plan"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do you board an express boat without missing your stop?",
+      "p": [
+       "Boarding practice comes from several guides that agree on most points. First, check the flag on the stern. Then confirm the boat serves your pier, because one pier serves boats heading in both directions and Thaiest explicitly warns to check the direction of travel. In Your Pocket notes that boats leave within seconds of arriving, so stand at the pontoon edge and step on promptly rather than waiting for the boat to settle.",
+       "Boarding and getting off are done at the rear of the boat according to Thaiest. Let arriving passengers leave first, then board, and move toward the front unless your stop is the next one so the exit stays clear. Seats carry individual life jackets and lifebuoys hang around each boat, according to Wikipedia, and most boats are wooden with seating for roughly 90 to 180 depending on type. In Your Pocket advises noting the pier number as well as the name, because announcements are hard to hear over the engine. None of the pages opened covers luggage on the boats."
+      ],
+      "subsections": [
+       {
+        "h": "How and where do you pay on the express boat?",
+        "p": [
+         "Accounts differ on payment. Wikivoyage, Phuket101 and In Your Pocket describe a conductor who collects payment on board, with some larger piers also having a ticket desk. Thaiest says the reverse: each service has its own pier desk, and buying on board is discouraged unless there is no alternative. Wikivoyage adds that public piers marked in blue lettering on white do not require a ticket before boarding, which fits the on-board payment model.",
+         "A sensible reading is that the practice varies by pier and by service. At Sathorn there is a ticket desk, and at smaller piers the conductor comes round. If the pier has a desk for your service, use it. If it does not, board and pay the conductor. When it is unclear, ask staff on the pontoon and do not board a boat just because it is the first to arrive."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "In what order do the piers run, and what is near each one?",
+      "p": [
+       "Thaiest publishes a full pier list from south to north with codes. The list below uses its codes, matched with landmark information from Wikivoyage, Phuket101 and Wikipedia. Newer piers, mostly at big malls, are known by name rather than number (Phuket101), and the tourist-boat route uses a different set of stops from the commuter lines. The table covers the central section a visitor uses, and the north-of-Phra-Arthit piers are summarised afterwards."
+      ],
+      "table": {
+       "head": [
+        "Pier (code)",
+        "What it serves",
+        "Rail or other link named by sources"
+       ],
+       "rows": [
+        [
+         "Asiatique (A)",
+         "Asiatique The Riverfront",
+         "Shuttle from Sathorn; blue flag extends here"
+        ],
+        [
+         "Wat Rajsingkorn (S3)",
+         "Southern end of the orange line",
+         "Wikivoyage numbers it S4, which conflicts"
+        ],
+        [
+         "Wat Worachanyawat (S2)",
+         "Pilot stop, listed by Thaiest as pilot until 26 February 2027",
+         "Check before use"
+        ],
+        [
+         "Wat Sawetachat (S1)",
+         "Local stop south of Sathorn",
+         "None named"
+        ],
+        [
+         "Sathorn / Central (CEN)",
+         "Main hub",
+         "BTS Saphan Taksin"
+        ],
+        [
+         "Oriental (N1)",
+         "Named after the Oriental pier; ferry to Wat Suwan",
+         "None named"
+        ],
+        [
+         "ICONSIAM (I)",
+         "ICONSIAM mall, Thonburi side",
+         "Gold Line, Charoen Nakhon"
+        ],
+        [
+         "Si Phraya (N3)",
+         "Beside the Royal Orchid Sheraton; ferry to Khlong San",
+         "Shuttle to ICONSIAM"
+        ],
+        [
+         "Marine Department (N4)",
+         "Local stop",
+         "None named"
+        ],
+        [
+         "Ratchawong (N5)",
+         "Chinatown",
+         "MRT Wat Mangkon close by"
+        ],
+        [
+         "Memorial Bridge (N6)",
+         "Memorial Bridge area",
+         "None named"
+        ],
+        [
+         "Rajinee (N7)",
+         "Old Portuguese quarter ferry",
+         "MRT Sanam Chai close by"
+        ],
+        [
+         "Wat Arun (W)",
+         "Wat Arun, Thonburi side",
+         "Blue flag stops; ferry from Tha Tien"
+        ],
+        [
+         "Tha Tien (N8)",
+         "Wat Pho",
+         "MRT Sanam Chai within the old town"
+        ],
+        [
+         "Tha Chang (N9)",
+         "Grand Palace, National Museum, Sanam Luang",
+         "No rail link named"
+        ],
+        [
+         "Tha Maharaj (M)",
+         "Between Tha Chang and Wang Lang",
+         "Blue flag stops"
+        ],
+        [
+         "Prannok / Wang Lang (N10)",
+         "Wang Lang market, Siriraj, Thonburi entry",
+         "Ferry links; no rail named"
+        ],
+        [
+         "Thonburi Railway Station (N11)",
+         "Old Bangkok Noi station area",
+         "Ferry to Tha Phra Chan"
+        ],
+        [
+         "Phra Pinklao Bridge (N12)",
+         "Royal Barges Museum access",
+         "Ferries to Phra Nakhon and Tha Phra Chan"
+        ],
+        [
+         "Phra Arthit (N13)",
+         "Khao San Road area",
+         "No BTS in Banglamphu"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Which discrepancies in pier numbering should you know about?",
+        "p": [
+         "Wikipedia gives S3 for Wat Rajsingkorn and Wikivoyage gives S4, and Wikipedia's article calls the southern end 'S3 at Wat Rajsingkorn/Asiatique' while Thaiest lists Asiatique as a separate lettered pier. Phuket101 and Thaiest agree on N5 for Ratchawong, N8 for Tha Tien and N9 for Tha Chang, so numbers copied from a blog that swaps Tha Tien and Tha Chang should be treated with suspicion. The pier boards themselves are the authority.",
+         "The tourist boat's own order, per Thaiest, is Phra Arthit, Prannok, Tha Maharaj, Tha Chang, Wat Arun, Rajinee, Ratchawong, ICONSIAM, Central and, later in the day, Asiatique. Tha Tien is not on that list, and Thaiest notes that for Wat Pho you get off at Wat Arun and take the ferry across."
+        ]
+       },
+       {
+        "h": "What lies north of Phra Arthit?",
+        "p": [
+         "Thewet (N15) comes next and sits about 200 m from the Khlong Phadung Krung Kasem boat pier, according to Thaiest. Beyond it the numbering continues through Krung Thon Bridge (N16), Bang Po (N22) with the MRT Bang Pho station, Rama 7 Bridge (N24), Rama 5 Bridge (N29/1) and Nonthaburi (N30), with Phra Nang Klao Bridge pier (P) serving the MRT Purple Line. Wat Klangkret (N32) serves Koh Kret and Pakkret (N33) is the northern terminus of the green-yellow line."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do you get from BTS Saphan Taksin to Sathorn Pier?",
+      "p": [
+       "Saphan Taksin is the elevated Silom Line station (code S6) at the entry ramp of Taksin Bridge, east of the river. Wikipedia describes it as the first rapid-transit station in Bangkok with a ferry interchange, serving the express boats at Sathorn Pier, the electric boat service formerly called Mine Smart Ferry, a cross-river ferry and the shuttles to ICONSIAM. Exits 1 to 4 lead from the ticket floor to street level, where Saphan Taksin Park, Sathorn Pier and Charoen Krung Road are located. Wikivoyage's Thonburi page tells readers to board at the Central (CEN) pier next to the station, and Phuket101 suggests exactly this route for a first trip: BTS to Saphan Taksin, a walk to the pier, then the blue tourist boat or a yellow flag.",
+       "The station is unusual. It has one side platform and one track, because it sits in the median of Taksin Bridge, and trains from either direction use the same platform through switches, which Wikipedia says limits capacity on the whole line. The page also says the Bangkok Metropolitan Administration has proposed reconfiguring the station once the bridge is rebuilt, but that the project had not started when the page was written. Anyone relying on the current exit layout should look for construction notices, because a rebuilt bridge would change the walk between platform and pier. The Wikipedia page leaves its accessibility field blank, so lifts and ramps at this station are not confirmed by the sources used here."
+      ],
+      "subsections": [
+       {
+        "h": "What makes Sathorn the hub rather than just one pier?",
+        "p": [
+         "Several services meet at this pier, and each has its own pontoon or desk. Thaiest calls it the main base for river travel and says that tickets are bought at desks separate for each service. A visitor arriving at the pier may therefore see an express-boat desk, a Thai Smile Boat desk, a tourist-boat counter and a shuttle booth within a short distance, and the order in which they stand is not described in any source. The cross-river ferry from Sathorn goes to Pepsi Pier on the Thonburi side, according to Thaiest."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Which pier connects to which BTS, MRT, Gold Line or canal-boat station?",
+      "p": [
+       "Rail links at piers are partial and sometimes a walk rather than an interchange. The table collects the links named by Thaiest, Wikipedia and the Thai Smile Boat page. It is deliberately conservative: where a source says only that a station is close, the table says close and does not give a distance. None of the sources names a rail station at Tha Chang, Phra Arthit or Wang Lang. Rattanakosin is served from underground by the Sanam Chai MRT station, Wikivoyage notes that no BTS station sits in Banglamphu, and Wikipedia says a station named Siriraj is under construction and expected to open in 2030 (the line is not stated), so that date is a planning figure that may move."
+      ],
+      "table": {
+       "head": [
+        "Pier",
+        "Rail or boat link named",
+        "Source and caveat"
+       ],
+       "rows": [
+        [
+         "Sathorn (Central)",
+         "BTS Saphan Taksin (Silom Line)",
+         "Wikipedia and Thaiest agree; Wikivoyage calls it a quick interchange"
+        ],
+        [
+         "ICONSIAM (I)",
+         "Gold Line, Charoen Nakhon station",
+         "Thaiest; Wikipedia says the mall sits beside the station, which opened on 16 December 2020"
+        ],
+        [
+         "Ratchawong (N5)",
+         "MRT Wat Mangkon",
+         "Thaiest says close"
+        ],
+        [
+         "Rajinee (N7)",
+         "MRT Blue Line, Sanam Chai",
+         "Thaiest says close"
+        ],
+        [
+         "Tha Tien (N8)",
+         "No station named",
+         "Sanam Chai lies in the old town per Wikipedia, so Tha Tien and Rajinee are alternative river points for it"
+        ],
+        [
+         "Phra Arthit (N13)",
+         "None",
+         "Wikivoyage says no BTS station directly serves Banglamphu"
+        ],
+        [
+         "Thewet (N15)",
+         "Khlong Phadung Krung Kasem boat pier about 200 m away",
+         "Thaiest"
+        ],
+        [
+         "Bang Po (N22)",
+         "MRT Bang Pho",
+         "Thaiest and Wikipedia's Thai Smile entry"
+        ],
+        [
+         "Phra Nang Klao Bridge (P)",
+         "MRT Purple Line, Phra Nang Klao Bridge",
+         "Thaiest, Wikipedia"
+        ],
+        [
+         "Canal: Hua Chang pier",
+         "BTS Ratchathewi",
+         "Thaiest, Saen Saep list"
+        ],
+        [
+         "Canal: Chidlom pier",
+         "BTS Chidlom",
+         "Thaiest"
+        ],
+        [
+         "Canal: Wireless pier",
+         "BTS Phloen Chit",
+         "Thaiest"
+        ],
+        [
+         "Canal: Asok-Petchaburi pier",
+         "MRT Phetchaburi",
+         "Thaiest and Wikivoyage"
+        ],
+        [
+         "Canal: Ramnueng pier",
+         "Airport Rail Link, Ramkhamhaeng",
+         "Thaiest"
+        ],
+        [
+         "Canal: The Mall Bangkapi pier",
+         "MRT Yellow Line, Bang Kapi",
+         "Thaiest"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "How do you reach the Grand Palace by boat, and which pier is Tha Chang?",
+      "p": [
+       "Tha Chang (N9) is the pier for the Grand Palace, the National Museum and Sanam Luang, according to Wikivoyage's Rattanakosin page, and Wikivoyage's estimate for the boat trip from Saphan Taksin is about 30 minutes. The Grand Palace occupies about 218,400 square metres on Rattanakosin Island, bordered by Sanam Luang and Na Phra Lan Road to the north, Maharaj Road to the west, Sanam Chai Road to the east and Thai Wang Road to the south, according to Wikipedia. Visitors enter through the Visetchaisri Gate into the Outer Court.",
+       "Not every boat calls at Tha Chang. Wikivoyage warns that the yellow flag may skip the Grand Palace, while Phuket101 describes the daytime yellow as serving the main tourist piers. The blue-flag tourist boat calls at Tha Chang, and Thaiest lists it between Tha Maharaj and Wat Arun. If a boat is not going where you need, let it go. If you are set on the Grand Palace on a tight schedule, the key question to ask on the pontoon is whether this boat stops at N9."
+      ],
+      "subsections": [
+       {
+        "h": "What should you know about the palace itself before choosing the boat?",
+        "p": [
+         "Wikipedia notes that the Grand Palace is partly open to the public as a museum but remains a working palace with royal offices, and that parts of the Middle Court and the Chakri Maha Prasat group are closed to visitors because ceremonies and state functions take place there. A strict dress code applies, and Wikivoyage describes it as covering shoulders, upper arms and legs, with long trousers for men. Wikivoyage also reports that some throne halls close on weekends for ceremonies, that it gets crowded once tour buses arrive and that the ticket office stops selling before closing time; it gives opening times but they are not repeated here, so check the official palace page and notices before travelling.",
+         "A recurring warning in Wikivoyage is the stranger who claims that the palace is closed for a holiday. The advice there is to ignore such claims unless there is an official notice and to check at the gate. Tha Chang is a busy pier on a popular route, and strangers who approach at the pier gate are a recognised pattern, so board and walk with a fixed destination. The Grand Palace page and a separate guide on the palace cover etiquette and ceremony closures in detail."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Is Tha Tien open for Wat Pho, and what do sources say about the pier?",
+      "p": [
+       "Tha Tien (N8) is the traditional pier for Wat Pho and the departure point for the ferry to Wat Arun. Its status is the clearest example of a source conflict in this topic. Wikivoyage's Bangkok page says the pier was closed for upgrades as of 2022 and that passengers had to get off at Wat Arun and take a ferry across. Wikivoyage's Rattanakosin page treats Tha Tien as the Wat Pho stop and the ferry origin, and The Thaiger reported on 3 March 2024 that the renovated pier would reopen that month, serving water buses and cross-river ferries, with indoor waiting areas and wheelchair access.",
+       "The table lays out what each source says and what a traveller should plan for."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "What it says about Tha Tien",
+        "Date or context"
+       ],
+       "rows": [
+        [
+         "Wikivoyage, Bangkok page",
+         "Closed for upgrades; get off at Wat Arun and take a ferry",
+         "As of 2022"
+        ],
+        [
+         "The Thaiger",
+         "Renovated pier reopens for water buses and cross-river ferries; indoor waiting, wheelchair access",
+         "3 March 2024"
+        ],
+        [
+         "Thaiest, blue-flag page",
+         "Tha Tien is no longer a stop of the tourist boat; use Wat Arun Pier and a ferry",
+         "Read 31 December 2026"
+        ],
+        [
+         "Thaiest, ferry page",
+         "Tha Tien (N8) pairs with Khun Mae Pueak (Wat Arun) Pier",
+         "Read 31 December 2026"
+        ],
+        [
+         "Wikipedia, Thai Smile Boat",
+         "Lists Wat Pho among its stops",
+         "Page does not date the list"
+        ],
+        [
+         "The Nation",
+         "Tha Tian among five piers under renovation by the Marine Department",
+         "28 February 2020"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What should you plan for?",
+        "p": [
+         "Plan on the ferry crossing at Tha Tien working, because every source that discusses it treats the ferry as running. Do not plan on an express boat stopping at Tha Tien without checking the flag and the board, because the tourist boat does not use the pier and the other lines vary. The Thai Smile Boat page lists Wat Pho as one of its stops, which would make it a way to reach the area by electric boat, but the Wikipedia entry does not say which of the three routes serves it. Thaiest places Wat Pho on the Urban Line.",
+         "The Marine Department programme to refurbish 29 piers as water-bus stops, of which nine were finished by March 2024 and all of which were meant to be finished by 2026 according to The Thaiger, means that pier status is moving. Read the notice at the pier on the day."
+        ]
+       },
+       {
+        "h": "How do you get from the pier or the MRT into Wat Pho?",
+        "p": [
+         "Wikipedia places Wat Pho on Rattanakosin Island directly south of the Grand Palace and describes the reclining Buddha as 46 m long and 15 m high. Wikivoyage's Rattanakosin page calls the entrance on Chetuphon Road, on the south side, the main entrance and says most tour buses use the north entrance on Thai Wang Road, so the south gate avoids most crowds. Sources do not say which gate is nearer to the pier, so a visitor who wants the quieter gate should check a map before walking.",
+         "The nearest rail option is the Sanam Chai MRT station on the Blue Line (BL31), which opened on 29 July 2019, lies under Sanam Chai Road in the middle of Rattanakosin Island, has five exits and two lifts, and has a museum of finds from the construction. Thaiest says Rajinee Pier (N7) is close to Sanam Chai. The official Wat Pho website, read on 31 December 2026, carried a notice of a temporary closure on 4 April 2025, which shows that temple closures happen for events; it did not carry hours in the portion read, so check its visit-planning page. A separate guide covers Wat Pho, Wat Arun and the old city in detail."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do you cross to Wat Arun, and does the express boat stop there?",
+      "p": [
+       "Wat Arun stands on the west bank of the river in Bangkok Yai district, on the Thonburi side. There are two ways to land there. The first is the cross-river ferry from Tha Tien, which Wikivoyage's Rattanakosin page says leaves about every 10 minutes and Phuket101 says takes only two to three minutes to cross. The second is the blue-flag tourist boat, which In Your Pocket and Thaiest both describe as the only river service that stops directly at Wat Arun; the orange and yellow boats do not call there, according to Thaiest. Thaiest names the pier Khun Mae Pueak (Wat Arun) on the ferry page and Wat Arun (W) on the tourist boat page.",
+       "Wikipedia's article on the temple adds a small oddity: it says ferries cross toward the Maharaj pier, not the Tha Tien pier, and does not mention Tha Tien at all, so the ferry arrangements on that page are less detailed than the travel guides. Wikipedia also notes that the temple underwent its most extensive restoration of the prang between 2013 and 2017, with lime plaster replacing cement in earlier repairs, and that the new look drew criticism for seeming whitewashed, to which the Fine Arts Department replied that it reflected the original appearance. Wikipedia gives the height of the central prang as anywhere between 66.8 m and 86 m, so no single figure should be quoted as fact. Dress rules are not covered by that page, so check the temple's current rules."
+      ]
+     },
+     {
+      "h": "How do Bangkok's cross-river ferries work, and which crossings matter?",
+      "p": [
+       "Cross-river ferries are small boats on their own pontoons, separate from the express-boat platform, and Phuket101 describes them as running every few minutes with a crossing of two to three minutes. Wikivoyage says many piers have them and that they run about every 10 minutes, and Wikivoyage's Thonburi page adds that they are mostly used by commuters and do not go to every sight. Thaiest describes a rotating metal gate and a booth at most piers; depending on which side you board, you pay before boarding or after leaving the boat. Where there is no booth, you board and pay as you exit, and no ticket is issued or usually checked.",
+       "Thaiest says the busiest piers generally run daily from early morning to the evening, while smaller crossings may have different hours and sometimes operate only in the rush hour. The pier boards and local staff are the authority, because no source gives a timetable that can be trusted year-round. The table lists the crossings that matter most to visitors, using Thaiest's pairing."
+      ],
+      "table": {
+       "head": [
+        "Crossing",
+        "What it connects",
+        "Why it matters"
+       ],
+       "rows": [
+        [
+         "Tha Tien (N8) to Khun Mae Pueak (Wat Arun)",
+         "Wat Pho side to Wat Arun",
+         "The standard temple-to-temple crossing"
+        ],
+        [
+         "Tha Chang (N9) to Wang Lang (N10)",
+         "Grand Palace side to Siriraj and Wang Lang market",
+         "Entry into Thonburi from the palace pier"
+        ],
+        [
+         "Tha Chang to Wat Rakhang Pier",
+         "Palace side to Wat Rakhang",
+         "Reaches the temple known for its bells"
+        ],
+        [
+         "Phra Arthit (N13) to Wat Daodungsaram",
+         "Khao San side to Thonburi",
+         "A small crossing near the guesthouse streets"
+        ],
+        [
+         "Phra Pinklao Bridge Pier to Phra Nakhon and Tha Phra Chan",
+         "Bridge area to both banks",
+         "Access for Royal Barges Museum area"
+        ],
+        [
+         "Tha Phra Chan to Thonburi Railway Station Pier (N11) and Wang Lang (N10)",
+         "Thammasat side to the Thonburi bank",
+         "Link between university and Siriraj areas"
+        ],
+        [
+         "Rachawongse (N5) to Din Daeng",
+         "Chinatown to Thonburi",
+         "A quick crossing from Chinatown"
+        ],
+        [
+         "Rajinee (N7)",
+         "Ferry to the Old Portuguese Quarter and Santa Cruz Church",
+         "Thaiest names this ferry"
+        ],
+        [
+         "Si Phraya (N3) to Klong San",
+         "Si Phraya to the ICONSIAM side",
+         "Alternative to a shuttle boat"
+        ],
+        [
+         "Sathorn to Pepsi Pier",
+         "Central Pier to Thonburi",
+         "Links Sathorn and the ICONSIAM side"
+        ],
+        [
+         "Oriental (N1) to Wat Suwan",
+         "Oriental Pier to Thonburi",
+         "Not on most tourist routes"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "How do you find the smaller crossings?",
+        "p": [
+         "Thaiest cautions that major piers are clearly signed, but smaller crossing piers can be hard to find, so GPS helps. At shared piers look for Ferry Crossing signs or ask locals. The trips are very short, so standing is fine. Phuket101 draws the practical consequence that the ferries are separate from the express platform, so if you are standing on the express pontoon looking for a ferry you may be on the wrong gate."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do you get to ICONSIAM by water, and are the shuttle boats still running?",
+      "p": [
+       "ICONSIAM stands at 299 Charoen Nakhon Soi 5 on the Thonburi bank, in Khlong San district. Wikipedia says the mall opened on 9 November 2018 and that four piers were built on site for private boats and public ferries. The mall's own Getting Here page, read on 31 December 2026, lists six ways to arrive: car, BTS, public bus, public boat, hotel service boat and a shuttle that is paid for. It did not give pier names or schedules in the text that could be read, so the details have to come from other pages, and those pages disagree.",
+       "The table puts the sources side by side. The main conflict is whether the shuttle from Sathorn is still run in the older way or is now a privately operated service with a ticket booth. The most specific and most recent statement is the Thaiest article on boats to ICONSIAM, which says the earlier mall-run shuttle ended on 1 May 2023 and that privately run boats took over."
+      ],
+      "table": {
+       "head": [
+        "Source",
+        "What it says",
+        "Treat as"
+       ],
+       "rows": [
+        [
+         "ICONSIAM, Getting Here page",
+         "Lists public boat, hotel service boat and a paid shuttle among arrival options",
+         "Official list, no pier or schedule detail in text read"
+        ],
+        [
+         "Wikipedia, ICONSIAM",
+         "Ferry runs from Sathorn Pier, the Sheraton hotel and Si Phraya Pier",
+         "Undated; confirms the three starting points"
+        ],
+        [
+         "Thaiest, boat to ICONSIAM",
+         "Sathorn Pier links with ICONSIAM Pier 1 and is operated by Supatra Boat; Si Phraya links with Pier 4 as a direct cross-river ferry from 15 November 2025",
+         "Most specific; dates stated"
+        ],
+        [
+         "Thaiest, boat to ICONSIAM",
+         "The orange-flag stop at ICONSIAM is sometimes suspended and passengers are dropped on the opposite bank",
+         "Operational note, check on the day"
+        ],
+        [
+         "In Your Pocket",
+         "ICONSIAM has its own shuttle boats from Sathorn Pier",
+         "Older wording"
+        ],
+        [
+         "Phuket101",
+         "ICONSIAM and Asiatique are reached by shuttle boats; blue boat also stops at ICONSIAM",
+         "Older wording; no mention of the 2023 change"
+        ],
+        [
+         "Wikipedia, Saphan Taksin station",
+         "Lists shuttles to ICONSIAM among services at Sathorn Pier",
+         "Confirms the link from the BTS station"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Is the Gold Line a better way to reach the mall?",
+        "p": [
+         "The Gold Line is a short driverless people-mover that opened on 16 December 2020 with three stations, in order Krung Thon Buri, Charoen Nakhon and Khlong San, and a length of about 1.8 km. Wikipedia describes it as mainly a feeder between the BTS Silom Line and ICONSIAM, with an exit from Charoen Nakhon station into the mall; Krung Thon Buri is the connecting station with the BTS. The operator is Bangkok Mass Transit System Public Company Limited.",
+         "For a visitor staying near Silom, the choice is therefore a boat from Sathorn Pier, which gives a river view and avoids interchanges, or a BTS ride to Krung Thon Buri with a change to the Gold Line, which does not depend on boat hours and is less affected by high water. A taxi or a booked car is better when the party is large or has shopping, because the mall has its own car access, as its Getting Here page confirms."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do you reach Asiatique The Riverfront by boat, and what about hotel shuttle boats?",
+      "p": [
+       "Asiatique is an open-air mall and night market at 2194 Charoenkrung Road, facing the river, on the site of the former docks of the Danish East Asiatic Company, whose port closed in 1947. Wikipedia says it opened on 27 April 2012, covers 30 rai and has a Ferris wheel 60 m tall. The mall's own site lists the address and daily opening hours but, in the text read on 31 December 2026, no directions for the shuttle boat, so the boat information comes from other pages. Wikipedia says visitors can come by boat with shuttle services from Sathon Pier, and by car with parking.",
+       "The blue-flag boat is the other water route, with Thaiest saying Asiatique is served only from late morning and In Your Pocket saying some afternoon services continue there. These are patterns, and the day's schedule is posted at the tourist boat counter. The Thai Smile Boat City Line also passes Asiatique according to Thaiest. Because the last boat back is not given in any source opened, a visitor planning an evening visit needs a fallback by road. A taxi or ride-hailing car from the mall's road frontage is the usual fallback."
+      ],
+      "subsections": [
+       {
+        "h": "Can you ride a hotel shuttle boat without staying at the hotel?",
+        "p": [
+         "Several riverside hotels run boats to Sathorn Pier or ICONSIAM, and some of these show up in sources. Thaiest lists The Siam, Royal Orchid Sheraton, The Peninsula, Mandarin Oriental, Shangri-La, Chatrium, The Salil, Four Seasons and Capella as hotels with boats to ICONSIAM for their guests, and advises checking with the hotel for current schedules. Chatrium's own page says its boats connect its private pier with Sathon Pier near BTS Taksin and with ICONSIAM, and that the service is exclusively for guests of that hotel.",
+         "No page opened establishes that any of these hotels carries non-guests, and the one that speaks directly says it does not. The sensible assumption is that hotel shuttles are a service for guests, and that other visitors use the public shuttle booths and boats. A guest who wants to use their hotel boat should ask at the front desk for the current timetable, which the Chatrium page links to as a downloadable file."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How does the electric Thai Smile Boat fit with the orange and blue flag boats?",
+      "p": [
+       "Thai Smile Boat, formerly Mine Smart Ferry, is a battery-powered catamaran service on the river run by Thai Smile Boat Co., Ltd., under Marine Department and Bangkok Metropolitan Administration oversight, and it connects with the Chao Phraya Express Boat. Wikipedia says its fleet is 35 vessels: Series 1 from 2020 at 24 m carrying 250 passengers and Series 2 from 2023 at 19 m carrying 150. Sathorn Pier is the hub and the main pier on all its routes.",
+       "The sources disagree on the line layout, and the Metro Line has a confusing history. Wikipedia describes City Line (Sathorn to Phra Pinklao Bridge), Metro Line (Sathorn to Rama VII Bridge) and Urban Line (Sathorn to Phra Nang Klao Bridge, described as a rush-hour service). Thaiest describes City Line as 12 stops from Siam Charoen Nakhon Pier to Phra Pinklao Bridge Pier, Urban Line as 17 stops from Sathorn to Phra Nang Klao Bridge Pier, and Metro Line as 7 stops from Wat Worachanyawat Pier to Nonthaburi Pier. Thaiest itself says the Metro Line reopened on 5 January 2026 in one place and on 1 December 2026 in another."
+      ],
+      "table": {
+       "head": [
+        "Line",
+        "Wikipedia says",
+        "Thaiest says",
+        "Pattern per Thaiest"
+       ],
+       "rows": [
+        [
+         "City Line (green)",
+         "Sathorn Pier to Phra Pinklao Bridge",
+         "12 stops, Siam Charoen Nakhon to Phra Pinklao Bridge, passing Asiatique, Sathorn, ICONSIAM, Chinatown, Wat Arun, Wang Lang and the Royal Barges Museum",
+         "Daily, about every 30 minutes in the daytime"
+        ],
+        [
+         "Urban Line (purple)",
+         "Sathorn Pier to Phra Nang Klao Bridge, rush-hour service",
+         "17 stops, Sathorn to Phra Nang Klao Bridge, serving Chinatown, Wat Pho, Wang Lang and Nonthaburi",
+         "Daily with heavy weekday peaks"
+        ],
+        [
+         "Metro Line (blue)",
+         "Sathorn Pier to Rama VII Bridge",
+         "7 stops, Wat Worachanyawat to Nonthaburi, serving Sathorn, Chinatown, Wang Lang, Thewet and Bang Po",
+         "Mainly Monday to Friday"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Which piers does the Saen Saep canal boat serve, and where does it meet the BTS, MRT and Airport Rail Link?",
+      "p": [
+       "The Khlong Saen Saep boat service began on 1 October 1990 and is run by Family Transport, according to Wikipedia. The route is 18 km long, served by about 100 boats with 40 to 50 seats, and carries about 60,000 passengers a day. The canal as a whole is 72 km long and passes through 21 districts, according to Wikipedia's canal article, which also notes that the service has a checkered reputation linked to the polluted water and the slapdash nature of the operation. The boats run parallel to Phetchaburi Road in places.",
+       "There are two lines that meet at Pratunam. The Golden Mount line runs west from Pratunam to Panfa Leelard, next to Wat Saket, and the NIDA line runs east. To travel the full length, you change boats at Pratunam. Thaiest lists 28 piers, Wikipedia a slightly different list, and the differences are worth knowing before you rely on a stop name."
+      ],
+      "table": {
+       "head": [
+        "Zone",
+        "Piers in order, west to east (Thaiest)",
+        "Rail link"
+       ],
+       "rows": [
+        [
+         "Golden Mount line",
+         "Panfa Leelard (W4), Talad Bobae (W3), Sapan Charoenpol (W2), Sapan Hua Chang (W1), Pratunam",
+         "BTS Ratchathewi at Hua Chang"
+        ],
+        [
+         "Central interchange",
+         "Pratunam",
+         "Change between lines; no rail named"
+        ],
+        [
+         "NIDA line, inner",
+         "Chidlom (E1), Saphan Witthayu or Wireless (E2), Nana Nua (E3), Nana Chard (E4), Asoke-Petchaburi (E5), Prasanmit (E6), Italthai (E7)",
+         "BTS Chidlom, BTS Phloen Chit, MRT Phetchaburi"
+        ],
+        [
+         "NIDA line, middle",
+         "Wat Mai Chonglom (E8), Baan Don Mosque (E9), Soi Thonglor (E10), Charn Issara (E11), Vijit School (E12), Sapan Klongtun (E13), Ramnueng (E13-1)",
+         "Airport Rail Link at Ramnueng"
+        ],
+        [
+         "NIDA line, east",
+         "The Mall Ram (E14), Ramkhamhaeng 29 (E15), Wat Thepleela (E16), Ramkhamhaeng (E17), Sapan Mit Mahadthai (E18), Wat Klang (E19), The Mall Bangkapi (E20), Bangkapi (E21), Wat Sriboonreung (E22)",
+         "MRT Yellow Line at Bang Kapi"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "Where do the Wikipedia and Thaiest lists differ?",
+        "p": [
+         "Wikipedia's Golden Mount line includes Ban Krua Nuea between Saphan Charoenpol and Saphan Hua Chang, which Thaiest omits. Wikipedia's NIDA line includes The Mall Ram 3 and Wat Noi where Thaiest has The Mall Ram and Ramnueng, and Wikipedia has Ramkhamhaeng U where Thaiest has Ramkhamhaeng. Wikipedia also lists an electric extension from Wat Sriboonreung with 11 further piers to Min Buri District Office, which opened on 25 February 2022 with 12 electric boats on a different timetable. Whether that extension is running now is not confirmed by any source opened, so check before relying on it."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What is a ride on the Saen Saep canal boat actually like, and when is a road better?",
+      "p": [
+       "The boats do not wait at piers, so you must board and get off quickly from the side, according to Thaiest, which also says the experience can be daunting for first-timers and is generally not suited to families with small children. The conductor collects payment on board in cash, a point shared by Wikipedia and In Your Pocket, and Wikipedia describes the ticketing as an honour system. Thaiest adds that the conductor issues a small paper ticket that should be kept, and that if you transfer at Pratunam you should buy a ticket to your final destination at the start so that you do not pay twice.",
+       "In Your Pocket describes the canal boats as among the faster crossings at rush hour but crowded at peak times, with seats often available at midday. Passengers pull up plastic sheets to block splashes, and sitting in the middle is advised. Canal water is described as unsafe to drink or get on you. Thaiest says scenery is limited and the water is dirty and sometimes smelly, and suggests avoiding early mornings until about 9:00 and evenings after 17:00 if you want fewer crowds."
+      ],
+      "subsections": [
+       {
+        "h": "When should you choose a road over the canal?",
+        "p": [
+         "The canal is a commuter tool. Choose it when you are travelling between Pratunam, Asok, Thonglor and Ramkhamhaeng in the busy hours, when you are fit and travelling light, and when your start and end points are close to piers. Choose a road when travelling with young children, with luggage, in heavy rain, when it is dark and you are not sure of the pier, or when your destination is not within walking distance of a pier. The boat's side boarding at speed is the main practical barrier, and the sources are consistent about that.",
+         "The Saen Saep route also has a fixed corridor. A road trip can be door to door, whereas the canal can leave a long walk at each end. For the airport, the Airport Rail Link interchange at Ramnueng pier is a useful link in principle, but no source describes how long the walk between the pier and the rail station takes, so a visitor with bags should not plan on it."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What do Thonburi longtail tours cover, and how should you hire one?",
+      "p": [
+       "Longtail boats are narrow, noisy boats with the engine on a long pole, used for canal trips on the Thonburi side. In Your Pocket says private boats can be hired by the hour from several piers, including Tha Chang, and that the route, duration and stops should be agreed before departure. Typical routes use Khlong Bangkok Noi and Khlong Bangkok Yai, with an optional stop at the Royal Barges Museum. Wikivoyage's Thonburi page adds that fixed-route tours from Tha Chang or Si Phraya usually include Wat Arun, the Royal Barges Museum and a floating market, and that Thonburi's canals include Bangkok Noi, Bangkok Yai, Daan and Chakphra.",
+       "Both sources warn about touts. In Your Pocket cautions that touts offering unusually attractive longtail tours often add forced souvenir-shop stops or 'floating markets' that exist mainly for tour groups, so the stops should be agreed at the pier before anyone boards. Wikivoyage also warns that the Thonburi Snake Farm, often included on tours, keeps animals in poor conditions. The Marine Department's rules on capacity, licensing and permitted routes for private longtail boats were not found in the official pages that could be opened, so there is no sourced guidance on how to verify a boat's licence."
+      ],
+      "subsections": [
+       {
+        "h": "What is at the Royal Barges Museum, and how do you reach it?",
+        "p": [
+         "The Royal Barges National Museum is on the northern rim of Khlong Bangkok Noi in Bangkok Noi district. Wikipedia says eight of the 52 important royal barges are displayed, including the gold Suphannahong with its swan-shaped prow, and that the site was once a dry dock for barges and warships, was badly damaged by bombing in the Second World War, was restored in 1949 by the Fine Arts Department and became the National Museum of Royal Barges in 1972. Wikivoyage's Thonburi page says to get off at the Phra Pin Klao Bridge pier or walk from there, and that most visitors come on a canal tour. As a royal heritage site, quiet and respectful dress and behaviour are expected."
+        ]
+       },
+       {
+        "h": "Is Wat Rakhang on the same loop?",
+        "p": [
+         "Wat Rakhang (Wat Rakhangkhositaram) stands at 250/1 Arun Amarin Road in Bangkok Noi district on the west bank near Siriraj Hospital and Wang Lang Market. Thaiest lists a cross-river ferry between Tha Chang and Wat Rakhang Pier, and Wikivoyage's Thonburi page says to reach it via Wat Rakung pier and that it is lit up at night. Wikipedia says it was built in the Ayutthaya period, that a bell found on the grounds was exchanged by King Rama I for five new bells, and that the monk Somdej Toh was abbot from 1852 to 1872. Wikivoyage also names Wat Suwannaram, known for early nineteenth-century murals, and the Bangkok Noi Museum as sights further along the canal."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How do Phra Arthit, Phra Pinklao, Tha Phra Chan, Wang Lang and Siriraj fit together?",
+      "p": [
+       "North of Tha Chang the river bends past a cluster of piers that serve Banglamphu on the east bank and the Bangkok Noi area on the west. Phra Arthit (N13) is the pier closest to Khao San Road, according to both Wikivoyage and In Your Pocket, and it is the northern end of the blue-flag tourist boat's route. Khao San Road is a 410 m street in Bang Lamphu, about 1 km north of the Grand Palace, and Wikipedia's page does not mention any rail line, which fits Wikivoyage's note that no BTS station is directly in Banglamphu.",
+       "Phra Pinklao Bridge Pier (N12) pairs with the ferry to Phra Nakhon Pier on the east bank and to Tha Phra Chan, according to Thaiest. Tha Phra Chan is the pier by Thammasat University's campus; Wikipedia's Siriraj Hospital article says Siriraj sits on the west bank across from Thammasat's Tha Phrachan campus. From Tha Phra Chan, Thaiest lists ferries to the Thonburi Railway Station Pier (N11) and to Wang Lang (N10). Siriraj Hospital's Bimuksthan Museum, opened in early 2013 in the renovated old Bangkok Noi railway station building, is part of the same cluster and covers the history of medicine in Thailand and of the Bangkok Noi area."
+      ],
+      "subsections": [
+       {
+        "h": "Why is Wang Lang the key pier for Thonburi?",
+        "p": [
+         "Wikivoyage's Thonburi page calls Wang Lang the main entry point into Thonburi, served by all lines, and the easiest base for exploring the area. Phuket101 lists it as Prannok (Wang Lang), N10, and links it to Wang Lang Market. A ferry joins it to Tha Chang across the river, which makes the combination of the Grand Palace in the morning and Wang Lang and Wat Rakhang afterwards a workable half-day on the water. The blue-flag boat stops at Prannok and Tha Maharaj between Phra Arthit and Tha Chang, according to Thaiest."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Can you reach Bang Kachao, the green area south of the city, by boat?",
+      "p": [
+       "Bang Kachao is an artificial island in Phra Pradaeng district, Samut Prakan, formed by a bend in the river and a canal at its western end. Wikipedia gives it about 16 square kilometres (12,000 rai) and six sub-districts, calls it the green lung of Bangkok, and says its northern part contains the Si Nakhon Khuean Khan Park and Botanical Garden, popular for cycling and birdwatching. The name is often spelled Bang Krachao, which Wikipedia calls a misnomer because that name belongs to a different sub-district in Samut Sakhon. After the death of King Bhumibol in 2016, the government declared an intention to preserve the island, with a goal of keeping 60 percent undeveloped.",
+       "None of the express-boat or tourist-boat pier lists opened includes Bang Kachao, so it is not on the Chao Phraya Express Boat route. The sources that explain access describe a local ferry. BucketListly says to take the MRT to Khlong Toei station, then a taxi, ride-hailing car or a walk of about 30 minutes to Wat Khlong Toei Nok Pier, and take the boat across. It also says the return ticket should be kept to show on the way back, and that the official sign in Thai in front of the kiosk, not the attendant's say-so, is the reference for what to pay."
+      ],
+      "table": {
+       "head": [
+        "Point",
+        "What the source says",
+        "Planning note"
+       ],
+       "rows": [
+        [
+         "Starting point",
+         "MRT Khlong Toei, then taxi or about 30 minutes on foot to Wat Khlong Toei Nok Pier",
+         "BucketListly; a map check is wise because the walk is not a short one"
+        ],
+        [
+         "Crossing time",
+         "About 5 minutes in one section of the guide and about 15 minutes in another",
+         "The source contradicts itself; ask the attendant"
+        ],
+        [
+         "Cycling",
+         "Rent a bike near the park, ride the paved paths to the bird-watching tower",
+         "Mostly paved, flat and shaded, and the gravel lake road is hard to ride"
+        ],
+        [
+         "Time on site",
+         "About 3 hours riding in the park plus an hour or two for nearby sights",
+         "BucketListly estimate"
+        ],
+        [
+         "Floating market",
+         "Bang Nam Phueng, open only on Saturdays and Sundays",
+         "A second leg is needed from the pier"
+        ],
+        [
+         "Season",
+         "November to January is described as cool and clear; June to October as wetter",
+         "No flooding information in the page"
+        ],
+        [
+         "Driving",
+         "Park along the road in front of the park",
+         "The guide says traffic often makes this slower than MRT plus ferry"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "When are the boats and canals crowded, and how do weekdays differ from weekends?",
+      "p": [
+       "Wikipedia reports about 40,000 passengers a day on the express boats, and Thaiest places the commuter lines in the weekday morning and late-afternoon windows. Thaiest describes orange, yellow, green-yellow and red as running in the weekday rush hours, with green-yellow and red running only then, and describes the blue flag as daily. Wikipedia gives weekday operating hours longer than weekend and holiday hours, and the weekend pattern is therefore leaner. A visitor planning a Saturday along the commuter lines should expect fewer boats than the weekday pattern suggests.",
+       "On the canal, the rush hours are the crowded periods, and Thaiest advises avoiding early mornings until about 9:00 and evenings after 17:00 if you want a seat, while In Your Pocket says midday often has seats. For the tourist piers the crowding pattern is different: the Grand Palace is crowded once tour buses arrive, and Wikivoyage advises arriving early; some throne halls close on weekends for ceremonies. Weekend markets, such as Taling Chan and Bang Nam Phueng, are crowded precisely on weekends because they run only then."
+      ],
+      "subsections": [
+       {
+        "h": "Can royal ceremonies and festivals change river service?",
+        "p": [
+         "In Your Pocket warns that services can be suspended or rerouted for royal ceremonies, rehearsals, high water or festivals, and says to check pier notices before relying on a boat. No source opened gives a list of dates, so the safe approach is to look at notices at the pier and ask the crew. The holidays and festivals guide on this blog covers the calendar of events that tend to affect the roads and the river. For a visit that coincides with a ceremony, a plan that leaves a road fallback is more reliable than one that depends on a single boat."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "What changes in the rainy season, on high-tide days and when the water is low?",
+      "p": [
+       "Wikipedia's river article says the region has a wet monsoon climate with more than 1,400 mm of rain a year, and BucketListly describes June to October as the period with a higher chance of rain and November to January as cool and mostly clear. On a rainy day an express boat's open sides and the canal boat's plastic curtains matter more, and Phuket101 advises choosing a covered deck for cruises in the rainy season. These are descriptions of conditions, not guarantees of service.",
+       "High tides are a separate matter from rain. The Nation reported on 23 October 2025 that high tides were expected from 23 to 27 October, with peak levels forecast at 3.7 m, that the river overflowed riverside walkways in the capital and nearby provinces, and that the tide hours fell in the morning, from early morning to late morning, shifting later each day. The article named flood-prone areas outside the barriers in Ang Thong, Ayutthaya, Sing Buri and Chainat provinces but did not mention piers. The practical point is that in the high-tide season the riverside paths beside some piers can be wet in the morning even when it is not raining, so check the tide warnings on the day."
+      ],
+      "subsections": [
+       {
+        "h": "Do the boats stop for floods?",
+        "p": [
+         "Beyond the general warning quoted above, no source opened documents an actual suspension of the express boats because of a high tide, so how often it happens is not established. The Nation article credits the Royal Irrigation Department and the National Water Command Centre for the upstream flow and risk information, and the pages of those bodies were not opened for this guide."
+        ]
+       },
+       {
+        "h": "What about low water and the dry season?",
+        "p": [
+         "None of the pages opened describes how low water affects the express boats, so there is no sourced statement on it. Wikipedia's river article says the plain is so flat that the river runs sluggishly, which is a general description and not a statement about boat service. The canal is a different case, and the one remark in the sources is Thaiest's, that the Saen Saep water is dirty and sometimes smelly, with no link to a season.",
+         "In the burning season, from roughly January to June according to BucketListly's description of humidity and pollution in that period, the river itself is less affected than the road, because boats avoid congestion but not haze. The burning season and air quality guide on this blog covers when haze is worst and how to read the readings."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "How accessible are the piers and boats for wheelchairs, prams, steps and older travellers?",
+      "p": [
+       "Accessibility is the weakest area in the sources. Thaiest's pages on the river boats, the ferries and the Thai Smile Boat do not cover step-free access, wheelchairs or strollers, and Phuket101's river-boat page does not address it either. The one source opened that makes a direct statement is The Thaiger, which said that the renovated Tha Tien Pier, reopened in March 2024, has indoor waiting areas and wheelchair access. The Nation's report on the five-pier renovation in 2020 said each pier would have facilities for travellers of all ages and physical abilities, but it did not describe ramps or roofs.",
+       "The boats themselves are described as largely wooden, with boarding and exit at the rear, brief stops, and boats leaving within seconds of arriving. That description fits a pier edge where the passenger steps across a gap between pontoon and deck, and the sources do not say whether staff assist at every pier. Wikipedia's page for Saphan Taksin leaves its accessibility field blank, and its Sanam Chai MRT page says the station has one island platform, five exits and two lifts."
+      ],
+      "table": {
+       "head": [
+        "Place or service",
+        "What the sources say",
+        "Gap"
+       ],
+       "rows": [
+        [
+         "Tha Tien Pier",
+         "Wheelchair access and indoor waiting areas after the March 2024 reopening (The Thaiger)",
+         "Does not say how the gangway to the ferry works"
+        ],
+        [
+         "Five renovated piers (Wat Arun, Sathorn, Tha Chang, Rachini, Tha Tian)",
+         "Planned facilities for all ages and abilities (The Nation, 2020)",
+         "No ramp or roof detail"
+        ],
+        [
+         "Express boats",
+         "Boarding and exit at the rear; boats leave within seconds",
+         "No mention of assistance"
+        ],
+        [
+         "Cross-river ferries",
+         "Rotating metal gate at most piers; very short crossings",
+         "Not stated whether wheelchairs and prams fit through the gate"
+        ],
+        [
+         "Saen Saep canal boat",
+         "Side boarding at speed; not suited to families with small children",
+         "No accessible boarding described"
+        ],
+        [
+         "Sanam Chai MRT",
+         "Two lifts, five exits",
+         "Lift positions relative to Wat Pho not stated"
+        ],
+        [
+         "Saphan Taksin BTS",
+         "Four exits to street level",
+         "Accessibility field blank"
+        ]
+       ]
+      },
+      "subsections": [
+       {
+        "h": "What should a traveller with limited mobility choose?",
+        "p": [
+         "For a visitor who uses a wheelchair, walks slowly or travels with a pram, the sourced evidence supports caution. Piers that have been renovated recently, such as Tha Tien, are the likeliest to have step-free access, but a visitor should phone or ask the operator before relying on it, and should expect that the older piers and the ferries may have steps or gates. A car, with the driver dropping you at the gate of the Grand Palace or Wat Pho, removes the pier question entirely, and the road is the better choice when someone in the party cannot manage a moving boat. The elderly and limited-mobility guide on this blog covers the wider planning, including temple steps.",
+         "Where the party wants the river regardless, the sensible compromise is to make a short river hop between two renovated piers and let the road do the rest. For instance, a seat on the boat from Sathorn to Tha Chang gives the experience of the river, and a car can collect the group at the other end. Mr. Som's service can be booked by WhatsApp, LINE or phone, with the driver's name, car and plate sent in advance, for the road part of such a split trip."
+        ]
+       }
+      ]
+     }
+    ],
+    "scenarios": [
+     {
+      "who": "First-time visitor staying near BTS Saphan Taksin who wants the Grand Palace, Wat Pho and Wat Arun in one morning",
+      "plan": "Walk from the station to Sathorn Pier and ask at the desk which boat calls at Tha Chang (N9). Wikivoyage puts the ride at about half an hour, so allow a margin. After the palace, walk to Wat Pho, which sits directly south of it, and use the Chetuphon Road gate if the north gate is full of tour groups. From Tha Tien (N8) take the cross-river ferry to Wat Arun, then return to Sathorn on the blue-flag boat, which is the express service that stops at Wat Arun. If Tha Tien looks closed or uncertain on the day, the blue-flag boat lands at Wat Arun Pier, and Thaiest describes taking the ferry across from there for Wat Pho."
+     },
+     {
+      "who": "Couple who want sunset at Wat Arun and then dinner at ICONSIAM",
+      "plan": "Reach Wat Arun by the ferry from Tha Tien or by the blue-flag boat, and keep the visit short enough to leave before the light goes. For ICONSIAM, the sourced choices are the privately run shuttle between Sathorn Pier and ICONSIAM Pier 1, the direct ferry from Si Phraya to Pier 4, the blue-flag boat that calls at the ICONSIAM pier, or the Gold Line from Krung Thon Buri. Thaiest says the shuttle patterns run into the evening but gives no guarantee, and the orange-flag stop at ICONSIAM is sometimes suspended. Settle the way back to the hotel before ordering dinner, because the late-evening boat pattern is not sourced."
+     },
+     {
+      "who": "Family with a toddler in a pram and grandparents who walk slowly",
+      "plan": "The sources do not confirm step-free boarding at most piers, and Thaiest says the canal boat is not suited to families with small children. A workable split is to use the river for one short, planned stretch, such as Sathorn to Tha Chang on a renovated pier, and to use a car for the rest. Mr. Som's cars can wait at the palace gate and take the party to the next stop, with the driver's name and plate sent beforehand. Cross-river ferries have a rotating gate, and the sources do not say whether prams fit, so ask at the pier before committing."
+     },
+     {
+      "who": "Visitor staying near Asok who wants the Golden Mount and Jim Thompson House",
+      "plan": "The canal boat suits this corridor because the NIDA line has Asoke-Petchaburi pier, with MRT Phetchaburi alongside, and the Golden Mount line has Hua Chang pier by Jim Thompson House and Panfa Leelard pier by the Golden Mount. Change at Pratunam and buy a ticket for the final destination at the start, as Thaiest advises. Go between the rush hours, because boats do not wait and the side boarding is quick. Keep bags small and expect splashes, so use the plastic curtain. If it is raining hard or the group includes small children, take a taxi."
+     },
+     {
+      "who": "Cyclist who wants a weekend at Bang Kachao",
+      "plan": "Take the MRT to Khlong Toei, then a taxi or the walk of about 30 minutes to Wat Khlong Toei Nok Pier, as BucketListly describes. Cross by the local ferry and keep the return ticket. Rent a bike near the park, ride the paved loop to the bird-watching tower, and avoid the gravel lake road. Plan the Bang Nam Phueng floating market for a Saturday or Sunday only, because it does not open on weekdays. Choose the cooler months from November to January if the dates are flexible."
+     },
+     {
+      "who": "Traveller with two large suitcases moving from a riverside hotel to a guesthouse near Khao San Road",
+      "plan": "The express boat to Phra Arthit (N13) is a plain commuter boat, no source describes luggage space, and the pier gangway and rear boarding make it awkward with heavy cases. A taxi or booked car from the hotel to the guesthouse door is the more reliable choice, and the river is better used for a day trip without bags. If you do take the boat, board where the crew can see the cases, move them toward the front promptly, and check that the boat is going to Phra Arthit before it leaves. A hotel shuttle boat is useful only if the hotel runs one to a pier near your destination."
+     }
+    ],
+    "limits": [
+     "Timetables, flag patterns and last departures are not given here, because they change and the sources disagree. Thaiest describes an April 2026 update that put the yellow flag in place of orange on weekday daytimes and weekends, so check the operator page and the pier board.",
+     "The operator's English page, read on 31 December 2026, lists four lines by their end points only. The tourist boat site carried a route map image but no route, schedule or commentary text that could be read, so the blue-flag details come from third-party guides.",
+     "Several pages could not be read on 31 December 2026: the Bangkok Post (access refused), Lonely Planet, the Tourism Authority of Thailand, a news page of Khaosod and a hotel-group page. Facts that depend on them are left out or marked unconfirmed.",
+     "Accessibility is thinly sourced. Only The Thaiger describes wheelchair access at one pier, and no operator statement on ramps, gangways, prams or luggage was found, so ask the operator and the pier staff.",
+     "Status items that conflict between sources and were not settled: the Thai Smile Boat Metro Line reopening date, whether the Saen Saep electric extension to Min Buri is running, the ICONSIAM shuttle operator and whether any hotel boat takes non-guests.",
+     "Official rules for hiring a private longtail boat, including licensing and capacity, were not found, and no source gives road times between the sites. The Wat Pho, Wat Arun and Grand Palace official pages should be checked for hours and dress rules."
+    ],
+    "plan": [
+     {
+      "when": "A few days before",
+      "do": "Open the operator's page and the pier's own notices for current line patterns, and read the Thai Smile Boat and tourist boat timetables if you plan to use them. Check the tide and water warnings in the October to December period and any notices for ceremonies."
+     },
+     {
+      "when": "Morning at Sathorn",
+      "do": "Use BTS Saphan Taksin exits 1 to 4 to street level, walk to Sathorn Pier, and ask at the desk which flag calls at Tha Chang or Tha Tien. Confirm the direction of travel before boarding."
+     },
+     {
+      "when": "Midday on Rattanakosin Island",
+      "do": "Visit the Grand Palace first if you want to arrive before tour buses, then walk south to Wat Pho. Use the cross-river ferry from Tha Tien to reach Wat Arun, keeping to the dress rules at each site."
+     },
+     {
+      "when": "Afternoon in Thonburi or at ICONSIAM",
+      "do": "From Wat Arun either continue by the blue-flag boat to ICONSIAM, or cross back and use the ferry or boat network to Wang Lang and Wat Rakhang. Keep a road fallback if the day runs late."
+     },
+     {
+      "when": "Evening",
+      "do": "Treat boats back from Asiatique or ICONSIAM as a patterned service and decide the return before you eat. For a weekend, expect a leaner timetable than on weekdays."
+     }
+    ],
+    "faq": [
+     [
+      "Which boat do I take to the Grand Palace?",
+      "Go to Tha Chang (N9). The blue-flag tourist boat calls there, and a daytime orange or yellow boat may, depending on the day's pattern. Confirm at Sathorn Pier or on the pontoon that the boat stops at Tha Chang, because flag patterns have changed."
+     ],
+     [
+      "Does the orange flag boat stop at Wat Arun?",
+      "No. Thaiest and In Your Pocket say that only the blue-flag tourist boat stops at Wat Arun. The usual way for other travellers is the cross-river ferry from Tha Tien (N8) to the Wat Arun side."
+     ],
+     [
+      "How do I get from the BTS to the river boats?",
+      "Get off at Saphan Taksin on the Silom Line, use exits 1 to 4 to street level and walk to Sathorn (Central) Pier. Wikipedia describes the station as the first in Bangkok with a ferry interchange."
+     ],
+     [
+      "How long does the boat take from Sathorn to the Grand Palace?",
+      "Wikivoyage gives about 30 minutes from Saphan Taksin to Tha Chang. Treat it as approximate, because it depends on the line, the number of stops and the day."
+     ],
+     [
+      "Is there a pier for Wat Pho?",
+      "Yes, Tha Tien (N8), though sources disagree on its status. It was reported closed for upgrades in 2022 and reopened in March 2024 for water buses and cross-river ferries. The tourist boat does not stop there, so confirm at the pier."
+     ],
+     [
+      "Which MRT station is near Wat Pho?",
+      "Sanam Chai on the Blue Line (BL31) lies under Sanam Chai Road in the middle of Rattanakosin Island. Thaiest says Rajinee Pier (N7) is close to it. The station has five exits and two lifts according to Wikipedia."
+     ],
+     [
+      "Do I pay before boarding or on the boat?",
+      "Practice varies. Several guides describe a conductor collecting on board, while Thaiest says each service has its own pier desk and discourages buying on board when a desk exists. Ask at the pier."
+     ],
+     [
+      "What is the Saen Saep canal boat?",
+      "It is an 18 km boat service along Khlong Saen Saep run by Family Transport since 1990, with a Golden Mount line and a NIDA line that meet at Pratunam. It works like a bus, with boats that do not wait at piers."
+     ],
+     [
+      "Is the Saen Saep boat suitable for children or luggage?",
+      "Thaiest says it is not generally suited to families with small children, and the sources describe quick side boarding and crowded rush hours. For luggage or small children, a taxi or car is the safer choice."
+     ],
+     [
+      "Can I reach ICONSIAM by boat?",
+      "Yes. Options in the sources are the Sathorn shuttle, a ferry from Si Phraya, the blue-flag boat, and the Gold Line from Krung Thon Buri. The shuttle arrangements changed in 2023 and again in November 2025 according to Thaiest, so confirm locally."
+     ],
+     [
+      "Can non-guests use hotel shuttle boats?",
+      "No page opened says so. Chatrium states that its boats are exclusively for its guests, and Thaiest lists hotel boats as services for guests. Ask the hotel before relying on one."
+     ],
+     [
+      "Is the Thai Smile Boat the same as the blue-flag boat?",
+      "No. The Thai Smile Boat is an electric catamaran service with City, Urban and Metro lines and its own desks. The blue-flag boat is the Chao Phraya tourist boat between Phra Arthit and Sathorn."
+     ],
+     [
+      "Can I get to Bang Kachao on the Chao Phraya Express Boat?",
+      "No. The pier lists opened do not include it. The usual route in the sources is the MRT to Khlong Toei and then a local ferry from Wat Khlong Toei Nok Pier."
+     ],
+     [
+      "What happens to the boats at high tide?",
+      "In Your Pocket says services can be suspended or rerouted for high water. The Nation reported riverside walkways overflowing during tides on 23 to 27 October 2025, but no source documents an express boat suspension. Check warnings and pier notices on the day."
+     ],
+     [
+      "Are the river piers wheelchair accessible?",
+      "Only partly confirmed. The Thaiger reports wheelchair access at the renovated Tha Tien Pier, and The Nation says renovated piers were to serve all abilities, but ramp details and ferry gates are not described. Ask the operator before relying on any pier."
+     ],
+     [
+      "How do I avoid problems with longtail boat touts?",
+      "Agree the route, duration and stops before boarding, as In Your Pocket advises, and be wary of offers that add compulsory shop stops. Wikivoyage also warns about the Thonburi snake farm stop on some tours."
+     ],
+     [
+      "Is Wat Rakhang on the river network?",
+      "Yes, by a cross-river ferry from Tha Chang to Wat Rakhang Pier according to Thaiest, and Wikivoyage also says it can be reached by that pier. It stands at 250/1 Arun Amarin Road in Bangkok Noi."
+     ]
+    ],
+    "sources": [
+     {
+      "name": "Chaophrayaexpressboat — English home page",
+      "url": "https://www.chaophrayaexpressboat.com/en/",
+      "note": "Lists Orange, Yellow, Green Yellow and Red lines by end points; catamarans from 2020; no blue line or intermediate piers in the text read"
+     },
+     {
+      "name": "Wikipedia — Chao Phraya Express Boat",
+      "url": "https://en.wikipedia.org/wiki/Chao_Phraya_Express_Boat",
+      "note": "Lines, flags, 38 piers, about 21 km, N33 to S3, fleet and passengers, operator and oversight"
+     },
+     {
+      "name": "Wikipedia — Khlong Saen Saep",
+      "url": "https://en.wikipedia.org/wiki/Khlong_Saen_Saep",
+      "note": "Canal length 72 km, 21 districts, reputation"
+     },
+     {
+      "name": "Wikipedia — Khlong Saen Saep water bus",
+      "url": "https://en.wikipedia.org/wiki/Khlong_Saen_Saep_water_bus",
+      "note": "Operator, 1 October 1990 start, 18 km, boats, pier lists, electric extension 2022, cash on board"
+     },
+     {
+      "name": "Wikivoyage — Bangkok",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok",
+      "note": "Flag descriptions, Tha Tien status in 2022, ferries, canal boat basics"
+     },
+     {
+      "name": "Wikivoyage — Bangkok/Rattanakosin",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok/Rattanakosin",
+      "note": "Tha Chang, Tha Tien, Phra Arthit roles, Wat Pho gates, Grand Palace notes, scam warnings"
+     },
+     {
+      "name": "Wikivoyage — Bangkok/Thonburi",
+      "url": "https://en.wikivoyage.org/wiki/Bangkok/Thonburi",
+      "note": "Wang Lang, Wat Rakhang, Royal Barges, canals, Taling Chan"
+     },
+     {
+      "name": "In Your Pocket — Bangkok by Boat",
+      "url": "https://www.inyourpocket.com/bangkok/bangkok-by-boat_82078f",
+      "note": "Flags, tourist boat, ferries, canal boat, longtail advice, warnings"
+     },
+     {
+      "name": "Phuket101 — Riding river boats",
+      "url": "https://www.phuket101.net/bangkok/riding-river-boats/",
+      "note": "Flag service patterns, pier codes, boarding and ferry notes"
+     },
+     {
+      "name": "Thaiest — Blue flag boat",
+      "url": "https://thaiest.com/thailand/bangkok/blue-flag-boat",
+      "note": "Tourist boat pier order and pattern"
+     },
+     {
+      "name": "Thaiest — River boats",
+      "url": "https://thaiest.com/thailand/bangkok/river-boats",
+      "note": "Pier list with codes, rail links, line timetables patterns, boarding tips"
+     },
+     {
+      "name": "Thaiest — Khlong boat",
+      "url": "https://thaiest.com/thailand/bangkok/khlong-boat",
+      "note": "Saen Saep piers, rail links, boarding and crowd tips"
+     },
+     {
+      "name": "Thaiest — Ferry crossing",
+      "url": "https://thaiest.com/thailand/bangkok/ferry-crossing",
+      "note": "Cross-river ferry pairs, gates, operating pattern"
+     },
+     {
+      "name": "Thaiest — Thai Smile Boat",
+      "url": "https://thaiest.com/thailand/bangkok/thai-smile-boat",
+      "note": "Three electric lines, interchanges, conflicting reopening dates"
+     },
+     {
+      "name": "Thaiest — Boat to ICONSIAM",
+      "url": "https://thaiest.com/blog/boat-to-iconsiam",
+      "note": "Shuttle changes in 2023 and 2025, hotel boats, which public boats call"
+     },
+     {
+      "name": "Wikipedia — Thai Smile Boat",
+      "url": "https://en.wikipedia.org/wiki/Thai_Smile_Boat",
+      "note": "Lines, operator, fleet, 22 piers, interchanges"
+     },
+     {
+      "name": "Wikipedia — Bang Kachao",
+      "url": "https://en.wikipedia.org/wiki/Bang_Kachao",
+      "note": "Size, location, park, preservation goal; no access details"
+     },
+     {
+      "name": "BucketListly — Bang Kachao travel guide",
+      "url": "https://www.bucketlistly.blog/posts/bang-kachao-travel-guide-things-to-do",
+      "note": "Route from MRT Khlong Toei, ferry, cycling, market days, seasons"
+     },
+     {
+      "name": "Wikipedia — Wat Arun",
+      "url": "https://en.wikipedia.org/wiki/Wat_Arun",
+      "note": "Location, prang height range, restoration 2013 to 2017"
+     },
+     {
+      "name": "The Thaiger — Tha Tien Pier reopened",
+      "url": "https://thethaiger.com/news/national/bangkoks-iconic-river-sees-revamped-tha-tien-pier-reopened",
+      "note": "March 2024 reopening, services, wheelchair access, 29-pier programme"
+     },
+     {
+      "name": "The Nation — Five piers undergoing renovation",
+      "url": "https://www.nationthailand.com/news/30383003",
+      "note": "Wat Arun, Sathorn, Tha Chang, Rachini and Tha Tian renovation in 2020"
+     },
+     {
+      "name": "The Nation — Chao Phraya overflows riverside walkway",
+      "url": "https://www.nationthailand.com/news/general/40057199",
+      "note": "High-tide period 23 to 27 October 2025, morning tide hours"
+     },
+     {
+      "name": "Asiatique — Official site",
+      "url": "https://www.asiatiquethailand.com/",
+      "note": "Address and daily opening note; no boat directions in text read"
+     },
+     {
+      "name": "Wikipedia — Asiatique The Riverfront",
+      "url": "https://en.wikipedia.org/wiki/Asiatique_The_Riverfront",
+      "note": "History, opening 2012, shuttle from Sathon Pier"
+     },
+     {
+      "name": "Wikipedia — ICONSIAM",
+      "url": "https://en.wikipedia.org/wiki/ICONSIAM",
+      "note": "Address, opening 2018, piers, ferries, Gold Line"
+     },
+     {
+      "name": "ICONSIAM — Home page",
+      "url": "https://www.iconsiam.com/en",
+      "note": "Address"
+     },
+     {
+      "name": "ICONSIAM — Getting here",
+      "url": "https://www.iconsiam.com/en/getting-here",
+      "note": "Lists car, BTS, bus, public boat, hotel boat and shuttle"
+     },
+     {
+      "name": "Wikipedia — Gold Line (Bangkok)",
+      "url": "https://en.wikipedia.org/wiki/Gold_Line_(Bangkok)",
+      "note": "Opening 16 December 2020, three stations, ICONSIAM feeder"
+     },
+     {
+      "name": "Chatrium Hotel Riverside — Shuttle boat service",
+      "url": "https://www.chatrium.com/chatriumriversidebangkok/facilities/shuttle-boat-service",
+      "note": "Hotel boats for guests only, destinations"
+     },
+     {
+      "name": "Wikipedia — Saphan Taksin station",
+      "url": "https://en.wikipedia.org/wiki/Saphan_Taksin_station",
+      "note": "Station layout, exits, ferry interchange, plans"
+     },
+     {
+      "name": "Wikipedia — Sanam Chai MRT station",
+      "url": "https://en.wikipedia.org/wiki/Sanam_Chai_MRT_station",
+      "note": "Blue Line station, opening 2019, exits and lifts"
+     },
+     {
+      "name": "Wat Pho — Official site",
+      "url": "https://www.watpho.com/en/",
+      "note": "Temporary closure notice example; no hours or directions in text read"
+     },
+     {
+      "name": "Wikipedia — Wat Pho",
+      "url": "https://en.wikipedia.org/wiki/Wat_Pho",
+      "note": "Location and size of reclining Buddha"
+     },
+     {
+      "name": "Wikipedia — Wat Rakhang",
+      "url": "https://en.wikipedia.org/wiki/Wat_Rakhang",
+      "note": "Address, history, bell story, abbot"
+     },
+     {
+      "name": "Wikipedia — Grand Palace",
+      "url": "https://en.wikipedia.org/wiki/Grand_Palace",
+      "note": "Location, boundaries, dress code sign, closed halls, Visetchaisri Gate"
+     },
+     {
+      "name": "Wikipedia — Royal Barges National Museum",
+      "url": "https://en.wikipedia.org/wiki/Royal_Barges_National_Museum",
+      "note": "Location, barges, history"
+     },
+     {
+      "name": "Wikipedia — Khlong Bangkok Noi",
+      "url": "https://en.wikipedia.org/wiki/Khlong_Bangkok_Noi",
+      "note": "History of the canal, location of its mouth"
+     },
+     {
+      "name": "Wikipedia — Siriraj Hospital",
+      "url": "https://en.wikipedia.org/wiki/Siriraj_Hospital",
+      "note": "West bank location, museum, planned station"
+     },
+     {
+      "name": "Wikipedia — Khao San Road",
+      "url": "https://en.wikipedia.org/wiki/Khao_San_Road",
+      "note": "Location and character"
+     },
+     {
+      "name": "Wikipedia — Chao Phraya River",
+      "url": "https://en.wikipedia.org/wiki/Chao_Phraya_River",
+      "note": "Length, bridges, boat lines, climate"
+     },
+     {
+      "name": "Chao Phraya Tourist Boat — Home page",
+      "url": "https://www.chaophrayatouristboat.com/",
+      "note": "Route map image and hop-on, hop-off section; no readable schedule text"
+     }
+    ]
+   }
+  }
+ ]
+}
